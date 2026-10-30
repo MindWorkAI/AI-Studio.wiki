@@ -53,7 +53,7 @@ CONFIG["SETTINGS"]["DataApp.AllowUserToAddLLMProvider"] = false
 
 ## The catch: confidence belongs to a type
 
-The trust list names your entries, but the confidence level applies to every provider of that type. A user who adds a private account of the same service would get `HIGH` as well, and local data sources that require High would open to it. That's why the configuration above doesn't let users add LLM providers. If they need to, prefer an internal gateway in front of the contracted service, see the other scenarios.
+The trust list names your entries, but the confidence level applies to every provider of that type. A user who adds a private account of the same service would get `HIGH` as well, and local data sources that require High would open to it. That's why the configuration above doesn't let users add LLM providers. If they need to, prefer an internal gateway in front of the contracted service, see [[Internal AI Gateway|Scenario-Internal-AI-Gateway]].
 
 ## Check it
 

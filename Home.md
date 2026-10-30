@@ -8,6 +8,7 @@ AI Studio is free for personal and commercial use and runs even on low-cost hard
 
 - **You want to use AI Studio:** Start with [[Installing AI Studio|Installing-AI-Studio]].
 - **You manage AI Studio for an organization:** Start with [[Enterprise IT|Enterprise-IT]].
+- **You want to extend AI Studio or connect your own data:** Start with [[Developers]].
 
 ## About this wiki
 

@@ -51,6 +51,9 @@ AI Studio checks these settings on every device and applies changes while it run
 **Scenarios**
 - [[Configuration Scenarios|Configuration-Scenarios]]: complete configurations for typical needs, from local models only to cloud providers under contract.
 
+**Help**
+- [[Enterprise Troubleshooting|Enterprise-Troubleshooting]]: when a configuration doesn't arrive or doesn't do what you expect.
+
 ## The reference for every setting
 
 The complete list of settings, with an explanation and the allowed values of each, is the [example configuration plugin](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/configuration/plugin.lua) in our repository. The pages here explain the settings by topic and link to it instead of repeating every key.

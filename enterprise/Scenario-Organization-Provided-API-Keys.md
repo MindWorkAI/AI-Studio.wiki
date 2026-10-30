@@ -61,7 +61,7 @@ CONFIG["SETTINGS"]["DataApp.PreselectedProvider"] = "9e1a8f3d-7c9b-4a6f-8d0e-2f3
 
 - Limit each key at the provider, for example, with a budget or a rate limit.
 - Use separate keys per department or per configuration, so that you can revoke one without affecting everybody.
-- Consider an internal AI gateway that holds the real keys of the providers and gives each department a key of its own, see the other scenarios.
+- Consider an internal AI gateway that holds the real keys of the providers and gives each department a key of its own, see [[Internal AI Gateway|Scenario-Internal-AI-Gateway]].
 
 ## Changing the secret or a key
 
