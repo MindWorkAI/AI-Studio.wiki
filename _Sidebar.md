@@ -15,6 +15,10 @@
 - [[Managing Updates|Managing-Updates]]
 - [[Providers and API Keys|Providers-and-API-Keys]]
 - [[Confidence and Data Security|Confidence-and-Data-Security]]
+- [[Assistants and Templates|Assistants-and-Templates]]
+- [[Tools and Web Access|Tools-and-Web-Access]]
+- [[Labeling and Usage Statistics|Labeling-and-Usage-Statistics]]
+- [[Managing Backups|Managing-Backups]]
 
 **Deutsch**
 - [[Startseite]]

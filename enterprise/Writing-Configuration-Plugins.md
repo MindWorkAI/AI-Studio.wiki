@@ -60,7 +60,7 @@ After the header, the table `CONFIG` holds the content. Each part is optional:
 | `CONFIG["MANDATORY_INFOS"]` | Notices users must read and accept |
 | `CONFIG["SETTINGS"]` | Settings that you lock or preset |
 
-The topic pages explain each part: [[Providers and API Keys|Providers-and-API-Keys]] the providers and the key prompt, [[Confidence and Data Security|Confidence-and-Data-Security]] the data sources and mail servers.
+The topic pages explain each part: [[Providers and API Keys|Providers-and-API-Keys]] the providers and the key prompt, [[Confidence and Data Security|Confidence-and-Data-Security]] the data sources and mail servers, [[Assistants and Templates|Assistants-and-Templates]] the chat templates, profiles, policies, introductions, and notices.
 
 ### Objects
 

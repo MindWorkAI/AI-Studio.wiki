@@ -52,8 +52,8 @@ A minimum keeps providers below a level away from a task. AI Studio then offers 
 
 - **For the whole app:** `DataConfidence.EnforceGlobalMinimumConfidence = true` with `DataConfidence.GlobalMinimumConfidence`, one of `VERY_LOW`, `LOW`, `MODERATE`, `MEDIUM`, or `HIGH`. It applies everywhere, in the chat as well as in every assistant.
 - **For single places, a higher one:**
-  - Assistants have a minimum in their settings. You can manage it centrally for the Batch Processing Assistant, the Visual Briefing Assistant, the Assistant Builder, and for each document analysis policy, see the page Assistants, Templates, and Plugins. For the other assistants, only users set it.
-  - Tools have a minimum each, see the page Tools and Web Access.
+  - Assistants have a minimum in their settings. You can manage it centrally for the Batch Processing Assistant, the Visual Briefing Assistant, the Assistant Builder, and for each document analysis policy, see [[Assistants and Templates|Assistants-and-Templates]]. For the other assistants, only users set it.
+  - Tools have a minimum each, see [[Tools and Web Access|Tools-and-Web-Access]].
   - Each local data source and each mailbox has a required level, which users set. You can't set it centrally.
 - **The highest minimum wins** wherever several apply.
 - **A chat remembers.** Once content that requires a certain level reached a chat, for example, passages from a local data source, the chat keeps requiring that level.
@@ -100,7 +100,7 @@ Content from your data sources may contain instructions meant for the AI, for ex
 CONFIG["SETTINGS"]["DataSourceSecuritySettings.MinimumOutboundDataRestriction"] = "ONLY_LINKS_FROM_CHAT"
 ```
 
-Internal web pages that the tool Read Web Page fetches have a level of their own, see the page Tools and Web Access.
+Internal web pages that the tool Read Web Page fetches have a level of their own, see [[Tools and Web Access|Tools-and-Web-Access]].
 
 ## Rolling out data sources on ERI servers
 
