@@ -48,6 +48,9 @@ AI Studio checks these settings on every device and applies changes while it run
 - [[Labeling and Usage Statistics|Labeling-and-Usage-Statistics]]: the notice for AI-generated content and statistics for your AI servers.
 - [[Managing Backups|Managing-Backups]]: what backups contain, and how to allow or lock them.
 
+**Scenarios**
+- [[Configuration Scenarios|Configuration-Scenarios]]: complete configurations for typical needs, from local models only to cloud providers under contract.
+
 ## The reference for every setting
 
 The complete list of settings, with an explanation and the allowed values of each, is the [example configuration plugin](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/configuration/plugin.lua) in our repository. The pages here explain the settings by topic and link to it instead of repeating every key.
