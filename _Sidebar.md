@@ -10,6 +10,9 @@
 - [[Deploying on Windows|Deploying-on-Windows]]
 - [[Deploying on Linux|Deploying-on-Linux]]
 - [[Deploying on macOS|Deploying-on-macOS]]
+- [[Writing Configuration Plugins|Writing-Configuration-Plugins]]
+- [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]
+- [[Managing Updates|Managing-Updates]]
 
 **Deutsch**
 - [[Startseite]]

@@ -37,6 +37,11 @@ AI Studio checks these settings on every device and applies changes while it run
 - [[Deploying on Linux|Deploying-on-Linux]]: Flatpak with its provisioning extension, and AppImage.
 - [[Deploying on macOS|Deploying-on-macOS]]: the app bundle and its policy folder.
 
+**Configuring**
+- [[Writing Configuration Plugins|Writing-Configuration-Plugins]]: the structure of a configuration, objects, and settings.
+- [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]: building a configuration in the app and testing it on a device.
+- [[Managing Updates|Managing-Updates]]: automatic updates, your own distribution, and slow rollouts.
+
 ## The reference for every setting
 
 The complete list of settings, with an explanation and the allowed values of each, is the [example configuration plugin](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/configuration/plugin.lua) in our repository. The pages here explain the settings by topic and link to it instead of repeating every key.
