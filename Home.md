@@ -1,5 +1,17 @@
-# Welcome to the AI Studio wiki!
+Deutsch: [[Zur deutschen Startseite|Startseite]]
 
-This wiki is your go-to resource for learning how to use AI Studio effectively. Whether you're new to the app or looking to explore advanced features, you will find guides, detailed explanations, and practical tips to help you get the most out of your app.
+# MindWork AI Studio
 
-We will add the material step-by-step, so stay tuned!
+MindWork AI Studio is a free desktop app for Windows, macOS, and Linux. It brings large language models (LLMs) from many providers into one app: cloud services, the AI services of research institutions, and models you run yourself. Besides a chat, AI Studio offers assistants for everyday tasks, such as translating, summarizing, or writing an e-mail, where you don't need to write prompts. You bring your own access to the AI models, for example, an API key from a provider of your choice, much like you set up an account in an e-mail program.
+
+AI Studio is free for personal and commercial use and runs even on low-cost hardware.
+
+## Where to start
+
+- **You want to use AI Studio:** Start with [[Installing AI Studio|Installing-AI-Studio]].
+
+## About this wiki
+
+- The footer of each page names the version of AI Studio the wiki describes.
+- Found a mistake or something missing? [Open an issue](https://github.com/MindWorkAI/AI-Studio/issues/new/choose).
+- The source code of AI Studio is on [GitHub](https://github.com/MindWorkAI/AI-Studio). The project website is [mindworkai.org](https://mindworkai.org/).
