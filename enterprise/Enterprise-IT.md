@@ -42,6 +42,10 @@ AI Studio checks these settings on every device and applies changes while it run
 - [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]: building a configuration in the app and testing it on a device.
 - [[Managing Updates|Managing-Updates]]: automatic updates, your own distribution, and slow rollouts.
 
+**Topics**
+- [[Providers, Keys, and Models|Providers-Keys-and-Models]]: rolling out providers, encrypted keys, keys of the users, prohibited providers, and your own models.
+- [[Confidence and Data Security|Confidence-and-Data-Security]]: confidence levels, trusted providers, where a chat may send data, ERI data sources, and mailboxes.
+
 ## The reference for every setting
 
 The complete list of settings, with an explanation and the allowed values of each, is the [example configuration plugin](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/configuration/plugin.lua) in our repository. The pages here explain the settings by topic and link to it instead of repeating every key.

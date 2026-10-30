@@ -24,7 +24,7 @@ Objects that your organization already manages have no export button: they came 
 The button copies the fragment to your clipboard. Paste it into your plugin after the line that creates the list it extends, such as `CONFIG["LLM_PROVIDERS"] = {}`.
 
 - **An export creates a new ID** for the exported object. Exporting the same provider twice gives your colleagues two providers. Once an object is in your plugin, keep its ID and edit the rest. Document analysis policies are the exception: they keep their ID.
-- **Some exports ask first:** whether to include an API key, token, or password in encrypted form, and whether a chat template keeps the paths of its attachments or copies the files into your plugin.
+- **Some exports ask first:** whether to include an API key, token, or password in encrypted form (see [[Providers, Keys, and Models|Providers-Keys-and-Models]]), and whether a chat template keeps the paths of its attachments or copies the files into your plugin.
 - **A tokenizer travels as a path.** When a provider uses a tokenizer of its own, the fragment names the copy that AI Studio keeps of it, relative to the data folder, such as `tokenizers/chat_<ID>/tokenizer.json`. A configuration plugin reads this path relative to its own folder. Copy the file into your plugin at the same path, or change the path. Without the file, AI Studio counts tokens with its default tokenizer.
 
 Handing a whole plugin to a colleague is something else: the **Share** function on the **Plugins** page writes a `.mwplugin` archive. `DataApp.AllowUserToSharePlugins` controls it.

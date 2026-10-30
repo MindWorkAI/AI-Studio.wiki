@@ -62,6 +62,8 @@ After the header, the table `CONFIG` holds the content. Each part is optional:
 | `CONFIG["MANDATORY_INFOS"]` | Notices users must read and accept |
 | `CONFIG["SETTINGS"]` | Settings that you lock or preset |
 
+The topic pages explain each part: [[Providers, Keys, and Models|Providers-Keys-and-Models]] the providers and the key prompt, [[Confidence and Data Security|Confidence-and-Data-Security]] the data sources and mail servers.
+
 ### Objects
 
 Providers, chat templates, profiles, and the other objects are entries of a list. Each one has an `Id` of its own, a GUID:

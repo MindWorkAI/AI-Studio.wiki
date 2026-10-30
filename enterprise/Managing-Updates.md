@@ -46,7 +46,7 @@ Users find this information in two places: below **Check for updates** in **Sett
 Large organizations often need weeks until every device runs a new version. During that time, devices with the old and the new version read the same configuration. So:
 
 - **Use new settings only when you're ready.** A setting that an older version doesn't know is ignored there. That's harmless for a convenience, but not for a restriction you rely on.
-- **Watch formats that other devices must read.** For example, AI Studio v26.10.1 offers a new, protected format for encrypted API keys, which older versions can't read. Existing installations keep the previous format until you switch.
+- **Watch formats that other devices must read.** For example, AI Studio v26.10.1 offers a new, protected format for encrypted API keys, which older versions can't read. Existing installations keep the previous format until you switch. See [[Providers, Keys, and Models|Providers-Keys-and-Models]].
 - **Test the new version with your configuration first,** for example, with a small group, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]].
 
 ## Where to go next
