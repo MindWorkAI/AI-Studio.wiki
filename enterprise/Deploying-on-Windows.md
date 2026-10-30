@@ -1,5 +1,3 @@
-# Deploying on Windows
-
 On Windows, you typically install AI Studio with your software distribution and hand out the metadata of your configuration through group policies:
 
 ```mermaid

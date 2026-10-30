@@ -1,5 +1,3 @@
-# Confidence and Data Security
-
 AI Studio decides with four independent controls which provider may see which data, and what a chat may still do once it has seen internal content:
 
 | Control | Question it answers | Applies to |
@@ -7,7 +5,7 @@ AI Studio decides with four independent controls which provider may see which da
 | **Confidence** | How much do you trust a provider? | Every kind of provider, per provider type |
 | **Data security** | May this provider see the content of a confidential data source? | Single provider entries |
 | **Outbound data restriction** | Where may a chat still send data after the AI found internal content? | Tools in a chat |
-| **Prohibition** | May AI Studio contact this provider at all? | Provider types, see [[Providers, Keys, and Models|Providers-Keys-and-Models]] |
+| **Prohibition** | May AI Studio contact this provider at all? | Provider types, see [[Providers and API Keys|Providers-and-API-Keys]] |
 
 Keep them apart when you plan: each one has its own settings, and one doesn't replace another.
 
@@ -128,7 +126,7 @@ CONFIG["DATA_SOURCES"][#CONFIG["DATA_SOURCES"]+1] = {
 
 - `SecurityPolicy` is required: `ALLOW_ANY` or `SELF_HOSTED`.
 - `AuthMethod` is `NONE`, `TOKEN`, or `USERNAME_PASSWORD`. With `USERNAME_PASSWORD`, `UsernamePasswordMode` decides whether everybody uses a shared username (`SHARED_USERNAME_AND_PASSWORD`) or their own operating system username with a shared password (`OS_USERNAME_SHARED_PASSWORD`).
-- Encrypt tokens and passwords as described on [[Providers, Keys, and Models|Providers-Keys-and-Models]].
+- Encrypt tokens and passwords as described on [[Providers and API Keys|Providers-and-API-Keys]].
 - `DataApp.AllowUserToImportERIDataSource` decides whether users may import ERI data sources that others exported.
 
 ## Attached files that change later
@@ -151,5 +149,5 @@ Every mailbox also requires a confidence level of its own, which both the chat p
 
 ## Where to go next
 
-- [[Providers, Keys, and Models|Providers-Keys-and-Models]]
+- [[Providers and API Keys|Providers-and-API-Keys]]
 - [[Enterprise IT|Enterprise-IT]]

@@ -1,5 +1,3 @@
-# Deploying on macOS
-
 On macOS, you typically install AI Studio with your device management (MDM) and place a policy file that tells AI Studio where its configuration is:
 
 ```mermaid

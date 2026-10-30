@@ -1,5 +1,3 @@
-# Deploying on Linux
-
 On Linux, AI Studio comes as a Flatpak, which we recommend, or as an AppImage. In both cases, policy files tell AI Studio where its configuration is:
 
 ```mermaid

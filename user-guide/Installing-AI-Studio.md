@@ -1,7 +1,5 @@
 Deutsch: [[AI Studio installieren|AI-Studio-installieren]]
 
-# Installing AI Studio
-
 AI Studio runs on 64-bit versions of Windows, macOS, and Linux. Choose your operating system:
 
 - [Windows](#windows)

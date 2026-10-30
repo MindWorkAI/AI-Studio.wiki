@@ -1,5 +1,3 @@
-# Enterprise IT
-
 Do you want to manage MindWork AI Studio for an organization? These pages explain how your IT department configures AI Studio centrally, how the configuration reaches each device, and which settings fit typical needs.
 
 ## What you can manage
@@ -43,7 +41,7 @@ AI Studio checks these settings on every device and applies changes while it run
 - [[Managing Updates|Managing-Updates]]: automatic updates, your own distribution, and slow rollouts.
 
 **Topics**
-- [[Providers, Keys, and Models|Providers-Keys-and-Models]]: rolling out providers, encrypted keys, keys of the users, prohibited providers, and your own models.
+- [[Providers and API Keys|Providers-and-API-Keys]]: rolling out providers, encrypted keys, keys of the users, prohibited providers, and your own models.
 - [[Confidence and Data Security|Confidence-and-Data-Security]]: confidence levels, trusted providers, where a chat may send data, ERI data sources, and mailboxes.
 
 ## The reference for every setting

@@ -1,5 +1,3 @@
-# How Central Configuration Works
-
 A central configuration has four parts:
 
 - **The configuration plugin:** a Lua file named `plugin.lua`. It declares your providers, chat templates, profiles, and other objects, and the settings you want to preset or lock.

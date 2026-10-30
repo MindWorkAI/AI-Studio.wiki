@@ -1,5 +1,3 @@
-# Configuration Server
-
 The configuration server is an ordinary web server in your intranet. It serves one ZIP archive per configuration. Any web server that can serve files from a folder will do.
 
 ## What AI Studio requests

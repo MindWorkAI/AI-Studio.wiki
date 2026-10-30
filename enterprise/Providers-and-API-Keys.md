@@ -1,5 +1,3 @@
-# Providers, Keys, and Models
-
 This page shows how you roll out LLM, embedding, and transcription providers, how you handle their API keys, and how you describe models of your own. How AI Studio decides which provider may see which data is on [[Confidence and Data Security|Confidence-and-Data-Security]].
 
 ## Rolling out providers

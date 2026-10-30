@@ -1,7 +1,5 @@
 English: [[To the English home page|Home]]
 
-# MindWork AI Studio
-
 MindWork AI Studio ist eine kostenlose Desktop-App für Windows, macOS und Linux. Sie bringt große Sprachmodelle (LLMs) vieler Anbieter in eine App: Cloud-Dienste, die KI-Dienste von Forschungseinrichtungen und Modelle, die Sie selbst betreiben. Neben einem Chat bietet AI Studio Assistenten für alltägliche Aufgaben, etwa zum Übersetzen, Zusammenfassen oder Schreiben einer E-Mail, bei denen Sie keine Prompts schreiben müssen. Den Zugang zu den KI-Modellen bringen Sie selbst mit, zum Beispiel einen API-Schlüssel eines Anbieters Ihrer Wahl, ähnlich wie Sie in einem E-Mail-Programm ein Konto einrichten.
 
 AI Studio ist für private und kommerzielle Zwecke kostenlos und läuft auch auf günstiger Hardware.

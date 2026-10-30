@@ -13,7 +13,7 @@
 - [[Writing Configuration Plugins|Writing-Configuration-Plugins]]
 - [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]
 - [[Managing Updates|Managing-Updates]]
-- [[Providers, Keys, and Models|Providers-Keys-and-Models]]
+- [[Providers and API Keys|Providers-and-API-Keys]]
 - [[Confidence and Data Security|Confidence-and-Data-Security]]
 
 **Deutsch**

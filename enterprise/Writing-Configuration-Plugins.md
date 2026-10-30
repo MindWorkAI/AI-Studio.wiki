@@ -1,5 +1,3 @@
-# Writing Configuration Plugins
-
 A configuration plugin is a file named `plugin.lua`, written in the programming language [Lua](https://www.lua.org/). You don't need to program, though: a configuration is a list of values in Lua's notation. You don't have to write all of it by hand either. Much of it you can set up in AI Studio and export, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]].
 
 ## Start from the example
@@ -62,7 +60,7 @@ After the header, the table `CONFIG` holds the content. Each part is optional:
 | `CONFIG["MANDATORY_INFOS"]` | Notices users must read and accept |
 | `CONFIG["SETTINGS"]` | Settings that you lock or preset |
 
-The topic pages explain each part: [[Providers, Keys, and Models|Providers-Keys-and-Models]] the providers and the key prompt, [[Confidence and Data Security|Confidence-and-Data-Security]] the data sources and mail servers.
+The topic pages explain each part: [[Providers and API Keys|Providers-and-API-Keys]] the providers and the key prompt, [[Confidence and Data Security|Confidence-and-Data-Security]] the data sources and mail servers.
 
 ### Objects
 
