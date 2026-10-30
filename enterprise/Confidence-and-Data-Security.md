@@ -24,12 +24,14 @@ A confidence scheme assigns the levels. Choose one with `DataConfidence.Confiden
 | Scheme | Self-hosted | Other providers |
 |---|---|---|
 | `TRUST_ALL` (default) | High | Medium |
-| `TRUST_USA_EUROPE` | High | Medium; DeepSeek and Alibaba Cloud Low |
-| `TRUST_USA` | High | Medium; Mistral, Helmholtz, GWDG, Hetzner, IONOS, DeepSeek, and Alibaba Cloud Low |
-| `TRUST_EUROPE` | High | Low; Mistral, Helmholtz, GWDG, Hetzner, and IONOS Medium |
-| `TRUST_ASIA` | High | Low; DeepSeek and Alibaba Cloud Medium |
-| `LOCAL_TRUST_ONLY` | High | Very Low, including LiteLLM and Requesty |
+| `TRUST_USA_EUROPE` | High | Medium for providers based in the USA or Europe, Low for the others |
+| `TRUST_USA` | High | Medium for providers based in the USA, Low for the others |
+| `TRUST_EUROPE` | High | Medium for providers based in Europe, Low for the others |
+| `TRUST_ASIA` | High | Medium for providers based in Asia, Low for the others |
+| `LOCAL_TRUST_ONLY` | High | Very Low for every other type, AI gateways included |
 | `CUSTOM` | Your table | Your table |
+
+The settings page of AI Studio shows which level each provider gets under each scheme.
 
 With `CUSTOM`, you set the level of each provider type in `DataConfidence.CustomConfidenceScheme`. A type you leave out gets **Unknown**. The example plugin lists all provider keys:
 
@@ -38,9 +40,8 @@ CONFIG["SETTINGS"]["DataConfidence.ConfidenceScheme"] = "CUSTOM"
 CONFIG["SETTINGS"]["DataConfidence.CustomConfidenceScheme"] = {
     ["SELF_HOSTED"] = "HIGH",
     ["LITE_LLM"] = "HIGH",
-    ["MISTRAL"] = "MEDIUM",
-    ["OPEN_AI"] = "LOW",
-    -- … every other provider type you want to allow
+    ["<PROVIDER_KEY>"] = "<LEVEL>",
+    -- … one line for every other provider type you want to allow
 }
 ```
 

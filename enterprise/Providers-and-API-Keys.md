@@ -141,7 +141,7 @@ Some organizations must not send any data to certain providers, for example, for
 CONFIG["SETTINGS"]["DataApp.ProhibitedProviders"] = { "<PROVIDER_KEY>" }
 ```
 
-Use the provider keys that the example plugin lists for `DataConfidence.CustomConfidenceScheme`, such as `SELF_HOSTED` or `LITE_LLM`. AI Studio ignores unknown names and logs a warning.
+Replace `<PROVIDER_KEY>` with the keys of the providers you prohibit, as the example plugin lists them for `DataConfidence.CustomConfidenceScheme`. AI Studio ignores unknown names and logs a warning.
 
 - **A prohibition names the operator of an API, not the models.** The models of a company may remain available through a hub that offers the models of several companies, or on a server of your own. Prohibit those as well if you need to.
 - **Users still find the provider.** When they select it while adding a provider, the dialog explains that your organization doesn't allow it, and nothing can be saved.
