@@ -32,6 +32,11 @@ AI Studio checks these settings on every device and applies changes while it run
 - [[How Central Configuration Works|How-Central-Configuration-Works]]: the parts, the IDs, multiple configurations, locked settings and defaults, and withdrawing a configuration.
 - [[Configuration Server|Configuration-Server]]: what your web server must do, and how to trust your organization's own certificate authorities.
 
+**Deployment**
+- [[Deploying on Windows|Deploying-on-Windows]]: the setup, group policies, and the registry.
+- [[Deploying on Linux|Deploying-on-Linux]]: Flatpak with its provisioning extension, and AppImage.
+- [[Deploying on macOS|Deploying-on-macOS]]: the app bundle and its policy folder.
+
 ## The reference for every setting
 
 The complete list of settings, with an explanation and the allowed values of each, is the [example configuration plugin](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/configuration/plugin.lua) in our repository. The pages here explain the settings by topic and link to it instead of repeating every key.

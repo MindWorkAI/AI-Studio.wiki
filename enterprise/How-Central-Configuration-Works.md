@@ -83,6 +83,64 @@ Two settings add up instead:
 - `DataApp.EnabledPreviewFeatures`: enable one preview feature for everybody and another one for a department, and that department gets both.
 - `DataAssistantPluginAudit.EnterpriseApprovedPlugins`: a department can approve further assistant plugins without repeating the approvals of the base configuration.
 
+## Where AI Studio looks for the metadata
+
+AI Studio knows three sources for the metadata. It checks them in this order and uses the **first source that contains at least one complete pair** of an ID and a server address. It doesn't merge the sources:
+
+| Operating system | Order |
+|---|---|
+| Windows | Registry → policy files → environment variables |
+| Linux | Policy files → environment variables |
+| macOS | Policy files → environment variables |
+
+The encryption secret is looked up on its own: AI Studio takes it from the first source that contains one, even if that source holds no configuration. A pair with only an ID or only a server address is skipped with a warning in the log. When the same ID appears in two slots of one source, the first slot wins.
+
+The pages [[Deploying on Windows|Deploying-on-Windows]], [[Deploying on Linux|Deploying-on-Linux]], and [[Deploying on macOS|Deploying-on-macOS]] show where each source lives.
+
+### Policy files
+
+Policy files work on every operating system and have the same format everywhere. Each configuration gets a file of its own, named after its slot, from `config_00000.yaml` to `config_99999.yaml`:
+
+```yaml
+id: "9072b77d-ca81-40da-be6a-861da525ef7b"
+server_url: "https://intranet.example.org/ai-studio/configuration"
+```
+
+The encryption secret, if you need one, goes into `config_encryption_secret.yaml`:
+
+```yaml
+config_encryption_secret: "BASE64..."
+```
+
+The files look like YAML, but AI Studio reads only a simple subset of it:
+
+- one `key: value` per line; quotes around the value are optional;
+- comments only as whole lines starting with `#`. A `#` after a value becomes part of the value;
+- file names exactly as shown, in lowercase, with the extension `.yaml`;
+- **a single line AI Studio can't read invalidates the whole file**, and the log names the line.
+
+When AI Studio reads several policy folders, as on Linux, it combines them slot by slot, and the first folder that holds a value for a slot wins.
+
+### Environment variables
+
+Environment variables are the last fallback on every operating system:
+
+```bash
+MINDWORK_AI_STUDIO_ENTERPRISE_CONFIG_ID_00000=9072b77d-ca81-40da-be6a-861da525ef7b
+MINDWORK_AI_STUDIO_ENTERPRISE_CONFIG_SERVER_URL_00000=https://intranet.example.org/ai-studio/configuration
+MINDWORK_AI_STUDIO_ENTERPRISE_CONFIG_ENCRYPTION_SECRET=BASE64...
+```
+
+### Older formats
+
+AI Studio still reads the formats of earlier versions, so you can migrate step by step. Within one source, it reads the slots first, then the older formats:
+
+- Slots without an underscore or with fewer digits, such as `config_id0` or `config_id_1`. Slots are matched exactly: `config_id_1`, `config_id_01`, and `config_id_00001` are three different slots.
+- The combined format `id1@url1;id2@url2;…` in the registry value `configs` or the variable `MINDWORK_AI_STUDIO_ENTERPRISE_CONFIGS`.
+- A single configuration in the registry values `config_id` and `config_server_url`, or the variables `MINDWORK_AI_STUDIO_ENTERPRISE_CONFIG_ID` and `MINDWORK_AI_STUDIO_ENTERPRISE_CONFIG_SERVER_URL`.
+
+Use five-digit slots with an underscore for new deployments.
+
 ## Locked settings and defaults
 
 Every setting that you set in `CONFIG["SETTINGS"]` is **locked**: users see your value and can't change it. To offer a value as a **default** instead, which users may change, add `AllowUserOverride`:
