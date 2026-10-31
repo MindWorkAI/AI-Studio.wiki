@@ -155,6 +155,7 @@ Objects such as providers, chat templates, profiles, and data sources that you r
 ## Who may change what
 
 - **Your configurations always win against local ones.** Users may import configuration plugins themselves, unless you prevent it with `DataApp.AllowUserToImportConfigurationPlugins`. Such a local plugin is always applied after yours, whatever priority it declares, and it can't take over a setting or an object of your configurations.
+  - **Requires AI Studio v26.11.1 or newer** for the tool tables `DataTools.LockedToolSettings`, `DataTools.DefaultToolSettings`, and `DataTools.MinimumProviderConfidenceByToolId`. In older versions, a local plugin can change their entries, for example, lower the minimum confidence of a tool.
 - **Everything you deploy is protected.** Users can't delete, edit, share, or replace a plugin that came from your configuration server.
 - **Mark your plugins.** Set `DEPLOYED_USING_CONFIG_SERVER = true` in every plugin you deploy. Inside the archive, the location already proves that a plugin belongs to your organization. When you place a plugin elsewhere, for example, with your device management into the regular plugin directory of AI Studio, this field is the only thing that protects it.
 - **Plugin IDs must be unique.** If a local plugin has the same ID as one of yours, AI Studio keeps yours and logs a warning.
