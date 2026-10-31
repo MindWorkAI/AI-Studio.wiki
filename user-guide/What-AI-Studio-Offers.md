@@ -45,15 +45,15 @@ Assistants that you or your organization install as plugins appear under **Insta
 
 ## Tools
 
-AI models can use tools on their own: **Web Search**, **Read Web Page**, and **Search Confluence**. When you ask something a model can't answer from what it knows, it looks it up and names the sources it used. You decide which tools a model may use.
+AI models can use tools on their own: **Web Search**, **Read Web Page**, and **Search Confluence**. When you ask something a model can't answer from what it knows, it looks it up and names the sources it used. You decide which tools a model may use. See [[Tools in the Chat|Tools-in-the-Chat]].
 
 ## Your own data (beta)
 
-The AI can answer from your own documents. Add folders and files from your computer, or data of your organization, as **data sources**. The AI searches them when a question calls for it, and names the passages it used. For your own files, AI Studio keeps the search index on your computer.
+The AI can answer from your own documents. Add folders and files from your computer, or data of your organization, as **data sources**. The AI searches them when a question calls for it, and names the passages it used. For your own files, AI Studio keeps the search index on your computer. See [[Data Sources|Data-Sources]].
 
 ## Voice input
 
-Dictate your messages instead of typing them, and have recordings, audio files, and video files transcribed. For this, you add a transcription provider, which can also run on your own computer.
+Dictate your messages instead of typing them, and have recordings, audio files, and video files transcribed. For this, you add a transcription provider, which can also run on your own computer. See [[Voice Input|Voice-Input]].
 
 ## Many providers
 

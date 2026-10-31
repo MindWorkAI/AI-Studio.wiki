@@ -56,7 +56,7 @@ Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispie
 
 Hat die KI Werkzeuge genutzt, zeigt ein Knopf mit einem Schraubenschlüssel neben der Uhrzeit sie an, zum Beispiel **2 Werkzeugaufrufe anzeigen**. Ein Klick zeigt jeden Aufruf mit seinen Argumenten und seinem Ergebnis und ob er **Ausgeführt**, **Fehlgeschlagen** oder **Blockiert** ist.
 
-Stützt sich eine Antwort auf Quellen, etwa Webseiten oder Ihre Datenquellen, stehen sie unter der Antwort mit Nummern wie [1]. **Anzahl der Quellen** in der Kopfzeile springt zur Liste.
+Stützt sich eine Antwort auf Quellen, etwa Webseiten oder Ihre Datenquellen, stehen sie unter der Antwort mit Nummern wie [1]. **Anzahl der Quellen** in der Kopfzeile springt zur Liste. Wie Sie die Werkzeuge einrichten, steht unter [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
 
 ## Neue Chats und Kopien
 

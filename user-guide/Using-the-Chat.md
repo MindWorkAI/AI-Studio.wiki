@@ -56,7 +56,7 @@ Code blocks in a message have their own save button, for example, **Save as Pyth
 
 When the AI used tools, a wrench button next to the time shows them, for example, **Show 2 tool calls**. Click it to see each call with its arguments and its result, and whether it was **Executed**, **Failed**, or **Blocked**.
 
-When an answer relies on sources, such as web pages or your data sources, they're listed below the answer with numbers like [1]. **Number of sources** in the header jumps to the list.
+When an answer relies on sources, such as web pages or your data sources, they're listed below the answer with numbers like [1]. **Number of sources** in the header jumps to the list. See [[Tools in the Chat|Tools-in-the-Chat]] for setting up the tools.
 
 ## New chats and copies
 

@@ -45,15 +45,15 @@ Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen 
 
 ## Werkzeuge
 
-KI-Modelle können selbstständig Werkzeuge nutzen: **Websuche**, **Webseite lesen** und **Confluence durchsuchen**. Fragen Sie etwas, das ein Modell nicht aus seinem Wissen beantworten kann, schlägt es nach und nennt die Quellen, die es genutzt hat. Sie entscheiden, welche Werkzeuge ein Modell nutzen darf.
+KI-Modelle können selbstständig Werkzeuge nutzen: **Websuche**, **Webseite lesen** und **Confluence durchsuchen**. Fragen Sie etwas, das ein Modell nicht aus seinem Wissen beantworten kann, schlägt es nach und nennt die Quellen, die es genutzt hat. Sie entscheiden, welche Werkzeuge ein Modell nutzen darf. Siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
 
 ## Ihre eigenen Daten (Beta)
 
-Die KI kann aus Ihren eigenen Dokumenten antworten. Fügen Sie Ordner und Dateien von Ihrem Computer oder Daten Ihrer Organisation als **Datenquellen** hinzu. Die KI durchsucht sie, wenn eine Frage es erfordert, und nennt die Stellen, die sie genutzt hat. Für Ihre eigenen Dateien legt AI Studio den Suchindex auf Ihrem Computer an.
+Die KI kann aus Ihren eigenen Dokumenten antworten. Fügen Sie Ordner und Dateien von Ihrem Computer oder Daten Ihrer Organisation als **Datenquellen** hinzu. Die KI durchsucht sie, wenn eine Frage es erfordert, und nennt die Stellen, die sie genutzt hat. Für Ihre eigenen Dateien legt AI Studio den Suchindex auf Ihrem Computer an. Siehe [[Datenquellen]].
 
 ## Spracheingabe
 
-Diktieren Sie Ihre Nachrichten, statt sie zu tippen, und lassen Sie Aufnahmen, Audio- und Videodateien transkribieren. Dafür fügen Sie einen Anbieter für Transkriptionen hinzu, der auch auf Ihrem eigenen Computer laufen kann.
+Diktieren Sie Ihre Nachrichten, statt sie zu tippen, und lassen Sie Aufnahmen, Audio- und Videodateien transkribieren. Dafür fügen Sie einen Anbieter für Transkriptionen hinzu, der auch auf Ihrem eigenen Computer laufen kann. Siehe [[Spracheingabe]].
 
 ## Viele Anbieter
 

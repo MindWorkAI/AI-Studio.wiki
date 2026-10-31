@@ -16,6 +16,9 @@
 - [[Using the Chat|Using-the-Chat]]
 - [[Workspaces and Chat Search|Workspaces-and-Chat-Search]]
 - [[Attachments]]
+- [[Tools in the Chat|Tools-in-the-Chat]]
+- [[Data Sources|Data-Sources]]
+- [[Voice Input|Voice-Input]]
 
 **Enterprise IT**
 - [[Overview|Enterprise-IT]]

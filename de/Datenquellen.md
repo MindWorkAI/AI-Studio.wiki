@@ -1,0 +1,72 @@
+English: [[Data Sources|Data-Sources]]
+
+Mit **Datenquellen** antwortet die KI aus Ihren eigenen Dokumenten: aus einer Datei, aus allen Dateien eines Ordners oder aus den Daten Ihrer Organisation auf einem ERI-Server. Die KI durchsucht sie, wenn eine Frage es erfordert, und nennt die Stellen, die sie genutzt hat.
+
+Datenquellen sind eine **Beta**-Funktion: fast fertig, es können aber noch Fehler auftreten.
+
+## Datenquellen einschalten
+
+1. Öffnen Sie **Einstellungen** → **App-Einstellungen**.
+2. Wählen Sie unter **Sichtbarkeit der Vorschaufunktion** die Option **Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.**
+3. Wählen Sie unter **Vorschaufunktionen auswählen** die Funktion **RAG: Vorschau auf unsere RAG-Implementierung, mit der Sie auf Ihre Dateien zugreifen oder Unternehmensdaten in Ihrem Unternehmen integrieren können**.
+
+Die Navigationsleiste zeigt dann **Datenquellen**, und der Chat erhält einen Knopf zur Wahl der Datenquellen.
+
+## Was Sie brauchen
+
+Dateien und Ordner auf Ihrem Computer brauchen einen **Anbieter für Einbettungen**. Er verwandelt Ihre Texte in Zahlen, die AI Studio durchsuchen kann. Richten Sie ihn unter **Einstellungen** → **Anbieter für Einbettungen konfigurieren** ein; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+
+Mit einem Anbieter für Einbettungen in der Cloud gehen Ihre Dokumente an diesen Anbieter, und das Einbetten kann Geld kosten, nach Änderungen auch wiederholt. AI Studio lässt Sie das bestätigen. Ein Anbieter für Einbettungen auf Ihrem eigenen Computer, zum Beispiel mit ollama, behält Ihre Dokumente bei Ihnen.
+
+Datenquellen auf einem ERI-Server brauchen keinen Anbieter für Einbettungen: Der Server durchsucht seine Daten selbst.
+
+## Eine Datenquelle hinzufügen
+
+Öffnen Sie **Einstellungen** → **Datenquellen konfigurieren** oder das Zahnrad auf der Seite **Datenquellen** und klicken Sie auf **Datenquelle hinzufügen**:
+
+- **Lokale Datei**: eine Datei. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
+- **Lokaler Ordner**: alle Dateien eines Ordners und mit **Unterordner einbeziehen?** auch die seiner Unterordner.
+- **Externe Daten (ERI-Server v1)**: die Daten Ihrer Organisation auf einem ERI-Server.
+
+### Dateien und Ordner
+
+- **Name der Datenquelle**: höchstens 40 Zeichen.
+- **Beschreibung**: was die Datenquelle enthält. Sie hilft der KI, die richtige Datenquelle zu wählen.
+- **Einbettung**: der Anbieter für Einbettungen.
+- **Erforderliches Vertrauensniveau des Anbieters**: Nur Anbieter dieser Stufe oder höher dürfen den Inhalt sehen.
+- **Wohin ein Chat Daten senden darf, nachdem er diese Datenquelle gelesen hat**: siehe [Wohin ein Chat Daten senden darf](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#wohin-ein-chat-daten-senden-darf). Die Voreinstellung hält Ihre Inhalte aus Websuchen heraus.
+
+Bei einem Ordner legt **Einbezogene Dateien** fest, welche Dateien AI Studio liest, standardmäßig alle Dokumente und Textdateien. Trennen Sie Muster mit Semikolons, zum Beispiel `*.pdf;*.docx`. Die Experten-Einstellungen bieten mehr: versteckte Dateien und Ordner, Dateien und Ordner, die außen vor bleiben, etwa `node_modules/`, eine Größengrenze von standardmäßig 1.024 MB und wie AI Studio die Dokumente in Stücke teilt.
+
+### ERI-Server
+
+Geben Sie den **ERI v1 Server-Hostname** und den **Port** ein und klicken Sie auf **Verbindung testen & verfügbare Metadaten auslesen**. Nach einem erfolgreichen Test wählen Sie die Anmeldemethode, die der Server anbietet, geben Ihre Zugangsdaten ein und wählen einen Abrufprozess. Unter **Ihre Sicherheitsrichtlinie** legen Sie fest, ob der Inhalt an jeden Anbieter oder nur an selbst gehostete gehen darf.
+
+Die Adresse und die Art der Anmeldung erhalten Sie von Ihrer IT-Abteilung.
+
+## Indizieren
+
+AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite **Datenquellen** zeigt den Fortschritt jeder Datenquelle: wie viele Dateien indiziert sind, welche noch warten und welche übersprungen wurden und warum, zum Beispiel weil ein PDF keinen lesbaren Text hat, eine Datei zu groß ist oder eine Aufnahme einen Anbieter für Transkriptionen braucht. Bilder werden nicht indiziert.
+
+AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit **Automatische Aktualisierung lokaler Datenquellen** können Sie das abschalten und eine Datenquelle stattdessen mit **Aktualisieren** auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indizieren abgeschlossen ist.
+
+## Datenquellen im Chat nutzen
+
+1. Klicken Sie im Chat in der Werkzeugleiste auf **Wählen Sie hier die Daten aus, die Sie verwenden möchten.**
+2. Schalten Sie **Sind Datenquellen aktiviert?** ein.
+3. Wählen Sie, wie die KI sie nutzt:
+   - **KI-basierte Datenauswahl** an: Die KI wählt die passenden Datenquellen selbst. Aus: Sie wählen sie unter **Verfügbare Datenquellen**.
+   - **Semantische Suche** an, die Voreinstellung: Die KI durchsucht Ihre Datenquellen, wann immer eine Frage es erfordert. Aus: AI Studio durchsucht sie mit jeder Nachricht, bevor die KI antwortet; das nennt sich klassisches RAG.
+
+Die semantische Suche braucht ein Modell, das Werkzeuge nutzen kann. Sonst nutzt AI Studio klassisches RAG, und die Auswahl sagt, warum.
+
+Datenquellen, die der gewählte Anbieter nicht sehen darf, sind ausgegraut oder fehlen. Um jeden neuen Chat mit bestimmten Datenquellen zu beginnen, legen Sie sie in den **Chat-Optionen** unter **Datenauswahl** fest.
+
+## Quellen in der Antwort
+
+Die Stellen, die die KI erhalten hat, stehen unter ihrer Antwort als **Von den Datenanbietern bereitgestellte Quellen**. Der Knopf mit dem Auge zeigt genau, was die KI aus einer Quelle erhalten hat. Bei Dokumenten mit Seiten öffnen die Seitenzahlen das Dokument an dieser Seite.
+
+## Wie es weitergeht
+
+- [[Werkzeuge im Chat|Werkzeuge-im-Chat]]: die semantische Suche und die übrigen Werkzeuge.
+- [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]]: vertrauliche Dokumente von manchen Anbietern fernhalten.

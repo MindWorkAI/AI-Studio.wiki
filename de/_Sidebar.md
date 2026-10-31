@@ -16,6 +16,9 @@
 - [[Den Chat nutzen|Den-Chat-nutzen]]
 - [[Arbeitsbereiche und Chat-Suche|Arbeitsbereiche-und-Chat-Suche]]
 - [[Anhänge]]
+- [[Werkzeuge im Chat|Werkzeuge-im-Chat]]
+- [[Datenquellen]]
+- [[Spracheingabe]]
 
 **English**
 - [[Home]]
