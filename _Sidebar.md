@@ -23,6 +23,13 @@
 *Assistants*
 - [[Overview|Assistants]]
 
+*More*
+- [[Plugins]]
+- [[Settings]]
+- [[Backup and Restore|Backup-and-Restore]]
+- [[Privacy and Security|Privacy-and-Security]]
+- [[Troubleshooting]]
+
 **Enterprise IT**
 - [[Overview|Enterprise-IT]]
 - [[How Central Configuration Works|How-Central-Configuration-Works]]

@@ -30,3 +30,4 @@ Both files contain the events of the app and of its runtime. The path of the ope
 ## Where to go next
 
 - [[Assistants]]
+- [[Troubleshooting]]

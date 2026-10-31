@@ -21,7 +21,7 @@ The assistant keeps your work as briefings. Each briefing has a name, its source
 
 Every successful build adds a version. Earlier versions stay: switch between them with the arrows or under **Version**. The next build starts from the version you selected.
 
-AI Studio saves changes to a briefing at once, in the folder `visualBriefings` of its data folder. Backups of AI Studio include it.
+AI Studio saves changes to a briefing at once, in the folder `visualBriefings` of its data folder. Backups of AI Studio include it; see [[Backup and Restore|Backup-and-Restore]].
 
 ## Creating a briefing
 

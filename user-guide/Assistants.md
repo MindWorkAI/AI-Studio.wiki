@@ -74,4 +74,4 @@ The gear icon in the assistant, or on its tile, opens its options. Changes apply
 
 ## Installed assistants
 
-Assistant plugins add assistants of their own, written by your organization or by others. Before AI Studio starts such an assistant, it checks the plugin for security risks. Your organization may approve plugins for you. Some plugins open a chat directly instead of a form.
+Assistant plugins add assistants of their own, written by your organization or by others. Before AI Studio starts such an assistant, it checks the plugin for security risks. Your organization may approve plugins for you. Some plugins open a chat directly instead of a form. See [[Plugins]].

@@ -74,4 +74,4 @@ Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änder
 
 ## Installierte Assistenten
 
-Assistenten-Plugins bringen eigene Assistenten, geschrieben von Ihrer Organisation oder von anderen. Bevor AI Studio einen solchen Assistenten startet, prüft es das Plugin auf Sicherheitsrisiken. Ihre Organisation kann Plugins für Sie freigeben. Manche Plugins öffnen statt eines Formulars direkt einen Chat.
+Assistenten-Plugins bringen eigene Assistenten, geschrieben von Ihrer Organisation oder von anderen. Bevor AI Studio einen solchen Assistenten startet, prüft es das Plugin auf Sicherheitsrisiken. Ihre Organisation kann Plugins für Sie freigeben. Manche Plugins öffnen statt eines Formulars direkt einen Chat. Siehe [[Plugins verwalten|Plugins-verwalten]].

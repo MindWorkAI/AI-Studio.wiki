@@ -21,7 +21,7 @@ Der Assistent bewahrt Ihre Arbeit als Briefings auf. Jedes Briefing hat einen Na
 
 Jede erfolgreiche Erstellung fügt eine Version hinzu. Frühere Versionen bleiben erhalten: Wechseln Sie mit den Pfeilen oder unter **Version** zwischen ihnen. Die nächste Erstellung geht von der Version aus, die Sie gewählt haben.
 
-AI Studio speichert Änderungen an einem Briefing sofort, im Ordner `visualBriefings` seines Datenordners. Sicherungen von AI Studio schließen ihn ein.
+AI Studio speichert Änderungen an einem Briefing sofort, im Ordner `visualBriefings` seines Datenordners. Sicherungen von AI Studio schließen ihn ein; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]].
 
 ## Ein Briefing erstellen
 

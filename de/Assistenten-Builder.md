@@ -42,7 +42,7 @@ Nicht zufrieden? **Entwurf bearbeiten** führt zurück zum Entwurf, und **Assist
 ## Ihren Assistenten später ändern
 
 - Auf der Seite Ihres Assistenten können Sie mit **Assistenten überarbeiten** beschreiben, was sich ändern soll. AI Studio überarbeitet das Plugin, und es bleibt derselbe Assistent.
-- Auf der Seite **Plugins** können Sie das Plugin bearbeiten, überarbeiten, ausschalten oder löschen.
+- Auf der Seite **Plugins** können Sie das Plugin bearbeiten, überarbeiten, ausschalten oder löschen; siehe [[Plugins verwalten|Plugins-verwalten]].
 
 Jede Änderung am Plugin braucht ein neues Sicherheitsaudit.
 

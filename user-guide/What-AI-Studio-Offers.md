@@ -17,29 +17,29 @@ Assistants handle common tasks without you writing a prompt. You fill in a form,
 
 | Group | Assistant | What it does |
 |---|---|---|
-| General | Text Summarizer | Summarizes a text. |
-| | Translation | Translates a text into another language. |
-| | Grammar & Spelling | Checks the grammar and spelling of a text. |
-| | Rewrite & Improve | Rewrites and improves a text in a style you choose. |
-| | Prompt Optimizer | Improves a prompt along a structured guideline. |
-| | Synonyms | Finds synonyms for a word or phrase. |
-| | Assistant Builder (beta) | Creates assistants of your own. |
-| Business | E-Mail | Writes an e-mail for a given context. |
-| | SWOT Analysis | Finds strengths, weaknesses, opportunities, threats, and next steps in your information. |
-| | Document Analysis | Analyzes a document along rules you define and extracts key information. |
-| | Batch Processing | Processes all documents of a folder in one run and collects the results. |
-| | My Tasks | Finds the tasks you need to do in a text or an e-mail. |
-| | Agenda Planner | Plans the agenda of a meeting, seminar, or similar event. |
-| | Job Posting | Writes a job posting from a job description. |
-| | Legal Check | Answers questions about a legal document. |
-| | Icon Finder | Suggests icons for a given context. |
-| | Slide Assistant | Turns texts and documents into slides, also as a PowerPoint file in the design of your template. |
-| | Visual Briefing (beta) | Turns documents, data, images, audio, and video into an interactive briefing for your audience. |
-| Learning | Bias of the Day | Introduces you to one cognitive bias every day. |
-| Software Engineering | Coding | Helps you write and debug code. |
-| | ERI Server (beta) | Generates a server that connects your organization's data to AI Studio. |
-| AI Studio Development | Localization | Translates the texts of AI Studio into other languages. |
-| | Log Viewer | Shows and filters the log files of AI Studio. |
+| General | [[Text Summarizer|Assistant-Text-Summarizer]] | Summarizes a text. |
+| | [[Translation|Assistant-Translation]] | Translates a text into another language. |
+| | [[Grammar & Spelling|Assistant-Grammar-and-Spelling]] | Checks the grammar and spelling of a text. |
+| | [[Rewrite & Improve|Assistant-Rewrite-and-Improve]] | Rewrites and improves a text in a style you choose. |
+| | [[Prompt Optimizer|Assistant-Prompt-Optimizer]] | Improves a prompt along a structured guideline. |
+| | [[Synonyms|Assistant-Synonyms]] | Finds synonyms for a word or phrase. |
+| | [[Assistant Builder (beta)|Assistant-Builder]] | Creates assistants of your own. |
+| Business | [[E-Mail|Assistant-E-Mail]] | Writes an e-mail for a given context. |
+| | [[SWOT Analysis|Assistant-SWOT-Analysis]] | Finds strengths, weaknesses, opportunities, threats, and next steps in your information. |
+| | [[Document Analysis|Assistant-Document-Analysis]] | Analyzes a document along rules you define and extracts key information. |
+| | [[Batch Processing|Assistant-Batch-Processing]] | Processes all documents of a folder in one run and collects the results. |
+| | [[My Tasks|Assistant-My-Tasks]] | Finds the tasks you need to do in a text or an e-mail. |
+| | [[Agenda Planner|Assistant-Agenda-Planner]] | Plans the agenda of a meeting, seminar, or similar event. |
+| | [[Job Posting|Assistant-Job-Posting]] | Writes a job posting from a job description. |
+| | [[Legal Check|Assistant-Legal-Check]] | Answers questions about a legal document. |
+| | [[Icon Finder|Assistant-Icon-Finder]] | Suggests search terms for icons that fit a context. |
+| | [[Slide Assistant|Slide-Assistant]] | Turns texts and documents into slides, also as a PowerPoint file in the design of your template. |
+| | [[Visual Briefing (beta)|Assistant-Visual-Briefing]] | Turns documents, data, images, audio, and video into an interactive briefing for your audience. |
+| Learning | [[Bias of the Day|Assistant-Bias-of-the-Day]] | Introduces you to one cognitive bias every day. |
+| Software Engineering | [[Coding|Assistant-Coding]] | Helps you write and debug code. |
+| | [[ERI Server (beta)|Assistant-ERI-Server]] | Generates a server that connects your organization's data to AI Studio. |
+| AI Studio Development | [[Localization|Assistant-Localization]] | Translates the texts of AI Studio into other languages. |
+| | [[Log Viewer|Assistant-Log-Viewer]] | Shows and filters the log files of AI Studio. |
 
 Assistants that you or your organization install as plugins appear under **Installed Assistants**.
 
@@ -65,9 +65,11 @@ AI Studio works with OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba 
 - **Your keys stay safe.** AI Studio keeps API keys in the credential store of your operating system.
 - **AI Studio doesn't report to us.** It sends nothing to its developers. To look for new versions, it asks GitHub, and you can switch that off.
 
+See [[Privacy and Security|Privacy-and-Security]].
+
 ## Plugins
 
-Plugins extend AI Studio: language plugins translate the app, assistant plugins add assistants, and configuration plugins let your organization set up AI Studio for you. You manage them on the **Plugins** page.
+Plugins extend AI Studio: language plugins translate the app, assistant plugins add assistants, and configuration plugins let your organization set up AI Studio for you. You manage them on the **Plugins** page; see [[Plugins]].
 
 ## For organizations
 

@@ -6,7 +6,7 @@ AI Studio ist für private und kommerzielle Zwecke kostenlos und läuft auch auf
 
 ## Wo Sie anfangen
 
-- **Sie möchten AI Studio nutzen:** Beginnen Sie mit [[AI Studio installieren|AI-Studio-installieren]] und folgen Sie dann den [[ersten Schritten|Erste-Schritte]]. [[Was AI Studio bietet|Was-AI-Studio-bietet]] gibt Ihnen einen Überblick.
+- **Sie möchten AI Studio nutzen:** Beginnen Sie mit [[AI Studio installieren|AI-Studio-installieren]] und folgen Sie dann den [[ersten Schritten|Erste-Schritte]]. [[Was AI Studio bietet|Was-AI-Studio-bietet]] gibt Ihnen einen Überblick. Klappt etwas nicht, hilft die [[Fehlerbehebung]].
 - **Sie betreuen AI Studio für eine Organisation:** Die Seiten für die IT gibt es nur auf Englisch; sie beginnen auf der [[englischen Startseite|Home]].
 
 ## Über dieses Wiki

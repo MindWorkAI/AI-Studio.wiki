@@ -42,7 +42,7 @@ Not happy with the result? **Edit draft** returns to the draft, and **Regenerate
 ## Changing your assistant later
 
 - On the page of your assistant, **Revise assistant** lets you describe what should change. AI Studio revises the plugin and keeps it the same assistant.
-- On the **Plugins** page, you can edit, revise, switch off, or delete the plugin.
+- On the **Plugins** page, you can edit, revise, switch off, or delete the plugin; see [[Plugins]].
 
 Every change to the plugin needs a new security audit.
 

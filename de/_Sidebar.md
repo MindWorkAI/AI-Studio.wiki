@@ -23,5 +23,12 @@
 *Assistenten*
 - [[Übersicht|Assistenten]]
 
+*Weiteres*
+- [[Plugins verwalten|Plugins-verwalten]]
+- [[Einstellungen]]
+- [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]]
+- [[Datenschutz und Sicherheit|Datenschutz-und-Sicherheit]]
+- [[Fehlerbehebung]]
+
 **English**
 - [[Home]]
