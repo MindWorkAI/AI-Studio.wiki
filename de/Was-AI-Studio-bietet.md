@@ -38,7 +38,7 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 | Lernen | [Vorurteil des Tages](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Vorurteil-des-Tages) | Stellt Ihnen jeden Tag eine kognitive Verzerrung vor. |
 | Software-Entwicklung | [Programmieren](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Programmieren) | Hilft Ihnen beim Schreiben und Debuggen von Code. |
 | | [ERI-Server (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-ERI-Server) | Erzeugt einen Server, der die Daten Ihrer Organisation mit AI Studio verbindet. |
-| AI Studio Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung) | Übersetzt die Texte von AI Studio in andere Sprachen. |
+| AI-Studio-Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung) | Übersetzt die Texte von AI Studio in andere Sprachen. |
 | | [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) | Zeigt und filtert die Protokolldateien von AI Studio. |
 
 Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen unter „Installierte Assistenten“.
@@ -80,7 +80,7 @@ IT-Abteilungen können AI Studio zentral verwalten: Anbieter, Assistenten, Chat-
 Manche Funktionen sind noch in Entwicklung. Sie sind hier als Beta gekennzeichnet und erscheinen erst, wenn Sie sie einschalten:
 
 1. Öffnen Sie „Einstellungen“ → „App-Einstellungen“.
-2. Wählen Sie unter „Sichtbarkeit der Vorschaufunktion“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.“
+2. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten“.
 3. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktionen, die Sie möchten.
 
 ## Kostenlos und schlank

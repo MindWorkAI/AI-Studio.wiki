@@ -14,7 +14,7 @@ Die Knöpfe oben in der Liste:
 - „Arbeitsbereiche ausblenden“ und „Arbeitsbereiche anzeigen“ klappen die Liste weg und wieder her. Sie können auch die Grenze zwischen Liste und Chat verschieben.
 - „Arbeitsbereiche durchsuchen“ öffnet die Suche.
 - „Arbeitsbereiche neu laden“ liest die Liste erneut von Ihrem Computer.
-- „Konfigurieren Sie Ihre Arbeitsbereiche“ öffnet die Einstellungen der Arbeitsbereiche.
+- „Arbeitsbereiche konfigurieren“ öffnet die Einstellungen der Arbeitsbereiche.
 
 ## Arbeitsbereiche und Chats ordnen
 
@@ -32,7 +32,7 @@ Im Chat selbst finden Sie dieselben Funktionen in der Werkzeugleiste, siehe [[De
 
 ## Einstellungen der Arbeitsbereiche
 
-„Konfigurieren Sie Ihre Arbeitsbereiche“ öffnet „Konfiguration Ihrer Arbeitsbereiche“:
+„Arbeitsbereiche konfigurieren“ öffnet „Konfiguration Ihrer Arbeitsbereiche“:
 
 - „Arbeitsbereich-Verhalten“: „Chats automatisch speichern“, die Voreinstellung, speichert einen Chat, sobald Sie seine erste Nachricht senden. Mit „Chats manuell speichern“ speichern Sie mit „Chat speichern“, und AI Studio fragt nach, bevor Sie ungespeicherte Änderungen verlassen. „Arbeitsbereiche deaktivieren“ blendet die Liste der Arbeitsbereiche aus.
 - „Arbeitsbereich-Wartung“: wann AI Studio selbstlöschende Chats löscht, nach 7 Tagen bis zu einem Jahr oder nie.

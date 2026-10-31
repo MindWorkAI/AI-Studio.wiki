@@ -44,7 +44,7 @@ Die Websuche braucht mindestens einen Suchdienst und eine „Standardsprache“:
 
 Die API-Schlüssel der Suchdienste legt AI Studio im Anmeldedaten-Speicher Ihres Betriebssystems ab. Bei mehreren Diensten legt „Nutzung mehrerer Suchdienste“ fest, ob AI Studio sie nacheinander, alle gleichzeitig oder nur den unter „Bevorzugter Suchdienst“ gewählten fragt.
 
-Die „Standardsprache“ ist Pflicht, denn viele Suchdienste liefern ohne Sprache gar nichts. Wählen Sie „Beliebige Sprache“, wenn Sie die Ergebnisse nicht einschränken möchten. Weitere Einstellungen begrenzen die Zahl der Ergebnisse, die Wartezeiten und wie viel Text AI Studio von den Seiten liest. Eine „SafeSearch-Richtlinie“ filtert anstößige Ergebnisse; Suchdienste, die das nicht können, bleiben ungenutzt, solange eine Richtlinie gesetzt ist.
+Die „Standardsprache“ ist Pflicht, denn viele Suchdienste liefern ohne Sprache gar nichts. Wählen Sie „Beliebige Sprache“, wenn Sie die Ergebnisse nicht einschränken möchten. Weitere Einstellungen begrenzen die Zahl der Ergebnisse, die Wartezeiten und wie viel Text AI Studio von den Seiten liest. Die „Standard-SafeSearch-Richtlinie“ filtert anstößige Ergebnisse; Suchdienste, die das nicht können, bleiben ungenutzt, solange eine Richtlinie gesetzt ist.
 
 ### Webseite lesen
 

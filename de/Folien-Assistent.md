@@ -11,7 +11,7 @@ Der „Folien-Assistent“ macht aus Texten und Dokumenten Folien. Mit einer Pow
 5. Unter „Details zur gewünschten Präsentation“:
    - „Präsentationstitel“: Pflicht.
    - „(Optional) Wichtige Aspekte“: was das Modell beachten soll, zum Beispiel Themen, die es hervorheben soll, oder ob es Emojis verwenden soll.
-   - Der Umfang: „Anzahl der Folien“, „Maximale Anzahl der Aufzählungspunkte pro Folie“ (bis 7) oder „Zeitangabe (Minuten)“. Bei 0 entscheidet das Modell. Die Anzahl der Folien hat Vorrang vor der Zeit; eine Zeitangabe ergibt eine Folie je anderthalb Minuten. Die Anzahl der Folien gilt genau und schließt die Titelfolie ein.
+   - Der Umfang: „Anzahl der Folien“, „Maximale Anzahl der Aufzählungspunkte pro Folie“ (bis 7) oder „Zeitvorgabe (Minuten)“. Bei 0 entscheidet das Modell. Die Anzahl der Folien hat Vorrang vor der Zeit; eine Zeitvorgabe ergibt eine Folie je anderthalb Minuten. Die Anzahl der Folien gilt genau und schließt die Titelfolie ein.
    - „Zielsprache“.
    - „Anlass der Präsentation“, zum Beispiel „Vorlesung“, „Eintägiger Workshop“ oder „Bericht an die Geschäftsleitung“. Der Anlass prägt den Aufbau: Eine Vorlesung schließt ihre Kapitel vielleicht mit einer Zusammenfassung ab, ein Bericht an die Geschäftsleitung beginnt mit den Kernaussagen.
    - Die Zielgruppe: „Profil der Zielgruppe“, „Altersgruppe“, „Organisatorische Ebene der Zielgruppe“ und „Fachkenntnisse der Zielgruppe“.
@@ -47,7 +47,7 @@ Farbvariante, Fußzeile und leere Bildplatzhalter wirken beim Speichern, ohne ne
 ## Bilder
 
 - „Bilder für die Folien“: PNG- und JPEG-Bilder, die die Präsentation zeigen muss, etwa Fotos, Diagramme oder Bildschirmfotos. Jedes kommt auf genau eine Folie mit Platz für ein Bild. Hat Ihre Vorlage kein Layout mit Bildplatzhalter, fallen die Bilder weg. AI Studio nimmt diese Bilder nur an, solange das gewählte Modell Bilder lesen kann; wählen Sie darum zuerst den Anbieter.
-- „Bildbibliothek“: ein Ordner mit Bildern und Icons, zum Beispiel die Bildbibliothek Ihrer Organisation, gewählt mit „Verzeichnis auswählen“. Das Modell liest nur die Dateinamen, nie die Bilder, und nutzt ein Bild dort, wo sein Name zu einer Folie passt. Klare Namen wie `rocket-launch.jpg` helfen darum. Nur PNG- und JPEG-Dateien zählen, Unterordner eingeschlossen; viele Icons gibt es als SVG, die der Assistent auslässt. Ein Bild, dessen Name oder der Name eines seiner Ordner mit `icon` beginnt, ist ein Icon: Es darf auf mehreren Folien erscheinen, andere Bilder auf höchstens einer. Aus einem Ordner mit mehr als 5.000 Bildern erhält das Modell bei jedem Durchlauf zufällige 5.000. „Keine Bildbibliothek verwenden“ entfernt den Ordner.
+- „Bildbibliothek“: ein Ordner mit Bildern und Icons, zum Beispiel die Bildbibliothek Ihrer Organisation, gewählt mit „Ordner auswählen“. Das Modell liest nur die Dateinamen, nie die Bilder, und nutzt ein Bild dort, wo sein Name zu einer Folie passt. Klare Namen wie `rocket-launch.jpg` helfen darum. Nur PNG- und JPEG-Dateien zählen, Unterordner eingeschlossen; viele Icons gibt es als SVG, die der Assistent auslässt. Ein Bild, dessen Name oder der Name eines seiner Ordner mit `icon` beginnt, ist ein Icon: Es darf auf mehreren Folien erscheinen, andere Bilder auf höchstens einer. Aus einem Ordner mit mehr als 5.000 Bildern erhält das Modell bei jedem Durchlauf zufällige 5.000. „Keine Bildbibliothek verwenden“ entfernt den Ordner.
 
 ## Werkzeuge und Profile
 

@@ -5,7 +5,7 @@ Der Assistent „Texte zusammenfassen“ kürzt einen langen Text auf seine Kern
 ## So nutzen Sie ihn
 
 1. Öffnen Sie „Assistenten“ → „Texte zusammenfassen“.
-2. Fügen Sie den Text in „Ihre Eingabe“ ein. Sie können ihn auch mit „Dokumenteninhalt als Eingabe verwenden“ aus einer Datei oder mit „Inhalte aus dem Internet lesen?“ von einer Webseite laden; siehe [[Assistenten]].
+2. Fügen Sie den Text in „Ihre Eingabe“ ein. Sie können ihn auch mit „Dateiinhalt als Eingabe verwenden“ aus einer Datei oder mit „Inhalte aus dem Internet lesen?“ von einer Webseite laden; siehe [[Assistenten]].
 3. Wählen Sie die Optionen, die Sie brauchen:
    - „Zielsprache“: „Sprache nicht ändern“ behält die Sprache des Textes bei. Mit „Andere“ geben Sie eine beliebige Sprache ein.
    - „Ziel-Komplexität“: von „Einfache Sprache, zum Beispiel für Kinder“ bis „Wissenschaftliche Fachsprache für Experten auf diesem Gebiet“. Bei „Wissenschaftliche Sprache für Experten aus anderen Disziplinen“ geben Sie außerdem „Ihre Fachkenntnisse“ an, damit die Zusammenfassung zu Ihrem Hintergrund passt.

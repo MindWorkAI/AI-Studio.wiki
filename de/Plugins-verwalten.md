@@ -41,15 +41,15 @@ Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkze
 
 Ein Abzeichen in der Zeile des Plugins und auf seiner Kachel zeigt seinen Zustand. Ein Klick darauf zeigt die Einzelheiten oder startet die Prüfung erneut.
 
-Eingerichtet wird die Prüfung unter „Einstellungen“ → „Agent: Sicherheits-Audit für externe Assistenten“:
+Eingerichtet wird die Prüfung unter „Einstellungen“ → „Agent: Sicherheitsaudit für externe Assistenten“:
 
-- „Vor dem Aktivieren externer Assistenten ein Security-Audit durchführen?“: standardmäßig eingeschaltet.
+- „Vor dem Aktivieren externer Assistenten ein Sicherheitsaudit verlangen?“: standardmäßig eingeschaltet.
 - „Vorausgewählter Anbieter“: das Modell, das die Prüfungen ausführt.
-- „Minimales erforderliches Audit-Level“: standardmäßig „Bedenklich“.
+- „Minimale erforderliche Audit-Stufe“: standardmäßig „Bedenklich“.
 - „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig eingeschaltet. Ist es aus, warnt AI Studio Sie, lässt Sie den Assistenten aber einschalten.
 - „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet.
 
-Assistenten, die Ihre Organisation genehmigt hat, brauchen keine Prüfung; sie zeigen „Von Ihrer Organisation genehmigt“. Ihre Organisation kann auch verlangen, dass ein Assistent eingeschaltet bleibt.
+Assistenten, die Ihre Organisation freigegeben hat, brauchen keine Prüfung; sie zeigen „Von Ihrer Organisation freigegeben“. Ihre Organisation kann auch verlangen, dass ein Assistent eingeschaltet bleibt.
 
 ## Die Sprache der Oberfläche
 

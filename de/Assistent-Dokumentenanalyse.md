@@ -40,7 +40,7 @@ Alle Dokumente eines Durchlaufs gehen gemeinsam an das Modell, damit es sie verg
 
 ## Das Ergebnis
 
-Die Analyse erscheint unter dem Formular. „Ergebnis exportieren“ schlägt den Namen des Regelwerks als Dateinamen vor. „Senden an ...“ → „Neuer Chat“ öffnet einen Chat mit Ihren Dokumenten und dem Ergebnis, in dem Sie Rückfragen stellen können.
+Die Analyse erscheint unter dem Formular. „Ergebnis exportieren“ schlägt den Namen des Regelwerks als Dateinamen vor. „Senden an …“ → „Neuer Chat“ öffnet einen Chat mit Ihren Dokumenten und dem Ergebnis, in dem Sie Rückfragen stellen können.
 
 ## Tipps
 
@@ -50,7 +50,7 @@ Die Analyse erscheint unter dem Formular. „Ergebnis exportieren“ schlägt de
 
 ## Für Administratoren
 
-Ist „Optionen für die Administration anzeigen?“ unter „Einstellungen“ → „App-Einstellungen“ eingeschaltet, kopiert „Exportieren Sie das Regelwerk als Konfigurationsabschnitt“ das Regelwerk, damit Ihre IT-Abteilung es an alle verteilen kann. „Die Definition des Regelwerks ausblenden, wenn diese über ein Konfigurations-Plugin verteilt wird?“ verbirgt dann die Regeln vor Ihren Kolleginnen und Kollegen. Siehe [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-analysis-policies) (Englisch).
+Ist „Optionen für die Administration anzeigen?“ unter „Einstellungen“ → „App-Einstellungen“ eingeschaltet, kopiert „Regelwerk als Konfigurationsabschnitt exportieren“ das Regelwerk, damit Ihre IT-Abteilung es an alle verteilen kann. „Die Definition des Regelwerks ausblenden, wenn diese über ein Konfigurations-Plugin verteilt wird?“ verbirgt dann die Regeln vor Ihren Kolleginnen und Kollegen. Siehe [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-analysis-policies) (Englisch).
 
 ## Wie es weitergeht
 

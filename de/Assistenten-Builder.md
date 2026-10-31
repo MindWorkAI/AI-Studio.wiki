@@ -2,7 +2,7 @@ English: [[Assistant Builder|Assistant-Builder]]
 
 Mit dem „Assistenten-Builder“ erstellen Sie eigene Assistenten: Sie beschreiben, was der Assistent tun soll, und AI Studio schreibt ihn als Assistenten-Plugin, prüft ihn auf Sicherheitsrisiken und installiert ihn. Ihr Assistent erscheint dann auf der Seite „Assistenten“ wie die eingebauten.
 
-Der Assistenten-Builder ist eine Beta-Funktion. Schalten Sie ihn unter „Einstellungen“ → „App-Einstellungen“ ein: Wählen Sie unter „Sichtbarkeit der Vorschaufunktion“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.“ und dann unter „Vorschaufunktionen auswählen“ die Funktion „Assistenten-Builder: Assistenten-Plugins generieren und installieren“.
+Der Assistenten-Builder ist eine Beta-Funktion. Schalten Sie ihn unter „Einstellungen“ → „App-Einstellungen“ ein: Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten“ und dann unter „Vorschaufunktionen auswählen“ die Funktion „Assistenten-Builder: Assistenten-Plugins generieren und installieren“.
 
 ## Zwei Arten von Assistenten
 
@@ -32,12 +32,12 @@ Unter „Zusätzliche Änderungen (optional)“ können Sie weitere Wünsche erg
 Ein Fortschrittsbalken führt Sie durch fünf Schritte:
 
 1. „Plugin validieren“: AI Studio prüft, ob das erzeugte Plugin funktioniert.
-2. „Assistent installieren“: AI Studio installiert das Plugin.
+2. „Assistenten installieren“: AI Studio installiert das Plugin.
 3. „Sicherheitsaudit“: Ein KI-Modell prüft das Plugin auf Risiken, etwa versteckte Anweisungen, abfließende Daten oder Werkzeuge, die nicht zu seinem Zweck passen. Das Ergebnis ist „Sicher“, „Bedenklich“ oder „Gefährlich“.
-4. „Assistent aktivieren“: schaltet den Assistenten ein. Standardmäßig aktiviert AI Studio keinen Assistenten, der als „Gefährlich“ eingestuft ist.
+4. „Assistenten aktivieren“: schaltet den Assistenten ein. Standardmäßig aktiviert AI Studio keinen Assistenten, der als „Gefährlich“ eingestuft ist.
 5. „Assistenten öffnen“: öffnet Ihren neuen Assistenten oder den Chat einer Schnellstart-Kachel.
 
-Nicht zufrieden? „Entwurf bearbeiten“ führt zurück zum Entwurf, und „Assistent neu erstellen“ erzeugt das Plugin erneut. Die neue Fassung ersetzt die installierte.
+Nicht zufrieden? „Entwurf bearbeiten“ führt zurück zum Entwurf, und „Assistenten neu erstellen“ erzeugt das Plugin erneut. Die neue Fassung ersetzt die installierte.
 
 ## Ihren Assistenten später ändern
 
@@ -48,11 +48,11 @@ Jede Änderung am Plugin braucht ein neues Sicherheitsaudit.
 
 ## Einstellungen zur Sicherheit
 
-Die Einstellungen des Sicherheitsaudits stehen unter „Einstellungen“ → „Agent: Sicherheits-Audit für externe Assistenten“:
+Die Einstellungen des Sicherheitsaudits stehen unter „Einstellungen“ → „Agent: Sicherheitsaudit für externe Assistenten“:
 
-- „Vor dem Aktivieren externer Assistenten ein Security-Audit durchführen?“: standardmäßig an.
+- „Vor dem Aktivieren externer Assistenten ein Sicherheitsaudit verlangen?“: standardmäßig an.
 - „Vorausgewählter Anbieter“: das Modell, das die Audits durchführt. Standardmäßig der Anbieter, der für die ganze App vorausgewählt ist.
-- „Minimales erforderliches Audit-Level“: standardmäßig „Bedenklich“.
+- „Minimale erforderliche Audit-Stufe“: standardmäßig „Bedenklich“.
 - „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig an.
 - „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig aus.
 

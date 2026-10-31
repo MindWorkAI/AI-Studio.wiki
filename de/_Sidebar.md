@@ -47,7 +47,7 @@
 - Software-Entwicklung
   - [[Programmieren|Assistent-Programmieren]]
   - [[ERI-Server (Beta)|Assistent-ERI-Server]]
-- AI Studio Entwicklung
+- AI-Studio-Entwicklung
   - [[Lokalisierung|Assistent-Lokalisierung]]
   - [[Protokollanzeige|Assistent-Protokollanzeige]]
 

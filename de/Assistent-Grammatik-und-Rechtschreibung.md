@@ -16,7 +16,7 @@ Der Assistent zeigt zwei Dinge:
 - **Einen Vergleich** Ihres Textes mit dem korrigierten: Eingefügter Text, gelöschter Text und verschobene Blöcke sind farbig markiert. Eine Legende erklärt die Farben.
 - **Den korrigierten Text** darunter.
 
-„Ergebnis kopieren“ kopiert den korrigierten Text, und „Senden an ...“ reicht ihn weiter, zum Beispiel an [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]].
+„Ergebnis kopieren“ kopiert den korrigierten Text, und „Senden an …“ reicht ihn weiter, zum Beispiel an [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]].
 
 ## Optionen
 

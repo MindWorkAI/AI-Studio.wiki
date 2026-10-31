@@ -4,14 +4,14 @@ Der Assistent „Stellenanzeige“ schreibt aus einigen Eckpunkten eine Stellena
 
 ## So nutzen Sie ihn
 
-1. Öffnen Sie „Assistenten“ → „Stellenanzeige“. Die Seite des Assistenten heißt „Stellenausschreibung“.
+1. Öffnen Sie „Assistenten“ → „Stellenanzeige“.
 2. Füllen Sie aus:
    - „(Optional) Unternehmensname“.
    - „Geben Sie das Land an, in dem sich das Unternehmen befindet“: Pflicht, denn die Anzeige folgt dem Rechtsrahmen dieses Landes.
    - „(Optional) Pflichtangaben“: was Ihr Unternehmen in jeder Stellenanzeige verlangt, etwa eine Beschreibung des Unternehmens.
    - „Stellenbeschreibung“: Pflicht. Was die Person im Unternehmen tun soll; kurze Stichpunkte genügen.
    - „(Optional) Erforderliche Qualifikationen angeben“ und „(Optional) Geben Sie an, welche Verantwortlichkeiten die Person haben wird“.
-   - „(Optional) Geben Sie den Arbeitsort an“, „(Optional) Geben Sie das Datum der Einstellung an“ und „(Optional) Geben Sie das Ablaufdatum der Stellenausschreibung an“. Die Daten geben Sie als Text ein, zum Beispiel „ab sofort“.
+   - „(Optional) Geben Sie den Arbeitsort an“, „(Optional) Geben Sie das Datum der Einstellung an“ und „(Optional) Geben Sie das Ablaufdatum der Stellenanzeige an“. Die Daten geben Sie als Text ein, zum Beispiel „ab sofort“.
    - „Zielsprache“: „Sprache nicht angeben“ schreibt die Anzeige in der Sprache Ihrer Eingaben. Mit „Andere“ geben Sie unter „Benutzerdefinierte Zielsprache“ eine beliebige Sprache ein.
 3. Wählen Sie einen Anbieter und klicken Sie auf „Stellenanzeige erstellen“.
 
@@ -23,7 +23,7 @@ Die Stellenanzeige mit einem Titel aus Stelle und Unternehmen, Abschnitten zu Au
 
 ## Optionen
 
-In „Assistent: Optionen für Stellenanzeigen“ lässt „Vorauswahl von Stellenanzeigenoptionen?“ Sie mit Ihrem Unternehmensnamen, den Pflichtangaben, der Stellenbeschreibung, den Qualifikationen, den Verantwortlichkeiten, dem Arbeitsort, dem Land, der Zielsprache, einem Mindestvertrauen und einem Anbieter beginnen. Die Daten lassen sich nicht vorauswählen.
+In „Assistent: Optionen für Stellenanzeigen“ lässt „Optionen für Stellenanzeigen vorauswählen?“ Sie mit Ihrem Unternehmensnamen, den Pflichtangaben, der Stellenbeschreibung, den Qualifikationen, den Verantwortlichkeiten, dem Arbeitsort, dem Land, der Zielsprache, einem Mindestvertrauen und einem Anbieter beginnen. Die Daten lassen sich nicht vorauswählen.
 
 Sobald Sie die Vorauswahl einschalten, beginnt die Zielsprache mit „Englisch (US)“. Ändern Sie sie, wenn Sie Ihre Anzeigen in einer anderen Sprache schreiben.
 

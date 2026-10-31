@@ -16,7 +16,7 @@ Am rechten Ende der Werkzeugleiste erinnert AI Studio Sie: „LLMs können Fehle
 Tippen Sie Ihre Nachricht und drücken Sie die Eingabetaste, oder klicken Sie auf den Pfeil am Ende des Eingabefelds. Umschalt+Eingabe beginnt eine neue Zeile. Das können Sie in den „Chat-Optionen“ unter „Tastenkombination zum Senden der Eingabe“ ändern:
 
 - „Die Enter- bzw. Eingabetaste sendet die Eingabe“: die Voreinstellung.
-- „Mit gedrückter Modifikatortaste (z.B. Alt oder Strg) + Enter- bzw. Eingabe-Taste wird die Eingabe gesendet“: Die Eingabetaste allein beginnt eine neue Zeile; Umschalt, Strg, Alt oder Cmd zusammen mit der Eingabetaste sendet.
+- „Mit gedrückter Modifikatortaste (z. B. Alt oder Strg) + Enter- bzw. Eingabetaste wird die Eingabe gesendet“: Die Eingabetaste allein beginnt eine neue Zeile; Umschalt, Strg, Alt oder Cmd zusammen mit der Eingabetaste sendet.
 - „Keine Taste sendet die Eingabe; Sie müssen auf die Schaltfläche klicken, um zu senden“: Nur der Pfeil sendet.
 
 Die Knöpfe „Fett“, „Kursiv“, „Überschrift“, „Aufzählungszeichen“ und „Code“ formatieren den markierten Text in Markdown.
@@ -50,7 +50,7 @@ Jede Nachricht hat eine Kopfzeile mit „Sie“ oder „KI“ und der Uhrzeit. I
 | „Zu dieser Antwort zurücksetzen“ | frühere Antworten | Entfernt alles nach dieser Antwort, auch Anhänge. |
 | „Entfernt diesen Block“ | jede Nachricht | Entfernt die Nachricht, nachdem AI Studio Sie gefragt hat. |
 | „KI-Antwort exportieren“ | Antworten | Speichert die Antwort als Dokument oder eine einzelne Tabelle oder einen Code-Block; siehe [Pandoc und Dateiformate](https://github.com/MindWorkAI/AI-Studio/wiki/Pandoc-und-Dateiformate). |
-| „Senden an ...“ | Ihre Nachrichten und die Antworten | Schickt den Text an einen Assistenten oder mit „Neuer Chat“ in einen neuen Chat, wo er im Eingabefeld wartet. |
+| „Senden an …“ | Ihre Nachrichten und die Antworten | Schickt den Text an einen Assistenten oder mit „Neuer Chat“ in einen neuen Chat, wo er im Eingabefeld wartet. |
 
 Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispiel „Als Python (.py) speichern“.
 

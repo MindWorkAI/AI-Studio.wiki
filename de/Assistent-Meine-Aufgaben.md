@@ -20,7 +20,7 @@ Rat, was Sie tun sollten, ausgehend von Ihrer Rolle, oder die klare Aussage, das
 
 ## Optionen
 
-In „Assistent: Meine Aufgabenoptionen“ lässt „Optionen vorauswählen?“ Sie mit Ihrer bevorzugten Sprache, Ihrem Profil und Ihrem Anbieter beginnen.
+In „Assistent: Optionen für ‚Meine Aufgaben‘“ lässt „Optionen vorauswählen?“ Sie mit Ihrer bevorzugten Sprache, Ihrem Profil und Ihrem Anbieter beginnen.
 
 ## Tipps
 

@@ -18,7 +18,7 @@ Der „Agenda-Assistent“ erstellt eine gegliederte Tagesordnung für eine Besp
    - „Müssen sich die Teilnehmer zuerst kennenlernen?“
    - „Anzahl der Teilnehmer“: von „2 (Peer-to-Peer)“ bis „1.000+ (Großveranstaltung)“.
    - „Sollten die Teilnehmer passiv oder aktiv eingebunden werden?“: Vorträge und Präsentationen oder Diskussionen und Formate wie ein World Café.
-4. „Handelt es sich um eine virtuelle Veranstaltung, z. B. einen Anruf oder ein Webinar?“ Falls nicht, ergänzen Sie den „Standort“ und entscheiden über ein gemeinsames Abendessen, eine gemeinsame Aktivität, An- und Abreise und die Länge der Mittags- und Kaffeepausen.
+4. „Handelt es sich um eine virtuelle Veranstaltung, z. B. einen Anruf oder ein Webinar?“ Falls nicht, ergänzen Sie den „Ort“ und entscheiden über ein gemeinsames Abendessen, eine gemeinsame Aktivität, An- und Abreise und die Länge der Mittags- und Kaffeepausen.
 5. Wählen Sie die „Zielsprache“ der Tagesordnung.
 6. Wählen Sie einen Anbieter und klicken Sie auf „Agenda erstellen“.
 

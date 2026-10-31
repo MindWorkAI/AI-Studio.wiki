@@ -6,7 +6,7 @@ Der „Assistent für visuelle Briefings“ (Beta) macht aus Ihrem Ausgangsmater
 
 Der Assistent ist eine Beta-Funktion. Unter „Einstellungen“ → „App-Einstellungen“:
 
-1. Wählen Sie unter „Sichtbarkeit der Vorschaufunktion“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.“
+1. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten“.
 2. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktion „Assistent für visuelle Briefings: Quellmaterial in ein interaktives Briefing verwandeln“.
 
 Seine Kachel erscheint dann unter „Business“. Siehe auch [[Was AI Studio bietet|Was-AI-Studio-bietet]].
@@ -28,7 +28,7 @@ AI Studio speichert Änderungen an einem Briefing sofort, im Ordner `visualBrief
 1. Öffnen Sie „Assistenten“ → „Assistent für visuelle Briefings“ und klicken Sie auf „Neues Briefing“.
 2. Beschreiben Sie das Briefing:
    - „Name des Briefings“: Pflicht.
-   - „Autor/in (optional)“.
+   - „Autor (optional)“.
    - „Umfang des Briefings, Hinweise oder aktuelle Änderungsanweisung (optional)“: worauf sich das Briefing konzentrieren soll oder was sich in der nächsten Version ändern soll.
    - „Schutzstufe“: „öffentlich“, „intern“, „privat“, „vertraulich“ oder „andere“, womit Sie eine eigene eingeben. Das Briefing zeigt sie in seiner Fußzeile.
 3. Fügen Sie die Quellen hinzu, mit „Datei hinzufügen“ oder indem Sie Dateien ablegen:
@@ -57,9 +57,9 @@ Sobald ein Briefing eine Version hat, erzeugt jeder dieser Knöpfe eine neue:
 | „Design ändern“ | Aufbau, Inhalt und Bilder | Das Design; beschreiben Sie Ihren Wunsch im Feld für den Umfang |
 | „Inhalt aktualisieren“ | Aufbau und Design | Den Inhalt, aus den aktuellen Quellen und Anweisungen |
 | „Briefing neu erstellen“ | Nichts | Alles kann sich ändern |
-| „Briefing erneut zusammenbauen“ | Alles | Nichts; baut die Version mit Ihrer aktuellen Version von AI Studio neu zusammen, ohne Anfrage an das Modell |
+| „Briefing neu kompilieren“ | Alles | Nichts; baut die Version mit Ihrer aktuellen Version von AI Studio neu zusammen, ohne Anfrage an das Modell |
 
-Passt der aktualisierte Inhalt nicht mehr ins Design, behält „Als Neuaufbau fortsetzen“ den neuen Inhalt und gestaltet ein neues Design dafür, ohne das Modell erneut nach dem Inhalt zu fragen.
+Passt der aktualisierte Inhalt nicht mehr ins Design, behält „Als Neuerstellung fortfahren“ den neuen Inhalt und gestaltet ein neues Design dafür, ohne das Modell erneut nach dem Inhalt zu fragen.
 
 ## Verknüpfte Quellen
 

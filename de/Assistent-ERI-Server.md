@@ -6,7 +6,7 @@ Der Assistent „ERI-Server“ (Beta) erzeugt aus Ihrer Beschreibung den Code ei
 
 Der Assistent gehört zu den Datenquellen, einer Beta-Funktion. Unter „Einstellungen“ → „App-Einstellungen“:
 
-1. Wählen Sie unter „Sichtbarkeit der Vorschaufunktion“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.“
+1. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten“.
 2. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktion „RAG: Vorschau auf unsere RAG-Implementierung, mit der Sie auf Ihre Dateien zugreifen oder Unternehmensdaten in Ihrem Unternehmen integrieren können“.
 
 Seine Kachel erscheint dann unter „Software-Entwicklung“.
@@ -35,7 +35,7 @@ Gehen Sie die Abschnitte des Formulars durch:
 ## Den Server erzeugen
 
 1. Wählen Sie unter „Anbieterauswahl für die Generierung“ einen Anbieter. Die Aufgabe braucht ein sehr leistungsfähiges Modell; kleine lokale Modelle reichen vermutlich nicht.
-2. Entscheiden Sie unter „Code in das Dateisystem schreiben“, ob AI Studio den Code auf die Festplatte schreibt. Wenn ja, wählen Sie das „Basisverzeichnis, in dem der Code gespeichert wird“.
+2. Entscheiden Sie unter „Code in das Dateisystem schreiben“, ob AI Studio den Code auf die Festplatte schreibt. Wenn ja, wählen Sie den „Basisordner, in dem der Code gespeichert wird“.
 3. Klicken Sie auf „ERI-Server erstellen“.
 
 Das Modell listet zuerst die Dateien des Servers auf, schreibt sie dann einzeln und erklärt zum Schluss, wie Sie den Server kompilieren und starten. Das dauert eine Weile und braucht viele Anfragen; AI Studio hält die Ratenlimits Ihres Anbieters von selbst ein. Das ganze Gespräch erscheint auf der Seite. „Im Chat öffnen“ setzt es in einem Chat fort, im Arbeitsbereich „ERI Servers“. „Ergebnis kopieren“ kopiert nur die letzte Antwort.

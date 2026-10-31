@@ -5,7 +5,7 @@ Der Assistent „Synonyme“ findet andere Wörter für ein Wort oder eine Wendu
 ## So nutzen Sie ihn
 
 1. Öffnen Sie „Assistenten“ → „Synonyme“.
-2. Geben Sie das Wort oder die Wendung unter „Ihr Wort oder Phrase“ ein.
+2. Geben Sie das Wort oder die Wendung unter „Ihr Wort oder Ihre Phrase“ ein.
 3. Optional: Beschreiben Sie unter „(Optional) Der Kontext für das angegebene Wort oder die Phrase“ den Zusammenhang, zum Beispiel den Satz, in dem das Wort steht. Das hilft, wenn ein Wort mehrere Bedeutungen hat.
 4. Wählen Sie die „Sprache“. Ohne Wahl nutzt der Assistent die Sprache Ihres Wortes. Mit „Andere“ geben Sie unter „Benutzerdefinierte Zielsprache“ eine beliebige Sprache ein.
 5. Wählen Sie einen Anbieter und klicken Sie auf „Synonyme finden“.
@@ -18,7 +18,7 @@ Senden Sie einen Text aus einem anderen Assistenten hierher, landet er im Feld f
 
 ## Optionen
 
-In „Assistent: Synonyme-Optionen“ lässt „Synonymoptionen vorauswählen?“ Sie mit Ihrer bevorzugten Sprache und Ihrem bevorzugten Anbieter beginnen.
+In „Assistent: Synonymoptionen“ lässt „Synonymoptionen vorauswählen?“ Sie mit Ihrer bevorzugten Sprache und Ihrem bevorzugten Anbieter beginnen.
 
 ## Wie es weitergeht
 

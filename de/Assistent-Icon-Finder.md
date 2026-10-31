@@ -6,9 +6,9 @@ Ein Icon zu finden braucht zwei Schritte. Erstens brauchen Sie einen Begriff fü
 
 ## So nutzen Sie ihn
 
-1. Öffnen Sie „Assistenten“ → „Icon Finder“. Die Seite des Assistenten heißt „Iconfinder“.
+1. Öffnen Sie „Assistenten“ → „Icon Finder“.
 2. Geben Sie unter „Ihr Kontext“ ein Stichwort oder einen Satz aus Ihrem Text ein, zum Beispiel von der Folie, die das Icon braucht.
-3. Wählen Sie „Ihre Icons-Quelle“: „Generic“ oder eine von Icons8, Flaticon, Font Awesome, Material Icons, Feather Icons und Bootstrap Icons. „Website öffnen“ öffnet die gewählte Sammlung in Ihrem Browser.
+3. Wählen Sie „Ihre Icon-Quelle“: „Generic“ oder eine von Icons8, Flaticon, Font Awesome, Material Icons, Feather Icons und Bootstrap Icons. „Website öffnen“ öffnet die gewählte Sammlung in Ihrem Browser.
 4. Wählen Sie einen Anbieter und klicken Sie auf „Icon suchen“.
 
 ## Das Ergebnis

@@ -13,9 +13,9 @@ English: [[Settings]]
 | „App-Einstellungen“ | Sprache, Aussehen, Updates, Standardwerte und mehr; siehe unten | |
 | „Werkzeugeinstellungen“ | Welche Werkzeuge es gibt, ihre Einstellungen und ihr Mindestvertrauen | [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat) |
 | „Datenquellen konfigurieren“ (Beta) | Ihre Dateien, Ordner und ERI-Server als Datenquellen | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
-| „Agent: Wahl der Datenquellen“ (Beta) und „Agent: Validierung der Abruf-Kontexte“ (Beta) | Die Helfer, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
+| „Agent: Wahl der Datenquellen“ (Beta) und „Agent: Validierung der Abrufkontexte“ (Beta) | Die Helfer, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
 | „Agent: Inhaltsbereinigung“ | Das Modell, das mit „Inhalte aus dem Internet lesen?“ geladene Webseiten bereinigt | [Assistenten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten) |
-| „Agent: Sicherheits-Audit für externe Assistenten“ | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [Plugins verwalten](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten) |
+| „Agent: Sicherheitsaudit für externe Assistenten“ | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [Plugins verwalten](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten) |
 | „Datensicherung & Wiederherstellung“ | Alle Ihre Daten sichern oder wiederherstellen | [Sicherung und Wiederherstellung](https://github.com/MindWorkAI/AI-Studio/wiki/Sicherung-und-Wiederherstellung) |
 
 Die als Beta gekennzeichneten Bereiche erscheinen, sobald Sie die Datenquellen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]].
@@ -41,7 +41,7 @@ Manche Einstellungen liegen woanders:
 
 - „Meldungen zu exportierten Dateien automatisch schließen?“: ob sich die Meldung nach einem Export von selbst schließt.
 - „Details anzeigen, wenn verdächtige Inhalte entfernt wurden?“: siehe [[Datenschutz und Sicherheit|Datenschutz-und-Sicherheit]].
-- „Zeitüberschreitung bei der Anfrage“: wie lange AI Studio auf einen Anbieter wartet, von 2 bis 60 Minuten; standardmäßig 60.
+- „Zeitlimit für Anfragen“: wie lange AI Studio auf einen Anbieter wartet, von 2 bis 60 Minuten; standardmäßig 60.
 - „Mit Betreibern selbst gehosteter Server teilen, welche Funktionen Sie nutzen?“: siehe [[Datenschutz und Sicherheit|Datenschutz-und-Sicherheit]].
 
 „Updates“
@@ -63,7 +63,7 @@ Manche Installationen werden auf anderem Weg aktualisiert, zum Beispiel über Fl
 „Weiteres“
 
 - „KI-generierte Inhalte kennzeichnen?“: siehe [[Datenschutz und Sicherheit|Datenschutz-und-Sicherheit]].
-- „Sichtbarkeit der Vorschaufunktion“ und „Vorschaufunktionen auswählen“: Funktionen einschalten, die noch in Entwicklung sind; siehe [Vorschaufunktionen](https://github.com/MindWorkAI/AI-Studio/wiki/Was-AI-Studio-bietet#vorschaufunktionen).
+- „Sichtbarkeit der Vorschaufunktionen“ und „Vorschaufunktionen auswählen“: Funktionen einschalten, die noch in Entwicklung sind; siehe [Vorschaufunktionen](https://github.com/MindWorkAI/AI-Studio/wiki/Was-AI-Studio-bietet#vorschaufunktionen).
 - „Optionen für die Administration anzeigen?“: zeigt die Werkzeuge für IT-Abteilungen, etwa um einen Anbieter als Konfiguration zu exportieren; siehe [[Enterprise IT|Enterprise-IT]] (Englisch).
 
 ## Einstellungen Ihrer Organisation

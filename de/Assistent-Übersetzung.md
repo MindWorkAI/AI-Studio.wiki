@@ -5,7 +5,7 @@ Der Assistent „Übersetzung“ übersetzt einen Text in eine andere Sprache. M
 ## So nutzen Sie ihn
 
 1. Öffnen Sie „Assistenten“ → „Übersetzung“.
-2. Fügen Sie den Text in „Ihre Eingabe“ ein. Sie können ihn auch mit „Dokumenteninhalt als Eingabe verwenden“ aus einer Datei oder mit „Inhalte aus dem Internet lesen?“ von einer Webseite laden; siehe [[Assistenten]].
+2. Fügen Sie den Text in „Ihre Eingabe“ ein. Sie können ihn auch mit „Dateiinhalt als Eingabe verwenden“ aus einer Datei oder mit „Inhalte aus dem Internet lesen?“ von einer Webseite laden; siehe [[Assistenten]].
 3. Wählen Sie die „Zielsprache“. Mit „Andere“ geben Sie unter „Benutzerdefinierte Zielsprache“ eine beliebige Sprache ein.
 4. Wählen Sie einen Anbieter und klicken Sie auf „Übersetzen“.
 

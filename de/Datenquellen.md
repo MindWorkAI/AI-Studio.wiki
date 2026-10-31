@@ -7,7 +7,7 @@ Datenquellen sind eine Beta-Funktion: fast fertig, es können aber noch Fehler a
 ## Datenquellen einschalten
 
 1. Öffnen Sie „Einstellungen“ → „App-Einstellungen“.
-2. Wählen Sie unter „Sichtbarkeit der Vorschaufunktion“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.“
+2. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten“.
 3. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktion „RAG: Vorschau auf unsere RAG-Implementierung, mit der Sie auf Ihre Dateien zugreifen oder Unternehmensdaten in Ihrem Unternehmen integrieren können“.
 
 Die Navigationsleiste zeigt dann „Datenquellen“, und der Chat erhält einen Knopf zur Wahl der Datenquellen.
@@ -40,7 +40,7 @@ Bei einem Ordner legt „Einbezogene Dateien“ fest, welche Dateien AI Studio l
 
 ### ERI-Server
 
-Geben Sie den „ERI v1 Server-Hostname“ und den „Port“ ein und klicken Sie auf „Verbindung testen & verfügbare Metadaten auslesen“. Nach einem erfolgreichen Test wählen Sie die Anmeldemethode, die der Server anbietet, geben Ihre Zugangsdaten ein und wählen einen Abrufprozess. Unter „Ihre Sicherheitsrichtlinie“ legen Sie fest, ob der Inhalt an jeden Anbieter oder nur an selbst gehostete gehen darf.
+Geben Sie den „Hostname des ERI-v1-Servers“ und den „Port“ ein und klicken Sie auf „Verbindung testen & verfügbare Metadaten auslesen“. Nach einem erfolgreichen Test wählen Sie die Anmeldemethode, die der Server anbietet, geben Ihre Zugangsdaten ein und wählen einen Abrufprozess. Unter „Ihre Sicherheitsrichtlinie“ legen Sie fest, ob der Inhalt an jeden Anbieter oder nur an selbst gehostete gehen darf.
 
 Die Adresse und die Art der Anmeldung erhalten Sie von Ihrer IT-Abteilung. Um selbst einen ERI-Server zu bauen, siehe [[ERI-Server|Assistent-ERI-Server]].
 

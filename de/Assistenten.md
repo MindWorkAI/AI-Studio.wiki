@@ -4,7 +4,7 @@ English: [[Assistants]]
 
 ## Die Seite Assistenten
 
-Öffnen Sie „Assistenten“ in der Navigationsleiste. Die Seite ordnet die Assistenten in „Allgemein“, „Business“, „Lernen“, „Software-Entwicklung“ und „AI Studio Entwicklung“. Assistenten, die Sie oder Ihre Organisation als Plugin installiert haben, erscheinen unter „Installierte Assistenten“.
+Öffnen Sie „Assistenten“ in der Navigationsleiste. Die Seite ordnet die Assistenten in „Allgemein“, „Business“, „Lernen“, „Software-Entwicklung“ und „AI-Studio-Entwicklung“. Assistenten, die Sie oder Ihre Organisation als Plugin installiert haben, erscheinen unter „Installierte Assistenten“.
 
 Jede Kachel hat zwei Knöpfe:
 
@@ -29,7 +29,7 @@ Jeder Durchlauf beginnt neu: Der Assistent erinnert sich nicht an frühere Durch
 
 Viele Assistenten bieten über ihrem Eingabefeld zwei Helfer:
 
-- „Dokumenteninhalt als Eingabe verwenden“: lädt den Text einer Datei in das Eingabefeld. Sie können eine Datei auch irgendwo auf dem Assistenten ablegen. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
+- „Dateiinhalt als Eingabe verwenden“: lädt den Text einer Datei in das Eingabefeld. Sie können eine Datei auch irgendwo auf dem Assistenten ablegen. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
 - „Inhalte aus dem Internet lesen?“: lädt den Text einer Webseite. Geben Sie die Adresse unter „URL, von der der Inhalt geladen werden soll“ ein und klicken Sie auf „Abrufen“. Mit „Inhalte mit einem LLM-Agenten bereinigen?“ entfernt das Modell des Assistenten vorher Werbung und anderen Ballast. Bei Seiten hinter einer Bezahlschranke funktioniert das nicht.
 
 Beide ersetzen den Text im Eingabefeld. Manche Assistenten nennen den Datei-Knopf anders, zum Beispiel „Text aus Datei laden“.
@@ -43,7 +43,7 @@ Die Ergebniskarte hat zwei Symbole:
 
 Unter dem Ergebnis finden Sie:
 
-- „Senden an ...“: schickt das Ergebnis an einen anderen Assistenten, wo es im Eingabefeld landet, oder mit „Neuer Chat“ in einen neuen Chat, in dem Sie das Gespräch mit der KI fortsetzen können.
+- „Senden an …“: schickt das Ergebnis an einen anderen Assistenten, wo es im Eingabefeld landet, oder mit „Neuer Chat“ in einen neuen Chat, in dem Sie das Gespräch mit der KI fortsetzen können.
 - „Ergebnis kopieren“: kopiert das Ergebnis.
 - „Zurücksetzen“: leert Formular und Ergebnis und stellt die vorausgewählten Werte wieder her.
 
@@ -70,7 +70,7 @@ Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änder
 | Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-E-Mail), [SWOT-Analyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-SWOT-Analyse), [Dokumentenanalyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Dokumentenanalyse), [Stapelverarbeitung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Stapelverarbeitung), [Meine Aufgaben](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Meine-Aufgaben), [Agenda-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Agenda), [Stellenanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Stellenanzeige), [Rechtliche Prüfung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Rechtliche-Prüfung), [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Icon-Finder), [Folien-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Folien-Assistent), [Visuelle Briefings (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Visuelle-Briefings) |
 | Lernen | [Vorurteil des Tages](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Vorurteil-des-Tages) |
 | Software-Entwicklung | [Programmieren](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Programmieren), [ERI-Server (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-ERI-Server) |
-| AI Studio Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung), [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) |
+| AI-Studio-Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung), [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) |
 
 ## Installierte Assistenten
 

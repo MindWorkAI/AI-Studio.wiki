@@ -7,7 +7,7 @@ Der Assistent „E-Mail“ schreibt eine E-Mail aus wenigen Stichpunkten: Sie sa
 1. Öffnen Sie „Assistenten“ → „E-Mail“.
 2. Antworten Sie auf eine Nachricht? Schalten Sie „Gibt es einen Verlauf, ein vorheriges Gespräch?“ ein und fügen Sie die vorherige E-Mail oder den Chat unter „Frühere Unterhaltung“ ein.
 3. Füllen Sie aus:
-   - „(Optional) Die zu verwendende Begrüßung“, zum Beispiel „Liebe Kolleginnen und Kollegen“.
+   - „(Optional) Die zu verwendende Begrüßung“, zum Beispiel „Liebe Kollegen“.
    - „Ihre Stichpunkte“: der Inhalt der E-Mail, ein Punkt je Zeile, jeweils mit einem Bindestrich (-) am Anfang.
    - „(Optional) Sind einige Ihrer Punkte besonders wichtig?“: Wählen Sie Punkte, die die E-Mail hervorheben soll. Die Liste füllt sich aus Ihren Stichpunkten.
    - „(Optional) Ihr Name für die abschließende Grußformel“.

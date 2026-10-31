@@ -22,7 +22,7 @@ Klicken Sie auf „Anbieter hinzufügen“ und füllen Sie den Dialog von oben n
 2. „API-Schlüssel“: der Schlüssel aus Ihrem Konto bei dem Dienst. Bei „Selbst gehostet“ heißt das Feld „(Optional) API-Schlüssel“ und erscheint, sobald Sie einen Host gewählt haben.
 3. „Hostname“: nur bei „Selbst gehostet“ und „LiteLLM“. Die Adresse des Servers, beginnend mit `http://` oder `https://`, zum Beispiel `http://localhost:1234`.
 4. „Host“: nur bei „Selbst gehostet“. Das Programm, das das Modell betreibt: LM Studio, llama.cpp, ollama, vLLM oder llmman.
-5. „Hugging Face Inferenz-Anbieter“: nur bei „Hugging Face“. Wählen Sie einen Anbieter, der das Modell betreibt, oder lassen Sie Hugging Face den schnellsten, den günstigsten oder einen nach Ihrer bevorzugten Reihenfolge wählen.
+5. „Hugging-Face-Inferenzanbieter“: nur bei „Hugging Face“. Wählen Sie einen Anbieter, der das Modell betreibt, oder lassen Sie Hugging Face den schnellsten, den günstigsten oder einen nach Ihrer bevorzugten Reihenfolge wählen.
 6. „Modellauswahl“: Klicken Sie auf „Modelle laden“ und wählen Sie ein Modell. AI Studio braucht dafür den API-Schlüssel oder, bei einem selbst gehosteten Modell, einen Host, der seine Modelle auflisten kann. Bei einigen Diensten tippen Sie den Namen des Modells stattdessen ein; „Verfügbare Modelle anzeigen“ öffnet dann deren Modellliste.
 7. „Instanzname“: ein Name Ihrer Wahl, höchstens 40 Zeichen lang und verschieden von Ihren übrigen Anbietern.
 

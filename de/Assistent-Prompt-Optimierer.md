@@ -27,7 +27,7 @@ Das Ergebnis ist der optimierte Prompt. Unter „Empfehlungen für den Prompt“
 Danach:
 
 - „Weiter verbessern“ holt den optimierten Prompt zurück ins Eingabefeld, damit Sie ihn erneut optimieren können.
-- „Senden an ...“ → „Neuer Chat“ legt den optimierten Prompt in das Eingabefeld eines neuen Chats, ohne ihn schon zu senden.
+- „Senden an …“ → „Neuer Chat“ legt den optimierten Prompt in das Eingabefeld eines neuen Chats, ohne ihn schon zu senden.
 
 ## Ihr eigener Leitfaden
 
@@ -35,7 +35,7 @@ Hat Ihr Team eigene Regeln für Prompts? Schalten Sie „Benutzerdefinierten Pro
 
 ## Optionen
 
-In „Assistent: Optionen für die Prompt-Optimierung“ lässt „Voreingestellte Optionen für den Prompt-Optimierer auswählen?“ Sie mit Ihrer bevorzugten Sprache, Ihren wichtigen Aspekten und Ihrem Anbieter beginnen.
+In „Assistent: Optionen für die Prompt-Optimierung“ lässt „Optionen für den Prompt-Optimierer vorauswählen?“ Sie mit Ihrer bevorzugten Sprache, Ihren wichtigen Aspekten und Ihrem Anbieter beginnen.
 
 ## Wie es weitergeht
 
