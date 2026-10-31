@@ -12,5 +12,10 @@
 - [[Chat-Vorlagen]]
 - [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]
 
+*Chat*
+- [[Den Chat nutzen|Den-Chat-nutzen]]
+- [[Arbeitsbereiche und Chat-Suche|Arbeitsbereiche-und-Chat-Suche]]
+- [[Anhänge]]
+
 **English**
 - [[Home]]

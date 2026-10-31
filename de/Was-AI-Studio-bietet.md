@@ -4,7 +4,7 @@ AI Studio bringt KI-Modelle vieler Anbieter in eine Desktop-App. Diese Seite gib
 
 ## Chat
 
-Unterhalten Sie sich mit dem Modell Ihrer Wahl, und wechseln Sie das Modell, wann immer ein anderes besser zu Ihrer Aufgabe passt. Bewahren Sie Ihre Chats in **Arbeitsbereichen** auf oder beginnen Sie einen Chat, der sich selbst löscht. Hängen Sie Dateien und Bilder an und exportieren Sie Antworten, zum Beispiel als Word-Dokument. [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]] nennt die Formate.
+Unterhalten Sie sich mit dem Modell Ihrer Wahl, und wechseln Sie das Modell, wann immer ein anderes besser zu Ihrer Aufgabe passt. Bewahren Sie Ihre Chats in **[[Arbeitsbereichen|Arbeitsbereiche-und-Chat-Suche]]** auf oder beginnen Sie einen Chat, der sich selbst löscht. Hängen Sie Dateien und Bilder an und exportieren Sie Antworten, zum Beispiel als Word-Dokument. [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]] nennt die Formate. Einzelheiten stehen unter [[Den Chat nutzen|Den-Chat-nutzen]].
 
 Sie können Ihre Chats auch vorbereiten:
 

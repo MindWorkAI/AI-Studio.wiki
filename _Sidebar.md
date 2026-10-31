@@ -12,6 +12,11 @@
 - [[Chat Templates|Chat-Templates]]
 - [[Pandoc and File Formats|Pandoc-and-File-Formats]]
 
+*Chat*
+- [[Using the Chat|Using-the-Chat]]
+- [[Workspaces and Chat Search|Workspaces-and-Chat-Search]]
+- [[Attachments]]
+
 **Enterprise IT**
 - [[Overview|Enterprise-IT]]
 - [[How Central Configuration Works|How-Central-Configuration-Works]]

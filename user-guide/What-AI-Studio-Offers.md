@@ -4,7 +4,7 @@ AI Studio brings AI models from many providers into one desktop app. This page g
 
 ## Chat
 
-Talk to the model of your choice, and switch the model whenever another one suits your task better. Keep your chats in **workspaces**, or start a chat that deletes itself. Attach files and images, and export answers, for example, as a Word document. [[Pandoc and File Formats|Pandoc-and-File-Formats]] lists the formats.
+Talk to the model of your choice, and switch the model whenever another one suits your task better. Keep your chats in **[[workspaces|Workspaces-and-Chat-Search]]**, or start a chat that deletes itself. Attach files and images, and export answers, for example, as a Word document. [[Pandoc and File Formats|Pandoc-and-File-Formats]] lists the formats. See [[Using the Chat|Using-the-Chat]] for the details.
 
 You can prepare your chats, too:
 
