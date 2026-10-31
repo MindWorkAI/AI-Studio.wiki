@@ -22,6 +22,34 @@
 
 *Assistants*
 - [[Overview|Assistants]]
+- General
+  - [[Text Summarizer|Assistant-Text-Summarizer]]
+  - [[Translation|Assistant-Translation]]
+  - [[Grammar & Spelling|Assistant-Grammar-and-Spelling]]
+  - [[Rewrite & Improve|Assistant-Rewrite-and-Improve]]
+  - [[Prompt Optimizer|Assistant-Prompt-Optimizer]]
+  - [[Synonyms|Assistant-Synonyms]]
+  - [[Assistant Builder (beta)|Assistant-Builder]]
+- Business
+  - [[E-Mail|Assistant-E-Mail]]
+  - [[SWOT Analysis|Assistant-SWOT-Analysis]]
+  - [[Document Analysis|Assistant-Document-Analysis]]
+  - [[Batch Processing|Assistant-Batch-Processing]]
+  - [[My Tasks|Assistant-My-Tasks]]
+  - [[Agenda Planner|Assistant-Agenda-Planner]]
+  - [[Job Posting|Assistant-Job-Posting]]
+  - [[Legal Check|Assistant-Legal-Check]]
+  - [[Icon Finder|Assistant-Icon-Finder]]
+  - [[Slide Assistant|Slide-Assistant]]
+  - [[Visual Briefing (beta)|Assistant-Visual-Briefing]]
+- Learning
+  - [[Bias of the Day|Assistant-Bias-of-the-Day]]
+- Software Engineering
+  - [[Coding|Assistant-Coding]]
+  - [[ERI Server (beta)|Assistant-ERI-Server]]
+- AI Studio Development
+  - [[Localization|Assistant-Localization]]
+  - [[Log Viewer|Assistant-Log-Viewer]]
 
 *More*
 - [[Plugins]]

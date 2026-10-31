@@ -22,6 +22,34 @@
 
 *Assistenten*
 - [[Übersicht|Assistenten]]
+- Allgemein
+  - [[Texte zusammenfassen|Assistent-Texte-zusammenfassen]]
+  - [[Übersetzung|Assistent-Übersetzung]]
+  - [[Grammatik & Rechtschreibung|Assistent-Grammatik-und-Rechtschreibung]]
+  - [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]]
+  - [[Prompt-Optimierer|Assistent-Prompt-Optimierer]]
+  - [[Synonyme|Assistent-Synonyme]]
+  - [[Assistenten-Builder (Beta)|Assistenten-Builder]]
+- Business
+  - [[E-Mail|Assistent-E-Mail]]
+  - [[SWOT-Analyse|Assistent-SWOT-Analyse]]
+  - [[Dokumentenanalyse|Assistent-Dokumentenanalyse]]
+  - [[Stapelverarbeitung|Assistent-Stapelverarbeitung]]
+  - [[Meine Aufgaben|Assistent-Meine-Aufgaben]]
+  - [[Agenda-Assistent|Assistent-Agenda]]
+  - [[Stellenanzeige|Assistent-Stellenanzeige]]
+  - [[Rechtliche Prüfung|Assistent-Rechtliche-Prüfung]]
+  - [[Icon Finder|Assistent-Icon-Finder]]
+  - [[Folien-Assistent]]
+  - [[Visuelle Briefings (Beta)|Assistent-Visuelle-Briefings]]
+- Lernen
+  - [[Vorurteil des Tages|Assistent-Vorurteil-des-Tages]]
+- Software-Entwicklung
+  - [[Programmieren|Assistent-Programmieren]]
+  - [[ERI-Server (Beta)|Assistent-ERI-Server]]
+- AI Studio Entwicklung
+  - [[Lokalisierung|Assistent-Lokalisierung]]
+  - [[Protokollanzeige|Assistent-Protokollanzeige]]
 
 *Weiteres*
 - [[Plugins verwalten|Plugins-verwalten]]
