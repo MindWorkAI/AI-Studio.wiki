@@ -105,7 +105,7 @@ Lock it to `ONLY_CONFIGURED_SERVICES` when the AI mustn't even choose which of t
 You can set a tool up in "Tool Settings" and export it, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]. The export asks more than others:
 
 1. Choose the areas to export. For Web Search, SearXNG, Staan, Tavily, and General are separate areas; select General for the language, the strategy, and the preferred service.
-2. Choose **Locked settings** or **Editable defaults**.
+2. Choose "Locked settings" or "Editable defaults".
 3. Optionally include encrypted API keys. They always go into `LockedToolSettings`.
 4. Decide whether to include the minimum confidence of the tool.
 5. Paste the fragment after `CONFIG["SETTINGS"] = {}` in your plugin.
