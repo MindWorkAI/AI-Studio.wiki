@@ -82,7 +82,7 @@ Webseiten können versteckte Anweisungen enthalten, die die KI zu etwas bringen 
 
 ## Werkzeuge in Assistenten
 
-Die meisten Assistenten blenden die Werkzeugauswahl aus; der Assistent „Programmieren“ und der Folien-Assistent zeigen sie. In den Optionen eines Assistenten blendet **Werkzeugauswahl in diesem Assistenten anzeigen?** sie ein oder aus, und **Standardwerkzeuge für diesen Assistenten** wählt die Werkzeuge, mit denen er beginnt. Manche Assistenten, etwa die [[Dokumentenanalyse|Assistent-Dokumentenanalyse]], nehmen ihre Werkzeuge stattdessen aus einem Regelwerk.
+Die meisten Assistenten blenden die Werkzeugauswahl aus; der Assistent „Programmieren“ und der [[Folien-Assistent]] zeigen sie. In den Optionen eines Assistenten blendet **Werkzeugauswahl in diesem Assistenten anzeigen?** sie ein oder aus, und **Standardwerkzeuge für diesen Assistenten** wählt die Werkzeuge, mit denen er beginnt. Manche Assistenten, etwa die [[Dokumentenanalyse|Assistent-Dokumentenanalyse]], nehmen ihre Werkzeuge stattdessen aus einem Regelwerk.
 
 ## Wie es weitergeht
 

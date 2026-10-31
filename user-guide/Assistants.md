@@ -67,7 +67,7 @@ The gear icon in the assistant, or on its tile, opens its options. Changes apply
 | Group | Assistant |
 |---|---|
 | General | [[Text Summarizer|Assistant-Text-Summarizer]], [[Translation|Assistant-Translation]], [[Grammar & Spelling|Assistant-Grammar-and-Spelling]], [[Rewrite & Improve|Assistant-Rewrite-and-Improve]], [[Prompt Optimizer|Assistant-Prompt-Optimizer]], [[Synonyms|Assistant-Synonyms]], [[Assistant Builder (beta)|Assistant-Builder]] |
-| Business | [[E-Mail|Assistant-E-Mail]], [[SWOT Analysis|Assistant-SWOT-Analysis]], [[Document Analysis|Assistant-Document-Analysis]], [[Batch Processing|Assistant-Batch-Processing]], [[My Tasks|Assistant-My-Tasks]], [[Agenda Planner|Assistant-Agenda-Planner]], Job Posting, Legal Check, Icon Finder, Slide Assistant, Visual Briefing (beta) |
+| Business | [[E-Mail|Assistant-E-Mail]], [[SWOT Analysis|Assistant-SWOT-Analysis]], [[Document Analysis|Assistant-Document-Analysis]], [[Batch Processing|Assistant-Batch-Processing]], [[My Tasks|Assistant-My-Tasks]], [[Agenda Planner|Assistant-Agenda-Planner]], [[Job Posting|Assistant-Job-Posting]], [[Legal Check|Assistant-Legal-Check]], [[Icon Finder|Assistant-Icon-Finder]], [[Slide Assistant|Slide-Assistant]], [[Visual Briefing (beta)|Assistant-Visual-Briefing]] |
 | Learning | Bias of the Day |
 | Software Engineering | Coding, ERI Server (beta) |
 | AI Studio Development | Localization, Log Viewer |

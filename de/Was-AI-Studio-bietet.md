@@ -34,7 +34,7 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 | | Rechtliche Prüfung | Beantwortet Fragen zu einem juristischen Dokument. |
 | | Icon Finder | Schlägt Icons für einen bestimmten Zusammenhang vor. |
 | | Folien-Assistent | Macht aus Texten und Dokumenten Folien, auch als PowerPoint-Datei im Design Ihrer Vorlage. |
-| | Visual Briefing (Beta) | Macht aus Dokumenten, Daten, Bildern, Audio- und Videodateien eine interaktive Präsentation für Ihr Publikum. |
+| | Visuelle Briefings (Beta) | Macht aus Dokumenten, Daten, Bildern, Audio- und Videodateien eine interaktive Präsentation für Ihr Publikum. |
 | Lernen | Vorurteil des Tages | Stellt Ihnen jeden Tag einen kognitiven Bias vor. |
 | Software-Entwicklung | Programmieren | Hilft Ihnen beim Schreiben und Debuggen von Code. |
 | | ERI-Server (Beta) | Erzeugt einen Server, der die Daten Ihrer Organisation mit AI Studio verbindet. |
