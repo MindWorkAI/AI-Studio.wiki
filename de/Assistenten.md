@@ -67,7 +67,7 @@ Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änder
 | Gruppe | Assistent |
 |---|---|
 | Allgemein | [[Texte zusammenfassen|Assistent-Texte-zusammenfassen]], [[Übersetzung|Assistent-Übersetzung]], [[Grammatik & Rechtschreibung|Assistent-Grammatik-und-Rechtschreibung]], [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]], [[Prompt-Optimierer|Assistent-Prompt-Optimierer]], [[Synonyme|Assistent-Synonyme]], [[Assistenten-Builder (Beta)|Assistenten-Builder]] |
-| Business | E-Mail, SWOT-Analyse, Dokumentenanalyse, Stapelverarbeitung, Meine Aufgaben, Agenda-Assistent, Stellenanzeige, Rechtliche Prüfung, Icon Finder, Folien-Assistent, Visual Briefing (Beta) |
+| Business | [[E-Mail|Assistent-E-Mail]], [[SWOT-Analyse|Assistent-SWOT-Analyse]], [[Dokumentenanalyse|Assistent-Dokumentenanalyse]], [[Stapelverarbeitung|Assistent-Stapelverarbeitung]], [[Meine Aufgaben|Assistent-Meine-Aufgaben]], [[Agenda-Assistent|Assistent-Agenda]], Stellenanzeige, Rechtliche Prüfung, Icon Finder, Folien-Assistent, Visual Briefing (Beta) |
 | Lernen | Vorurteil des Tages |
 | Software-Entwicklung | Programmieren, ERI-Server (Beta) |
 | AI Studio Entwicklung | Lokalisierung, Protokollanzeige |

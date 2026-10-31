@@ -21,7 +21,7 @@ Halten Sie ein Profil kurz. AI Studio fügt es den Anweisungen jedes Chats hinzu
 ## Ein Profil nutzen
 
 - **Im Chat:** Wählen Sie mit dem Profil-Knopf ein Profil oder **Kein Profil verwenden**. Eine Änderung gilt sofort für den aktuellen Chat.
-- **In Assistenten:** Assistenten, die Profile nutzen, haben denselben Knopf unten. Einige Assistenten bieten stattdessen eine Profilauswahl in ihrem Formular. Der Assistent „Meine Aufgaben“ braucht ein Profil.
+- **In Assistenten:** Assistenten, die Profile nutzen, haben denselben Knopf unten. Einige Assistenten bieten stattdessen eine Profilauswahl in ihrem Formular. Der Assistent [[Meine Aufgaben|Assistent-Meine-Aufgaben]] braucht ein Profil.
 
 Manche Assistenten nutzen gar keine Profile, zum Beispiel die Assistenten „Übersetzung“ und „Grammatik & Rechtschreibung“.
 

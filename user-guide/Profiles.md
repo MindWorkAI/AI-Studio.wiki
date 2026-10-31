@@ -21,7 +21,7 @@ Keep a profile short. AI Studio adds it to the instructions of every chat, and a
 ## Using a profile
 
 - **In the chat:** choose a profile with the profile button, or **Use no profile**. A change applies to the current chat right away.
-- **In assistants:** assistants that use profiles have the same button at the bottom. A few assistants offer a profile selection inside their form instead. The My Tasks Assistant needs a profile.
+- **In assistants:** assistants that use profiles have the same button at the bottom. A few assistants offer a profile selection inside their form instead. The [[My Tasks|Assistant-My-Tasks]] assistant needs a profile.
 
 Some assistants don't use profiles at all, for example, the Translation and Grammar & Spelling assistants.
 

@@ -41,7 +41,7 @@ The scheme and your own levels only appear in the settings while this switch is 
 A minimum keeps providers below a certain level away from your work. They then no longer appear in the provider selection. You can set a minimum in several places:
 
 - **For all of AI Studio:** switch on **Do you want to enforce an global minimum confidence level?** and choose the level under **Select a minimum confidence level**.
-- **For one assistant:** open the options of the assistant with the gear icon, switch on the preselection, for example, **Preselect translator options?**, and choose **Select a minimum confidence level**. The minimum only applies while the preselection is on. The Document Analysis Assistant takes its minimum from each policy instead.
+- **For one assistant:** open the options of the assistant with the gear icon, switch on the preselection, for example, **Preselect translator options?**, and choose **Select a minimum confidence level**. The minimum only applies while the preselection is on. The [[Document Analysis|Assistant-Document-Analysis]] assistant takes its minimum from each policy instead.
 - **For a tool:** in **Settings** → **Tool Settings**, column **Minimum provider confidence**. A tool then only runs with providers at this level or higher.
 - **For a data source (beta):** **Required provider confidence level** in the settings of the data source. Only providers at this level or higher see its content.
 

@@ -41,7 +41,7 @@ Das Schema und Ihre eigenen Stufen erscheinen in den Einstellungen nur, solange 
 Eine Mindeststufe hält Anbieter unterhalb einer bestimmten Stufe von Ihrer Arbeit fern. Sie erscheinen dann nicht mehr in der Anbieterauswahl. Eine Mindeststufe können Sie an mehreren Stellen festlegen:
 
 - **Für ganz AI Studio:** Schalten Sie **Möchten Sie ein globales Mindestvertrauensniveau festlegen?** ein und wählen Sie die Stufe unter **Wählen Sie ein minimales Vertrauensniveau aus**.
-- **Für einen Assistenten:** Öffnen Sie mit dem Zahnrad die Optionen des Assistenten, schalten Sie die Vorauswahl ein, zum Beispiel **Übersetzeroptionen vorauswählen?**, und wählen Sie unter **Wählen Sie ein minimales Vertrauensniveau aus** die Stufe. Die Mindeststufe gilt nur, solange die Vorauswahl an ist. Der Assistent für Dokumentenanalyse nimmt seine Mindeststufe stattdessen aus jeder Richtlinie.
+- **Für einen Assistenten:** Öffnen Sie mit dem Zahnrad die Optionen des Assistenten, schalten Sie die Vorauswahl ein, zum Beispiel **Übersetzeroptionen vorauswählen?**, und wählen Sie unter **Wählen Sie ein minimales Vertrauensniveau aus** die Stufe. Die Mindeststufe gilt nur, solange die Vorauswahl an ist. Der Assistent [[Dokumentenanalyse|Assistent-Dokumentenanalyse]] nimmt seine Mindeststufe stattdessen aus jedem Regelwerk.
 - **Für ein Werkzeug:** unter **Einstellungen** → **Werkzeugeinstellungen**, Spalte **Minimales Vertrauensniveau für Anbieter**. Ein Werkzeug läuft dann nur mit Anbietern dieser Stufe oder höher.
 - **Für eine Datenquelle (Beta):** **Erforderliches Vertrauensniveau des Anbieters** in den Einstellungen der Datenquelle. Nur Anbieter dieser Stufe oder höher sehen ihren Inhalt.
 

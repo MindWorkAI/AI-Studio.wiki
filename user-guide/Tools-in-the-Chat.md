@@ -82,7 +82,7 @@ Web pages may contain hidden instructions meant to make the AI do something you 
 
 ## Tools in assistants
 
-Most assistants hide the tool selection; the Coding Assistant and the Slide Assistant show it. In the options of an assistant, **Show tool selection in this assistant?** shows or hides it, and **Default tools for this assistant** chooses the tools it starts with. Some assistants, such as Document Analysis, take their tools from a policy instead.
+Most assistants hide the tool selection; the Coding Assistant and the Slide Assistant show it. In the options of an assistant, **Show tool selection in this assistant?** shows or hides it, and **Default tools for this assistant** chooses the tools it starts with. Some assistants, such as [[Document Analysis|Assistant-Document-Analysis]], take their tools from a policy instead.
 
 ## Where to go next
 
