@@ -15,7 +15,7 @@ Switch on **Settings** → **App Options** → **Show administration settings?**
 | Chat templates | The chat template dialog in the settings | Templates you created yourself |
 | ERI data sources | The data source list in the settings | ERI data sources that don't use Kerberos |
 | Document analysis policies | The Document Analysis Assistant | The selected policy |
-| Tools | **Tool Settings** in the settings | Every tool, see [[Tools and Web Access|Tools-and-Web-Access]] |
+| Tools | **Tool Settings** in the settings | Every tool, see [Tools and Web Access](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access) |
 
 Objects that your organization already manages have no export button: they came from a plugin to begin with. Local files and folders as data sources have none either, because they exist on one computer only.
 

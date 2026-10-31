@@ -66,11 +66,11 @@ The gear icon in the assistant, or on its tile, opens its options. Changes apply
 
 | Group | Assistant |
 |---|---|
-| General | [[Text Summarizer|Assistant-Text-Summarizer]], [[Translation|Assistant-Translation]], [[Grammar & Spelling|Assistant-Grammar-and-Spelling]], [[Rewrite & Improve|Assistant-Rewrite-and-Improve]], [[Prompt Optimizer|Assistant-Prompt-Optimizer]], [[Synonyms|Assistant-Synonyms]], [[Assistant Builder (beta)|Assistant-Builder]] |
-| Business | [[E-Mail|Assistant-E-Mail]], [[SWOT Analysis|Assistant-SWOT-Analysis]], [[Document Analysis|Assistant-Document-Analysis]], [[Batch Processing|Assistant-Batch-Processing]], [[My Tasks|Assistant-My-Tasks]], [[Agenda Planner|Assistant-Agenda-Planner]], [[Job Posting|Assistant-Job-Posting]], [[Legal Check|Assistant-Legal-Check]], [[Icon Finder|Assistant-Icon-Finder]], [[Slide Assistant|Slide-Assistant]], [[Visual Briefing (beta)|Assistant-Visual-Briefing]] |
-| Learning | [[Bias of the Day|Assistant-Bias-of-the-Day]] |
-| Software Engineering | [[Coding|Assistant-Coding]], [[ERI Server (beta)|Assistant-ERI-Server]] |
-| AI Studio Development | [[Localization|Assistant-Localization]], [[Log Viewer|Assistant-Log-Viewer]] |
+| General | [Text Summarizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Text-Summarizer), [Translation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation), [Grammar & Spelling](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Grammar-and-Spelling), [Rewrite & Improve](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Rewrite-and-Improve), [Prompt Optimizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Prompt-Optimizer), [Synonyms](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Synonyms), [Assistant Builder (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Builder) |
+| Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-E-Mail), [SWOT Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-SWOT-Analysis), [Document Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Document-Analysis), [Batch Processing](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Batch-Processing), [My Tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-My-Tasks), [Agenda Planner](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Agenda-Planner), [Job Posting](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Job-Posting), [Legal Check](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Legal-Check), [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Icon-Finder), [Slide Assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Slide-Assistant), [Visual Briefing (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Visual-Briefing) |
+| Learning | [Bias of the Day](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Bias-of-the-Day) |
+| Software Engineering | [Coding](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Coding), [ERI Server (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-ERI-Server) |
+| AI Studio Development | [Localization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Localization), [Log Viewer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Log-Viewer) |
 
 ## Installed assistants
 

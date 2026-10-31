@@ -31,13 +31,13 @@ DEPRECATION_MESSAGE = ""
 
 | Field | Meaning |
 |---|---|
-| `ID` | The configuration ID, the same as on the devices. See [[How Central Configuration Works|How-Central-Configuration-Works]]. |
+| `ID` | The configuration ID, the same as on the devices. See [How Central Configuration Works](https://github.com/MindWorkAI/AI-Studio/wiki/How-Central-Configuration-Works). |
 | `ICON_SVG` | The icon, here taken from `icon.lua`. It must be an SVG that brings its own colors. |
 | `NAME`, `DESCRIPTION` | What users see on the **Plugins** and **Information** pages. |
 | `VERSION`, `LAST_CHANGED` | Your version number, and optionally when you changed the plugin last, in UTC. Count them up with each change; it helps with support. |
 | `TYPE` | Always `"CONFIGURATION"`. |
 | `DEPLOYED_USING_CONFIG_SERVER` | `true` for everything you deploy. |
-| `PRIORITY` | Which of several configurations wins, see [[How Central Configuration Works|How-Central-Configuration-Works]]. Optional, `0` by default. |
+| `PRIORITY` | Which of several configurations wins, see [How Central Configuration Works](https://github.com/MindWorkAI/AI-Studio/wiki/How-Central-Configuration-Works). Optional, `0` by default. |
 | `SUPPORT_CONTACT`, `SOURCE_URL` | Where users get help. `SOURCE_URL` can be a web address or a `mailto:` link, for example, to your intranet or your service desk. |
 | `DEPRECATION_MESSAGE` | When not empty, AI Studio shows this message to users, for example, when you replace this configuration with another one. |
 

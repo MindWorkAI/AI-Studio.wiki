@@ -5,7 +5,7 @@ AI Studio decides with four independent controls which provider may see which da
 | **Confidence** | How much do you trust a provider? | Every kind of provider, per provider type |
 | **Data security** | May this provider see the content of a confidential data source? | Single provider entries |
 | **Outbound data restriction** | Where may a chat still send data after the AI found internal content? | Tools in a chat |
-| **Prohibition** | May AI Studio contact this provider at all? | Provider types, see [[Providers and API Keys|Providers-and-API-Keys]] |
+| **Prohibition** | May AI Studio contact this provider at all? | Provider types, see [Providers and API Keys](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys) |
 
 Keep them apart when you plan: each one has its own settings, and one doesn't replace another.
 

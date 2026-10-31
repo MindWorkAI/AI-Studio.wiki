@@ -47,7 +47,7 @@ Each message has a header with **You** or **AI** and the time. Its buttons depen
 | **Regenerate** | the last answer | Asks the current provider again. Useful after switching to another model. |
 | **Roll back to this response** | earlier answers | Removes everything after this answer, including attachments. |
 | **Removes this block** | every message | Removes the message after asking you. |
-| **Export AI response** | answers | Saves the answer as a document, or a single table or code block; see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. |
+| **Export AI response** | answers | Saves the answer as a document, or a single table or code block; see [Pandoc and File Formats](https://github.com/MindWorkAI/AI-Studio/wiki/Pandoc-and-File-Formats). |
 | **Send to ...** | your messages and the answers | Sends the text to an assistant, or into a **New Chat**, where it waits in the input field. |
 
 Code blocks in a message have their own save button, for example, **Save as Python (.py)**.

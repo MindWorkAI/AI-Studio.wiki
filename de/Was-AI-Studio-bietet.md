@@ -17,29 +17,29 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 
 | Gruppe | Assistent | Was er tut |
 |---|---|---|
-| Allgemein | [[Texte zusammenfassen|Assistent-Texte-zusammenfassen]] | Fasst einen Text zusammen. |
-| | [[Übersetzung|Assistent-Übersetzung]] | Übersetzt einen Text in eine andere Sprache. |
-| | [[Grammatik & Rechtschreibung|Assistent-Grammatik-und-Rechtschreibung]] | Prüft Grammatik und Rechtschreibung eines Textes. |
-| | [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]] | Formuliert einen Text in einem Stil Ihrer Wahl um und verbessert ihn. |
-| | [[Prompt-Optimierer|Assistent-Prompt-Optimierer]] | Verbessert einen Prompt nach einem strukturierten Leitfaden. |
-| | [[Synonyme|Assistent-Synonyme]] | Findet Synonyme für ein Wort oder eine Wendung. |
-| | [[Assistenten-Builder (Beta)|Assistenten-Builder]] | Erstellt eigene Assistenten. |
-| Business | [[E-Mail|Assistent-E-Mail]] | Schreibt eine E-Mail für einen bestimmten Zusammenhang. |
-| | [[SWOT-Analyse|Assistent-SWOT-Analyse]] | Findet in Ihren Informationen Stärken, Schwächen, Chancen, Risiken und nächste Schritte. |
-| | [[Dokumentenanalyse|Assistent-Dokumentenanalyse]] | Analysiert ein Dokument nach Regeln, die Sie festlegen, und zieht die wichtigsten Informationen heraus. |
-| | [[Stapelverarbeitung|Assistent-Stapelverarbeitung]] | Verarbeitet alle Dokumente eines Ordners in einem Durchlauf und sammelt die Ergebnisse. |
-| | [[Meine Aufgaben|Assistent-Meine-Aufgaben]] | Findet in einem Text oder einer E-Mail die Aufgaben, die Sie erledigen müssen. |
-| | [[Agenda-Assistent|Assistent-Agenda]] | Plant die Tagesordnung einer Besprechung, eines Seminars oder einer ähnlichen Veranstaltung. |
-| | [[Stellenanzeige|Assistent-Stellenanzeige]] | Schreibt eine Stellenausschreibung aus einer Stellenbeschreibung. |
-| | [[Rechtliche Prüfung|Assistent-Rechtliche-Prüfung]] | Beantwortet Fragen zu einem juristischen Dokument. |
-| | [[Icon Finder|Assistent-Icon-Finder]] | Schlägt Suchbegriffe für Icons vor, die zu einem Zusammenhang passen. |
-| | [[Folien-Assistent]] | Macht aus Texten und Dokumenten Folien, auch als PowerPoint-Datei im Design Ihrer Vorlage. |
-| | [[Visuelle Briefings (Beta)|Assistent-Visuelle-Briefings]] | Macht aus Dokumenten, Daten, Bildern, Audio- und Videodateien eine interaktive Präsentation für Ihr Publikum. |
-| Lernen | [[Vorurteil des Tages|Assistent-Vorurteil-des-Tages]] | Stellt Ihnen jeden Tag einen kognitiven Bias vor. |
-| Software-Entwicklung | [[Programmieren|Assistent-Programmieren]] | Hilft Ihnen beim Schreiben und Debuggen von Code. |
-| | [[ERI-Server (Beta)|Assistent-ERI-Server]] | Erzeugt einen Server, der die Daten Ihrer Organisation mit AI Studio verbindet. |
-| AI Studio Entwicklung | [[Lokalisierung|Assistent-Lokalisierung]] | Übersetzt die Texte von AI Studio in andere Sprachen. |
-| | [[Protokollanzeige|Assistent-Protokollanzeige]] | Zeigt und filtert die Protokolldateien von AI Studio. |
+| Allgemein | [Texte zusammenfassen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Texte-zusammenfassen) | Fasst einen Text zusammen. |
+| | [Übersetzung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Übersetzung) | Übersetzt einen Text in eine andere Sprache. |
+| | [Grammatik & Rechtschreibung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Grammatik-und-Rechtschreibung) | Prüft Grammatik und Rechtschreibung eines Textes. |
+| | [Umformulieren & Verbessern](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Umformulieren-und-Verbessern) | Formuliert einen Text in einem Stil Ihrer Wahl um und verbessert ihn. |
+| | [Prompt-Optimierer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Prompt-Optimierer) | Verbessert einen Prompt nach einem strukturierten Leitfaden. |
+| | [Synonyme](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Synonyme) | Findet Synonyme für ein Wort oder eine Wendung. |
+| | [Assistenten-Builder (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten-Builder) | Erstellt eigene Assistenten. |
+| Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-E-Mail) | Schreibt eine E-Mail für einen bestimmten Zusammenhang. |
+| | [SWOT-Analyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-SWOT-Analyse) | Findet in Ihren Informationen Stärken, Schwächen, Chancen, Risiken und nächste Schritte. |
+| | [Dokumentenanalyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Dokumentenanalyse) | Analysiert ein Dokument nach Regeln, die Sie festlegen, und zieht die wichtigsten Informationen heraus. |
+| | [Stapelverarbeitung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Stapelverarbeitung) | Verarbeitet alle Dokumente eines Ordners in einem Durchlauf und sammelt die Ergebnisse. |
+| | [Meine Aufgaben](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Meine-Aufgaben) | Findet in einem Text oder einer E-Mail die Aufgaben, die Sie erledigen müssen. |
+| | [Agenda-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Agenda) | Plant die Tagesordnung einer Besprechung, eines Seminars oder einer ähnlichen Veranstaltung. |
+| | [Stellenanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Stellenanzeige) | Schreibt eine Stellenausschreibung aus einer Stellenbeschreibung. |
+| | [Rechtliche Prüfung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Rechtliche-Prüfung) | Beantwortet Fragen zu einem juristischen Dokument. |
+| | [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Icon-Finder) | Schlägt Suchbegriffe für Icons vor, die zu einem Zusammenhang passen. |
+| | [Folien-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Folien-Assistent) | Macht aus Texten und Dokumenten Folien, auch als PowerPoint-Datei im Design Ihrer Vorlage. |
+| | [Visuelle Briefings (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Visuelle-Briefings) | Macht aus Dokumenten, Daten, Bildern, Audio- und Videodateien eine interaktive Präsentation für Ihr Publikum. |
+| Lernen | [Vorurteil des Tages](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Vorurteil-des-Tages) | Stellt Ihnen jeden Tag einen kognitiven Bias vor. |
+| Software-Entwicklung | [Programmieren](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Programmieren) | Hilft Ihnen beim Schreiben und Debuggen von Code. |
+| | [ERI-Server (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-ERI-Server) | Erzeugt einen Server, der die Daten Ihrer Organisation mit AI Studio verbindet. |
+| AI Studio Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung) | Übersetzt die Texte von AI Studio in andere Sprachen. |
+| | [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) | Zeigt und filtert die Protokolldateien von AI Studio. |
 
 Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen unter **Installierte Assistenten**.
 

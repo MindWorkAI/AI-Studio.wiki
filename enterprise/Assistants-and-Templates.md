@@ -111,7 +111,7 @@ The Batch Processing Assistant can use these policies as well.
 |---|---|
 | Your own introductions | `CONFIG["INTRODUCTIONS"]`: panels with `Id`, `Title`, `Version`, `Index`, and `Markdown` |
 | Notices users must accept | `CONFIG["MANDATORY_INFOS"]`: `Id`, `Title`, `Version`, `Markdown`, `AcceptButtonText`, and `RejectButtonText`. AI Studio asks again when the version, the title, or the text change. |
-| A prompt for the user's API key | `CONFIG["USER_API_KEY_PROMPT"]`, see [[Providers and API Keys|Providers-and-API-Keys]] |
+| A prompt for the user's API key | `CONFIG["USER_API_KEY_PROMPT"]`, see [Providers and API Keys](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys) |
 | The built-in panels | `DataApp.ShowQuickStartGuide`, `DataApp.ShowIntroduction`, `DataApp.ShowLastChangelog`, `DataApp.ShowVision` |
 | The page AI Studio opens with | `DataApp.StartPage`: `HOME`, `CHAT`, `ASSISTANTS`, `INFORMATION`, `PLUGINS`, `SUPPORTERS`, or `SETTINGS` |
 

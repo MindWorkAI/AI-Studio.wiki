@@ -6,17 +6,17 @@ Open **Settings** in the navigation bar. The page groups the settings into panel
 
 | Panel | What for | More |
 |---|---|---|
-| **Provider Confidence** | How much you trust which provider, and a minimum for the whole app | [[Provider Confidence|Provider-Confidence]] |
-| **Configure LLM Providers** | The providers and models you chat with | [[Providers and Models|Providers-and-Models]] |
-| **Configure Embedding Providers** (beta) | The models that prepare your documents for data sources | [[Data Sources|Data-Sources]] |
-| **Configure Transcription Providers** | The models that turn speech into text | [[Voice Input|Voice-Input]] |
+| **Provider Confidence** | How much you trust which provider, and a minimum for the whole app | [Provider Confidence](https://github.com/MindWorkAI/AI-Studio/wiki/Provider-Confidence) |
+| **Configure LLM Providers** | The providers and models you chat with | [Providers and Models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-Models) |
+| **Configure Embedding Providers** (beta) | The models that prepare your documents for data sources | [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources) |
+| **Configure Transcription Providers** | The models that turn speech into text | [Voice Input](https://github.com/MindWorkAI/AI-Studio/wiki/Voice-Input) |
 | **App Options** | Language, look, updates, defaults, and more; see below | |
-| **Tool Settings** | Which tools exist, their settings, and their minimum confidence | [[Tools in the Chat|Tools-in-the-Chat]] |
-| **Configure Data Sources** (beta) | Your files, folders, and ERI servers as data sources | [[Data Sources|Data-Sources]] |
-| **Agent: Data Source Selection Options** (beta) and **Agent: Retrieval Context Validation Options** (beta) | The helpers that choose data sources and check what they found | [[Data Sources|Data-Sources]] |
-| **Agent: Text Content Cleaner Options** | The model that cleans up web pages loaded with **Read content from web?** | [[Assistants]] |
-| **Agent: Security Audit for external Assistants** | The check of assistant plugins before you activate them | [[Plugins]] |
-| **Data Backup & Restore** | Back up all your data, or restore it | [[Backup and Restore|Backup-and-Restore]] |
+| **Tool Settings** | Which tools exist, their settings, and their minimum confidence | [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat) |
+| **Configure Data Sources** (beta) | Your files, folders, and ERI servers as data sources | [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources) |
+| **Agent: Data Source Selection Options** (beta) and **Agent: Retrieval Context Validation Options** (beta) | The helpers that choose data sources and check what they found | [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources) |
+| **Agent: Text Content Cleaner Options** | The model that cleans up web pages loaded with **Read content from web?** | [Assistants](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants) |
+| **Agent: Security Audit for external Assistants** | The check of assistant plugins before you activate them | [Plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins) |
+| **Data Backup & Restore** | Back up all your data, or restore it | [Backup and Restore](https://github.com/MindWorkAI/AI-Studio/wiki/Backup-and-Restore) |
 
 The panels marked beta appear once you switch on the data sources; see [[What AI Studio Offers|What-AI-Studio-Offers]].
 

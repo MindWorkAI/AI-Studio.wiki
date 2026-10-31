@@ -17,29 +17,29 @@ Assistants handle common tasks without you writing a prompt. You fill in a form,
 
 | Group | Assistant | What it does |
 |---|---|---|
-| General | [[Text Summarizer|Assistant-Text-Summarizer]] | Summarizes a text. |
-| | [[Translation|Assistant-Translation]] | Translates a text into another language. |
-| | [[Grammar & Spelling|Assistant-Grammar-and-Spelling]] | Checks the grammar and spelling of a text. |
-| | [[Rewrite & Improve|Assistant-Rewrite-and-Improve]] | Rewrites and improves a text in a style you choose. |
-| | [[Prompt Optimizer|Assistant-Prompt-Optimizer]] | Improves a prompt along a structured guideline. |
-| | [[Synonyms|Assistant-Synonyms]] | Finds synonyms for a word or phrase. |
-| | [[Assistant Builder (beta)|Assistant-Builder]] | Creates assistants of your own. |
-| Business | [[E-Mail|Assistant-E-Mail]] | Writes an e-mail for a given context. |
-| | [[SWOT Analysis|Assistant-SWOT-Analysis]] | Finds strengths, weaknesses, opportunities, threats, and next steps in your information. |
-| | [[Document Analysis|Assistant-Document-Analysis]] | Analyzes a document along rules you define and extracts key information. |
-| | [[Batch Processing|Assistant-Batch-Processing]] | Processes all documents of a folder in one run and collects the results. |
-| | [[My Tasks|Assistant-My-Tasks]] | Finds the tasks you need to do in a text or an e-mail. |
-| | [[Agenda Planner|Assistant-Agenda-Planner]] | Plans the agenda of a meeting, seminar, or similar event. |
-| | [[Job Posting|Assistant-Job-Posting]] | Writes a job posting from a job description. |
-| | [[Legal Check|Assistant-Legal-Check]] | Answers questions about a legal document. |
-| | [[Icon Finder|Assistant-Icon-Finder]] | Suggests search terms for icons that fit a context. |
-| | [[Slide Assistant|Slide-Assistant]] | Turns texts and documents into slides, also as a PowerPoint file in the design of your template. |
-| | [[Visual Briefing (beta)|Assistant-Visual-Briefing]] | Turns documents, data, images, audio, and video into an interactive briefing for your audience. |
-| Learning | [[Bias of the Day|Assistant-Bias-of-the-Day]] | Introduces you to one cognitive bias every day. |
-| Software Engineering | [[Coding|Assistant-Coding]] | Helps you write and debug code. |
-| | [[ERI Server (beta)|Assistant-ERI-Server]] | Generates a server that connects your organization's data to AI Studio. |
-| AI Studio Development | [[Localization|Assistant-Localization]] | Translates the texts of AI Studio into other languages. |
-| | [[Log Viewer|Assistant-Log-Viewer]] | Shows and filters the log files of AI Studio. |
+| General | [Text Summarizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Text-Summarizer) | Summarizes a text. |
+| | [Translation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation) | Translates a text into another language. |
+| | [Grammar & Spelling](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Grammar-and-Spelling) | Checks the grammar and spelling of a text. |
+| | [Rewrite & Improve](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Rewrite-and-Improve) | Rewrites and improves a text in a style you choose. |
+| | [Prompt Optimizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Prompt-Optimizer) | Improves a prompt along a structured guideline. |
+| | [Synonyms](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Synonyms) | Finds synonyms for a word or phrase. |
+| | [Assistant Builder (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Builder) | Creates assistants of your own. |
+| Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-E-Mail) | Writes an e-mail for a given context. |
+| | [SWOT Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-SWOT-Analysis) | Finds strengths, weaknesses, opportunities, threats, and next steps in your information. |
+| | [Document Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Document-Analysis) | Analyzes a document along rules you define and extracts key information. |
+| | [Batch Processing](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Batch-Processing) | Processes all documents of a folder in one run and collects the results. |
+| | [My Tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-My-Tasks) | Finds the tasks you need to do in a text or an e-mail. |
+| | [Agenda Planner](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Agenda-Planner) | Plans the agenda of a meeting, seminar, or similar event. |
+| | [Job Posting](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Job-Posting) | Writes a job posting from a job description. |
+| | [Legal Check](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Legal-Check) | Answers questions about a legal document. |
+| | [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Icon-Finder) | Suggests search terms for icons that fit a context. |
+| | [Slide Assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Slide-Assistant) | Turns texts and documents into slides, also as a PowerPoint file in the design of your template. |
+| | [Visual Briefing (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Visual-Briefing) | Turns documents, data, images, audio, and video into an interactive briefing for your audience. |
+| Learning | [Bias of the Day](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Bias-of-the-Day) | Introduces you to one cognitive bias every day. |
+| Software Engineering | [Coding](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Coding) | Helps you write and debug code. |
+| | [ERI Server (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-ERI-Server) | Generates a server that connects your organization's data to AI Studio. |
+| AI Studio Development | [Localization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Localization) | Translates the texts of AI Studio into other languages. |
+| | [Log Viewer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Log-Viewer) | Shows and filters the log files of AI Studio. |
 
 Assistants that you or your organization install as plugins appear under **Installed Assistants**.
 

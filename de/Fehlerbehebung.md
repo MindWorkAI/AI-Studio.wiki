@@ -13,7 +13,7 @@ AI Studio versucht es von selbst erneut, wenn ein Anbieter ausgelastet ist oder 
 | „zu viele Anfragen gesendet“ | Warten Sie einen Moment und versuchen Sie es erneut. Kommt das oft vor, prüfen Sie die Grenzen Ihres Tarifs beim Anbieter. |
 | Sie haben „kein API-Guthaben mehr“ | Laden Sie beim Anbieter Guthaben auf Ihr Konto. |
 | Der Anbieter „konnte nicht erreicht werden“, oder es gab „Probleme mit der Anfrage“ | Prüfen Sie Netzwerk, VPN und Proxy. Bei einem selbst betriebenen Anbieter prüfen Sie, ob der Server läuft und die Adresse in den Anbietereinstellungen stimmt. |
-| Die Anfrage hat „das Zeitlimit überschritten“ | Versuchen Sie es erneut. Für lange Aufgaben erhöhen Sie **Zeitüberschreitung bei der Anfrage** in den [[Einstellungen]]. |
+| Die Anfrage hat „das Zeitlimit überschritten“ | Versuchen Sie es erneut. Für lange Aufgaben erhöhen Sie **Zeitüberschreitung bei der Anfrage** in den [Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Einstellungen). |
 | Der Anbieter „kennt das ausgewählte Modell nicht“, „Etwas wurde nicht gefunden“, oder das Modell ist „nicht mehr verfügbar“ | Bearbeiten Sie den Anbieter, klicken Sie auf **Modelle laden** und wählen Sie ein aktuelles Modell. |
 | Die Daten sind „vermutlich zu groß für das ausgewählte Modell“, oder der Text war „länger, als das ausgewählte Modell verarbeiten kann“ | Entfernen Sie Anhänge, beginnen Sie einen neuen Chat oder wählen Sie ein Modell mit größerem Kontextfenster. |
 | „Das ausgewählte Modell kann keine Tools verwenden“ | Wählen Sie ein Modell, das es kann, oder schalten Sie die Werkzeuge ab; die Meldung erklärt, wie. |

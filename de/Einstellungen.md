@@ -6,17 +6,17 @@ English: [[Settings]]
 
 | Bereich | Wofür | Mehr |
 |---|---|---|
-| **Vertrauen in die Anbieter** | Wie sehr Sie welchem Anbieter vertrauen, und eine Mindeststufe für die ganze App | [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]] |
-| **Anbieter für LLMs konfigurieren** | Die Anbieter und Modelle, mit denen Sie chatten | [[Anbieter und Modelle|Anbieter-und-Modelle]] |
-| **Anbieter für Einbettungen konfigurieren** (Beta) | Die Modelle, die Ihre Dokumente für Datenquellen aufbereiten | [[Datenquellen]] |
-| **Anbieter für Transkriptionen konfigurieren** | Die Modelle, die Sprache in Text verwandeln | [[Spracheingabe]] |
+| **Vertrauen in die Anbieter** | Wie sehr Sie welchem Anbieter vertrauen, und eine Mindeststufe für die ganze App | [Vertrauen in Anbieter](https://github.com/MindWorkAI/AI-Studio/wiki/Vertrauen-in-Anbieter) |
+| **Anbieter für LLMs konfigurieren** | Die Anbieter und Modelle, mit denen Sie chatten | [Anbieter und Modelle](https://github.com/MindWorkAI/AI-Studio/wiki/Anbieter-und-Modelle) |
+| **Anbieter für Einbettungen konfigurieren** (Beta) | Die Modelle, die Ihre Dokumente für Datenquellen aufbereiten | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
+| **Anbieter für Transkriptionen konfigurieren** | Die Modelle, die Sprache in Text verwandeln | [Spracheingabe](https://github.com/MindWorkAI/AI-Studio/wiki/Spracheingabe) |
 | **App-Einstellungen** | Sprache, Aussehen, Updates, Standardwerte und mehr; siehe unten | |
-| **Werkzeugeinstellungen** | Welche Werkzeuge es gibt, ihre Einstellungen und ihr Mindestvertrauen | [[Werkzeuge im Chat|Werkzeuge-im-Chat]] |
-| **Datenquellen konfigurieren** (Beta) | Ihre Dateien, Ordner und ERI-Server als Datenquellen | [[Datenquellen]] |
-| **Agent: Wahl der Datenquellen** (Beta) und **Agent: Validierung der Abruf-Kontexte** (Beta) | Die Helfer, die Datenquellen auswählen und prüfen, was sie gefunden haben | [[Datenquellen]] |
-| **Agent: Inhaltsbereinigung** | Das Modell, das mit **Inhalte aus dem Internet lesen?** geladene Webseiten bereinigt | [[Assistenten]] |
-| **Agent: Sicherheits-Audit für externe Assistenten** | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [[Plugins verwalten|Plugins-verwalten]] |
-| **Datensicherung & Wiederherstellung** | Alle Ihre Daten sichern oder wiederherstellen | [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]] |
+| **Werkzeugeinstellungen** | Welche Werkzeuge es gibt, ihre Einstellungen und ihr Mindestvertrauen | [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat) |
+| **Datenquellen konfigurieren** (Beta) | Ihre Dateien, Ordner und ERI-Server als Datenquellen | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
+| **Agent: Wahl der Datenquellen** (Beta) und **Agent: Validierung der Abruf-Kontexte** (Beta) | Die Helfer, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
+| **Agent: Inhaltsbereinigung** | Das Modell, das mit **Inhalte aus dem Internet lesen?** geladene Webseiten bereinigt | [Assistenten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten) |
+| **Agent: Sicherheits-Audit für externe Assistenten** | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [Plugins verwalten](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten) |
+| **Datensicherung & Wiederherstellung** | Alle Ihre Daten sichern oder wiederherstellen | [Sicherung und Wiederherstellung](https://github.com/MindWorkAI/AI-Studio/wiki/Sicherung-und-Wiederherstellung) |
 
 Die als Beta gekennzeichneten Bereiche erscheinen, sobald Sie die Datenquellen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]].
 

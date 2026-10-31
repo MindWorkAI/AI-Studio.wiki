@@ -9,7 +9,7 @@ KI-Modelle können selbstständig **Werkzeuge** nutzen: Fragen Sie etwas, das ei
 | **Websuche** | Durchsucht das Web mit einem Ihrer Suchdienste und liest die passendsten Seiten. Muss erst eingerichtet werden. |
 | **Webseite lesen** | Lädt eine Webseite und liest ihren Inhalt. |
 | **Confluence durchsuchen** | Findet Seiten im Confluence-Wiki Ihrer Organisation. Muss erst eingerichtet werden. |
-| **Semantische Suche** | Lässt die KI die Datenquellen Ihres Chats selbst durchsuchen. Sie arbeitet von allein, sobald ein Chat Datenquellen hat; siehe [[Datenquellen]]. |
+| **Semantische Suche** | Lässt die KI die Datenquellen Ihres Chats selbst durchsuchen. Sie arbeitet von allein, sobald ein Chat Datenquellen hat; siehe [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen). |
 
 Eine Antwort darf bis zu 15 Werkzeugaufrufe enthalten.
 

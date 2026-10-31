@@ -9,7 +9,7 @@ AI models can use **tools** on their own: when you ask something a model can't a
 | **Web Search** | Searches the web with one of your search services and reads the best matching pages. Needs setting up first. |
 | **Read Web Page** | Loads a web page and reads its content. |
 | **Search Confluence** | Finds pages in your organization's Confluence wiki. Needs setting up first. |
-| **Semantic Search** | Lets the AI search the data sources of your chat itself. It works on its own whenever a chat has data sources; see [[Data Sources|Data-Sources]]. |
+| **Semantic Search** | Lets the AI search the data sources of your chat itself. It works on its own whenever a chat has data sources; see [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources). |
 
 An answer may call tools up to 15 times.
 

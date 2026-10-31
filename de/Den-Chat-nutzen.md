@@ -47,7 +47,7 @@ Jede Nachricht hat eine Kopfzeile mit **Sie** oder **KI** und der Uhrzeit. Ihre 
 | **Neu generieren** | die letzte Antwort | Fragt den aktuellen Anbieter erneut. Nützlich, nachdem Sie zu einem anderen Modell gewechselt haben. |
 | **Zu dieser Antwort zurücksetzen** | frühere Antworten | Entfernt alles nach dieser Antwort, auch Anhänge. |
 | **Entfernt diesen Block** | jede Nachricht | Entfernt die Nachricht, nachdem AI Studio Sie gefragt hat. |
-| **KI-Antwort exportieren** | Antworten | Speichert die Antwort als Dokument oder eine einzelne Tabelle oder einen Code-Block; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]. |
+| **KI-Antwort exportieren** | Antworten | Speichert die Antwort als Dokument oder eine einzelne Tabelle oder einen Code-Block; siehe [Pandoc und Dateiformate](https://github.com/MindWorkAI/AI-Studio/wiki/Pandoc-und-Dateiformate). |
 | **Senden an ...** | Ihre Nachrichten und die Antworten | Schickt den Text an einen Assistenten oder mit **Neuer Chat** in einen neuen Chat, wo er im Eingabefeld wartet. |
 
 Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispiel **Als Python (.py) speichern**.
