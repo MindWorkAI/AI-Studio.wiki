@@ -15,7 +15,7 @@ Die Antworten, in der Sprache Ihrer Fragen. Das Modell ist angewiesen, offen zu 
 
 ## Optionen
 
-In „Assistent: Optionen für rechtliche Prüfung“ können Sie:
+In „Assistent: Optionen für die rechtliche Prüfung“ können Sie:
 
 - „Web-Content-Reader ausblenden?“: für ein einfacheres Formular.
 - „Optionen für die rechtliche Prüfung vorauswählen?“: mit dem Web-Content-Reader, der Bereinigung, einem Mindestvertrauen, einem Anbieter und einem Profil beginnen.

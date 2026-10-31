@@ -20,7 +20,7 @@ Der Assistent zeigt zwei Dinge:
 
 ## Optionen
 
-In „Assistent: Optionen für Grammatik- und Rechtschreibprüfung“ lässt „Optionen für die Grammatik- und Rechtschreibprüfung vorauswählen?“ Sie mit Ihrer bevorzugten Sprache und Ihrem bevorzugten Anbieter beginnen.
+In „Assistent: Optionen für die Grammatik- und Rechtschreibprüfung“ lässt „Optionen für die Grammatik- und Rechtschreibprüfung vorauswählen?“ Sie mit Ihrer bevorzugten Sprache und Ihrem bevorzugten Anbieter beginnen.
 
 ## Tipps
 

@@ -17,7 +17,7 @@ Eine Liste von Suchbegriffen auf US-Englisch. Für Font Awesome, Material Icons,
 
 ## Optionen
 
-In „Assistent: Icon Finder-Optionen“ lässt „Iconoptionen vorauswählen?“ Sie mit Ihrer Icon-Quelle, einem Mindestvertrauen und einem Anbieter beginnen.
+In „Assistent: Optionen für den Icon Finder“ lässt „Icon-Optionen vorauswählen?“ Sie mit Ihrer Icon-Quelle, einem Mindestvertrauen und einem Anbieter beginnen.
 
 ## Tipps
 

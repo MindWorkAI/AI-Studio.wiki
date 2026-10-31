@@ -46,7 +46,7 @@ AI Studio schreibt nur innerhalb des Basisverzeichnisses. Erzeugen Sie erneut, l
 
 ## Optionen
 
-In „Assistent: ERI-Server-Optionen“ ermöglicht „ERI-Serveroptionen vorauswählen?“ Voreinstellungen und automatisches Speichern und lässt Sie ein Mindestvertrauen und ein Profil wählen. Die übrigen Einstellungen liegen in den Voreinstellungen des Assistenten.
+In „Assistent: ERI-Serveroptionen“ ermöglicht „ERI-Serveroptionen vorauswählen?“ Voreinstellungen und automatisches Speichern und lässt Sie ein Mindestvertrauen und ein Profil wählen. Die übrigen Einstellungen liegen in den Voreinstellungen des Assistenten.
 
 ## Tipps
 

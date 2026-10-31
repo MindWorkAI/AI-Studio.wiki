@@ -18,10 +18,10 @@ Die Zusammenfassung erscheint unter dem Formular. Sie nutzt nur Informationen au
 
 ## Optionen
 
-In „Assistent: Optionen zur Textzusammenfassung“ können Sie:
+In „Assistent: Optionen für die Textzusammenfassung“ können Sie:
 
 - „Web-Content-Reader ausblenden?“: für ein einfacheres Formular.
-- „Zusammenfasser-Optionen vorauswählen?“: mit Ihrer bevorzugten Zielsprache, Komplexität, Ihren wichtigen Aspekten, dem Web-Content-Reader und der Bereinigung beginnen.
+- „Optionen für die Textzusammenfassung vorauswählen?“: mit Ihrer bevorzugten Zielsprache, Komplexität, Ihren wichtigen Aspekten, dem Web-Content-Reader und der Bereinigung beginnen.
 
 ## Tipps
 

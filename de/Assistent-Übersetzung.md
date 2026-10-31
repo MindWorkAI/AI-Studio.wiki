@@ -21,7 +21,7 @@ Das Ergebnis enthält nur die Übersetzung. Teile des Textes, die schon in der Z
 
 ## Optionen
 
-In „Assistent: Übersetzer-Optionen“ können Sie:
+In „Assistent: Übersetzeroptionen“ können Sie:
 
 - die Geschwindigkeit der Live-Übersetzung festlegen;
 - „Web-Content-Reader ausblenden?“: für ein einfacheres Formular;
