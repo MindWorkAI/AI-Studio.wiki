@@ -42,7 +42,7 @@ Bei einem Ordner legt **Einbezogene Dateien** fest, welche Dateien AI Studio lie
 
 Geben Sie den **ERI v1 Server-Hostname** und den **Port** ein und klicken Sie auf **Verbindung testen & verfügbare Metadaten auslesen**. Nach einem erfolgreichen Test wählen Sie die Anmeldemethode, die der Server anbietet, geben Ihre Zugangsdaten ein und wählen einen Abrufprozess. Unter **Ihre Sicherheitsrichtlinie** legen Sie fest, ob der Inhalt an jeden Anbieter oder nur an selbst gehostete gehen darf.
 
-Die Adresse und die Art der Anmeldung erhalten Sie von Ihrer IT-Abteilung.
+Die Adresse und die Art der Anmeldung erhalten Sie von Ihrer IT-Abteilung. Um selbst einen ERI-Server zu bauen, siehe [[ERI-Server|Assistent-ERI-Server]].
 
 ## Indizieren
 

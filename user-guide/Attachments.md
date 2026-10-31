@@ -44,7 +44,7 @@ Whether you see the details, you choose in **Settings** → **App Options** → 
 
 ## Attachments in assistants
 
-Several assistants accept files, for example, Coding, [[My Tasks|Assistant-My-Tasks]], [[SWOT Analysis|Assistant-SWOT-Analysis]], [[Document Analysis|Assistant-Document-Analysis]], the [[Slide Assistant|Slide-Assistant]], and [[Visual Briefing|Assistant-Visual-Briefing]]. They show a marked area: drop files there or click **Add file**. **Clear file list** removes all files. Assistants read their files anew on every run.
+Several assistants accept files, for example, [[Coding|Assistant-Coding]], [[My Tasks|Assistant-My-Tasks]], [[SWOT Analysis|Assistant-SWOT-Analysis]], [[Document Analysis|Assistant-Document-Analysis]], the [[Slide Assistant|Slide-Assistant]], and [[Visual Briefing|Assistant-Visual-Briefing]]. They show a marked area: drop files there or click **Add file**. **Clear file list** removes all files. Assistants read their files anew on every run.
 
 Other assistants, such as Translation, load a file into their text field instead.
 

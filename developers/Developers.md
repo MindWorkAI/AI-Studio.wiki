@@ -6,7 +6,7 @@ The External Retrieval Interface (ERI) lets AI Studio search the data of your or
 
 - The [specification of ERI](https://mindworkai.org/swagger-ui.html) as an OpenAPI document. AI Studio implements version 1.
 - The [ERI repository](https://github.com/MindWorkAI/ERI) with a reference implementation.
-- The **ERI Server** assistant in AI Studio generates the code of an ERI server for your data, as a preview feature.
+- The [[ERI Server|Assistant-ERI-Server]] assistant in AI Studio generates the code of an ERI server for your data, as a preview feature.
 - Rolling out ERI data sources to your colleagues is described on [[Confidence and Data Security|Confidence-and-Data-Security]].
 
 ## Writing assistant plugins

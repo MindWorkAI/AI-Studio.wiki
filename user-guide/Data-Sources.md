@@ -42,7 +42,7 @@ For a folder, **Files to include** decides which files AI Studio reads, by defau
 
 Enter the **ERI v1 Server Hostname** and the **Port**, then click **Test connection & read available metadata**. After a successful test, choose the **Authentication Method** that the server offers, enter your credentials, and choose a retrieval process. Under **Your security policy**, decide whether the content may go to any provider or only to self-hosted ones.
 
-Your IT department gives you the address and the way to sign in.
+Your IT department gives you the address and the way to sign in. To build an ERI server yourself, see [[ERI Server|Assistant-ERI-Server]].
 
 ## Indexing
 
