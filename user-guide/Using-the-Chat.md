@@ -36,6 +36,8 @@ When the model uses tools, a box shows "Using tool:" and the name of the tool.
 
 The counter below the input field shows how many tokens the chat uses, for example, "approx. 12,000 of 128,000 tokens", including your current message and the share of tools. It turns orange when the chat uses 80 percent of what the model can handle, and red when it uses all of it or carries more images than the model accepts. Long chats then become slow, expensive, or fail; start a new chat, or remove messages you no longer need.
 
+"approx." means that AI Studio estimates the number. It counts with a tokenizer of its own, which differs from that of the model by a few percent on prose and by more on code. Once the provider reports how many tokens the chat used, usually with the first answer, the number is exact and "approx." goes away. It comes back when you delete a message or switch to another model, and it stays with providers that report nothing. The share of the message you are writing ("plus approx. … for your message") and, while tools work, their share ("of which approx. … from tools") are always estimates. When the preview feature for data sources is on, a tokenizer file for the model in the [expert settings](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-Models#expert-settings) of the provider makes the number exact from the start.
+
 ## Working with messages
 
 Each message has a header with "You" or "AI" and the time. Its buttons depend on the message:

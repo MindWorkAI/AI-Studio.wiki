@@ -36,6 +36,8 @@ Nutzt das Modell Werkzeuge, zeigt ein Kasten „Verwendetes Werkzeug:“ und den
 
 Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zum Beispiel „ca. 12.000 von 128.000 Token“, einschließlich Ihrer aktuellen Nachricht und des Anteils der Werkzeuge. Er färbt sich orange, wenn der Chat 80 Prozent dessen verbraucht, was das Modell verarbeiten kann, und rot, wenn er alles verbraucht oder mehr Bilder enthält, als das Modell annimmt. Lange Chats werden dann langsam, teuer oder scheitern; beginnen Sie einen neuen Chat oder entfernen Sie Nachrichten, die Sie nicht mehr brauchen.
 
+„ca.“ bedeutet, dass AI Studio die Zahl schätzt. Es zählt mit einem eigenen Tokenizer, der bei Fließtext um einige Prozent von dem des Modells abweicht, bei Code auch stärker. Sobald der Anbieter meldet, wie viele Token der Chat verbraucht hat, meist mit der ersten Antwort, ist die Zahl exakt, und „ca.“ verschwindet. Es erscheint wieder, wenn Sie eine Nachricht löschen oder zu einem anderen Modell wechseln, und bleibt bei Anbietern stehen, die nichts melden. Der Anteil der Nachricht, die Sie gerade schreiben („plus ca. … für Ihre Nachricht“), und, solange Werkzeuge arbeiten, deren Anteil („davon ca. … aus Werkzeugen“) bleiben immer Schätzungen. Ist die Vorschaufunktion für Datenquellen eingeschaltet, macht eine Tokenizer-Datei für das Modell in den [Experten-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Anbieter-und-Modelle#experten-einstellungen) des Anbieters die Zahl von Anfang an exakt.
+
 ## Mit Nachrichten arbeiten
 
 Jede Nachricht hat eine Kopfzeile mit „Sie“ oder „KI“ und der Uhrzeit. Ihre Knöpfe hängen von der Nachricht ab:
