@@ -2,6 +2,8 @@
 
 **User guide**
 - [[Installing AI Studio|Installing-AI-Studio]]
+- [[First Steps|First-Steps]]
+- [[What AI Studio Offers|What-AI-Studio-Offers]]
 
 **Enterprise IT**
 - [[Overview|Enterprise-IT]]

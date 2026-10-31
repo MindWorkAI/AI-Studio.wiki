@@ -141,3 +141,7 @@ Manche Installationen aktualisieren sich nicht selbst. AI Studio erklärt den Gr
 ## Pandoc unter Windows und macOS
 
 Einige Funktionen für Dateien brauchen Pandoc, ein kostenloses Programm zum Umwandeln von Dokumenten. Nutzen Sie eine solche Funktion und fehlt Pandoc, bietet AI Studio an, es für Sie zu installieren. Sie können es auch jederzeit auf der Seite **Information** installieren.
+
+## Wie es weitergeht
+
+- [[Erste Schritte|Erste-Schritte]]: von der Installation zum ersten Chat.
