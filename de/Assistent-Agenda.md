@@ -7,7 +7,7 @@ Der „Agenda-Assistent“ erstellt eine gegliederte Tagesordnung für eine Besp
 1. Öffnen Sie „Assistenten“ → „Agenda-Assistent“.
 2. Beschreiben Sie die Veranstaltung:
    - „Besprechungsname“ und „Thema“.
-   - „Inhaltsverzeichnis“: die Punkte, die behandelt werden sollen, einer je Zeile, jeweils mit einem Bindestrich (-) am Anfang. „Inhaltsverzeichnis aus Datei laden“ lädt sie aus einer Datei.
+   - „Inhaltsliste“: die Punkte, die behandelt werden sollen, einer je Zeile, jeweils mit einem Bindestrich (-) am Anfang. „Inhaltsliste aus Datei laden“ lädt sie aus einer Datei.
    - „(Optional) Auf welche Themen sollte der Fokus liegen?“ und „(Optional) Welche Themen sollten nur kurz angesprochen werden?“: Wählen Sie aus Ihrer Liste.
    - „Zielsetzung“: was die Veranstaltung erreichen soll.
    - „Moderator“: wer die Veranstaltung leitet.
@@ -32,7 +32,7 @@ Der Assistent plant Zeit für Fragen ein und schlägt passende Formate vor, etwa
 
 ## Optionen
 
-In „Assistent: Optionen für den Terminplaner“ lässt „Agendaoptionen vorauswählen?“ Sie mit Ihren üblichen Werten beginnen: Name, Thema, Zielsetzung, Moderation, Dauer, Startzeit, Teilnehmende, Standort, Pausen, Sprache, Profil und Anbieter. Nützlich, wenn Sie oft ähnliche Veranstaltungen planen.
+In „Assistent: Optionen für den Agenda-Assistenten“ lässt „Agendaoptionen vorauswählen?“ Sie mit Ihren üblichen Werten beginnen: Name, Thema, Zielsetzung, Moderation, Dauer, Startzeit, Teilnehmende, Standort, Pausen, Sprache, Profil und Anbieter. Nützlich, wenn Sie oft ähnliche Veranstaltungen planen.
 
 ## Tipps
 

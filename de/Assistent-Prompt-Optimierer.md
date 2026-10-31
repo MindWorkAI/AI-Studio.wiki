@@ -15,7 +15,7 @@ Der „Prompt-Optimierer“ verbessert einen Prompt nach einem strukturierten Le
 
 Das Ergebnis ist der optimierte Prompt. Unter „Empfehlungen für den Prompt“ geben sechs Felder Rat für Ihre künftigen Prompts, entlang des Standard-Leitfadens:
 
-- „Sei klar und direkt“
+- „Formulieren Sie klar und direkt“
 - „Beispiele und Kontext hinzufügen“
 - „Schrittweise vorgehen“
 - „Mit Markierungen strukturieren“

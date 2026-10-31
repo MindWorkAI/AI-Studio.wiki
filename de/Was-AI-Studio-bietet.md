@@ -35,7 +35,7 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 | | [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Icon-Finder) | Schlägt Suchbegriffe für Icons vor, die zu einem Zusammenhang passen. |
 | | [Folien-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Folien-Assistent) | Macht aus Texten und Dokumenten Folien, auch als PowerPoint-Datei im Design Ihrer Vorlage. |
 | | [Visuelle Briefings (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Visuelle-Briefings) | Macht aus Dokumenten, Daten, Bildern, Audio- und Videodateien eine interaktive Präsentation für Ihr Publikum. |
-| Lernen | [Vorurteil des Tages](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Vorurteil-des-Tages) | Stellt Ihnen jeden Tag einen kognitiven Bias vor. |
+| Lernen | [Vorurteil des Tages](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Vorurteil-des-Tages) | Stellt Ihnen jeden Tag eine kognitive Verzerrung vor. |
 | Software-Entwicklung | [Programmieren](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Programmieren) | Hilft Ihnen beim Schreiben und Debuggen von Code. |
 | | [ERI-Server (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-ERI-Server) | Erzeugt einen Server, der die Daten Ihrer Organisation mit AI Studio verbindet. |
 | AI Studio Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung) | Übersetzt die Texte von AI Studio in andere Sprachen. |

@@ -18,7 +18,7 @@ Der Assistent „Lokalisierung“ übersetzt die Texte der Oberfläche von AI St
    - „Entfernte Inhalte“: Texte des Plugins, die AI Studio nicht mehr nutzt. Diese fallen weg.
 
    Ein geänderter englischer Text erscheint in beiden Listen, weil er einen neuen Schlüssel erhält. Das Suchfeld filtert alle Tabellen zugleich.
-5. Wählen Sie einen Anbieter und klicken Sie auf „Lokalisiere AI Studio & generiere den Lua-Code“.
+5. Wählen Sie einen Anbieter und klicken Sie auf „AI Studio lokalisieren & Lua-Code generieren“.
 
 ## Der Durchlauf
 

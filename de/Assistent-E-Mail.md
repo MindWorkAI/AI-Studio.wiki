@@ -9,7 +9,7 @@ Der Assistent „E-Mail“ schreibt eine E-Mail aus wenigen Stichpunkten: Sie sa
 3. Füllen Sie aus:
    - „(Optional) Die zu verwendende Begrüßung“, zum Beispiel „Liebe Kolleginnen und Kollegen“.
    - „Ihre Stichpunkte“: der Inhalt der E-Mail, ein Punkt je Zeile, jeweils mit einem Bindestrich (-) am Anfang.
-   - „(Optional) Sind einige ihrer Punkte besonders wichtig?“: Wählen Sie Punkte, die die E-Mail hervorheben soll. Die Liste füllt sich aus Ihren Stichpunkten.
+   - „(Optional) Sind einige Ihrer Punkte besonders wichtig?“: Wählen Sie Punkte, die die E-Mail hervorheben soll. Die Liste füllt sich aus Ihren Stichpunkten.
    - „(Optional) Ihr Name für die abschließende Grußformel“.
    - „Schreibstil auswählen“: „Geschäftlich formell“, „Geschäftlich informell“, „Akademisch“ oder „Persönlich“.
    - „Zielsprache“: die Sprache der E-Mail. Mit „Andere“ geben Sie unter „Benutzerdefinierte Zielsprache“ eine beliebige Sprache ein.

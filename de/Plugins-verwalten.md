@@ -15,7 +15,7 @@ Die Seite führt die Plugins unter „Aktivierte Plugins“, „Deaktivierte Plu
 - Einen Schalter zum Ein- und Ausschalten, für Assistenten- und Sprach-Plugins.
 - „Plugin-Informationen“: die Angaben seiner Autorinnen und Autoren, etwa Art, Version, Autoren, Support-Kontakt und Plugin-ID.
 - Einen Knopf, der die Website des Plugins öffnet oder eine Mail an seine Autoren schreibt.
-- „Assistent-Plugin bearbeiten“ und „Assistenten-Plugin mit KI überarbeiten“, für Assistenten-Plugins auf Ihrem Gerät.
+- „Assistenten-Plugin bearbeiten“ und „Assistenten-Plugin mit KI überarbeiten“, für Assistenten-Plugins auf Ihrem Gerät.
 - „Plugin-Archiv teilen“ oder, unter Linux, „Plugin-Archiv exportieren“: gibt das Plugin als Datei weiter.
 - Einen Knopf, der das Plugin löscht.
 
@@ -37,7 +37,7 @@ AI Studio bemerkt Änderungen in diesem Ordner binnen einer Sekunde, ohne Neusta
 
 ## Die Sicherheitsprüfung von Assistenten-Plugins
 
-Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkzeuge nutzen. AI Studio prüft es darum, bevor Sie es einschalten, und erneut, sobald sich sein Code ändert. Schalten Sie einen solchen Assistenten ein, öffnet sich „Assistentenprüfung“: „Sicherheitsprüfung starten“ lässt ein Modell das Plugin begutachten. Das Ergebnis lautet „Sicher“, „Bedenklich“ oder „Gefährlich“, mit den Befunden. Erreicht es die verlangte Stufe, schaltet „Assistant-Plugin aktivieren“ den Assistenten ein.
+Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkzeuge nutzen. AI Studio prüft es darum, bevor Sie es einschalten, und erneut, sobald sich sein Code ändert. Schalten Sie einen solchen Assistenten ein, öffnet sich „Assistentenprüfung“: „Sicherheitsprüfung starten“ lässt ein Modell das Plugin begutachten. Das Ergebnis lautet „Sicher“, „Bedenklich“ oder „Gefährlich“, mit den Befunden. Erreicht es die verlangte Stufe, schaltet „Assistenten-Plugin aktivieren“ den Assistenten ein.
 
 Ein Abzeichen in der Zeile des Plugins und auf seiner Kachel zeigt seinen Zustand. Ein Klick darauf zeigt die Einzelheiten oder startet die Prüfung erneut.
 
@@ -55,7 +55,7 @@ Assistenten, die Ihre Organisation genehmigt hat, brauchen keine Prüfung; sie z
 
 Unter „Einstellungen“ → „App-Einstellungen“ entscheidet „Sprachverhalten“:
 
-- „Sprache automatisch anhand ihrer Systemsprache auswählen“: die Voreinstellung. Eine regionale Variante nutzt ihre Hauptsprache, etwa österreichisches Deutsch die deutsche. Ohne passendes Plugin nutzt AI Studio Englisch (US).
+- „Sprache automatisch anhand Ihrer Systemsprache auswählen“: die Voreinstellung. Eine regionale Variante nutzt ihre Hauptsprache, etwa österreichisches Deutsch die deutsche. Ohne passendes Plugin nutzt AI Studio Englisch (US).
 - „Sprache manuell auswählen“: Dann wählen Sie die „Sprache“.
 
 Ein Sprach-Plugin anderer müssen Sie auf der Seite Plugins einschalten. Erscheint es nicht gleich unter „Sprache“, starten Sie AI Studio neu. Texte, die dem Plugin fehlen, erscheinen auf Englisch. Um AI Studio in eine andere Sprache zu übersetzen, siehe [[Lokalisierung|Assistent-Lokalisierung]].
