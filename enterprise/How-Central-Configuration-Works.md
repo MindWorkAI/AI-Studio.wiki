@@ -91,7 +91,7 @@ AI Studio knows three sources for the metadata. It checks them in this order and
 | Linux | Policy files → environment variables |
 | macOS | Policy files → environment variables |
 
-The encryption secret is looked up on its own: AI Studio takes it from the first source that contains one, even if that source holds no configuration. A pair with only an ID or only a server address is skipped with a warning in the log. When the same ID appears in two slots of one source, the first slot wins.
+The encryption secret is looked up on its own: AI Studio takes it from the first source that contains one, even if that source holds no configuration. A pair with only an ID or only a server address is skipped with a warning in the log. So is a pair whose ID isn't a valid GUID. **Requires AI Studio v26.11.1 or newer.** Older versions count such a pair as found, stop at its source, and then ignore the invalid ID, so the device runs without that configuration. When the same ID appears in two slots of one source, the first slot wins.
 
 The pages [[Deploying on Windows|Deploying-on-Windows]], [[Deploying on Linux|Deploying-on-Linux]], and [[Deploying on macOS|Deploying-on-macOS]] show where each source lives.
 

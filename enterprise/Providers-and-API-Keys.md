@@ -33,6 +33,8 @@ Users see your providers with a lock and can't change them. Whether they may add
 | `DataApp.PreselectedProvider` | The provider that AI Studio selects by default everywhere. |
 | `DataApp.UseTranscriptionProvider` | The transcription provider for voice input. |
 
+An empty text, `""`, locks either of the last two settings to no provider. Without a transcription provider, voice input is off. **Requires AI Studio v26.11.1 or newer.** Older versions ignore the empty text and leave the choice to the user.
+
 ### Your own icon for a provider
 
 AI Studio shows the logo of the provider's company next to each provider. To show your own logo instead, for example, of a project or a department, add `IconPath` with the path of an SVG file inside your plugin folder:

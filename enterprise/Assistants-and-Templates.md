@@ -74,7 +74,7 @@ These are preselections, not locks: users can change the provider and the profil
 
 ## Profiles
 
-A profile tells the AI who the user is and what they want. Roll out profiles in `CONFIG["PROFILES"]` with `Id`, `Name`, `NeedToKnow`, and `Actions`. `DataApp.PreselectedProfile` and `DataChat.PreselectedProfile` preselect one.
+A profile tells the AI who the user is and what they want. Roll out profiles in `CONFIG["PROFILES"]` with `Id`, `Name`, `NeedToKnow`, and `Actions`. `DataApp.PreselectedProfile` and `DataChat.PreselectedProfile` preselect one. An empty text, `""`, locks `DataApp.PreselectedProfile` to no profile. **Requires AI Studio v26.11.1 or newer.** Older versions ignore the empty text and leave the choice to the user.
 
 ## Document analysis policies
 

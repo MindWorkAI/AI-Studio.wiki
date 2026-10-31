@@ -21,7 +21,8 @@ The "Information" page shows the path of the log file `events.log`, which lies i
 ## The device finds no configuration
 
 - **Windows:** the values must be below `HKEY_CURRENT_USER\Software\github\MindWork AI Studio\Enterprise IT`, of the type `REG_SZ`, with names in lowercase, and both values of a pair in the same slot, such as `config_id_00000` and `config_server_url_00000`. Check this in the context of the user, not of the administrator.
-- **Old registry entries hide policy files.** AI Studio uses the first source with a complete pair. A pair in the registry, even an outdated one or one with an invalid ID, means AI Studio doesn't look at the policy files.
+- **Old registry entries hide policy files.** AI Studio uses the first source with a complete pair. A pair in the registry, even an outdated one, means AI Studio doesn't look at the policy files.
+  - **Requires AI Studio v26.11.1 or newer** for pairs with an invalid ID: AI Studio skips them with a warning in the log and looks at the next source. In older versions, such a pair hides the policy files as well.
 - **Policy files:** a single line AI Studio can't read invalidates the whole file. Use whole-line comments only, and exactly the file names `config_00000.yaml` and so on, in lowercase.
 - **Linux:** when `XDG_CONFIG_DIRS` is set without `/etc/xdg`, AI Studio doesn't read `/etc/xdg/mindwork-ai-studio/`.
 - **Flatpak:** the files belong in the folder of the provisioning extension, with the right architecture and branch, see [[Deploying on Linux|Deploying-on-Linux]]. The sandbox doesn't see `/etc/xdg` of the host.
@@ -45,7 +46,7 @@ The "Information" page shows the path of the log file `events.log`, which lies i
 - **The name or the value is wrong.** The log names settings with values that aren't allowed. Names are case-sensitive.
 - **Another configuration wins.** The one with the higher `PRIORITY` decides, see [[How Central Configuration Works|How-Central-Configuration-Works]].
 - **A list was replaced.** A configuration with a higher priority that sets a list, such as `DataApp.HiddenAssistants`, replaces it as a whole.
-- **An empty text doesn't lock a setting that expects an ID,** such as `DataApp.PreselectedProvider`. AI Studio ignores it.
+- **An empty text in a setting that expects an ID,** such as `DataApp.PreselectedProvider`, locks the selection to none. **Requires AI Studio v26.11.1 or newer.** Older versions ignore the empty text and leave the choice to the user.
 - **A preselection is off.** Some settings, such as the template of the Slide Assistant or the minimum confidence of the Batch Processing Assistant, apply only while the preselections of that assistant are on. Lock its `PreselectOptions` to `true`.
 - **The device runs an older version** that doesn't know the setting yet.
 
