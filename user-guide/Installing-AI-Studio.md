@@ -74,7 +74,7 @@ On ARM, use `MindWork.AI.Studio_aarch64.flatpak` instead. When Flatpak asks to i
 
 #### Pandoc extension (recommended)
 
-AI Studio reads most file types itself: PDFs, Word and OpenDocument files, spreadsheets, and presentations among them. A few features need Pandoc, such as reading HTML files and exporting answers as Word, OpenDocument, LaTeX, or HTML files. For the Flatpak, we offer Pandoc as an extension. Download `MindWork.AI.Studio.Plugin.Pandoc_x86_64.flatpak` (or `…_aarch64.flatpak` on ARM) from the same release and run:
+AI Studio reads most file types itself: PDFs, Word and OpenDocument files, spreadsheets, and presentations among them. A few features need Pandoc, such as reading HTML files and exporting answers as Word, OpenDocument, LaTeX, or HTML files. For the Flatpak, we offer Pandoc as an extension. Pandoc uses the GPL, a license that isn't compatible with that of AI Studio, so install the extension only if you accept the GPL; see [Pandoc and File Formats](https://github.com/MindWorkAI/AI-Studio/wiki/Pandoc-and-File-Formats#why-pandoc-doesnt-come-with-ai-studio). Download `MindWork.AI.Studio.Plugin.Pandoc_x86_64.flatpak` (or `…_aarch64.flatpak` on ARM) from the same release and run:
 
 ```bash
 cd ~/Downloads

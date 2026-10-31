@@ -49,18 +49,24 @@ Each answer of the AI has a save icon, "Export AI response"; in assistants, it i
 
 When the answer contains code blocks or tables, you can also save each of them on its own, tables as CSV or TSV. These need no Pandoc.
 
+## Why Pandoc doesn't come with AI Studio
+
+Like AI Studio, Pandoc is free of charge. It's open source under the GNU General Public License (GPL), and that license isn't compatible with the license of AI Studio. So AI Studio doesn't ship Pandoc and never installs it without asking you: to use Pandoc, you accept the GPL.
+
+At work, your organization may have accepted the license for all of its employees and installed Pandoc on your computer. AI Studio then finds it and doesn't ask.
+
 ## Installing Pandoc
 
 When you use a feature that needs Pandoc and it's missing, AI Studio offers to install it. You can also install or update it at any time: open "Information", and click "Install Pandoc" or "Update Pandoc" in the "Versions" section. The line "Installed Pandoc version" shows what you have.
 
-Pandoc is open source under the GNU General Public License (GPL). The dialog shows the license, and you choose:
+The dialog shows the GPL, and you choose:
 
-- **Automatic installation:** AI Studio downloads the current version of Pandoc and keeps it in its own folder. Your system stays unchanged.
-- **Manual installation:** you download the installer or the archive and install Pandoc yourself.
+- "Automatic installation": once you accept the GPL, AI Studio downloads the current version of Pandoc and keeps it in its own folder. Your system stays unchanged.
+- "Manual installation": you accept the GPL, download the installer or the archive, and install Pandoc yourself. You can also install Pandoc with a package manager of your operating system.
 
 AI Studio needs Pandoc 3.7.0.2 or newer. A Pandoc that your system already provides works, too, if it's new enough.
 
-On Linux with Flatpak, install the Pandoc extension instead, as described in [Installing AI Studio](https://github.com/MindWorkAI/AI-Studio/wiki/Installing-AI-Studio#pandoc-extension-recommended).
+On Linux with Flatpak, we offer Pandoc as an extension instead. If you accept the GPL, download it from our [release page](https://github.com/MindWorkAI/AI-Studio/releases/latest) and install it as described in [Installing AI Studio](https://github.com/MindWorkAI/AI-Studio/wiki/Installing-AI-Studio#pandoc-extension-recommended).
 
 ## Where to go next
 
