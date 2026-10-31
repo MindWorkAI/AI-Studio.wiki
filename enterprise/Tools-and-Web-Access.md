@@ -27,7 +27,7 @@ CONFIG["SETTINGS"]["DataTools.DisabledToolIds"] = { "web_search" }
 - With `EnableTools = false`, AI Studio hides the tool selection in chats and assistants.
 - `DisabledToolIds` is always locked. Users can't switch on a tool you switched off. AI Studio ignores unknown IDs, so you can list a tool before it exists.
 - Switching off `semantic_search` makes AI Studio search the data sources of a chat with every message instead.
-- Users can switch off further tools themselves in **Tool Settings**, for example, the Confluence search when they have no Confluence. That's their choice and not part of your configuration.
+- Users can switch off further tools themselves in "Tool Settings", for example, the Confluence search when they have no Confluence. That's their choice and not part of your configuration.
 
 ## Minimum confidence per tool
 
@@ -102,7 +102,7 @@ Lock it to `ONLY_CONFIGURED_SERVICES` when the AI mustn't even choose which of t
 
 ## Exporting tool settings
 
-You can set a tool up in **Tool Settings** and export it, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]. The export asks more than others:
+You can set a tool up in "Tool Settings" and export it, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]. The export asks more than others:
 
 1. Choose the areas to export. For Web Search, SearXNG, Staan, Tavily, and General are separate areas; select General for the language, the strategy, and the preferred service.
 2. Choose **Locked settings** or **Editable defaults**.

@@ -4,22 +4,22 @@ Im Chat unterhalten Sie sich mit dem KI-Modell Ihrer Wahl. Diese Seite erklärt 
 
 ## Die Chat-Seite
 
-- **Der Titel** zeigt, wohin der Chat gehört: **Chat im Arbeitsbereich** mit dem Namen des Arbeitsbereichs oder **Selbstlöschender Chat** für einen Chat außerhalb der Arbeitsbereiche.
+- **Der Titel** zeigt, wohin der Chat gehört: „Chat im Arbeitsbereich“ mit dem Namen des Arbeitsbereichs oder „Selbstlöschender Chat“ für einen Chat außerhalb der Arbeitsbereiche.
 - **Die Anbieterauswahl** unter dem Titel legt fest, welches Modell antwortet. Sie können sie zwischen zwei Nachrichten wechseln.
 - **Das Eingabefeld** nennt in seiner Beschriftung den Anbieter, den Sie nutzen. Darunter zeigt ein Zähler, wie viele Token der Chat verbraucht.
 - **Die Werkzeugleiste** unter dem Eingabefeld enthält die Knöpfe für neue Chats, Vorlagen, Anhänge, Formatierung, Profile, Werkzeuge und Datenquellen.
 
-Am rechten Ende der Werkzeugleiste erinnert AI Studio Sie: **LLMs können Fehler machen. Überprüfen Sie wichtige Informationen.**
+Am rechten Ende der Werkzeugleiste erinnert AI Studio Sie: „LLMs können Fehler machen. Überprüfen Sie wichtige Informationen.“
 
 ## Schreiben und senden
 
-Tippen Sie Ihre Nachricht und drücken Sie die Eingabetaste, oder klicken Sie auf den Pfeil am Ende des Eingabefelds. Umschalt+Eingabe beginnt eine neue Zeile. Das können Sie in den **Chat-Optionen** unter **Tastenkombination zum Senden der Eingabe** ändern:
+Tippen Sie Ihre Nachricht und drücken Sie die Eingabetaste, oder klicken Sie auf den Pfeil am Ende des Eingabefelds. Umschalt+Eingabe beginnt eine neue Zeile. Das können Sie in den „Chat-Optionen“ unter „Tastenkombination zum Senden der Eingabe“ ändern:
 
-- **Die Enter- bzw. Eingabetaste sendet die Eingabe**: die Voreinstellung.
-- **Mit gedrückter Modifikatortaste (z.B. Alt oder Strg) + Enter- bzw. Eingabe-Taste wird die Eingabe gesendet**: Die Eingabetaste allein beginnt eine neue Zeile; Umschalt, Strg, Alt oder Cmd zusammen mit der Eingabetaste sendet.
-- **Keine Taste sendet die Eingabe; Sie müssen auf die Schaltfläche klicken, um zu senden**: Nur der Pfeil sendet.
+- „Die Enter- bzw. Eingabetaste sendet die Eingabe“: die Voreinstellung.
+- „Mit gedrückter Modifikatortaste (z.B. Alt oder Strg) + Enter- bzw. Eingabe-Taste wird die Eingabe gesendet“: Die Eingabetaste allein beginnt eine neue Zeile; Umschalt, Strg, Alt oder Cmd zusammen mit der Eingabetaste sendet.
+- „Keine Taste sendet die Eingabe; Sie müssen auf die Schaltfläche klicken, um zu senden“: Nur der Pfeil sendet.
 
-Die Knöpfe **Fett**, **Kursiv**, **Überschrift**, **Aufzählungszeichen** und **Code** formatieren den markierten Text in Markdown.
+Die Knöpfe „Fett“, „Kursiv“, „Überschrift“, „Aufzählungszeichen“ und „Code“ formatieren den markierten Text in Markdown.
 
 Um Dateien anzuhängen, klicken Sie auf die Büroklammer oder legen die Dateien irgendwo auf der Chat-Seite ab. Siehe [[Anhänge]].
 
@@ -27,63 +27,63 @@ Um Dateien anzuhängen, klicken Sie auf die Büroklammer oder legen die Dateien 
 
 Die Antwort erscheint, während das Modell sie schreibt. Solange können Sie weder die Eingabe noch den Anbieter, das Profil, die Werkzeuge oder die Datenquellen ändern; Ihre Auswahl gilt ab der nächsten Nachricht wieder.
 
-- **Generierung stoppen** beendet die Antwort vorzeitig. Was schon geschrieben ist, bleibt.
-- Sie können in der Zwischenzeit einen anderen Chat oder eine andere Seite öffnen. Die Antwort wird weitergeschrieben, und das Symbol **Chat** in der Navigationsleiste ändert dabei seine Farbe.
+- „Generierung stoppen“ beendet die Antwort vorzeitig. Was schon geschrieben ist, bleibt.
+- Sie können in der Zwischenzeit einen anderen Chat oder eine andere Seite öffnen. Die Antwort wird weitergeschrieben, und das Symbol „Chat“ in der Navigationsleiste ändert dabei seine Farbe.
 
-Nutzt das Modell Werkzeuge, zeigt ein Kasten **Verwendetes Werkzeug:** und den Namen des Werkzeugs.
+Nutzt das Modell Werkzeuge, zeigt ein Kasten „Verwendetes Werkzeug:“ und den Namen des Werkzeugs.
 
 ## Der Token-Zähler
 
-Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zum Beispiel **ca. 12.000 von 128.000 Token**, einschließlich Ihrer aktuellen Nachricht und des Anteils der Werkzeuge. Er färbt sich orange, wenn der Chat 80 Prozent dessen verbraucht, was das Modell verarbeiten kann, und rot, wenn er alles verbraucht oder mehr Bilder enthält, als das Modell annimmt. Lange Chats werden dann langsam, teuer oder scheitern; beginnen Sie einen neuen Chat oder entfernen Sie Nachrichten, die Sie nicht mehr brauchen.
+Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zum Beispiel „ca. 12.000 von 128.000 Token“, einschließlich Ihrer aktuellen Nachricht und des Anteils der Werkzeuge. Er färbt sich orange, wenn der Chat 80 Prozent dessen verbraucht, was das Modell verarbeiten kann, und rot, wenn er alles verbraucht oder mehr Bilder enthält, als das Modell annimmt. Lange Chats werden dann langsam, teuer oder scheitern; beginnen Sie einen neuen Chat oder entfernen Sie Nachrichten, die Sie nicht mehr brauchen.
 
 ## Mit Nachrichten arbeiten
 
-Jede Nachricht hat eine Kopfzeile mit **Sie** oder **KI** und der Uhrzeit. Ihre Knöpfe hängen von der Nachricht ab:
+Jede Nachricht hat eine Kopfzeile mit „Sie“ oder „KI“ und der Uhrzeit. Ihre Knöpfe hängen von der Nachricht ab:
 
 | Knopf | Wo | Was er tut |
 |---|---|---|
-| Kopieren, **Kopiert den Inhalt in die Zwischenablage** | jede Nachricht | Kopiert die Nachricht als Markdown, mit ihren Quellen. |
-| **Bearbeiten** | Ihre letzte Nachricht | Holt Ihre Nachricht und ihre Anhänge zurück ins Eingabefeld. Hat die KI schon geantwortet, fragt AI Studio vorher und entfernt die Antwort. |
-| **Neu generieren** | die letzte Antwort | Fragt den aktuellen Anbieter erneut. Nützlich, nachdem Sie zu einem anderen Modell gewechselt haben. |
-| **Zu dieser Antwort zurücksetzen** | frühere Antworten | Entfernt alles nach dieser Antwort, auch Anhänge. |
-| **Entfernt diesen Block** | jede Nachricht | Entfernt die Nachricht, nachdem AI Studio Sie gefragt hat. |
-| **KI-Antwort exportieren** | Antworten | Speichert die Antwort als Dokument oder eine einzelne Tabelle oder einen Code-Block; siehe [Pandoc und Dateiformate](https://github.com/MindWorkAI/AI-Studio/wiki/Pandoc-und-Dateiformate). |
-| **Senden an ...** | Ihre Nachrichten und die Antworten | Schickt den Text an einen Assistenten oder mit **Neuer Chat** in einen neuen Chat, wo er im Eingabefeld wartet. |
+| Kopieren, „Kopiert den Inhalt in die Zwischenablage“ | jede Nachricht | Kopiert die Nachricht als Markdown, mit ihren Quellen. |
+| „Bearbeiten“ | Ihre letzte Nachricht | Holt Ihre Nachricht und ihre Anhänge zurück ins Eingabefeld. Hat die KI schon geantwortet, fragt AI Studio vorher und entfernt die Antwort. |
+| „Neu generieren“ | die letzte Antwort | Fragt den aktuellen Anbieter erneut. Nützlich, nachdem Sie zu einem anderen Modell gewechselt haben. |
+| „Zu dieser Antwort zurücksetzen“ | frühere Antworten | Entfernt alles nach dieser Antwort, auch Anhänge. |
+| „Entfernt diesen Block“ | jede Nachricht | Entfernt die Nachricht, nachdem AI Studio Sie gefragt hat. |
+| „KI-Antwort exportieren“ | Antworten | Speichert die Antwort als Dokument oder eine einzelne Tabelle oder einen Code-Block; siehe [Pandoc und Dateiformate](https://github.com/MindWorkAI/AI-Studio/wiki/Pandoc-und-Dateiformate). |
+| „Senden an ...“ | Ihre Nachrichten und die Antworten | Schickt den Text an einen Assistenten oder mit „Neuer Chat“ in einen neuen Chat, wo er im Eingabefeld wartet. |
 
-Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispiel **Als Python (.py) speichern**.
+Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispiel „Als Python (.py) speichern“.
 
 ## Werkzeuge und Quellen in Antworten
 
-Hat die KI Werkzeuge genutzt, zeigt ein Knopf mit einem Schraubenschlüssel neben der Uhrzeit sie an, zum Beispiel **2 Werkzeugaufrufe anzeigen**. Ein Klick zeigt jeden Aufruf mit seinen Argumenten und seinem Ergebnis und ob er **Ausgeführt**, **Fehlgeschlagen** oder **Blockiert** ist.
+Hat die KI Werkzeuge genutzt, zeigt ein Knopf mit einem Schraubenschlüssel neben der Uhrzeit sie an, zum Beispiel „2 Werkzeugaufrufe anzeigen“. Ein Klick zeigt jeden Aufruf mit seinen Argumenten und seinem Ergebnis und ob er „Ausgeführt“, „Fehlgeschlagen“ oder „Blockiert“ ist.
 
-Stützt sich eine Antwort auf Quellen, etwa Webseiten oder Ihre Datenquellen, stehen sie unter der Antwort mit Nummern wie [1]. **Anzahl der Quellen** in der Kopfzeile springt zur Liste. Wie Sie die Werkzeuge einrichten, steht unter [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
+Stützt sich eine Antwort auf Quellen, etwa Webseiten oder Ihre Datenquellen, stehen sie unter der Antwort mit Nummern wie [1]. „Anzahl der Quellen“ in der Kopfzeile springt zur Liste. Wie Sie die Werkzeuge einrichten, steht unter [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
 
 ## Neue Chats und Kopien
 
 | Knopf | Was er tut |
 |---|---|
-| **Neuen selbstlöschenden Chat starten** | Beginnt einen neuen Chat außerhalb der Arbeitsbereiche. |
-| **Neuen Chat im Arbeitsbereich '…' starten** | Beginnt einen neuen Chat im Arbeitsbereich des geöffneten Chats. |
-| **Diesen Chat löschen & einen neuen beginnen.** | Löscht den geöffneten Chat nach einer Rückfrage und beginnt einen neuen. |
-| **Verschieben Sie den Chat in einen Arbeitsbereich oder in einen anderen, falls er sich bereits in einem befindet** | Verschiebt den Chat in einen Arbeitsbereich Ihrer Wahl. |
-| **Diesen Chat kopieren & in der Kopie fortfahren.** | Kopiert den Chat unter einem neuen Namen und öffnet die Kopie. |
-| **Chat speichern** | Speichert den Chat, wenn Sie Chats manuell speichern. |
+| „Neuen selbstlöschenden Chat starten“ | Beginnt einen neuen Chat außerhalb der Arbeitsbereiche. |
+| „Neuen Chat im Arbeitsbereich '…' starten“ | Beginnt einen neuen Chat im Arbeitsbereich des geöffneten Chats. |
+| „Diesen Chat löschen & einen neuen beginnen.“ | Löscht den geöffneten Chat nach einer Rückfrage und beginnt einen neuen. |
+| „Verschieben Sie den Chat in einen Arbeitsbereich oder in einen anderen, falls er sich bereits in einem befindet“ | Verschiebt den Chat in einen Arbeitsbereich Ihrer Wahl. |
+| „Diesen Chat kopieren & in der Kopie fortfahren.“ | Kopiert den Chat unter einem neuen Namen und öffnet die Kopie. |
+| „Chat speichern“ | Speichert den Chat, wenn Sie Chats manuell speichern. |
 
 Ein neuer Chat erhält seinen Namen aus den ersten zehn Wörtern Ihrer ersten Nachricht. Umbenennen können Sie ihn in der Liste der Arbeitsbereiche; siehe [[Arbeitsbereiche und Chat-Suche|Arbeitsbereiche-und-Chat-Suche]].
 
 ## Chat-Optionen
 
-Das Zahnrad neben dem Titel, **Chat-Optionen anzeigen**, öffnet die **Chat-Optionen**. Änderungen gelten sofort. Neben der Tastenkombination zum Senden und der Vorauswahl von Anbieter, Profil und Chat-Vorlage finden Sie dort:
+Das Zahnrad neben dem Titel, „Chat-Optionen anzeigen“, öffnet die „Chat-Optionen“. Änderungen gelten sofort. Neben der Tastenkombination zum Senden und der Vorauswahl von Anbieter, Profil und Chat-Vorlage finden Sie dort:
 
-- **Die neueste Nachricht nach dem Laden anzeigen?**: ob ein geöffneter Chat seine neueste oder seine älteste Nachricht zeigt.
-- **Geänderte Anhänge erneut einlesen?**: ob AI Studio den neuen Inhalt einer angehängten Datei sendet, die sich seit dem Senden geändert hat. Standardmäßig erhält die KI weiter den Inhalt, den die Datei beim ersten Senden hatte.
-- **Anbieterauswahl beim Erstellen neuer Chats**: ob ein neuer Chat mit dem zuletzt genutzten oder mit Ihrem vorausgewählten Anbieter beginnt.
-- **Anbieterauswahl beim Laden eines Chats und beim Senden von Assistentenergebnissen in den Chat**: ob ein geöffneter Chat mit seinem eigenen, dem zuletzt genutzten oder Ihrem vorausgewählten Anbieter weitermacht.
-- **Standardwerkzeuge für den Chat**: die Werkzeuge, mit denen jeder neue Chat beginnt.
+- „Die neueste Nachricht nach dem Laden anzeigen?“: ob ein geöffneter Chat seine neueste oder seine älteste Nachricht zeigt.
+- „Geänderte Anhänge erneut einlesen?“: ob AI Studio den neuen Inhalt einer angehängten Datei sendet, die sich seit dem Senden geändert hat. Standardmäßig erhält die KI weiter den Inhalt, den die Datei beim ersten Senden hatte.
+- „Anbieterauswahl beim Erstellen neuer Chats“: ob ein neuer Chat mit dem zuletzt genutzten oder mit Ihrem vorausgewählten Anbieter beginnt.
+- „Anbieterauswahl beim Laden eines Chats und beim Senden von Assistentenergebnissen in den Chat“: ob ein geöffneter Chat mit seinem eigenen, dem zuletzt genutzten oder Ihrem vorausgewählten Anbieter weitermacht.
+- „Standardwerkzeuge für den Chat“: die Werkzeuge, mit denen jeder neue Chat beginnt.
 
 ## Wenn etwas schiefgeht
 
-Fehler erscheinen als Hinweis am Rand des Fensters. Die gescheiterte Antwort verschwindet, Ihre Nachricht bleibt, und Sie können sie mit **Bearbeiten** erneut senden. Häufige Ursachen:
+Fehler erscheinen als Hinweis am Rand des Fensters. Die gescheiterte Antwort verschwindet, Ihre Nachricht bleibt, und Sie können sie mit „Bearbeiten“ erneut senden. Häufige Ursachen:
 
 - Der API-Schlüssel ist womöglich ungültig: Prüfen Sie den Schlüssel in den Einstellungen des Anbieters.
 - Der Anbieter ist überlastet oder es wurden zu viele Anfragen gesendet: Warten Sie einen Moment und versuchen Sie es erneut.

@@ -20,9 +20,9 @@ Starten Sie das heruntergeladene Setup. Es installiert AI Studio für Ihr Benutz
 
 Das Setup ist signiert, damit Windows anzeigen kann, wer es veröffentlicht hat. Weil unser Zertifikat noch neu ist, warnt Windows trotzdem eine Zeit lang:
 
-1. Klicken Sie im blauen Fenster „Der Computer wurde durch Windows geschützt“ auf **Weitere Informationen**.
+1. Klicken Sie im blauen Fenster „Der Computer wurde durch Windows geschützt“ auf „Weitere Informationen“.
 2. Prüfen Sie, dass der Herausgeber auf „Open Source Developer Thorsten Sommer“ endet.
-3. Klicken Sie auf **Trotzdem ausführen**.
+3. Klicken Sie auf „Trotzdem ausführen“.
 
 Lautet der Herausgeber „Unbekannter Herausgeber“ oder nennt er jemand anderen, starten Sie das Setup nicht. Laden Sie es stattdessen erneut von unserer [Release-Seite](https://github.com/MindWorkAI/AI-Studio/releases/latest) herunter. Dort finden Sie auch die Ergebnisse von VirusTotal für jedes Release.
 
@@ -30,10 +30,10 @@ Lautet der Herausgeber „Unbekannter Herausgeber“ oder nennt er jemand andere
 
 AI Studio läuft auf Macs mit Apple Silicon und auf Macs mit Intel-Prozessor. Wir empfehlen eine macOS-Version, die von Apple noch Sicherheitsupdates erhält. Finden Sie heraus, welchen Prozessor Ihr Mac hat:
 
-- **Apple Silicon:** Klicken Sie oben links auf das Apple-Logo und dann auf **Über diesen Mac**. Steht dort ein Chip wie „Apple M1“ oder neuer, hat Ihr Mac Apple Silicon. Die meisten Macs, die ab 2021 gekauft wurden, haben ihn. [Laden Sie die Version für Apple Silicon herunter](https://github.com/MindWorkAI/AI-Studio/releases/latest/download/MindWork.AI.Studio_aarch64.dmg).
+- **Apple Silicon:** Klicken Sie oben links auf das Apple-Logo und dann auf „Über diesen Mac“. Steht dort ein Chip wie „Apple M1“ oder neuer, hat Ihr Mac Apple Silicon. Die meisten Macs, die ab 2021 gekauft wurden, haben ihn. [Laden Sie die Version für Apple Silicon herunter](https://github.com/MindWorkAI/AI-Studio/releases/latest/download/MindWork.AI.Studio_aarch64.dmg).
 - **Intel:** Steht dort stattdessen ein Intel-Prozessor. [Laden Sie die Version für Intel herunter](https://github.com/MindWorkAI/AI-Studio/releases/latest/download/MindWork.AI.Studio_x64.dmg).
 
-Öffnen Sie die heruntergeladene DMG-Datei und ziehen Sie AI Studio in den Ordner **Programme**. Beim ersten Öffnen fragt macOS, ob Sie eine aus dem Internet geladene App öffnen möchten. AI Studio ist signiert und von Apple geprüft, Sie können also mit **Öffnen** bestätigen. Danach startet AI Studio wie jede andere App.
+Öffnen Sie die heruntergeladene DMG-Datei und ziehen Sie AI Studio in den Ordner „Programme“. Beim ersten Öffnen fragt macOS, ob Sie eine aus dem Internet geladene App öffnen möchten. AI Studio ist signiert und von Apple geprüft, Sie können also mit „Öffnen“ bestätigen. Danach startet AI Studio wie jede andere App.
 
 ## Linux
 
@@ -106,13 +106,13 @@ flatpak install --user --reinstall ./MindWork.AI.Studio_x86_64.flatpak
 Bevor Sie ein AppImage starten können, müssen Sie erlauben, dass es als Programm läuft.
 
 **Mit dem Dateimanager:**
-1. Öffnen Sie den Ordner mit dem AppImage, zum Beispiel **Downloads**.
-2. Klicken Sie mit der rechten Maustaste auf das AppImage und wählen Sie **Eigenschaften**.
-3. Aktivieren Sie auf dem Reiter **Berechtigungen** die Option, die Datei als Programm ausführen zu dürfen.
+1. Öffnen Sie den Ordner mit dem AppImage, zum Beispiel „Downloads“.
+2. Klicken Sie mit der rechten Maustaste auf das AppImage und wählen Sie „Eigenschaften“.
+3. Aktivieren Sie auf dem Reiter „Berechtigungen“ die Option, die Datei als Programm ausführen zu dürfen.
 4. Schließen Sie das Fenster. Sie können das AppImage an einen bequemeren Ort verschieben, etwa in Ihren persönlichen Ordner.
 5. Starten Sie AI Studio mit einem Doppelklick auf das AppImage.
 
-**Mit dem Terminal** (unter ARM mit `MindWork.AI.Studio_aarch64.AppImage`):
+„Mit dem Terminal“ (unter ARM mit `MindWork.AI.Studio_aarch64.AppImage`):
 
 ```bash
 cd ~/Downloads
@@ -125,14 +125,14 @@ mv MindWork.AI.Studio_amd64.AppImage ~/
 
 Unter Linux legt AI Studio Ihre API-Schlüssel über den FreeDesktop Secret Service in einem Passwortmanager ab. Ein solcher Passwortmanager muss laufen und eine entsperrte Standard-Sammlung haben. AI Studio legt selbst nie eine Sammlung an, wählt keine aus und entsperrt keine. Geeignet sind:
 
-- **GNOME Keyring**, das Sie mit einer App wie Seahorse verwalten. Legen Sie eine Passwortsammlung an, falls es keine gibt, entsperren Sie sie und wählen Sie **Als Standard setzen**.
+- **GNOME Keyring**, das Sie mit einer App wie Seahorse verwalten. Legen Sie eine Passwortsammlung an, falls es keine gibt, entsperren Sie sie und wählen Sie „Als Standard setzen“.
 - **KeePassXC** mit eingeschalteter Secret-Service-Integration und einer dafür freigegebenen Gruppe der Datenbank. Halten Sie Datenbank und Gruppe entsperrt, solange Sie AI Studio nutzen.
 
 ## Updates
 
-AI Studio sucht jede Stunde nach Updates und fragt Sie, bevor es eines installiert. Beides ändern Sie unter **Einstellungen** → **App-Einstellungen** bei **Nach Updates suchen** und **Installationsmethode für Updates**.
+AI Studio sucht jede Stunde nach Updates und fragt Sie, bevor es eines installiert. Beides ändern Sie unter „Einstellungen“ → „App-Einstellungen“ bei „Nach Updates suchen“ und „Installationsmethode für Updates“.
 
-Manche Installationen aktualisieren sich nicht selbst. AI Studio erklärt den Grund unter **Nach Updates suchen**:
+Manche Installationen aktualisieren sich nicht selbst. AI Studio erklärt den Grund unter „Nach Updates suchen“:
 
 - ein Flatpak-Paket von GitHub, wie oben beschrieben;
 - eine Installation, die Ihre Organisation verwaltet. Fragen Sie Ihre IT-Abteilung nach Updates;
@@ -140,7 +140,7 @@ Manche Installationen aktualisieren sich nicht selbst. AI Studio erklärt den Gr
 
 ## Pandoc unter Windows und macOS
 
-Einige Funktionen für Dateien brauchen Pandoc, ein kostenloses Programm zum Umwandeln von Dokumenten. Nutzen Sie eine solche Funktion und fehlt Pandoc, bietet AI Studio an, es für Sie zu installieren. Sie können es auch jederzeit auf der Seite **Information** installieren.
+Einige Funktionen für Dateien brauchen Pandoc, ein kostenloses Programm zum Umwandeln von Dokumenten. Nutzen Sie eine solche Funktion und fehlt Pandoc, bietet AI Studio an, es für Sie zu installieren. Sie können es auch jederzeit auf der Seite „Information“ installieren.
 
 ## Wie es weitergeht
 

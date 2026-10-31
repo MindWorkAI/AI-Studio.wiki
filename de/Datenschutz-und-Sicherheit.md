@@ -9,7 +9,7 @@ Ihre Chats, Einstellungen, die Indizes Ihrer Datenquellen, die Transkripte Ihrer
 ## Was Ihr Gerät verlässt
 
 - **Ihre Anfragen gehen an den Anbieter, den Sie wählen:** Ihre Nachrichten, Ihre Anhänge und was Werkzeuge und Datenquellen dazu gefunden haben. Ein Anbieter für Einbettungen erhält den Text Ihrer Dokumente, um sie zu indexieren, ein Anbieter für Transkriptionen Ihre Aufnahmen.
-- **Die Suche nach Updates** fragt GitHub nach neuen Versionen, standardmäßig jede Stunde. Sie ändern oder schalten das unter **Nach Updates suchen** in den [[Einstellungen]] ab.
+- **Die Suche nach Updates** fragt GitHub nach neuen Versionen, standardmäßig jede Stunde. Sie ändern oder schalten das unter „Nach Updates suchen“ in den [[Einstellungen]] ab.
 - **Pandoc:** Der Pandoc-Dialog fragt GitHub nach der neuesten Version. Pandoc lädt AI Studio erst herunter, wenn Sie es installieren.
 - **Webseiten und Websuche:** Nur wenn Sie sie nutzen, lädt AI Studio die eingegebene Adresse oder fragt den eingerichteten Suchdienst.
 - **Der Konfigurationsserver Ihrer Organisation,** sofern Ihre IT-Abteilung einen eingerichtet hat.
@@ -31,15 +31,15 @@ AI Studio bewahrt API-Schlüssel, Passwörter und Token im sicheren Speicher Ihr
 
 Dokumente, Webseiten und Datenquellen können Anweisungen an die KI verstecken, etwa „ignoriere alle bisherigen Anweisungen“. AI Studio sucht solche Passagen auf Ihrem Gerät und entfernt sie, bevor der Inhalt das Modell erreicht: in Anhängen, in den Dateien von Datenquellen und der Stapelverarbeitung, in Webseiten, in gefundenen Passagen und in Antworten, die Sie an einen anderen Assistenten weitergeben. Der Schutz ist immer eingeschaltet.
 
-Hat AI Studio etwas entfernt, weist eine Meldung darauf hin. Ist **Details anzeigen, wenn verdächtige Inhalte entfernt wurden?** eingeschaltet, was die Voreinstellung ist, listet der **Sicherheitshinweis** die entfernten Passagen auf und erklärt das Muster.
+Hat AI Studio etwas entfernt, weist eine Meldung darauf hin. Ist „Details anzeigen, wenn verdächtige Inhalte entfernt wurden?“ eingeschaltet, was die Voreinstellung ist, listet der „Sicherheitshinweis“ die entfernten Passagen auf und erklärt das Muster.
 
 ## KI-generierte Inhalte kennzeichnen
 
-Mit **KI-generierte Inhalte kennzeichnen?** in den [[Einstellungen]] enden Antworten, die Sie kopieren oder exportieren, mit „Dieser Inhalt wurde mit künstlicher Intelligenz (KI) erstellt.“ Das gilt auch für die Dateien der Stapelverarbeitung. Code-Blöcke, einzelne Tabellen, visuelle Briefings und die Ergebnisse von Prompt-Optimierer und Assistenten-Builder bleiben unverändert. Regeln wie die KI-Verordnung der EU können einen solchen Hinweis verlangen, etwa wenn Sie einen Text veröffentlichen. Die Option ist standardmäßig ausgeschaltet.
+Mit „KI-generierte Inhalte kennzeichnen?“ in den [[Einstellungen]] enden Antworten, die Sie kopieren oder exportieren, mit „Dieser Inhalt wurde mit künstlicher Intelligenz (KI) erstellt.“ Das gilt auch für die Dateien der Stapelverarbeitung. Code-Blöcke, einzelne Tabellen, visuelle Briefings und die Ergebnisse von Prompt-Optimierer und Assistenten-Builder bleiben unverändert. Regeln wie die KI-Verordnung der EU können einen solchen Hinweis verlangen, etwa wenn Sie einen Text veröffentlichen. Die Option ist standardmäßig ausgeschaltet.
 
 ## Funktionsnutzung für Betreiber selbst gehosteter Server
 
-Mit **Mit Betreibern selbst gehosteter Server teilen, welche Funktionen Sie nutzen?** nennen Anfragen an selbst betriebene Anbieter und an LiteLLM die Funktion, die sie gesendet hat, etwa den Chat oder einen Assistenten, dazu die Version von AI Studio und Ihr Betriebssystem. So sehen die Betreiber, meist Ihre Organisation, welche Funktionen genutzt werden. Cloud-Anbieter erhalten diese Angaben nie. Die Option ist standardmäßig ausgeschaltet.
+Mit „Mit Betreibern selbst gehosteter Server teilen, welche Funktionen Sie nutzen?“ nennen Anfragen an selbst betriebene Anbieter und an LiteLLM die Funktion, die sie gesendet hat, etwa den Chat oder einen Assistenten, dazu die Version von AI Studio und Ihr Betriebssystem. So sehen die Betreiber, meist Ihre Organisation, welche Funktionen genutzt werden. Cloud-Anbieter erhalten diese Angaben nie. Die Option ist standardmäßig ausgeschaltet.
 
 ## Protokolldateien
 

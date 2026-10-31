@@ -4,11 +4,11 @@ English: [[Assistants]]
 
 ## Die Seite Assistenten
 
-Öffnen Sie **Assistenten** in der Navigationsleiste. Die Seite ordnet die Assistenten in **Allgemein**, **Business**, **Lernen**, **Software-Entwicklung** und **AI Studio Entwicklung**. Assistenten, die Sie oder Ihre Organisation als Plugin installiert haben, erscheinen unter **Installierte Assistenten**.
+Öffnen Sie „Assistenten“ in der Navigationsleiste. Die Seite ordnet die Assistenten in „Allgemein“, „Business“, „Lernen“, „Software-Entwicklung“ und „AI Studio Entwicklung“. Assistenten, die Sie oder Ihre Organisation als Plugin installiert haben, erscheinen unter „Installierte Assistenten“.
 
 Jede Kachel hat zwei Knöpfe:
 
-- **Start** öffnet den Assistenten.
+- „Start“ öffnet den Assistenten.
 - Das Zahnrad öffnet die Optionen des Assistenten, sofern er welche hat.
 
 Während ein Assistent arbeitet, zeigt seine Kachel ein Abzeichen: Er läuft noch, sein Ergebnis ist fertig, oder er ist gescheitert oder wurde abgebrochen.
@@ -19,9 +19,9 @@ Einige Assistenten sind Beta-Funktionen und erscheinen erst, wenn Sie die Vorsch
 
 1. Füllen Sie das Formular aus.
 2. Wählen Sie unten im Formular einen Anbieter.
-3. Klicken Sie auf den Knopf unter dem Formular, zum Beispiel **Übersetzen** oder **Zusammenfassen**.
+3. Klicken Sie auf den Knopf unter dem Formular, zum Beispiel „Übersetzen“ oder „Zusammenfassen“.
 
-Das Ergebnis erscheint unter dem Formular, während das Modell es schreibt. **Generierung stoppen** beendet es vorzeitig. Fehlt etwas, listet ein Kasten **Probleme**, was zu tun ist.
+Das Ergebnis erscheint unter dem Formular, während das Modell es schreibt. „Generierung stoppen“ beendet es vorzeitig. Fehlt etwas, listet ein Kasten „Probleme“, was zu tun ist.
 
 Jeder Durchlauf beginnt neu: Der Assistent erinnert sich nicht an frühere Durchläufe, und ein neuer Durchlauf ersetzt das vorige Ergebnis. Um an einem Ergebnis im Gespräch weiterzuarbeiten, senden Sie es in einen neuen Chat; siehe unten.
 
@@ -29,23 +29,23 @@ Jeder Durchlauf beginnt neu: Der Assistent erinnert sich nicht an frühere Durch
 
 Viele Assistenten bieten über ihrem Eingabefeld zwei Helfer:
 
-- **Dokumenteninhalt als Eingabe verwenden**: lädt den Text einer Datei in das Eingabefeld. Sie können eine Datei auch irgendwo auf dem Assistenten ablegen. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
-- **Inhalte aus dem Internet lesen?**: lädt den Text einer Webseite. Geben Sie die Adresse unter **URL, von der der Inhalt geladen werden soll** ein und klicken Sie auf **Abrufen**. Mit **Inhalte mit einem LLM-Agenten bereinigen?** entfernt das Modell des Assistenten vorher Werbung und anderen Ballast. Bei Seiten hinter einer Bezahlschranke funktioniert das nicht.
+- „Dokumenteninhalt als Eingabe verwenden“: lädt den Text einer Datei in das Eingabefeld. Sie können eine Datei auch irgendwo auf dem Assistenten ablegen. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
+- „Inhalte aus dem Internet lesen?“: lädt den Text einer Webseite. Geben Sie die Adresse unter „URL, von der der Inhalt geladen werden soll“ ein und klicken Sie auf „Abrufen“. Mit „Inhalte mit einem LLM-Agenten bereinigen?“ entfernt das Modell des Assistenten vorher Werbung und anderen Ballast. Bei Seiten hinter einer Bezahlschranke funktioniert das nicht.
 
-Beide ersetzen den Text im Eingabefeld. Manche Assistenten nennen den Datei-Knopf anders, zum Beispiel **Text aus Datei laden**.
+Beide ersetzen den Text im Eingabefeld. Manche Assistenten nennen den Datei-Knopf anders, zum Beispiel „Text aus Datei laden“.
 
 ## Das Ergebnis
 
 Die Ergebniskarte hat zwei Symbole:
 
-- **Kopiert den Inhalt in die Zwischenablage**: kopiert das Ergebnis.
-- **Ergebnis exportieren**: speichert das Ergebnis, zum Beispiel als Word-Dokument; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]].
+- „Kopiert den Inhalt in die Zwischenablage“: kopiert das Ergebnis.
+- „Ergebnis exportieren“: speichert das Ergebnis, zum Beispiel als Word-Dokument; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]].
 
 Unter dem Ergebnis finden Sie:
 
-- **Senden an ...**: schickt das Ergebnis an einen anderen Assistenten, wo es im Eingabefeld landet, oder mit **Neuer Chat** in einen neuen Chat, in dem Sie das Gespräch mit der KI fortsetzen können.
-- **Ergebnis kopieren**: kopiert das Ergebnis.
-- **Zurücksetzen**: leert Formular und Ergebnis und stellt die vorausgewählten Werte wieder her.
+- „Senden an ...“: schickt das Ergebnis an einen anderen Assistenten, wo es im Eingabefeld landet, oder mit „Neuer Chat“ in einen neuen Chat, in dem Sie das Gespräch mit der KI fortsetzen können.
+- „Ergebnis kopieren“: kopiert das Ergebnis.
+- „Zurücksetzen“: leert Formular und Ergebnis und stellt die vorausgewählten Werte wieder her.
 
 Ganz unten zeigt das Schild das Vertrauensniveau des Anbieters, und in den Assistenten, die sie nutzen, erscheinen der Profil-Knopf und die Werkzeugauswahl.
 
@@ -55,12 +55,12 @@ Sie können einen Assistenten verlassen, während er arbeitet. Er läuft im Hint
 
 ## Optionen
 
-Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änderungen gelten sofort und wirken, wenn Sie den Assistenten das nächste Mal öffnen, oder nach **Zurücksetzen**:
+Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änderungen gelten sofort und wirken, wenn Sie den Assistenten das nächste Mal öffnen, oder nach „Zurücksetzen“:
 
-- **… vorauswählen?**, zum Beispiel **Übersetzeroptionen vorauswählen?**: Ist der Schalter an, beginnt der Assistent mit den Werten, die Sie hier wählen, etwa einer Sprache oder einem Anbieter. Ist er aus, beginnt er mit seinen Standardwerten.
-- **Wählen Sie ein minimales Vertrauensniveau aus**: Nur Anbieter dieser Stufe oder höher sind nutzbar; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
-- **Vorausgewählter Anbieter**: der Anbieter, mit dem der Assistent beginnt; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
-- **Werkzeugauswahl in diesem Assistenten anzeigen?** und **Standardwerkzeuge für diesen Assistenten**: siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
+- „… vorauswählen?“, zum Beispiel „Übersetzeroptionen vorauswählen?“: Ist der Schalter an, beginnt der Assistent mit den Werten, die Sie hier wählen, etwa einer Sprache oder einem Anbieter. Ist er aus, beginnt er mit seinen Standardwerten.
+- „Wählen Sie ein minimales Vertrauensniveau aus“: Nur Anbieter dieser Stufe oder höher sind nutzbar; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
+- „Vorausgewählter Anbieter“: der Anbieter, mit dem der Assistent beginnt; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+- „Werkzeugauswahl in diesem Assistenten anzeigen?“ und „Standardwerkzeuge für diesen Assistenten“: siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
 
 ## Alle Assistenten
 

@@ -42,9 +42,9 @@ HKEY_CURRENT_USER\Software\github\MindWork AI Studio\Enterprise IT
 
 Create the values with a group policy preference:
 
-1. In the Group Policy Management Editor, open **User Configuration** › **Preferences** › **Windows Settings** › **Registry**.
-2. Add a **Registry Item** for each value: action **Update**, hive `HKEY_CURRENT_USER`, the key path `Software\github\MindWork AI Studio\Enterprise IT`, the value name, the type `REG_SZ`, and the value.
-3. To withdraw a configuration later, remove its values. With the option **Remove this item when it is no longer applied**, Windows does that for you when the policy no longer applies.
+1. In the Group Policy Management Editor, open "User Configuration" › "Preferences" › "Windows Settings" › "Registry".
+2. Add a "Registry Item" for each value: action "Update", hive `HKEY_CURRENT_USER`, the key path `Software\github\MindWork AI Studio\Enterprise IT`, the value name, the type `REG_SZ`, and the value.
+3. To withdraw a configuration later, remove its values. With the option "Remove this item when it is no longer applied", Windows does that for you when the policy no longer applies.
 
 The values:
 
@@ -89,7 +89,7 @@ AI Studio on Windows trusts the certificate authorities of the Windows certifica
 | Settings | `%APPDATA%\com.github.mindwork-ai.ai-studio\` |
 | API keys | The Windows Credential Manager |
 
-The **Information** page shows these folders as AI Studio resolved them on the device at hand, the path of the log file, and the state of your configurations.
+The "Information" page shows these folders as AI Studio resolved them on the device at hand, the path of the log file, and the state of your configurations.
 
 ## Where to go next
 

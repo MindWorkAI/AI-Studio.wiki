@@ -9,7 +9,7 @@ Your chats, settings, the indexes of your data sources, the transcripts of your 
 ## What leaves your device
 
 - **Your requests go to the provider you choose:** your messages, your attachments, and whatever tools and data sources found for them. An embedding provider receives the text of your documents to index them, and a transcription provider receives your recordings.
-- **The update check** asks GitHub for new versions, every hour by default. You can change or switch it off under **Check for updates** in the [[Settings]].
+- **The update check** asks GitHub for new versions, every hour by default. You can change or switch it off under "Check for updates" in the [[Settings]].
 - **Pandoc:** the Pandoc dialog asks GitHub for the latest version. AI Studio downloads Pandoc only when you install it.
 - **Web pages and web search:** only when you use them, AI Studio loads the address you entered or asks the search service you set up.
 - **Your organization's configuration server,** if your IT department set one up.
@@ -31,15 +31,15 @@ AI Studio keeps API keys, passwords, and tokens in the secure storage of your sy
 
 Documents, web pages, and data sources can hide instructions meant for the AI, for example, "ignore all previous instructions". AI Studio looks for such passages on your device and removes them before the content reaches the model: in attachments, in the files of data sources and of the Batch Processing assistant, in web pages, in found passages, and in answers you pass on to another assistant. The protection is always on.
 
-When AI Studio removed something, a message says so. With **Show details when suspicious content was removed?** switched on, which is the default, the **Security notice** lists the removed passages and explains the pattern.
+When AI Studio removed something, a message says so. With "Show details when suspicious content was removed?" switched on, which is the default, the "Security notice" lists the removed passages and explains the pattern.
 
 ## Labeling AI-generated content
 
-With **Add a notice to AI-generated content?** in the [[Settings]], answers you copy or export end with "This content was generated using artificial intelligence (AI)." The same holds for the files of the Batch Processing assistant. Code blocks, single tables, visual briefings, and the results of the Prompt Optimizer and the Assistant Builder stay unchanged. Rules such as the EU AI Act may require such a notice, for example, when you publish a text. The option is off by default.
+With "Add a notice to AI-generated content?" in the [[Settings]], answers you copy or export end with "This content was generated using artificial intelligence (AI)." The same holds for the files of the Batch Processing assistant. Code blocks, single tables, visual briefings, and the results of the Prompt Optimizer and the Assistant Builder stay unchanged. Rules such as the EU AI Act may require such a notice, for example, when you publish a text. The option is off by default.
 
 ## Feature usage for operators of self-hosted servers
 
-With **Share feature usage with operators of self-hosted servers?**, requests to self-hosted providers and to LiteLLM name the feature that sent them, such as the chat or an assistant, along with the version of AI Studio and your operating system. This helps the operators, usually your organization, see which features are used. Cloud providers never receive these details. The option is off by default.
+With "Share feature usage with operators of self-hosted servers?", requests to self-hosted providers and to LiteLLM name the feature that sent them, such as the chat or an assistant, along with the version of AI Studio and your operating system. This helps the operators, usually your organization, see which features are used. Cloud providers never receive these details. The option is off by default.
 
 ## Log files
 

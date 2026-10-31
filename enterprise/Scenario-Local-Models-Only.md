@@ -117,14 +117,14 @@ Optionally, from AI Studio v26.10.1 on, you can also prohibit every other provid
 ## What users see
 
 - Their providers list holds only your servers, with a lock. The buttons for adding and importing providers are disabled.
-- **Settings** → **Provider Confidence** shows your scheme and the minimum, locked.
+- "Settings" → "Provider Confidence" shows your scheme and the minimum, locked.
 - The tool selection lists Web Search and Read Web Page as unavailable.
-- The **Information** page shows that AI Studio runs with the configuration of your organization.
+- The "Information" page shows that AI Studio runs with the configuration of your organization.
 
 ## Check it
 
 1. Stage the configuration on a test device, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]].
-2. On the **Information** page, check that the configuration is active.
+2. On the "Information" page, check that the configuration is active.
 3. Start a chat: the provider selection offers only your servers.
 4. Try to add a provider: the button is disabled.
 5. With your firewall, check that the device connects only to your servers while you use the chat, assistants, and data sources.

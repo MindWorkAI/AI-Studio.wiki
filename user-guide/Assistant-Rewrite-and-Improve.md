@@ -1,16 +1,16 @@
 Deutsch: [[Assistent Umformulieren und Verbessern|Assistent-Umformulieren-und-Verbessern]]
 
-The **Rewrite & Improve** assistant rewrites a text in a style you choose and improves it, including its spelling and grammar. It doesn't add information, and it returns only the improved text.
+The "Rewrite & Improve" assistant rewrites a text in a style you choose and improves it, including its spelling and grammar. It doesn't add information, and it returns only the improved text.
 
 ## How to use it
 
-1. Open **Assistants** → **Rewrite & Improve**.
-2. Paste the text into **Your input to improve**, or load it with **Load text from file**.
+1. Open "Assistants" → "Rewrite & Improve".
+2. Paste the text into "Your input to improve", or load it with "Load text from file".
 3. Choose the options you need:
-   - **Language**: the language whose rules the assistant follows. This doesn't translate the text. With **Do not specify the language**, the assistant uses the language of the text.
-   - **Writing style**: for example, **Business (business emails, reports, presentations)**, **Scientific (scientific papers, research reports)**, or **Technical (manuals, documentation)**. **Not specified** keeps the style of your text. **Changelog (release notes, version history)** turns the text into a list of changes in the past tense.
-   - **Sentence structure**: **Active voice** or **Passive voice**.
-4. Choose a provider, and click **Improve your text**.
+   - "Language": the language whose rules the assistant follows. This doesn't translate the text. With "Do not specify the language", the assistant uses the language of the text.
+   - "Writing style": for example, "Business (business emails, reports, presentations)", "Scientific (scientific papers, research reports)", or "Technical (manuals, documentation)". "Not specified" keeps the style of your text. "Changelog (release notes, version history)" turns the text into a list of changes in the past tense.
+   - "Sentence structure": "Active voice" or "Passive voice".
+4. Choose a provider, and click "Improve your text".
 
 ## The result
 
@@ -18,7 +18,7 @@ Like the [[Grammar & Spelling|Assistant-Grammar-and-Spelling]] assistant, it sho
 
 ## Options
 
-In **Assistant: Rewrite & Improve Text Options**, **Preselect rewrite & improve text options?** lets you start with your preferred language, writing style, sentence structure, and provider.
+In "Assistant: Rewrite & Improve Text Options", "Preselect rewrite & improve text options?" lets you start with your preferred language, writing style, sentence structure, and provider.
 
 ## Tips
 

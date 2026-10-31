@@ -7,7 +7,7 @@
 AI Studio asks two separate questions before a provider sees confidential content, see [[Confidence and Data Security|Confidence-and-Data-Security]]:
 
 1. **Data security:** may this provider see content of data sources that must stay inside the organization? By default, only self-hosted providers may. With `DataSourceSecuritySettings.TrustedProviderIds`, you add your entries of the contracted service.
-2. **Confidence:** is the provider trusted enough for this task, such as a local data source that requires **High**, the internal wiki, or a policy with a high minimum? With a `CUSTOM` scheme, you give the type of the contracted service the level `HIGH`.
+2. **Confidence:** is the provider trusted enough for this task, such as a local data source that requires "High", the internal wiki, or a policy with a high minimum? With a `CUSTOM` scheme, you give the type of the contracted service the level `HIGH`.
 
 You need both. The first alone lets the provider see your ERI data sources, but not the wiki or local folders that require High. The second alone doesn't open ERI data sources with the security policy `SELF_HOSTED`.
 
@@ -59,7 +59,7 @@ The trust list names your entries, but the confidence level applies to every pro
 
 1. Stage the configuration on a test device, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]].
 2. In a chat with the contracted provider, select an ERI data source with the security policy `SELF_HOSTED`: the provider may use it.
-3. Add a local folder as data source with the required confidence **High**: the provider may use it as well.
+3. Add a local folder as data source with the required confidence "High": the provider may use it as well.
 4. Check that users can't add LLM providers.
 
 ## Limits

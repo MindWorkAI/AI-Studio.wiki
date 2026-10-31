@@ -45,7 +45,7 @@ When a restore fails, the log file `events.log` in the data folder says why, in 
 
 ## Backing up with your own tools
 
-If you back up the user profiles of your devices anyway, the **Information** page helps: its panel **Your Data Folders** shows where the data folders are and which of their contents belong in a backup. This works even when you lock the backups of AI Studio.
+If you back up the user profiles of your devices anyway, the "Information" page helps: its panel "Your Data Folders" shows where the data folders are and which of their contents belong in a backup. This works even when you lock the backups of AI Studio.
 
 - Copy the local index below `databases/` only while AI Studio is closed. While it runs, these files change, and on Windows, they are locked.
 - Secrets aren't in these folders; they stay in the credential store.

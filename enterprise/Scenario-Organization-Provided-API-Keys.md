@@ -13,13 +13,13 @@
 
 ## Step by step
 
-1. **Create the secret.** In AI Studio, switch on **Settings** → **App Options** → **Show administration settings?**, then click **Generate an encryption secret and copy it to the clipboard** in the **Enterprise Administration** section.
+1. **Create the secret.** In AI Studio, switch on "Settings" → "App Options" → "Show administration settings?", then click "Generate an encryption secret and copy it to the clipboard" in the "Enterprise Administration" section.
 2. **Deploy the secret** to every device, and to your own:
    - Windows: the registry value `config_encryption_secret`, through a group policy, see [[Deploying on Windows|Deploying-on-Windows]];
    - Linux and macOS: the policy file `config_encryption_secret.yaml`, see [[Deploying on Linux|Deploying-on-Linux]] and [[Deploying on macOS|Deploying-on-macOS]].
 
-   The **Information** page shows whether a device has a secret.
-3. **Choose the format** of your exports, in **Enterprise Administration** → **Format for encrypted secrets in exports**: keep the compatible format until every device runs AI Studio v26.10.1 or newer.
+   The "Information" page shows whether a device has a secret.
+3. **Choose the format** of your exports, in "Enterprise Administration" → "Format for encrypted secrets in exports": keep the compatible format until every device runs AI Studio v26.10.1 or newer.
 4. **Set up each provider** in AI Studio with its key, and export it with the key. AI Studio writes the key encrypted.
 5. **Paste the fragments** into your configuration and roll it out.
 

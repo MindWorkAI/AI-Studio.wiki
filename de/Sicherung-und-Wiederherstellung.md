@@ -1,6 +1,6 @@
 English: [[Backup and Restore|Backup-and-Restore]]
 
-AI Studio sichert alle Ihre Daten in eine Datei und stellt sie wieder her, zum Beispiel auf einem neuen Computer. Öffnen Sie **Einstellungen** → **Datensicherung & Wiederherstellung**; die Seite **Information** hat denselben Bereich.
+AI Studio sichert alle Ihre Daten in eine Datei und stellt sie wieder her, zum Beispiel auf einem neuen Computer. Öffnen Sie „Einstellungen“ → „Datensicherung & Wiederherstellung“; die Seite „Information“ hat denselben Bereich.
 
 ## Was eine Sicherung enthält
 
@@ -20,19 +20,19 @@ Die Sicherungsdatei ist nicht verschlüsselt. Sie enthält Ihre Chats und den Te
 
 ## Sichern
 
-1. Öffnen Sie den Reiter **Sichern** und klicken Sie auf **Daten sichern**.
+1. Öffnen Sie den Reiter „Sichern“ und klicken Sie auf „Daten sichern“.
 2. Wählen Sie, wo die Datei gespeichert wird. AI Studio schlägt einen Namen wie `ai-studio-backup-2026-10-31.mwbackup` vor.
 
-Die Sicherung läuft weiter, wenn Sie die Seite verlassen, und **Abbrechen** hält sie an, ohne eine Datei zu hinterlassen. Starten Sie sie, wenn gerade keine Antwort und kein Transkript entsteht. USB-Sticks im Format FAT32 nehmen keine Dateien über 4 GB auf; wählen Sie für eine große Sicherung ein anderes Laufwerk.
+Die Sicherung läuft weiter, wenn Sie die Seite verlassen, und „Abbrechen“ hält sie an, ohne eine Datei zu hinterlassen. Starten Sie sie, wenn gerade keine Antwort und kein Transkript entsteht. USB-Sticks im Format FAT32 nehmen keine Dateien über 4 GB auf; wählen Sie für eine große Sicherung ein anderes Laufwerk.
 
 AI Studio sichert nicht von selbst. Sichern Sie regelmäßig oder nutzen Sie ein eigenes Sicherungsprogramm; siehe unten.
 
 ## Wiederherstellen
 
-Öffnen Sie den Reiter **Wiederherstellen**, klicken Sie auf **Sicherung auswählen** und wählen Sie die Datei. AI Studio zeigt, wann und mit welcher Version sie entstanden ist und welche Arbeitsbereiche und Chats sie enthält. Wählen Sie dann:
+Öffnen Sie den Reiter „Wiederherstellen“, klicken Sie auf „Sicherung auswählen“ und wählen Sie die Datei. AI Studio zeigt, wann und mit welcher Version sie entstanden ist und welche Arbeitsbereiche und Chats sie enthält. Wählen Sie dann:
 
-- **Alle Daten ersetzen**: ersetzt Ihre Einstellungen, Chats, Plugins und die Indizes Ihrer Datenquellen durch die der Sicherung. Was Sie seit der Sicherung geändert haben, geht verloren. AI Studio fragt nach und startet dann neu: Klicken Sie auf **Jetzt neu starten** oder auf **Wiederherstellung verwerfen**.
-- **Nur Chats hinzufügen**: fügt die Chats der Sicherung zu Ihren hinzu; sonst ändert sich nichts. Wählen Sie unter **Wenn ein Chat bereits vorhanden ist** zwischen **Vorhandenen Chat behalten** und **Als zusätzlichen Chat hinzufügen**. Bleiben Sie auf der Seite, bis es fertig ist.
+- „Alle Daten ersetzen“: ersetzt Ihre Einstellungen, Chats, Plugins und die Indizes Ihrer Datenquellen durch die der Sicherung. Was Sie seit der Sicherung geändert haben, geht verloren. AI Studio fragt nach und startet dann neu: Klicken Sie auf „Jetzt neu starten“ oder auf „Wiederherstellung verwerfen“.
+- „Nur Chats hinzufügen“: fügt die Chats der Sicherung zu Ihren hinzu; sonst ändert sich nichts. Wählen Sie unter „Wenn ein Chat bereits vorhanden ist“ zwischen „Vorhandenen Chat behalten“ und „Als zusätzlichen Chat hinzufügen“. Bleiben Sie auf der Seite, bis es fertig ist.
 
 Nach einer vollständigen Wiederherstellung zeigt AI Studio, was auf diesem Computer noch zu tun ist, etwa den API-Schlüssel eines Anbieters erneut einzugeben oder einen Ordner einer Datenquelle neu zu wählen, den es hier nicht gibt. Die Plugins und Einstellungen Ihrer Organisation bleiben, wie sie sind.
 
@@ -40,7 +40,7 @@ Eine Sicherung aus einer neueren Version von AI Studio lässt sich nicht wiederh
 
 ## Mit einem eigenen Sicherungsprogramm
 
-Sichern Sie Ihren Computer mit einem Programm wie Time Machine, Restic oder Borg, schließen Sie die Ordner von AI Studio ein. **Information** → **Ihre Datenordner** zeigt sie, erklärt, was in eine Sicherung gehört und was fehlen darf, und öffnet sie in Ihrem Dateimanager.
+Sichern Sie Ihren Computer mit einem Programm wie Time Machine, Restic oder Borg, schließen Sie die Ordner von AI Studio ein. „Information“ → „Ihre Datenordner“ zeigt sie, erklärt, was in eine Sicherung gehört und was fehlen darf, und öffnet sie in Ihrem Dateimanager.
 
 | | Datenordner | Konfigurationsordner |
 |---|---|---|

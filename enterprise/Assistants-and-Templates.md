@@ -135,7 +135,7 @@ CONFIG["SETTINGS"]["DataAssistantPluginAudit.EnterpriseApprovedPlugins"] = {
 }
 ```
 
-- **Getting the hash:** the security card of the plugin in AI Studio shows its **Current hash**. With the source code of AI Studio, the command `dotnet run --project app/Build -- assistant-plugin-hash "<plugin folder>" --lua-snippet` prints it together with a ready Lua fragment.
+- **Getting the hash:** the security card of the plugin in AI Studio shows its "Current hash". With the source code of AI Studio, the command `dotnet run --project app/Build -- assistant-plugin-hash "<plugin folder>" --lua-snippet` prints it together with a ready Lua fragment.
 - **Only your configurations may approve.** AI Studio honors approvals only from configurations below `.config`, which your server deployed, or `.config-tests`, which you staged for a test. It ignores approvals in other configuration plugins, because an approval switches off a safety check in your name.
 - **Approvals add up.** A department configuration can approve further plugins without repeating the approvals of the base configuration.
 
@@ -147,7 +147,7 @@ An approval says that a plugin is safe; whether it is enabled is a second decisi
 |---|---|---|
 | Not set | Any | Approved. Everybody enables the assistant themselves. |
 | `true` | `true` | AI Studio enables the assistant once. Users may switch it off again, and their decision lasts. |
-| `true` | Not set | AI Studio enables the assistant and keeps it enabled. The switch on the **Plugins** page is locked. |
+| `true` | Not set | AI Studio enables the assistant and keeps it enabled. The switch on the "Plugins" page is locked. |
 
 AI Studio enables only plugins that your organization actually rolled out: below `.config` or `.config-tests`, or marked with `DEPLOYED_USING_CONFIG_SERVER`. A copy of the same plugin that a user placed themselves stays approved, but isn't enabled for them. When several configurations approve the same plugin, one asking for the activation is enough, and users may switch it off only if every configuration that asks for it allows that.
 

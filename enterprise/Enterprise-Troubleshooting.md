@@ -1,4 +1,4 @@
-When a configuration doesn't arrive or doesn't do what you expect, start on the **Information** page of AI Studio on the device in question, then read the log.
+When a configuration doesn't arrive or doesn't do what you expect, start on the "Information" page of AI Studio on the device in question, then read the log.
 
 ## The Information page
 
@@ -12,11 +12,11 @@ It shows the state of the device in one sentence:
 | ID mismatch: the plugin ID differs from the enterprise configuration ID. | The `ID` in your `plugin.lua` isn't the ID on the device. |
 | A test configuration is active. | Something is staged below `.config-tests`. It disappears with the next start. |
 
-For each configuration, the page also shows its ID, the source where AI Studio found it (registry, policy file, or environment variable), the slot, and whether an encryption secret is configured. The panel **Your Data Folders** shows the folders of AI Studio on this device.
+For each configuration, the page also shows its ID, the source where AI Studio found it (registry, policy file, or environment variable), the slot, and whether an encryption secret is configured. The panel "Your Data Folders" shows the folders of AI Studio on this device.
 
 ## The log
 
-The **Information** page shows the path of the log file `events.log`, which lies in the data folder of AI Studio. The **Log Viewer** assistant shows and filters it inside the app. Warnings about configurations name the plugin, the setting, and the problem, for example, a value that isn't allowed.
+The "Information" page shows the path of the log file `events.log`, which lies in the data folder of AI Studio. The "Log Viewer" assistant shows and filters it inside the app. Warnings about configurations name the plugin, the setting, and the problem, for example, a value that isn't allowed.
 
 ## The device finds no configuration
 
@@ -51,7 +51,7 @@ The **Information** page shows the path of the log file `events.log`, which lies
 
 ## API keys are missing
 
-- The device has no encryption secret, or a different one. The **Information** page shows whether one is configured.
+- The device has no encryption secret, or a different one. The "Information" page shows whether one is configured.
 - The key is in the format `ENC:v2:`, and the device runs a version before v26.10.1. Use `ENC:v1:` until every device is updated, see [[Providers and API Keys|Providers-and-API-Keys]].
 - The secret changed, and the keys weren't exported again with the new secret.
 - On Linux, the Secret Service isn't running, or its default collection is locked.
@@ -59,7 +59,7 @@ The **Information** page shows the path of the log file `events.log`, which lies
 ## A provider isn't offered
 
 - It is below a minimum confidence that applies, see [[Confidence and Data Security|Confidence-and-Data-Security]].
-- With a `CUSTOM` scheme, a provider type you left out gets **Unknown**, which is below every minimum.
+- With a `CUSTOM` scheme, a provider type you left out gets "Unknown", which is below every minimum.
 - It is prohibited by `DataApp.ProhibitedProviders`.
 
 ## An assistant plugin isn't approved or enabled
@@ -70,4 +70,4 @@ The **Information** page shows the path of the log file `events.log`, which lies
 
 ## Still stuck?
 
-[Open an issue](https://github.com/MindWorkAI/AI-Studio/issues/new/choose) and describe what the **Information** page shows. Leave out configuration IDs, server addresses, and keys.
+[Open an issue](https://github.com/MindWorkAI/AI-Studio/issues/new/choose) and describe what the "Information" page shows. Leave out configuration IDs, server addresses, and keys.

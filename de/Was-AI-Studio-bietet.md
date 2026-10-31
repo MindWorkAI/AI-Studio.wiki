@@ -13,7 +13,7 @@ Sie können Ihre Chats auch vorbereiten:
 
 ## Assistenten
 
-Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. Sie füllen ein Formular aus, und der Assistent formuliert die Anweisungen an die KI. Die Seite **Assistenten** ordnet sie so: [[Assistenten]] erklärt, wie sie funktionieren.
+Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. Sie füllen ein Formular aus, und der Assistent formuliert die Anweisungen an die KI. Die Seite „Assistenten“ ordnet sie so: [[Assistenten]] erklärt, wie sie funktionieren.
 
 | Gruppe | Assistent | Was er tut |
 |---|---|---|
@@ -41,11 +41,11 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 | AI Studio Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung) | Übersetzt die Texte von AI Studio in andere Sprachen. |
 | | [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) | Zeigt und filtert die Protokolldateien von AI Studio. |
 
-Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen unter **Installierte Assistenten**.
+Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen unter „Installierte Assistenten“.
 
 ## Werkzeuge
 
-KI-Modelle können selbstständig Werkzeuge nutzen: **Websuche**, **Webseite lesen** und **Confluence durchsuchen**. Fragen Sie etwas, das ein Modell nicht aus seinem Wissen beantworten kann, schlägt es nach und nennt die Quellen, die es genutzt hat. Sie entscheiden, welche Werkzeuge ein Modell nutzen darf. Siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
+KI-Modelle können selbstständig Werkzeuge nutzen: „Websuche“, „Webseite lesen“ und „Confluence durchsuchen“. Fragen Sie etwas, das ein Modell nicht aus seinem Wissen beantworten kann, schlägt es nach und nennt die Quellen, die es genutzt hat. Sie entscheiden, welche Werkzeuge ein Modell nutzen darf. Siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
 
 ## Ihre eigenen Daten (Beta)
 
@@ -69,7 +69,7 @@ Siehe [[Datenschutz und Sicherheit|Datenschutz-und-Sicherheit]].
 
 ## Plugins
 
-Plugins erweitern AI Studio: Sprach-Plugins übersetzen die App, Assistenten-Plugins bringen weitere Assistenten, und Konfigurations-Plugins erlauben Ihrer Organisation, AI Studio für Sie einzurichten. Sie verwalten sie auf der Seite **Plugins**; siehe [[Plugins verwalten|Plugins-verwalten]].
+Plugins erweitern AI Studio: Sprach-Plugins übersetzen die App, Assistenten-Plugins bringen weitere Assistenten, und Konfigurations-Plugins erlauben Ihrer Organisation, AI Studio für Sie einzurichten. Sie verwalten sie auf der Seite „Plugins“; siehe [[Plugins verwalten|Plugins-verwalten]].
 
 ## Für Organisationen
 
@@ -79,9 +79,9 @@ IT-Abteilungen können AI Studio zentral verwalten: Anbieter, Assistenten, Chat-
 
 Manche Funktionen sind noch in Entwicklung. Sie sind hier als Beta gekennzeichnet und erscheinen erst, wenn Sie sie einschalten:
 
-1. Öffnen Sie **Einstellungen** → **App-Einstellungen**.
-2. Wählen Sie unter **Sichtbarkeit der Vorschaufunktion** die Option **Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.**
-3. Wählen Sie unter **Vorschaufunktionen auswählen** die Funktionen, die Sie möchten.
+1. Öffnen Sie „Einstellungen“ → „App-Einstellungen“.
+2. Wählen Sie unter „Sichtbarkeit der Vorschaufunktion“ die Option „Auch Beta-Funktionen anzeigen: Diese sind fast fertig zur Veröffentlichung; es können jedoch noch Fehler auftreten.“
+3. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktionen, die Sie möchten.
 
 ## Kostenlos und schlank
 

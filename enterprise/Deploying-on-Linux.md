@@ -90,7 +90,7 @@ The files and their format are the same as for the Flatpak, see [Policy files](h
 | Settings | `~/.config/org.mindworkai.AIStudio/` | `~/.var/app/org.mindworkai.AIStudio/config/org.mindworkai.AIStudio/` |
 | API keys | The Secret Service | The Secret Service |
 
-For the AppImage, `$XDG_DATA_HOME` and `$XDG_CONFIG_HOME` replace `~/.local/share` and `~/.config` when they are set. The **Information** page shows the folders as AI Studio resolved them on the device at hand, the path of the log file, and the state of your configurations.
+For the AppImage, `$XDG_DATA_HOME` and `$XDG_CONFIG_HOME` replace `~/.local/share` and `~/.config` when they are set. The "Information" page shows the folders as AI Studio resolved them on the device at hand, the path of the log file, and the state of your configurations.
 
 ## Where to go next
 

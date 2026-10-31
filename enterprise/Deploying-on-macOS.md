@@ -51,7 +51,7 @@ Keep in mind:
 | Settings | `~/Library/Application Support/com.github.mindwork-ai.ai-studio/` |
 | API keys | The keychain of the user |
 
-The **Information** page shows these folders as AI Studio resolved them on the device at hand, the path of the log file, and the state of your configurations.
+The "Information" page shows these folders as AI Studio resolved them on the device at hand, the path of the log file, and the state of your configurations.
 
 ## Where to go next
 

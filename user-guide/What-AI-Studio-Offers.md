@@ -13,7 +13,7 @@ You can prepare your chats, too:
 
 ## Assistants
 
-Assistants handle common tasks without you writing a prompt. You fill in a form, and the assistant writes the instructions for the AI. The **Assistants** page groups them as follows: [[Assistants]] explains how they work.
+Assistants handle common tasks without you writing a prompt. You fill in a form, and the assistant writes the instructions for the AI. The "Assistants" page groups them as follows: [[Assistants]] explains how they work.
 
 | Group | Assistant | What it does |
 |---|---|---|
@@ -41,11 +41,11 @@ Assistants handle common tasks without you writing a prompt. You fill in a form,
 | AI Studio Development | [Localization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Localization) | Translates the texts of AI Studio into other languages. |
 | | [Log Viewer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Log-Viewer) | Shows and filters the log files of AI Studio. |
 
-Assistants that you or your organization install as plugins appear under **Installed Assistants**.
+Assistants that you or your organization install as plugins appear under "Installed Assistants".
 
 ## Tools
 
-AI models can use tools on their own: **Web Search**, **Read Web Page**, and **Search Confluence**. When you ask something a model can't answer from what it knows, it looks it up and names the sources it used. You decide which tools a model may use. See [[Tools in the Chat|Tools-in-the-Chat]].
+AI models can use tools on their own: "Web Search", "Read Web Page", and "Search Confluence". When you ask something a model can't answer from what it knows, it looks it up and names the sources it used. You decide which tools a model may use. See [[Tools in the Chat|Tools-in-the-Chat]].
 
 ## Your own data (beta)
 
@@ -69,7 +69,7 @@ See [[Privacy and Security|Privacy-and-Security]].
 
 ## Plugins
 
-Plugins extend AI Studio: language plugins translate the app, assistant plugins add assistants, and configuration plugins let your organization set up AI Studio for you. You manage them on the **Plugins** page; see [[Plugins]].
+Plugins extend AI Studio: language plugins translate the app, assistant plugins add assistants, and configuration plugins let your organization set up AI Studio for you. You manage them on the "Plugins" page; see [[Plugins]].
 
 ## For organizations
 
@@ -79,9 +79,9 @@ IT departments can manage AI Studio centrally: roll out providers, assistants, c
 
 Some features are still in development. They are marked as beta here and appear only after you switch them on:
 
-1. Open **Settings** → **App Options**.
-2. Under **Preview feature visibility**, choose **Also show features in beta: these are almost ready for release; expect some bugs**.
-3. Under **Select preview features**, choose the features you want.
+1. Open "Settings" → "App Options".
+2. Under "Preview feature visibility", choose "Also show features in beta: these are almost ready for release; expect some bugs".
+3. Under "Select preview features", choose the features you want.
 
 ## Free and lean
 

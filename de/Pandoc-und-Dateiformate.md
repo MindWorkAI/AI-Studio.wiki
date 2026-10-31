@@ -15,7 +15,7 @@ AI Studio liest die meisten Dateien selbst: Sie hängen sie an einen Chat an, nu
 | LaTeX | TEX, BIB, STY, CLS |
 | Quellcode und Konfiguration | zum Beispiel C#, Java, Python, JavaScript, TypeScript, C, C++, Go, Rust, Lua, PHP, Shell-Skripte, JSON, XML, YAML, TOML und INI |
 
-**HTML** (HTML, HTM) braucht Pandoc.
+„HTML“ (HTML, HTM) braucht Pandoc.
 
 Manche Dateien weist AI Studio zurück:
 
@@ -33,11 +33,11 @@ Bevor AI Studio ein Bild sendet, richtet es das Bild auf, verkleinert es auf hö
 
 Mit einem Anbieter für Transkriptionen macht AI Studio aus Audio- und Videodateien Text: Audio etwa im Format MP3, WAV, AAC, FLAC, OGG, Opus, M4A, AIFF und CAF, Video etwa im Format MP4, MOV, MKV und WebM. AI Studio bereitet die Datei auf Ihrem Computer vor und lädt nur ihre Tonspur zu Ihrem Anbieter für Transkriptionen hoch. Vorher fragt es Sie.
 
-Den Anbieter für Transkriptionen wählen Sie unter **Einstellungen** → **App-Einstellungen** → **Wählen Sie einen Transkriptionsanbieter aus**; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+Den Anbieter für Transkriptionen wählen Sie unter „Einstellungen“ → „App-Einstellungen“ → „Wählen Sie einen Transkriptionsanbieter aus“; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
 
 ## Antworten exportieren
 
-Jede Antwort der KI hat ein Speichern-Symbol, **KI-Antwort exportieren**; in Assistenten heißt es **Ergebnis exportieren**. Sie können die Antwort so speichern:
+Jede Antwort der KI hat ein Speichern-Symbol, „KI-Antwort exportieren“; in Assistenten heißt es „Ergebnis exportieren“. Sie können die Antwort so speichern:
 
 | Format | Braucht Pandoc |
 |---|---|
@@ -51,7 +51,7 @@ Enthält die Antwort Code-Blöcke oder Tabellen, können Sie jeden davon auch ei
 
 ## Pandoc installieren
 
-Nutzen Sie eine Funktion, die Pandoc braucht, und fehlt es, bietet AI Studio an, es zu installieren. Sie können es auch jederzeit installieren oder aktualisieren: Öffnen Sie **Information** und klicken Sie im Abschnitt **Versionen** auf **Pandoc installieren** oder **Pandoc aktualisieren**. Die Zeile **Installierte Pandoc-Version** zeigt, was Sie haben.
+Nutzen Sie eine Funktion, die Pandoc braucht, und fehlt es, bietet AI Studio an, es zu installieren. Sie können es auch jederzeit installieren oder aktualisieren: Öffnen Sie „Information“ und klicken Sie im Abschnitt „Versionen“ auf „Pandoc installieren“ oder „Pandoc aktualisieren“. Die Zeile „Installierte Pandoc-Version“ zeigt, was Sie haben.
 
 Pandoc ist Open Source unter der GNU General Public License (GPL). Der Dialog zeigt die Lizenz, und Sie wählen:
 

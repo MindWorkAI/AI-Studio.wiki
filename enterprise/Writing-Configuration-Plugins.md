@@ -33,7 +33,7 @@ DEPRECATION_MESSAGE = ""
 |---|---|
 | `ID` | The configuration ID, the same as on the devices. See [How Central Configuration Works](https://github.com/MindWorkAI/AI-Studio/wiki/How-Central-Configuration-Works). |
 | `ICON_SVG` | The icon, here taken from `icon.lua`. It must be an SVG that brings its own colors. |
-| `NAME`, `DESCRIPTION` | What users see on the **Plugins** and **Information** pages. |
+| `NAME`, `DESCRIPTION` | What users see on the "Plugins" and "Information" pages. |
 | `VERSION`, `LAST_CHANGED` | Your version number, and optionally when you changed the plugin last, in UTC. Count them up with each change; it helps with support. |
 | `TYPE` | Always `"CONFIGURATION"`. |
 | `DEPLOYED_USING_CONFIG_SERVER` | `true` for everything you deploy. |
@@ -125,7 +125,7 @@ The example plugin names the area, the allowed values, and the default of each s
 
 - **A syntax error** prevents AI Studio from loading the whole plugin. The log names the error. A configuration that was loaded before stays active until the plugin can be loaded again.
 - **A wrong value** of a setting, such as a misspelled choice, is skipped with a warning in the log. The other settings still apply.
-- **An ID mismatch** between the plugin and the device is reported on the **Information** page.
+- **An ID mismatch** between the plugin and the device is reported on the "Information" page.
 
 Test every change on one device before you roll it out, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]].
 

@@ -6,7 +6,7 @@ Rules on transparency, such as the EU AI Act, may require that a text says when 
 
 ### What gets the notice
 
-- **Copied answers:** the copy button of an answer in the chat or in an assistant, and the **Copy result** button of the assistants.
+- **Copied answers:** the copy button of an answer in the chat or in an assistant, and the "Copy result" button of the assistants.
 - **Exported answers:** every format of the export menu, that is, Word, OpenDocument, LaTeX, web page, and Markdown.
 - **Files of the Batch Processing Assistant,** when it writes one file per document.
 
@@ -89,7 +89,7 @@ CONFIG["SETTINGS"]["DataApp.ShareFeatureUsageWithSelfHostedServerOperators"] = t
 CONFIG["SETTINGS"]["DataApp.ShareFeatureUsageWithSelfHostedServerOperators.AllowUserOverride"] = true
 ```
 
-Users find the setting in **Settings** → **App Options**, together with an explanation of what is sent; when you lock it, they see your value. A change applies to the requests that follow.
+Users find the setting in "Settings" → "App Options", together with an explanation of what is sent; when you lock it, they see your value. A change applies to the requests that follow.
 
 ## Where to go next
 

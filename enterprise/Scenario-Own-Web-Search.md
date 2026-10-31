@@ -60,7 +60,7 @@ CONFIG["SETTINGS"]["DataTools.MinimumProviderConfidenceByToolId"] = {
 ## What users see
 
 - In the tool selection of a chat, Web Search and Read Web Page are available for providers that meet your minimum.
-- **Tool Settings** shows your values, locked.
+- "Tool Settings" shows your values, locked.
 - After the AI read an internal page, the chat offers no web search anymore.
 
 ## Check it

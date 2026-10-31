@@ -13,7 +13,7 @@ Keep them apart when you plan: each one has its own settings, and one doesn't re
 
 ### Levels
 
-Each provider has a confidence level. From lowest to highest: **Untrusted**, **Unknown**, **Very Low**, **Low**, **Moderate**, **Medium**, **High**.
+Each provider has a confidence level. From lowest to highest: "Untrusted", "Unknown", "Very Low", "Low", "Moderate", "Medium", "High".
 
 The level belongs to the **type** of a provider, not to a single entry: all providers of the type `OPEN_AI` share one level, and so do all self-hosted providers, whichever server software they use. AI gateways such as LiteLLM and Requesty are types of their own, not self-hosted providers.
 
@@ -33,7 +33,7 @@ A confidence scheme assigns the levels. Choose one with `DataConfidence.Confiden
 
 The settings page of AI Studio shows which level each provider gets under each scheme.
 
-With `CUSTOM`, you set the level of each provider type in `DataConfidence.CustomConfidenceScheme`. A type you leave out gets **Unknown**. The example plugin lists all provider keys:
+With `CUSTOM`, you set the level of each provider type in `DataConfidence.CustomConfidenceScheme`. A type you leave out gets "Unknown". The example plugin lists all provider keys:
 
 ```lua
 CONFIG["SETTINGS"]["DataConfidence.ConfidenceScheme"] = "CUSTOM"

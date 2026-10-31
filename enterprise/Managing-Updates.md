@@ -37,7 +37,7 @@ AI Studio recognizes installations that its updater can't replace, and never upd
 
 The details for each operating system are on [[Deploying on Windows|Deploying-on-Windows]], [[Deploying on Linux|Deploying-on-Linux]], and [[Deploying on macOS|Deploying-on-macOS]].
 
-Users find this information in two places: below **Check for updates** in **Settings** → **App Options**, and on the **Information** page, where **Check for updates** opens instructions on how to update when the installation doesn't update itself. A support request can start from there.
+Users find this information in two places: below "Check for updates" in "Settings" → "App Options", and on the "Information" page, where "Check for updates" opens instructions on how to update when the installation doesn't update itself. A support request can start from there.
 
 ## Planning for slow rollouts
 

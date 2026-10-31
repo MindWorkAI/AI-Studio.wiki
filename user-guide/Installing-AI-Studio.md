@@ -20,9 +20,9 @@ Start the downloaded setup. It installs AI Studio for your user account.
 
 The setup is signed, so Windows can show who published it. Because our certificate is still new, Windows may nevertheless warn you for a while:
 
-1. In the blue window "Windows protected your PC", click **More info**.
+1. In the blue window "Windows protected your PC", click "More info".
 2. Check that the publisher ends with "Open Source Developer Thorsten Sommer".
-3. Click **Run anyway**.
+3. Click "Run anyway".
 
 When the publisher reads "Unknown publisher" or names somebody else, don't run the setup. Download it again from our [release page](https://github.com/MindWorkAI/AI-Studio/releases/latest) instead. There, you also find the VirusTotal scan results of each release.
 
@@ -30,10 +30,10 @@ When the publisher reads "Unknown publisher" or names somebody else, don't run t
 
 AI Studio runs on Macs with Apple Silicon and on Macs with an Intel processor. We recommend a macOS version that still receives security updates from Apple. Find out which processor your Mac has:
 
-- **Apple Silicon:** Click on the Apple logo in the top left corner, then on **About This Mac**. If it lists a chip such as "Apple M1" or newer, you have Apple Silicon. Most Macs bought in 2021 or later have it. [Download the Apple Silicon version](https://github.com/MindWorkAI/AI-Studio/releases/latest/download/MindWork.AI.Studio_aarch64.dmg).
+- **Apple Silicon:** Click on the Apple logo in the top left corner, then on "About This Mac". If it lists a chip such as "Apple M1" or newer, you have Apple Silicon. Most Macs bought in 2021 or later have it. [Download the Apple Silicon version](https://github.com/MindWorkAI/AI-Studio/releases/latest/download/MindWork.AI.Studio_aarch64.dmg).
 - **Intel:** If it lists an Intel processor instead. [Download the Intel version](https://github.com/MindWorkAI/AI-Studio/releases/latest/download/MindWork.AI.Studio_x64.dmg).
 
-Open the downloaded DMG file and drag AI Studio into your **Applications** folder. When you open AI Studio for the first time, macOS asks whether you want to open an app downloaded from the internet. AI Studio is signed and checked by Apple, so you can confirm with **Open**. Afterward, AI Studio starts like any other app.
+Open the downloaded DMG file and drag AI Studio into your "Applications" folder. When you open AI Studio for the first time, macOS asks whether you want to open an app downloaded from the internet. AI Studio is signed and checked by Apple, so you can confirm with "Open". Afterward, AI Studio starts like any other app.
 
 ## Linux
 
@@ -106,13 +106,13 @@ flatpak install --user --reinstall ./MindWork.AI.Studio_x86_64.flatpak
 Before you can start an AppImage, you must allow it to run as a program.
 
 **With the file manager:**
-1. Open the folder that holds the AppImage, for example, **Downloads**.
-2. Right-click on the AppImage and choose **Properties**.
-3. On the **Permissions** tab, check **Allow executing file as program**.
+1. Open the folder that holds the AppImage, for example, "Downloads".
+2. Right-click on the AppImage and choose "Properties".
+3. On the "Permissions" tab, check "Allow executing file as program".
 4. Close the window. You may want to move the AppImage to a more convenient place, such as your home folder.
 5. Double-click the AppImage to start AI Studio.
 
-**With the terminal** (on ARM, use `MindWork.AI.Studio_aarch64.AppImage`):
+"With the terminal" (on ARM, use `MindWork.AI.Studio_aarch64.AppImage`):
 
 ```bash
 cd ~/Downloads
@@ -125,14 +125,14 @@ mv MindWork.AI.Studio_amd64.AppImage ~/
 
 On Linux, AI Studio keeps your API keys in a password manager through the FreeDesktop Secret Service. Such a password manager must run, and it must have an unlocked default collection. AI Studio never creates, selects, or unlocks a collection itself. Suitable setups are:
 
-- **GNOME Keyring**, which you can manage with an app such as Seahorse. Create a password collection if there is none, unlock it, and choose **Set as default**.
+- **GNOME Keyring**, which you can manage with an app such as Seahorse. Create a password collection if there is none, unlock it, and choose "Set as default".
 - **KeePassXC** with the Secret Service integration switched on and a database group shared with it. Keep the database and the group unlocked while you use AI Studio.
 
 ## Updates
 
-AI Studio checks for updates every hour and asks you before it installs one. You can change both in **Settings** → **App Options** under **Check for updates** and **Update installation method**.
+AI Studio checks for updates every hour and asks you before it installs one. You can change both in "Settings" → "App Options" under "Check for updates" and "Update installation method".
 
-Some installations don't update themselves. AI Studio explains why below **Check for updates**:
+Some installations don't update themselves. AI Studio explains why below "Check for updates":
 
 - A Flatpak bundle from GitHub, as described above.
 - An installation that your organization manages. Ask your IT department about updates.
@@ -140,7 +140,7 @@ Some installations don't update themselves. AI Studio explains why below **Check
 
 ## Pandoc on Windows and macOS
 
-Some file features need Pandoc, a free program for converting documents. When you use such a feature and Pandoc is missing, AI Studio offers to install it for you. You can also install it at any time on the **Information** page.
+Some file features need Pandoc, a free program for converting documents. When you use such a feature and Pandoc is missing, AI Studio offers to install it for you. You can also install it at any time on the "Information" page.
 
 ## Where to go next
 

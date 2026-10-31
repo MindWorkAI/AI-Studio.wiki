@@ -1,29 +1,29 @@
 English: [[Plugins]]
 
-Plugins erweitern AI Studio. Öffnen Sie **Plugins** in der Navigationsleiste, um sie zu sehen, zu installieren und zu verwalten.
+Plugins erweitern AI Studio. Öffnen Sie „Plugins“ in der Navigationsleiste, um sie zu sehen, zu installieren und zu verwalten.
 
 ## Arten von Plugins
 
 - **Sprach-Plugins** übersetzen die Oberfläche. AI Studio bringt Englisch (US) und Deutsch mit; beide sind immer eingeschaltet.
-- **Assistenten-Plugins** bringen weitere Assistenten, die auf der Seite **Assistenten** unter **Installierte Assistenten** erscheinen. Sie erstellen sie mit dem [[Assistenten-Builder]] (Beta), erhalten sie von Kolleginnen und Kollegen, oder Ihre Organisation stellt sie bereit. Manche öffnen statt eines Formulars direkt einen Chat.
+- **Assistenten-Plugins** bringen weitere Assistenten, die auf der Seite „Assistenten“ unter „Installierte Assistenten“ erscheinen. Sie erstellen sie mit dem [[Assistenten-Builder]] (Beta), erhalten sie von Kolleginnen und Kollegen, oder Ihre Organisation stellt sie bereit. Manche öffnen statt eines Formulars direkt einen Chat.
 - **Konfigurations-Plugins** richten Anbieter, Datenquellen, Chat-Vorlagen, Profile und Einstellungen ein und können Einstellungen sperren. Meist stellt Ihre IT-Abteilung sie bereit; siehe [[Enterprise IT|Enterprise-IT]] (Englisch). Sie sind immer eingeschaltet.
 
 ## Die Seite Plugins
 
-Die Seite führt die Plugins unter **Aktivierte Plugins**, **Deaktivierte Plugins** und **Interne Plugins** auf, jeweils mit Symbol, Name, Version und Beschreibung. Je nach Plugin bietet seine Zeile:
+Die Seite führt die Plugins unter „Aktivierte Plugins“, „Deaktivierte Plugins“ und „Interne Plugins“ auf, jeweils mit Symbol, Name, Version und Beschreibung. Je nach Plugin bietet seine Zeile:
 
 - Einen Schalter zum Ein- und Ausschalten, für Assistenten- und Sprach-Plugins.
-- **Plugin-Informationen**: die Angaben seiner Autorinnen und Autoren, etwa Art, Version, Autoren, Support-Kontakt und Plugin-ID.
+- „Plugin-Informationen“: die Angaben seiner Autorinnen und Autoren, etwa Art, Version, Autoren, Support-Kontakt und Plugin-ID.
 - Einen Knopf, der die Website des Plugins öffnet oder eine Mail an seine Autoren schreibt.
-- **Assistent-Plugin bearbeiten** und **Assistenten-Plugin mit KI überarbeiten**, für Assistenten-Plugins auf Ihrem Gerät.
-- **Plugin-Archiv teilen** oder, unter Linux, **Plugin-Archiv exportieren**: gibt das Plugin als Datei weiter.
+- „Assistent-Plugin bearbeiten“ und „Assistenten-Plugin mit KI überarbeiten“, für Assistenten-Plugins auf Ihrem Gerät.
+- „Plugin-Archiv teilen“ oder, unter Linux, „Plugin-Archiv exportieren“: gibt das Plugin als Datei weiter.
 - Einen Knopf, der das Plugin löscht.
 
-Die internen Plugins haben keine Aktionen. Plugins Ihrer Organisation zeigen in ihren Informationen **Von Ihrer Organisation verwaltet**; Sie können sie weder löschen noch teilen oder ändern.
+Die internen Plugins haben keine Aktionen. Plugins Ihrer Organisation zeigen in ihren Informationen „Von Ihrer Organisation verwaltet“; Sie können sie weder löschen noch teilen oder ändern.
 
 ## Ein Plugin installieren
 
-Klicken Sie auf **Importieren** und wählen Sie ein Plugin-Archiv (`.mwplugin` oder `.zip`), oder legen Sie das Archiv auf der Seite ab. AI Studio zeigt, was Sie installieren: Art, Version, Autoren, Quelle und Support-Kontakt, bei einem Konfigurations-Plugin auch, wohin es Daten sendet. Klicken Sie auf **Plugin installieren**, oder auf **Plugin ersetzen**, wenn Sie ein installiertes Plugin aktualisieren.
+Klicken Sie auf „Importieren“ und wählen Sie ein Plugin-Archiv (`.mwplugin` oder `.zip`), oder legen Sie das Archiv auf der Seite ab. AI Studio zeigt, was Sie installieren: Art, Version, Autoren, Quelle und Support-Kontakt, bei einem Konfigurations-Plugin auch, wohin es Daten sendet. Klicken Sie auf „Plugin installieren“, oder auf „Plugin ersetzen“, wenn Sie ein installiertes Plugin aktualisieren.
 
 Plugins enthalten Code, der in AI Studio läuft. Installieren Sie sie nur aus Quellen, denen Sie vertrauen.
 
@@ -37,28 +37,28 @@ AI Studio bemerkt Änderungen in diesem Ordner binnen einer Sekunde, ohne Neusta
 
 ## Die Sicherheitsprüfung von Assistenten-Plugins
 
-Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkzeuge nutzen. AI Studio prüft es darum, bevor Sie es einschalten, und erneut, sobald sich sein Code ändert. Schalten Sie einen solchen Assistenten ein, öffnet sich **Assistentenprüfung**: **Sicherheitsprüfung starten** lässt ein Modell das Plugin begutachten. Das Ergebnis lautet **Sicher**, **Bedenklich** oder **Gefährlich**, mit den Befunden. Erreicht es die verlangte Stufe, schaltet **Assistant-Plugin aktivieren** den Assistenten ein.
+Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkzeuge nutzen. AI Studio prüft es darum, bevor Sie es einschalten, und erneut, sobald sich sein Code ändert. Schalten Sie einen solchen Assistenten ein, öffnet sich „Assistentenprüfung“: „Sicherheitsprüfung starten“ lässt ein Modell das Plugin begutachten. Das Ergebnis lautet „Sicher“, „Bedenklich“ oder „Gefährlich“, mit den Befunden. Erreicht es die verlangte Stufe, schaltet „Assistant-Plugin aktivieren“ den Assistenten ein.
 
 Ein Abzeichen in der Zeile des Plugins und auf seiner Kachel zeigt seinen Zustand. Ein Klick darauf zeigt die Einzelheiten oder startet die Prüfung erneut.
 
-Eingerichtet wird die Prüfung unter **Einstellungen** → **Agent: Sicherheits-Audit für externe Assistenten**:
+Eingerichtet wird die Prüfung unter „Einstellungen“ → „Agent: Sicherheits-Audit für externe Assistenten“:
 
-- **Vor dem Aktivieren externer Assistenten ein Security-Audit durchführen?**: standardmäßig eingeschaltet.
-- **Vorausgewählter Anbieter**: das Modell, das die Prüfungen ausführt.
-- **Minimales erforderliches Audit-Level**: standardmäßig **Bedenklich**.
-- **Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?**: standardmäßig eingeschaltet. Ist es aus, warnt AI Studio Sie, lässt Sie den Assistenten aber einschalten.
-- **Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?**: standardmäßig ausgeschaltet.
+- „Vor dem Aktivieren externer Assistenten ein Security-Audit durchführen?“: standardmäßig eingeschaltet.
+- „Vorausgewählter Anbieter“: das Modell, das die Prüfungen ausführt.
+- „Minimales erforderliches Audit-Level“: standardmäßig „Bedenklich“.
+- „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig eingeschaltet. Ist es aus, warnt AI Studio Sie, lässt Sie den Assistenten aber einschalten.
+- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet.
 
-Assistenten, die Ihre Organisation genehmigt hat, brauchen keine Prüfung; sie zeigen **Von Ihrer Organisation genehmigt**. Ihre Organisation kann auch verlangen, dass ein Assistent eingeschaltet bleibt.
+Assistenten, die Ihre Organisation genehmigt hat, brauchen keine Prüfung; sie zeigen „Von Ihrer Organisation genehmigt“. Ihre Organisation kann auch verlangen, dass ein Assistent eingeschaltet bleibt.
 
 ## Die Sprache der Oberfläche
 
-Unter **Einstellungen** → **App-Einstellungen** entscheidet **Sprachverhalten**:
+Unter „Einstellungen“ → „App-Einstellungen“ entscheidet „Sprachverhalten“:
 
-- **Sprache automatisch anhand ihrer Systemsprache auswählen**: die Voreinstellung. Eine regionale Variante nutzt ihre Hauptsprache, etwa österreichisches Deutsch die deutsche. Ohne passendes Plugin nutzt AI Studio Englisch (US).
-- **Sprache manuell auswählen**: Dann wählen Sie die **Sprache**.
+- „Sprache automatisch anhand ihrer Systemsprache auswählen“: die Voreinstellung. Eine regionale Variante nutzt ihre Hauptsprache, etwa österreichisches Deutsch die deutsche. Ohne passendes Plugin nutzt AI Studio Englisch (US).
+- „Sprache manuell auswählen“: Dann wählen Sie die „Sprache“.
 
-Ein Sprach-Plugin anderer müssen Sie auf der Seite Plugins einschalten. Erscheint es nicht gleich unter **Sprache**, starten Sie AI Studio neu. Texte, die dem Plugin fehlen, erscheinen auf Englisch. Um AI Studio in eine andere Sprache zu übersetzen, siehe [[Lokalisierung|Assistent-Lokalisierung]].
+Ein Sprach-Plugin anderer müssen Sie auf der Seite Plugins einschalten. Erscheint es nicht gleich unter „Sprache“, starten Sie AI Studio neu. Texte, die dem Plugin fehlen, erscheinen auf Englisch. Um AI Studio in eine andere Sprache zu übersetzen, siehe [[Lokalisierung|Assistent-Lokalisierung]].
 
 ## Wie es weitergeht
 

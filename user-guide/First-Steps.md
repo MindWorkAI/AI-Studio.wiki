@@ -16,15 +16,15 @@ Does your organization manage AI Studio for you? Then your IT department may alr
 
 ## 2. Add the provider
 
-1. Open **Settings** in the navigation bar on the left, and expand **Configure LLM Providers**.
-2. Click **Add Provider**.
-3. Under **Provider**, choose your provider. Don't have an account yet? **Create account** opens the sign-up page of the provider.
-4. Paste your key into **API Key**.
-5. Click **Load models**, and choose a **Model**. Where AI Studio can't list the models of a provider, type the name of the model instead.
-6. Enter an **Instance Name**, a name of your choice for this combination of provider and model, such as "Work" or "Fast model".
-7. Click **Add**.
+1. Open "Settings" in the navigation bar on the left, and expand "Configure LLM Providers".
+2. Click "Add Provider".
+3. Under "Provider", choose your provider. Don't have an account yet? "Create account" opens the sign-up page of the provider.
+4. Paste your key into "API Key".
+5. Click "Load models", and choose a "Model". Where AI Studio can't list the models of a provider, type the name of the model instead.
+6. Enter an "Instance Name", a name of your choice for this combination of provider and model, such as "Work" or "Fast model".
+7. Click "Add".
 
-**A model on your own computer:** In step 3, choose **Self-hosted**. Then choose the program that runs your model under **Host**, such as ollama, and enter its address under **Hostname**, for example, `http://localhost:11434` for ollama. Most local programs don't need an API key.
+**A model on your own computer:** In step 3, choose "Self-hosted". Then choose the program that runs your model under "Host", such as ollama, and enter its address under "Hostname", for example, `http://localhost:11434` for ollama. Most local programs don't need an API key.
 
 AI Studio keeps your API keys in the credential store of your operating system, not in its own files. Depending on your system, it may ask for your password when it stores or reads a key.
 
@@ -32,29 +32,29 @@ You can add as many providers as you like, for example, a fast model for everyda
 
 ## 3. Start your first chat
 
-1. Open **Chat**.
-2. Choose your provider under **Provider**, unless AI Studio has already selected it.
+1. Open "Chat".
+2. Choose your provider under "Provider", unless AI Studio has already selected it.
 3. Type your question into the input field, and press Enter. To start a new line instead, press Shift+Enter.
 
-The answer appears while the model writes it. To stop it early, click **Stop generation**.
+The answer appears while the model writes it. To stop it early, click "Stop generation".
 
 ## 4. Try an assistant
 
-Assistants handle common tasks without you writing a prompt; see [[Assistants]]. Open **Assistants**, and choose **Translation**, for example:
+Assistants handle common tasks without you writing a prompt; see [[Assistants]]. Open "Assistants", and choose "Translation", for example:
 
-1. Paste a text into **Your input**.
-2. Choose the **Target language**.
-3. Choose a provider, and click **Translate**.
+1. Paste a text into "Your input".
+2. Choose the "Target language".
+3. Choose a provider, and click "Translate".
 
 ## 5. Adjust AI Studio to your liking
 
-In **Settings** → **App Options**, you find, among others:
+In "Settings" → "App Options", you find, among others:
 
-- **Language behavior** and **Language**: by default, AI Studio uses the language of your operating system. You can choose a language yourself.
-- **Color theme**: light, dark, or following your operating system.
-- **Check for updates**: how often AI Studio looks for a new version.
+- "Language behavior" and "Language": by default, AI Studio uses the language of your operating system. You can choose a language yourself.
+- "Color theme": light, dark, or following your operating system.
+- "Check for updates": how often AI Studio looks for a new version.
 
-In **Settings** → **Provider Confidence**, you can let AI Studio show how far you trust each provider, and you can require a minimum level for sensitive work.
+In "Settings" → "Provider Confidence", you can let AI Studio show how far you trust each provider, and you can require a minimum level for sensitive work.
 
 ## Where to go next
 

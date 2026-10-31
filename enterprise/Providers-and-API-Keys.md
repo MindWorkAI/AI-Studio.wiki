@@ -51,12 +51,12 @@ A configuration may contain API keys. So that they don't appear in plain text in
 
 ### Setting it up
 
-1. **Create a secret.** In **Settings** → **App Options**, switch on **Show administration settings?**. In the **Enterprise Administration** section, click **Generate an encryption secret and copy it to the clipboard**. AI Studio creates a random 256-bit key and copies it as Base64 text.
+1. **Create a secret.** In "Settings" → "App Options", switch on "Show administration settings?". In the "Enterprise Administration" section, click "Generate an encryption secret and copy it to the clipboard". AI Studio creates a random 256-bit key and copies it as Base64 text.
 2. **Deploy the secret** to every device, as `config_encryption_secret` in the registry, as the policy file `config_encryption_secret.yaml`, or as the environment variable `MINDWORK_AI_STUDIO_ENTERPRISE_CONFIG_ENCRYPTION_SECRET`, see the deployment page of your operating system. The secret can be deployed on its own, without any configuration. Deploy it to your own device as well.
 3. **Export the provider** with its key. AI Studio asks whether to include the key, and writes it encrypted, as `ENC:v2:…` or `ENC:v1:…`.
 4. **Paste the fragment** into your configuration plugin.
 
-The **Information** page shows whether a device has an encryption secret. When AI Studio loads the configuration, it decrypts the key and stores it in the credential store of the operating system: the Windows Credential Manager, the macOS keychain, or the Secret Service on Linux. The same works for the tokens and passwords of ERI data sources, and for the API keys of tools.
+The "Information" page shows whether a device has an encryption secret. When AI Studio loads the configuration, it decrypts the key and stores it in the credential store of the operating system: the Windows Credential Manager, the macOS keychain, or the Secret Service on Linux. The same works for the tokens and passwords of ERI data sources, and for the API keys of tools.
 
 ### The two formats
 
@@ -67,7 +67,7 @@ The **Information** page shows whether a device has an encryption secret. When A
 
 AI Studio reads both formats and will keep reading `ENC:v1:`, so configurations you deployed keep working.
 
-Which format your exports write is set in **Enterprise Administration** → **Format for encrypted secrets in exports**. New installations start with the protected format. Installations that existed before v26.10.1 keep the compatible format until you switch, because versions before v26.10.1 take an `ENC:v2:` value for plain text and leave the key out.
+Which format your exports write is set in "Enterprise Administration" → "Format for encrypted secrets in exports". New installations start with the protected format. Installations that existed before v26.10.1 keep the compatible format until you switch, because versions before v26.10.1 take an `ENC:v2:` value for plain text and leave the key out.
 
 **Keep the compatible format until every device runs v26.10.1 or newer**, then switch. You can also set the format centrally, for example, for every administrator who exports:
 
@@ -102,7 +102,7 @@ CONFIG["LLM_PROVIDERS"][#CONFIG["LLM_PROVIDERS"]+1] = {
 ```
 
 - The provider stays managed: users can change only the API key. The settings page shows a key icon instead of the lock.
-- It works the same for embedding and transcription providers. For embedding providers, the **Test** button stays available, so users can check their key.
+- It works the same for embedding and transcription providers. For embedding providers, the "Test" button stays available, so users can check their key.
 - An `APIKey` on the same provider is ignored, with a warning in the log. Use different providers if you need both.
 - When you withdraw the provider, AI Studio keeps the user's key in the credential store, in case the provider comes back.
 

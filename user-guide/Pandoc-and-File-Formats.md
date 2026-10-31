@@ -15,7 +15,7 @@ AI Studio reads most files by itself: you attach them to a chat, use them in ass
 | LaTeX | TEX, BIB, STY, CLS |
 | Source code and configuration | for example, C#, Java, Python, JavaScript, TypeScript, C, C++, Go, Rust, Lua, PHP, shell scripts, JSON, XML, YAML, TOML, and INI |
 
-**HTML** (HTML, HTM) needs Pandoc.
+"HTML" (HTML, HTM) needs Pandoc.
 
 AI Studio refuses some files:
 
@@ -33,11 +33,11 @@ Before AI Studio sends an image, it turns it upright, scales it down to at most 
 
 With a transcription provider, AI Studio turns audio and video files into text: audio such as MP3, WAV, AAC, FLAC, OGG, Opus, M4A, AIFF, and CAF, and video such as MP4, MOV, MKV, and WebM. AI Studio prepares the file on your computer and uploads only its audio to your transcription provider. It asks you before it does so.
 
-You choose the transcription provider in **Settings** → **App Options** → **Select a transcription provider**; see [[Providers and Models|Providers-and-Models]].
+You choose the transcription provider in "Settings" → "App Options" → "Select a transcription provider"; see [[Providers and Models|Providers-and-Models]].
 
 ## Exporting answers
 
-Each answer of the AI has a save icon, **Export AI response**; in assistants, it is called **Export result**. You can save the answer as:
+Each answer of the AI has a save icon, "Export AI response"; in assistants, it is called "Export result". You can save the answer as:
 
 | Format | Needs Pandoc |
 |---|---|
@@ -51,7 +51,7 @@ When the answer contains code blocks or tables, you can also save each of them o
 
 ## Installing Pandoc
 
-When you use a feature that needs Pandoc and it's missing, AI Studio offers to install it. You can also install or update it at any time: open **Information**, and click **Install Pandoc** or **Update Pandoc** in the **Versions** section. The line **Installed Pandoc version** shows what you have.
+When you use a feature that needs Pandoc and it's missing, AI Studio offers to install it. You can also install or update it at any time: open "Information", and click "Install Pandoc" or "Update Pandoc" in the "Versions" section. The line "Installed Pandoc version" shows what you have.
 
 Pandoc is open source under the GNU General Public License (GPL). The dialog shows the license, and you choose:
 

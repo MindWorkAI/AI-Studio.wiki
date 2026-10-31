@@ -25,13 +25,13 @@ flowchart LR
 
 Because AI Studio reads the metadata again in each cycle, you can add or remove a configuration on a device without a restart. If the server can't be reached, AI Studio keeps the version it already has.
 
-The **Information** page in AI Studio shows whether a device runs with a configuration of your organization, which configuration IDs it found, and where it found them. Start there when something doesn't work as expected.
+The "Information" page in AI Studio shows whether a device runs with a configuration of your organization, which configuration IDs it found, and where it found them. Start there when something doesn't work as expected.
 
 ## Configuration IDs
 
 - Each configuration has an ID in the form of a [GUID](https://en.wikipedia.org/wiki/Universally_unique_identifier), such as `9072b77d-ca81-40da-be6a-861da525ef7b`. Create a new one for each configuration.
 - AI Studio always writes the ID in lowercase, also in the address it requests. Name the archives on your server in lowercase.
-- The `ID` in the configuration plugin must be the same ID that you store on the devices. Otherwise, the **Information** page reports an ID mismatch.
+- The `ID` in the configuration plugin must be the same ID that you store on the devices. Otherwise, the "Information" page reports an ID mismatch.
 - Treat the IDs like a password. A configuration may contain API keys or the addresses of internal services. Whoever knows an ID can download that configuration from your server.
 
 ```lua
@@ -71,7 +71,7 @@ Watch these settings in particular:
 | `DataApp.ProhibitedProviders` | Providers prohibited by the base configuration become **usable** again |
 | `DataSourceSecuritySettings.TrustedProviderIds` | Providers trusted by the base configuration lose that status |
 | `DataApp.ExternalHttpCustomRootCertificateAllowedHosts` | Hosts of the base configuration no longer trust your root certificates |
-| `DataConfidence.CustomConfidenceScheme` | Providers left out get the confidence level **Unknown** |
+| `DataConfidence.CustomConfidenceScheme` | Providers left out get the confidence level "Unknown" |
 | `DataChat.PreselectedDataSourceIds` | Data sources preselected by the base configuration are no longer preselected |
 
 The rule of thumb: when a configuration with a higher priority sets one of these, it must repeat every entry it wants to keep.

@@ -1,6 +1,6 @@
 Deutsch: [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]]
 
-AI Studio backs up all your data into one file and restores it, for example, on a new computer. Open **Settings** → **Data Backup & Restore**; the **Information** page has the same panel.
+AI Studio backs up all your data into one file and restores it, for example, on a new computer. Open "Settings" → "Data Backup & Restore"; the "Information" page has the same panel.
 
 ## What a backup contains
 
@@ -20,19 +20,19 @@ The backup file isn't encrypted. It holds your chats and the text of your docume
 
 ## Backing up
 
-1. Open the tab **Back up**, and click **Back up data**.
+1. Open the tab "Back up", and click "Back up data".
 2. Choose where to save the file. AI Studio suggests a name such as `ai-studio-backup-2026-10-31.mwbackup`.
 
-The backup goes on when you leave the page, and **Cancel** stops it without leaving a file behind. Start it when no answer or transcript is being written. USB sticks formatted with FAT32 take no files beyond 4 GB; for a large backup, choose another drive.
+The backup goes on when you leave the page, and "Cancel" stops it without leaving a file behind. Start it when no answer or transcript is being written. USB sticks formatted with FAT32 take no files beyond 4 GB; for a large backup, choose another drive.
 
 AI Studio doesn't back up by itself. Back up regularly, or use a backup tool of your own; see below.
 
 ## Restoring
 
-Open the tab **Restore**, click **Choose backup**, and select the file. AI Studio shows when and with which version it was made, and which workspaces and chats it holds. Then choose:
+Open the tab "Restore", click "Choose backup", and select the file. AI Studio shows when and with which version it was made, and which workspaces and chats it holds. Then choose:
 
-- **Replace all data**: replaces your settings, chats, plugins, and the indexes of your data sources with those of the backup. Whatever you changed since the backup was made is lost. AI Studio asks you to confirm and then restarts: click **Restart now**, or **Discard the restore**.
-- **Add chats only**: adds the chats of the backup to yours, and nothing else changes. Under **When a chat already exists**, choose **Keep the existing chat** or **Add it as an additional chat**. Stay on the page until it is done.
+- "Replace all data": replaces your settings, chats, plugins, and the indexes of your data sources with those of the backup. Whatever you changed since the backup was made is lost. AI Studio asks you to confirm and then restarts: click "Restart now", or "Discard the restore".
+- "Add chats only": adds the chats of the backup to yours, and nothing else changes. Under "When a chat already exists", choose "Keep the existing chat" or "Add it as an additional chat". Stay on the page until it is done.
 
 After a full restore, AI Studio reports what is left to do on this computer, for example, entering the API key of a provider again, or choosing a folder of a data source that doesn't exist here. The plugins and settings of your organization stay as they are.
 
@@ -40,7 +40,7 @@ A backup made with a newer version of AI Studio can't be restored; update AI Stu
 
 ## With a backup tool of your own
 
-If you back up your computer with a tool such as Time Machine, Restic, or Borg, include the folders of AI Studio. **Information** → **Your Data Folders** shows them, explains what belongs into a backup and what can be left out, and opens them in your file manager.
+If you back up your computer with a tool such as Time Machine, Restic, or Borg, include the folders of AI Studio. "Information" → "Your Data Folders" shows them, explains what belongs into a backup and what can be left out, and opens them in your file manager.
 
 | | Data folder | Configuration folder |
 |---|---|---|

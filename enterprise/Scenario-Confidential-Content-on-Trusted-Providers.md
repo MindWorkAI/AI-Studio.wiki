@@ -6,7 +6,7 @@
 
 | What | How |
 |---|---|
-| Approved cloud providers are usable, others aren't | A `CUSTOM` scheme: your servers `HIGH`, approved cloud types `MEDIUM`, every type you leave out gets **Unknown** |
+| Approved cloud providers are usable, others aren't | A `CUSTOM` scheme: your servers `HIGH`, approved cloud types `MEDIUM`, every type you leave out gets "Unknown" |
 | Nothing unknown | A global minimum of `MEDIUM` |
 | Confidential knowledge bases only on your servers | ERI data sources with the security policy `SELF_HOSTED` |
 | The internal wiki only on your servers | Search Confluence always requires `HIGH`, which only your servers have |
@@ -114,7 +114,7 @@ Add a document analysis policy with `["MinimumProviderConfidence"] = "HIGH"` for
 
 ## Limits
 
-- **Local files and folders as data sources:** each has a required confidence, which users set when they add it. You can't enforce it centrally. Tell your users to set **High** for confidential folders, so that only your servers see them.
+- **Local files and folders as data sources:** each has a required confidence, which users set when they add it. You can't enforce it centrally. Tell your users to set "High" for confidential folders, so that only your servers see them.
 - **Assistants:** the global minimum applies to all of them. A higher minimum can be managed centrally only for a few, see [[Assistants and Templates|Assistants-and-Templates]].
 - **Confidence belongs to a type.** A provider that a user adds with a private account of an approved type gets `MEDIUM` as well. If that's not acceptable, don't let users add providers of that type.
 
