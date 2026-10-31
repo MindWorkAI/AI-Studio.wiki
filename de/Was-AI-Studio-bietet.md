@@ -13,7 +13,7 @@ Sie können Ihre Chats auch vorbereiten:
 
 ## Assistenten
 
-Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. Sie füllen ein Formular aus, und der Assistent formuliert die Anweisungen an die KI. Die Seite **Assistenten** ordnet sie so:
+Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. Sie füllen ein Formular aus, und der Assistent formuliert die Anweisungen an die KI. Die Seite **Assistenten** ordnet sie so: [[Assistenten]] erklärt, wie sie funktionieren.
 
 | Gruppe | Assistent | Was er tut |
 |---|---|---|

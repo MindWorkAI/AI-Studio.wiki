@@ -13,7 +13,7 @@ You can prepare your chats, too:
 
 ## Assistants
 
-Assistants handle common tasks without you writing a prompt. You fill in a form, and the assistant writes the instructions for the AI. The **Assistants** page groups them as follows:
+Assistants handle common tasks without you writing a prompt. You fill in a form, and the assistant writes the instructions for the AI. The **Assistants** page groups them as follows: [[Assistants]] explains how they work.
 
 | Group | Assistant | What it does |
 |---|---|---|

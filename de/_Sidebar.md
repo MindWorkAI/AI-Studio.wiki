@@ -20,5 +20,8 @@
 - [[Datenquellen]]
 - [[Spracheingabe]]
 
+*Assistenten*
+- [[Übersicht|Assistenten]]
+
 **English**
 - [[Home]]

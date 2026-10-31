@@ -40,7 +40,7 @@ Die Antwort erscheint, während das Modell sie schreibt. Um sie vorzeitig zu bee
 
 ## 4. Einen Assistenten ausprobieren
 
-Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. Öffnen Sie **Assistenten** und wählen Sie zum Beispiel **Übersetzung**:
+Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben; siehe [[Assistenten]]. Öffnen Sie **Assistenten** und wählen Sie zum Beispiel **Übersetzung**:
 
 1. Fügen Sie einen Text in **Ihre Eingabe** ein.
 2. Wählen Sie die **Zielsprache**.

@@ -40,7 +40,7 @@ The answer appears while the model writes it. To stop it early, click **Stop gen
 
 ## 4. Try an assistant
 
-Assistants handle common tasks without you writing a prompt. Open **Assistants**, and choose **Translation**, for example:
+Assistants handle common tasks without you writing a prompt; see [[Assistants]]. Open **Assistants**, and choose **Translation**, for example:
 
 1. Paste a text into **Your input**.
 2. Choose the **Target language**.

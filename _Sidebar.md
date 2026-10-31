@@ -20,6 +20,9 @@
 - [[Data Sources|Data-Sources]]
 - [[Voice Input|Voice-Input]]
 
+*Assistants*
+- [[Overview|Assistants]]
+
 **Enterprise IT**
 - [[Overview|Enterprise-IT]]
 - [[How Central Configuration Works|How-Central-Configuration-Works]]
