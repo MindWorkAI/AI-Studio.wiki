@@ -59,3 +59,5 @@ In **Settings** → **Provider Confidence**, you can let AI Studio show how far 
 ## Where to go next
 
 - [[What AI Studio Offers|What-AI-Studio-Offers]]: an overview of the chat, the assistants, and everything else.
+- [[Providers and Models|Providers-and-Models]]: all about setting up providers.
+- [[Provider Confidence|Provider-Confidence]]: how far you trust each provider.

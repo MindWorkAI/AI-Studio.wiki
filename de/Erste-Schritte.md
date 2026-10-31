@@ -59,3 +59,5 @@ Unter **Einstellungen** → **Vertrauen in die Anbieter** können Sie sich anzei
 ## Wie es weitergeht
 
 - [[Was AI Studio bietet|Was-AI-Studio-bietet]]: ein Überblick über den Chat, die Assistenten und alles Weitere.
+- [[Anbieter und Modelle|Anbieter-und-Modelle]]: alles zum Einrichten von Anbietern.
+- [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]]: wie sehr Sie jedem Anbieter vertrauen.

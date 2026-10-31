@@ -4,12 +4,12 @@ AI Studio bringt KI-Modelle vieler Anbieter in eine Desktop-App. Diese Seite gib
 
 ## Chat
 
-Unterhalten Sie sich mit dem Modell Ihrer Wahl, und wechseln Sie das Modell, wann immer ein anderes besser zu Ihrer Aufgabe passt. Bewahren Sie Ihre Chats in **Arbeitsbereichen** auf oder beginnen Sie einen Chat, der sich selbst löscht. Hängen Sie Dateien und Bilder an und exportieren Sie Antworten, zum Beispiel als Word-Dokument.
+Unterhalten Sie sich mit dem Modell Ihrer Wahl, und wechseln Sie das Modell, wann immer ein anderes besser zu Ihrer Aufgabe passt. Bewahren Sie Ihre Chats in **Arbeitsbereichen** auf oder beginnen Sie einen Chat, der sich selbst löscht. Hängen Sie Dateien und Bilder an und exportieren Sie Antworten, zum Beispiel als Word-Dokument. [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]] nennt die Formate.
 
 Sie können Ihre Chats auch vorbereiten:
 
-- **Profile** sagen der KI, wer Sie sind und wie Sie Ihre Antworten wünschen, damit Sie das nicht in jedem Chat wiederholen müssen.
-- **Chat-Vorlagen** beginnen einen Chat mit vorbereiteten Anweisungen, etwa für eine wiederkehrende Aufgabe.
+- **[[Profile]]** sagen der KI, wer Sie sind und wie Sie Ihre Antworten wünschen, damit Sie das nicht in jedem Chat wiederholen müssen.
+- **[[Chat-Vorlagen]]** beginnen einen Chat mit vorbereiteten Anweisungen, etwa für eine wiederkehrende Aufgabe.
 
 ## Assistenten
 
@@ -57,11 +57,11 @@ Diktieren Sie Ihre Nachrichten, statt sie zu tippen, und lassen Sie Aufnahmen, A
 
 ## Viele Anbieter
 
-AI Studio arbeitet mit OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba Cloud, Perplexity, OpenRouter, Hetzner (experimentell), IONOS, LiteLLM, Requesty, Hugging Face, Groq und Fireworks.ai, mit den KI-Diensten Helmholtz Blablador und GWDG SAIA für die Forschung und mit Modellen, die Sie selbst betreiben, über ollama, LM Studio, llama.cpp, vLLM oder llmman. Sie sind an keinen davon gebunden.
+AI Studio arbeitet mit OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba Cloud, Perplexity, OpenRouter, Hetzner (experimentell), IONOS, LiteLLM, Requesty, Hugging Face, Groq und Fireworks.ai, mit den KI-Diensten Helmholtz Blablador und GWDG SAIA für die Forschung und mit Modellen, die Sie selbst betreiben, über ollama, LM Studio, llama.cpp, vLLM oder llmman. Sie sind an keinen davon gebunden. Siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
 
 ## Datenschutz und Kontrolle
 
-- **Sie entscheiden, wohin Ihre Daten gehen.** Mit dem Vertrauen in die Anbieter legen Sie fest, wie sehr Sie jedem Anbieter vertrauen, und halten heikle Aufgaben von Anbietern fern, denen Sie weniger vertrauen.
+- **Sie entscheiden, wohin Ihre Daten gehen.** Mit dem Vertrauen in die Anbieter legen Sie fest, wie sehr Sie jedem Anbieter vertrauen, und halten heikle Aufgaben von Anbietern fern, denen Sie weniger vertrauen. Siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
 - **Ihre Schlüssel sind sicher verwahrt.** AI Studio legt API-Schlüssel im Anmeldedaten-Speicher Ihres Betriebssystems ab.
 - **AI Studio meldet nichts an uns.** Es sendet nichts an seine Entwickler. Nach neuen Versionen fragt es bei GitHub, und auch das können Sie abschalten.
 

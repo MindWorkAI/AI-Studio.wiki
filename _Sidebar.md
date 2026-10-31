@@ -5,6 +5,13 @@
 - [[First Steps|First-Steps]]
 - [[What AI Studio Offers|What-AI-Studio-Offers]]
 
+*Basics*
+- [[Providers and Models|Providers-and-Models]]
+- [[Provider Confidence|Provider-Confidence]]
+- [[Profiles]]
+- [[Chat Templates|Chat-Templates]]
+- [[Pandoc and File Formats|Pandoc-and-File-Formats]]
+
 **Enterprise IT**
 - [[Overview|Enterprise-IT]]
 - [[How Central Configuration Works|How-Central-Configuration-Works]]

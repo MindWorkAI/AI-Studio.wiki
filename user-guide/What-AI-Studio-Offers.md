@@ -4,12 +4,12 @@ AI Studio brings AI models from many providers into one desktop app. This page g
 
 ## Chat
 
-Talk to the model of your choice, and switch the model whenever another one suits your task better. Keep your chats in **workspaces**, or start a chat that deletes itself. Attach files and images, and export answers, for example, as a Word document.
+Talk to the model of your choice, and switch the model whenever another one suits your task better. Keep your chats in **workspaces**, or start a chat that deletes itself. Attach files and images, and export answers, for example, as a Word document. [[Pandoc and File Formats|Pandoc-and-File-Formats]] lists the formats.
 
 You can prepare your chats, too:
 
-- **Profiles** tell the AI who you are and how you want your answers, so you don't have to repeat it in every chat.
-- **Chat templates** start a chat with prepared instructions, for example, for a recurring task.
+- **[[Profiles]]** tell the AI who you are and how you want your answers, so you don't have to repeat it in every chat.
+- **[[Chat templates|Chat-Templates]]** start a chat with prepared instructions, for example, for a recurring task.
 
 ## Assistants
 
@@ -57,11 +57,11 @@ Dictate your messages instead of typing them, and have recordings, audio files, 
 
 ## Many providers
 
-AI Studio works with OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba Cloud, Perplexity, OpenRouter, Hetzner (experimental), IONOS, LiteLLM, Requesty, Hugging Face, Groq, and Fireworks.ai, with the AI services Helmholtz Blablador and GWDG SAIA for research, and with models you run yourself through ollama, LM Studio, llama.cpp, vLLM, or llmman. You're not tied to any of them.
+AI Studio works with OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba Cloud, Perplexity, OpenRouter, Hetzner (experimental), IONOS, LiteLLM, Requesty, Hugging Face, Groq, and Fireworks.ai, with the AI services Helmholtz Blablador and GWDG SAIA for research, and with models you run yourself through ollama, LM Studio, llama.cpp, vLLM, or llmman. You're not tied to any of them. See [[Providers and Models|Providers-and-Models]].
 
 ## Privacy and control
 
-- **You decide where your data goes.** With the provider confidence, you rate how far you trust each provider, and you can keep sensitive work away from providers you trust less.
+- **You decide where your data goes.** With the provider confidence, you rate how far you trust each provider, and you can keep sensitive work away from providers you trust less. See [[Provider Confidence|Provider-Confidence]].
 - **Your keys stay safe.** AI Studio keeps API keys in the credential store of your operating system.
 - **AI Studio doesn't report to us.** It sends nothing to its developers. To look for new versions, it asks GitHub, and you can switch that off.
 
