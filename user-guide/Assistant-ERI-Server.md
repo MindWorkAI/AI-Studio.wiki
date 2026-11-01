@@ -24,7 +24,7 @@ Work through the sections of the form:
 - "Common ERI server settings":
   - "ERI server name" (6 to 60 characters) and "ERI server description" (32 to 512 characters). Users see both in AI Studio, so say what data the server provides and what for.
   - "Programming language", for example, C#, Java, Python, or Rust. "Other" lets you enter any language.
-  - "ERI specification version": choose `V1`. "Download specification" opens the specification.
+  - "ERI specification version": choose `V1`. "Save specification" saves the specification as a JSON file to a place you choose. **Requires AI Studio v26.11.1 or newer.** Older versions open the specification with "Download specification" instead.
 - "Data source settings": where your data lives, for example, "File system (local or network share)", "Relational database, like MySQL, PostgreSQL, etc.", or "Custom description". For a database or a storage, you also enter the product name, the hostname, and the port.
 - "Authentication settings": "Authentication method(s)", from no login for public data to a login by token, by username and password, or by single sign-on with Kerberos. With several methods, describe how they are meant to be used. For Kerberos, you also choose the operating system of the server.
 - "Data protection settings": "Allowed LLM providers for this data source", any provider or only self-hosted ones. The server reports this choice to AI Studio, which then gives its data only to such providers.

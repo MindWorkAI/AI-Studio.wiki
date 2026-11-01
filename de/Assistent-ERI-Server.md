@@ -24,7 +24,7 @@ Gehen Sie die Abschnitte des Formulars durch:
 - „Allgemeine ERI-Server-Einstellungen“:
   - „ERI-Servername“ (6 bis 60 Zeichen) und „ERI-Serverbeschreibung“ (32 bis 512 Zeichen). Beides sehen die Nutzerinnen und Nutzer in AI Studio; sagen Sie also, welche Daten der Server liefert und wofür.
   - „Programmiersprache“, zum Beispiel C#, Java, Python oder Rust. Mit „Andere“ geben Sie eine beliebige Sprache ein.
-  - „ERI-Spezifikations-Version“: Wählen Sie `V1`. „Spezifikation herunterladen“ öffnet die Spezifikation.
+  - „ERI-Spezifikations-Version“: Wählen Sie `V1`. „Spezifikation speichern“ speichert die Spezifikation als JSON-Datei an einem Ort Ihrer Wahl. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen öffnen die Spezifikation stattdessen mit „Spezifikation herunterladen“.
 - „Datenquellen-Einstellungen“: wo Ihre Daten liegen, zum Beispiel „Dateisystem (lokal oder Netzwerkfreigabe)“, „Relationale Datenbank, wie MySQL, PostgreSQL usw.“ oder „Benutzerdefinierte Beschreibung“. Bei einer Datenbank oder einem Speicherdienst geben Sie außerdem Produktname, Hostnamen und Port an.
 - „Authentifizierungs-Einstellungen“: „Authentifizierungsmethode(n)“, von keiner Anmeldung für öffentliche Daten über eine Anmeldung per Token oder mit Benutzername und Passwort bis zur einmaligen Anmeldung (SSO) mit Kerberos. Wählen Sie mehrere Methoden, beschreiben Sie, wie sie genutzt werden sollen. Für Kerberos wählen Sie außerdem das Betriebssystem des Servers.
 - „Datenschutzeinstellungen“: „Zulässige LLM-Anbieter für diese Datenquelle“, jeder Anbieter oder nur selbst betriebene. Der Server teilt diese Wahl AI Studio mit, das seine Daten dann nur solchen Anbietern gibt.
