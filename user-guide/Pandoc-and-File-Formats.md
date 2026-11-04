@@ -11,16 +11,21 @@ AI Studio reads most files by itself: you attach them to a chat, use them in ass
 | Word processing | DOCX, ODT |
 | Spreadsheets | XLSX, XLSM, XLSB, XLS, ODS, and Excel add-ins |
 | Presentations | PPTX, ODP |
+| Notes | OneNote sections (ONE) |
 | PDF | PDF |
 | LaTeX | TEX, BIB, STY, CLS |
 | Source code and configuration | for example, C#, Java, Python, JavaScript, TypeScript, C, C++, Go, Rust, Lua, PHP, shell scripts, JSON, XML, YAML, TOML, and INI |
 
 "HTML" (HTML, HTM) needs Pandoc.
 
+AI Studio reads a OneNote section page by page, together with the text OneNote recognized in pictures and handwriting. In a folder, it leaves out the recycle bin of the notebook, which holds the pages you deleted. **Requires AI Studio v26.11.1 or newer.**
+
 AI Studio refuses some files:
 
 - **Old Word files (DOC):** convert them to DOCX first, for example, with Microsoft Word or LibreOffice.
 - **Old PowerPoint files (PPT):** convert them to PPTX first.
+- **OneNote packages (ONEPKG) and tables of contents (ONETOC2):** open a package in OneNote for Windows, which unpacks it into a folder with one ONE file per section, and use those files. A table of contents holds no pages; add the folder of the notebook instead.
+- **OneNote sections protected with a password:** remove the password in OneNote first.
 - **Programs:** AI Studio never attaches executable files.
 
 ## Images

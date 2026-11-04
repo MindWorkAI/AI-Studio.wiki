@@ -11,16 +11,21 @@ AI Studio liest die meisten Dateien selbst: Sie hängen sie an einen Chat an, nu
 | Textverarbeitung | DOCX, ODT |
 | Tabellenkalkulation | XLSX, XLSM, XLSB, XLS, ODS und Excel-Add-ins |
 | Präsentationen | PPTX, ODP |
+| Notizen | OneNote-Abschnitte (ONE) |
 | PDF | PDF |
 | LaTeX | TEX, BIB, STY, CLS |
 | Quellcode und Konfiguration | zum Beispiel C#, Java, Python, JavaScript, TypeScript, C, C++, Go, Rust, Lua, PHP, Shell-Skripte, JSON, XML, YAML, TOML und INI |
 
 „HTML“ (HTML, HTM) braucht Pandoc.
 
+Einen OneNote-Abschnitt liest AI Studio Seite für Seite, samt dem Text, den OneNote in Bildern und Handschrift erkannt hat. In einem Ordner lässt es den Papierkorb des Notizbuchs aus, der Ihre gelöschten Seiten enthält. **Erfordert AI Studio v26.11.1 oder neuer.**
+
 Manche Dateien weist AI Studio zurück:
 
 - **Alte Word-Dateien (DOC):** Wandeln Sie sie zuerst in DOCX um, zum Beispiel mit Microsoft Word oder LibreOffice.
 - **Alte PowerPoint-Dateien (PPT):** Wandeln Sie sie zuerst in PPTX um.
+- **OneNote-Pakete (ONEPKG) und Inhaltsverzeichnisse (ONETOC2):** Öffnen Sie ein Paket in OneNote für Windows, das es in einen Ordner mit einer ONE-Datei je Abschnitt entpackt, und nutzen Sie diese Dateien. Ein Inhaltsverzeichnis enthält keine Seiten; fügen Sie stattdessen den Ordner des Notizbuchs hinzu.
+- **Kennwortgeschützte OneNote-Abschnitte:** Entfernen Sie zuerst den Kennwortschutz in OneNote.
 - **Programme:** Ausführbare Dateien hängt AI Studio nie an.
 
 ## Bilder
