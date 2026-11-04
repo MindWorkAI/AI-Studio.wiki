@@ -56,6 +56,8 @@ Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispie
 
 AI Studio färbt Code in Python, JavaScript, TypeScript, Java, C, C++, C#, Go, Kotlin, Rust, SQL, Shell-Skripten, PowerShell, Lua, CSS, HTML, XML, JSON und YAML ein. Nennt ein Code-Block keine Sprache, erkennt AI Studio sie am Code, sofern sie eindeutig ist: Es färbt den Block ein, und sein Speichern-Knopf schlägt die passende Endung vor, zum Beispiel „Als C# (.cs) speichern“. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen färben mehr Sprachen ein, etwa Ruby oder PHP, speichern einen Code-Block ohne Sprache aber als Textdatei.
 
+Auch Formeln haben Knöpfe: Zeigen Sie auf eine Formel, um ihren LaTeX-Code zu kopieren oder sie als LaTeX-Datei zu speichern; das Export-Menü einer Antwort bietet ihre Formeln ebenfalls an. Schreibt ein Modell eine einzelne Formel in einen Code-Block, der als LaTeX markiert ist, zeigt der Chat sie als Formel. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen zeigen Formeln ohne Knöpfe und einen solchen Code-Block als Code.
+
 ## Werkzeuge und Quellen in Antworten
 
 Hat die KI Werkzeuge genutzt, zeigt ein Knopf mit einem Schraubenschlüssel neben der Uhrzeit sie an, zum Beispiel „2 Werkzeugaufrufe anzeigen“. Ein Klick zeigt jeden Aufruf mit seinen Argumenten und seinem Ergebnis und ob er „Ausgeführt“, „Fehlgeschlagen“ oder „Blockiert“ ist.

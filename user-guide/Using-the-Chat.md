@@ -56,6 +56,8 @@ Code blocks in a message have their own save button, for example, "Save as Pytho
 
 AI Studio colors the code in Python, JavaScript, TypeScript, Java, C, C++, C#, Go, Kotlin, Rust, SQL, shell scripts, PowerShell, Lua, CSS, HTML, XML, JSON, and YAML. When a code block names no language, AI Studio recognizes it from the code, if it's clear: it colors the block, and its save button suggests the matching extension, for example, "Save as C# (.cs)". **Requires AI Studio v26.11.1 or newer.** Older versions color more languages, such as Ruby or PHP, but save a code block without a language as a text file.
 
+Formulas have buttons as well: point at one to copy its LaTeX code or to save it as a LaTeX file, and the export menu of an answer offers its formulas, too. When a model puts a single formula into a code block marked as LaTeX, the chat shows it as a formula. **Requires AI Studio v26.11.1 or newer.** Older versions show formulas without buttons, and such a code block as code.
+
 ## Tools and sources in answers
 
 When the AI used tools, a wrench button next to the time shows them, for example, "Show 2 tool calls". Click it to see each call with its arguments and its result, and whether it was "Executed", "Failed", or "Blocked".
