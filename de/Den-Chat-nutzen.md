@@ -54,6 +54,8 @@ Jede Nachricht hat eine Kopfzeile mit „Sie“ oder „KI“ und der Uhrzeit. I
 
 Code-Blöcke in einer Nachricht haben einen eigenen Speichern-Knopf, zum Beispiel „Als Python (.py) speichern“.
 
+AI Studio färbt Code in Python, JavaScript, TypeScript, Java, C, C++, C#, Go, Kotlin, Rust, SQL, Shell-Skripten, PowerShell, Lua, CSS, HTML, XML, JSON und YAML ein. Nennt ein Code-Block keine Sprache, erkennt AI Studio sie am Code, sofern sie eindeutig ist: Es färbt den Block ein, und sein Speichern-Knopf schlägt die passende Endung vor, zum Beispiel „Als C# (.cs) speichern“. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen färben mehr Sprachen ein, etwa Ruby oder PHP, speichern einen Code-Block ohne Sprache aber als Textdatei.
+
 ## Werkzeuge und Quellen in Antworten
 
 Hat die KI Werkzeuge genutzt, zeigt ein Knopf mit einem Schraubenschlüssel neben der Uhrzeit sie an, zum Beispiel „2 Werkzeugaufrufe anzeigen“. Ein Klick zeigt jeden Aufruf mit seinen Argumenten und seinem Ergebnis und ob er „Ausgeführt“, „Fehlgeschlagen“ oder „Blockiert“ ist.

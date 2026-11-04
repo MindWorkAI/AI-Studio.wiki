@@ -54,6 +54,8 @@ Each message has a header with "You" or "AI" and the time. Its buttons depend on
 
 Code blocks in a message have their own save button, for example, "Save as Python (.py)".
 
+AI Studio colors the code in Python, JavaScript, TypeScript, Java, C, C++, C#, Go, Kotlin, Rust, SQL, shell scripts, PowerShell, Lua, CSS, HTML, XML, JSON, and YAML. When a code block names no language, AI Studio recognizes it from the code, if it's clear: it colors the block, and its save button suggests the matching extension, for example, "Save as C# (.cs)". **Requires AI Studio v26.11.1 or newer.** Older versions color more languages, such as Ruby or PHP, but save a code block without a language as a text file.
+
 ## Tools and sources in answers
 
 When the AI used tools, a wrench button next to the time shows them, for example, "Show 2 tool calls". Click it to see each call with its arguments and its result, and whether it was "Executed", "Failed", or "Blocked".
