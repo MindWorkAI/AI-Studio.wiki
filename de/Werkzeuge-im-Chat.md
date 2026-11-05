@@ -10,6 +10,7 @@ KI-Modelle können selbstständig **Werkzeuge** nutzen: Fragen Sie etwas, das ei
 | „Webseite lesen“ | Lädt eine Webseite und liest ihren Inhalt. |
 | „Confluence durchsuchen“ | Findet Seiten im Confluence-Wiki Ihrer Organisation. Muss erst eingerichtet werden. |
 | „Semantische Suche“ | Lässt die KI die Datenquellen Ihres Chats selbst durchsuchen. Sie arbeitet von allein, sobald ein Chat Datenquellen hat; siehe [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen). |
+| „Mathematik“ | Ein Prototyp: Lässt die KI exakt rechnen und mit Formeln arbeiten, direkt auf Ihrem Rechner; siehe [Mathematik](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#mathematik-prototyp). |
 
 Eine Antwort darf bis zu 15 Werkzeugaufrufe enthalten.
 
@@ -29,6 +30,58 @@ Der Chat merkt sich Ihre Wahl. Während eine Antwort geschrieben wird, können S
 Um jeden neuen Chat mit bestimmten Werkzeugen zu beginnen, öffnen Sie mit dem Zahnrad die „Chat-Optionen“ und wählen sie unter „Standardwerkzeuge für den Chat“. Auch eine Chat-Vorlage kann eigene Werkzeuge mitbringen.
 
 Während die KI ein Werkzeug nutzt, zeigt ein Kasten „Verwendetes Werkzeug:“ und seinen Namen. Nach der Antwort listet ein Knopf mit einem Schraubenschlüssel jeden Werkzeugaufruf mit seinen Argumenten und seinem Ergebnis; siehe [[Den Chat nutzen|Den-Chat-nutzen]].
+
+## Mathematik (Prototyp)
+
+**Erfordert AI Studio v26.11.1 oder neuer.** Sprachmodelle raten oft Ziffern und nennen Ergebnisse, die sie nie geprüft haben. Mit „Mathematik“ rechnet die KI stattdessen. Die Mathematik ist ein Prototyp; schalten Sie sie darum zuerst ein:
+
+1. Öffnen Sie „Einstellungen“ → „App-Einstellungen“.
+2. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Prototyp-Funktionen anzeigen: Diese befinden sich noch in der Entwicklung; Fehler und fehlende Funktionen sind zu erwarten“.
+3. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktion „Mathematik: Die KI exakt rechnen und mit Formeln arbeiten lassen, direkt auf Ihrem Rechner“.
+4. Wählen Sie im Chat unter „Werkzeuge auswählen“ die „Mathematik“.
+
+Die „Mathematik“ umfasst zwei Werkzeuge:
+
+- „Berechnen“ berechnet einen Wert exakt, wo es geht, sodass Brüche Brüche bleiben, und sonst auf bis zu 100 signifikante Stellen. Außerdem prüft es, ob beide Seiten einer Gleichung übereinstimmen.
+- „Symbolisch berechnen“ vereinfacht Formeln, multipliziert sie aus und faktorisiert sie, leitet sie ab und integriert sie, berechnet Grenzwerte und löst Gleichungen.
+
+Alles wird auf Ihrem Rechner berechnet, und nichts wird irgendwohin gesendet. Die Werkzeuge funktionieren darum mit Anbietern jedes Vertrauensniveaus. Eine Berechnung darf bis zu 10 Sekunden dauern, und ein Ausdruck darf bis zu 2.000 Zeichen lang sein.
+
+### Worauf Sie sich verlassen können
+
+- Eine Dezimalzahl enthält nur die Stellen, für die die Rechnung bürgt. Ein numerisch berechnetes Integral etwa hat rund 14 Stellen, und die KI erfährt, dass es ein Näherungswert ist.
+- „Symbolisch berechnen“ prüft jedes Ergebnis numerisch, wo es geht. Die KI erfährt, ob die Prüfung bestanden wurde oder nicht.
+- Stimmen beide Seiten einer Gleichung numerisch überein, stützt das die Gleichung, beweist sie aber nicht.
+- Die KI kann sich trotzdem irren, wenn sie Ihre Frage in eine Formel übersetzt. Nach der Antwort zeigt der Knopf mit dem Schraubenschlüssel jeden Ausdruck, den die Werkzeuge berechnet haben. So können Sie ihn mit dem vergleichen, was Sie gemeint haben.
+
+### Was sie kann
+
+„Ja“ heißt, dass die Werkzeuge es selbst können. „Mit der KI“ heißt, dass sie exakt rechnen, die KI aber die Formel kennen, sie mit der „Websuche“ nachschlagen oder die Aufgabe ausschreiben muss. „Noch nicht“ heißt, dass es heute nicht geht.
+
+| Aufgabe | Möglich | Wie |
+|---|---|---|
+| Rechnen mit Brüchen, großen ganzen Zahlen wie 100! und komplexen Zahlen | Ja | Exakt |
+| Wurzeln, Potenzen, Logarithmen, Winkelfunktionen, Fakultäten und Binomialkoeffizienten | Ja | Auf bis zu 100 Stellen |
+| Größter gemeinsamer Teiler, kleinstes gemeinsames Vielfaches und Summen wie 1 + 2 + … + n | Ja | Exakt; eine Summe nur, wenn sie eine geschlossene Form hat, etwa eine Summe von Potenzen |
+| Bestimmte Integrale, auch über unendliche Intervalle | Ja | Numerisch, auf rund 14 Stellen |
+| Eine Gleichung prüfen, zum Beispiel ∫₀^∞ x³/(eˣ−1) dx = π⁴/15 | Ja | Numerisch; exakt, wenn beide Seiten Brüche sind |
+| Polynome vereinfachen, ausmultiplizieren und faktorisieren | Ja | Mit numerischer Prüfung |
+| Ableitungen, auch höherer Ordnung | Ja | Mit numerischer Prüfung |
+| Stammfunktionen, Integrale in geschlossener Form und Grenzwerte | Ja, wenn das Werkzeug eine geschlossene Form findet | Mit numerischer Prüfung, wo es geht |
+| Eine Gleichung mit einer Unbekannten: Polynome bis zum Grad vier, viele trigonometrische Gleichungen und Ungleichungen | Ja | Exakt, auch mit komplexen Lösungen |
+| Zinsen, Zinseszinsen und Kreditraten | Mit der KI | Die KI kennt die Formel oder schlägt sie nach; das Werkzeug rechnet exakt |
+| Der Zinssatz einer Einmalzahlung oder von bis zu vier Zahlungsterminen | Mit der KI | Exakt gelöst |
+| Mittelwert, Standardabweichung sowie Normal- und Binomialwahrscheinlichkeiten weniger Werte | Mit der KI | Die KI schreibt die Formel aus |
+| Summen ohne geschlossene Form, zum Beispiel 1 + 1/2 + … + 1/100 | Mit der KI | Die KI schreibt die Summanden aus |
+| Formeln aus Physik, Chemie und Technik | Mit der KI | Die KI liefert die Konstanten und rechnet die Einheiten um; die Werkzeuge kennen keine Einheiten |
+| Maxima und Minima einer Funktion | Mit der KI | Ableiten, dann lösen; die KI muss eventuell zuerst faktorisieren |
+| Vektoren und Matrizen, zum Beispiel Determinanten, Inverse oder lineare Gleichungssysteme | Noch nicht | |
+| Systeme aus mehreren Gleichungen | Noch nicht | |
+| Gleichungen ohne geschlossene Form, zum Beispiel eˣ = 3x, Polynome ab dem Grad fünf oder die Rendite einer längeren Zahlungsreihe | Noch nicht | Die KI kann eine Lösung nur durch Probieren eingrenzen |
+| Unendliche Reihen, Mehrfachintegrale, Differentialgleichungen und Reihenentwicklungen | Noch nicht | |
+| Größere Datensätze, Regression, Kurvenanpassung und Simulationen | Noch nicht | |
+| Einheiten, Datums- und Zeitangaben | Noch nicht | |
+| Diagramme | Noch nicht | |
 
 ## Werkzeuge einrichten
 

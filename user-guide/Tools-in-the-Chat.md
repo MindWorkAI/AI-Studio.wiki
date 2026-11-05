@@ -10,6 +10,7 @@ AI models can use **tools** on their own: when you ask something a model can't a
 | "Read Web Page" | Loads a web page and reads its content. |
 | "Search Confluence" | Finds pages in your organization's Confluence wiki. Needs setting up first. |
 | "Semantic Search" | Lets the AI search the data sources of your chat itself. It works on its own whenever a chat has data sources; see [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources). |
+| "Mathematics" | A prototype: lets the AI calculate exactly and work with formulas, right on your computer; see [Mathematics](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#mathematics-prototype). |
 
 An answer may call tools up to 15 times.
 
@@ -29,6 +30,58 @@ The chat keeps your choice. While an answer is being written, you can't change t
 To start every new chat with certain tools, open "Chat Options" with the gear icon and choose them under "Default tools for chat". A chat template can bring tools of its own, too.
 
 While the AI uses a tool, a box shows "Using tool:" and its name. After the answer, a wrench button lists each tool call with its arguments and its result; see [[Using the Chat|Using-the-Chat]].
+
+## Mathematics (prototype)
+
+**Requires AI Studio v26.11.1 or newer.** Language models often guess digits, and they state results they never checked. With "Mathematics", the AI computes instead. Mathematics is a prototype, so switch it on first:
+
+1. Open "Settings" → "App Options".
+2. Under "Preview feature visibility", choose "Show also prototype features: these are works in progress; expect bugs and missing features".
+3. Under "Select preview features", choose "Mathematics: Let the AI calculate exactly and work with formulas, right on your computer".
+4. In the chat, choose "Mathematics" under "Select tools".
+
+"Mathematics" holds two tools:
+
+- "Calculate" computes a value exactly where possible, so fractions stay fractions, and otherwise to up to 100 significant digits. It also checks whether both sides of an equation agree.
+- "Compute Symbolically" simplifies, expands, and factors formulas, differentiates and integrates them, takes limits, and solves equations.
+
+Everything is computed on your computer, and nothing is sent anywhere, so the tools work with providers of every confidence level. A computation may take up to 10 seconds, and an expression may have up to 2,000 characters.
+
+### What you can rely on
+
+- A decimal carries only the digits the computation vouches for. A numerical integral, for example, has about 14 digits, and the AI is told that it's approximate.
+- "Compute Symbolically" checks each result numerically where possible. The AI learns whether the check passed or failed.
+- When both sides of an equation agree numerically, that supports the equation but doesn't prove it.
+- The AI can still make a mistake when it turns your question into a formula. After the answer, the wrench button shows each expression the tools computed, so you can compare it with what you meant.
+
+### What it can do
+
+"Yes" means the tools do it on their own. "With the AI" means they compute exactly, but the AI has to know the formula, look it up with "Web Search", or write the task out. "Not yet" means that it doesn't work today.
+
+| Task | Possible | How |
+|---|---|---|
+| Arithmetic with fractions, large integers such as 100!, and complex numbers | Yes | Exactly |
+| Roots, powers, logarithms, trigonometric functions, factorials, and binomial coefficients | Yes | Up to 100 digits |
+| Greatest common divisor, least common multiple, and sums such as 1 + 2 + … + n | Yes | Exactly; a sum only when it has a closed form, such as a sum of powers |
+| Definite integrals, also over infinite intervals | Yes | Numerically, with about 14 digits |
+| Checking an equation, for example, ∫₀^∞ x³/(eˣ−1) dx = π⁴/15 | Yes | Numerically; exactly when both sides are fractions |
+| Simplifying, expanding, and factoring polynomials | Yes | With a numerical check |
+| Derivatives, also of higher order | Yes | With a numerical check |
+| Antiderivatives, integrals in closed form, and limits | Yes, when the tool finds a closed form | With a numerical check where possible |
+| One equation in one unknown: polynomials up to degree four, many trigonometric equations, and inequalities | Yes | Exactly, including complex solutions |
+| Interest, compound interest, and loan payments | With the AI | The AI knows the formula or looks it up; the tool computes exactly |
+| The interest rate of a single payment, or of up to four payment dates | With the AI | Solved exactly |
+| Mean, standard deviation, and normal or binomial probabilities of a few values | With the AI | The AI writes out the formula |
+| Sums without a closed form, for example, 1 + 1/2 + … + 1/100 | With the AI | The AI writes out the terms |
+| Formulas of physics, chemistry, and engineering | With the AI | The AI supplies the constants and converts the units; the tools know no units |
+| Maxima and minima of a function | With the AI | Derivative, then solve; the AI may have to factor first |
+| Vectors and matrices, for example, determinants, inverses, or linear systems | Not yet | |
+| Systems of several equations | Not yet | |
+| Equations without a closed form, for example, eˣ = 3x, polynomials of degree five and higher, or the yield of a longer series of payments | Not yet | The AI can only narrow down a solution by trying values |
+| Infinite series, multiple integrals, differential equations, and series expansions | Not yet | |
+| Larger data sets, regression, curve fitting, and simulations | Not yet | |
+| Units, dates, and times | Not yet | |
+| Plots | Not yet | |
 
 ## Setting up tools
 

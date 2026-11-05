@@ -26,6 +26,7 @@ CONFIG["SETTINGS"]["DataApp.EnabledPreviewFeatures"] = { "PRE_RAG_2024", "PRE_VI
 | `PRE_META_ASSISTANT_V1` | The Assistant Builder (beta) |
 | `PRE_VISUAL_BRIEFING_ASSISTANT_2026` | The Visual Briefing Assistant (beta) |
 | `PRE_MAILBOXES_2026` | Mailboxes as data sources (prototype); needs `PRE_RAG_2024` as well |
+| `PRE_MATHEMATICS_2026` | The tool collection `mathematics` (prototype), see [Tools and Web Access](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access). **Requires AI Studio v26.11.1 or newer.** |
 
 ### Minimum confidence of assistants
 

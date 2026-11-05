@@ -1,4 +1,4 @@
-AI models in AI Studio can use tools on their own: they search the web, read web pages, search your Confluence wiki, or search the data sources of a chat. This page shows how you switch tools on and off, how you configure them, and how you keep internal content from leaving through them.
+AI models in AI Studio can use tools on their own: they search the web, read web pages, search your Confluence wiki, search the data sources of a chat, or calculate. This page shows how you switch tools on and off, how you configure them, and how you keep internal content from leaving through them.
 
 ## The tools
 
@@ -9,8 +9,9 @@ AI models in AI Studio can use tools on their own: they search the web, read web
 | `search_confluence` | Search Confluence, for Confluence Data Center | `HIGH`, always |
 | `semantic_search` | Semantic Search in the data sources of a chat | `NONE` |
 | `mailboxes` | The tool collection for mailboxes (prototype): search, read, and count mails | `VERY_LOW` |
+| `mathematics` | The tool collection for mathematics (prototype): calculate exactly and compute symbolically, on the device only. **Requires AI Studio v26.11.1 or newer.** | `NONE` |
 
-Some tools only make sense together and form a **tool collection**, such as `mailboxes`. Wherever your configuration names tools, use the ID of the collection for them.
+Some tools only make sense together and form a **tool collection**, such as `mailboxes` or `mathematics`. Wherever your configuration names tools, use the ID of the collection for them.
 
 Users select tools per chat and per assistant. `semantic_search` isn't selected: it offers itself whenever a chat has data sources.
 
