@@ -84,6 +84,26 @@ Web pages may contain hidden instructions meant to make the AI do something you 
 
 Most assistants hide the tool selection; the [[Coding|Assistant-Coding]] assistant and the [[Slide Assistant|Slide-Assistant]] show it. In the options of an assistant, "Show tool selection in this assistant?" shows or hides it, and "Default tools for this assistant" chooses the tools it starts with. Some assistants, such as [[Document Analysis|Assistant-Document-Analysis]], take their tools from a policy instead.
 
+## Limits
+
+Each answer has two limits for tools:
+
+- Up to 15 tool calls. Every call counts, even one that failed or was blocked.
+- Up to 300,000 characters across the results of all tool calls of the answer, about 75,000 to 100,000 tokens depending on the language.
+
+Once a limit is reached, the AI can't call any more tools. It then answers with the results it already has, and the answer still lists the sources. Your next message starts with the full limits again.
+
+Each tool also limits how much text a single call returns. AI Studio shortens longer results.
+
+| Tool | Text per call | Setting |
+|---|---|---|
+| "Web Search" | 100,000 characters for all pages of a search together | "Maximum Total Content Characters", up to 200,000 |
+| "Read Web Page" | 30,000 characters of the page | "Maximum Content Characters", up to 100,000 |
+| "Search Confluence" | 30,000 characters of search results | None |
+| "Semantic Search" | 100,000 characters of passages | None |
+
+With the default settings, three web searches can already use up the 300,000 characters. If that isn't enough for a question, ask about its parts in separate messages. Or lower the settings above: each call then returns less text, so more calls fit.
+
 ## Where to go next
 
 - [[Data Sources|Data-Sources]]: let the AI search your own documents.
