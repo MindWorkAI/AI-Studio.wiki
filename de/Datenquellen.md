@@ -75,11 +75,13 @@ Zwei Einstellungen einer Datenquelle bestimmen, wie viel Text die KI aus ihr erh
 
 Bei Dateien und Ordnern finden Sie beide unter „Experten-Einstellungen anzeigen“. Bei einem ERI-Server bestimmt der Server, wie lang ein Treffer ist.
 
+Dateien und Ordner liefern höchstens so viele Treffer. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen konnten bis zu doppelt so viele liefern, weil die Suche nach Bedeutung und die Suche nach Wörtern je eigene Treffer beitrugen.
+
 Mit klassischem RAG schickt AI Studio alle Treffer aller gewählten Datenquellen mit Ihrer Nachricht und kürzt keinen davon. Bei Treffern von 8.192 Token können schon die standardmäßigen 10 Treffer etwa 80.000 Token je Datenquelle umfassen. Das ist mehr, als viele Modelle verarbeiten, besonders selbst betriebene. Der Anbieter lehnt die Nachricht dann ab, und AI Studio meldet, der Text sei „länger, als das ausgewählte Modell verarbeiten kann“.
 
 Die „KI-gestützte Datenvalidierung“ behält nur die Treffer, die am besten zu Ihrer Frage passen. Sie fragt die KI aber einmal je Treffer; viele Treffer bedeuten also viele Anfragen. Sie erscheint im Chat, sobald Sie in den Einstellungen unter „Agent: Validierung der Abruf-Kontexte“ die Option „Den Validierungs-Agenten für den Abrufkontext aktivieren?“ einschalten.
 
-Die semantische Suche holt die Treffer seitenweise, mit so vielen Treffern je Seite, wie die Einstellung erlaubt. Eine Suche liefert höchstens 100.000 Zeichen; siehe [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#grenzen). Treffer, die nicht hineinpassen, fallen weg, und keine spätere Seite bringt sie zurück. Mehr Treffer geben der KI deshalb nicht mehr Text.
+Die semantische Suche holt die Treffer seitenweise. Eine Suche liefert höchstens 100.000 Zeichen; siehe [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#grenzen). Treffer, die nicht hineinpassen, beginnen die nächste Seite, die die KI abrufen kann; so erreicht sie jeden Treffer. Einen Treffer, der länger ist als eine ganze Seite, kürzt AI Studio und sagt das der KI. Durchsucht die KI mehrere Datenquellen auf einmal, teilen diese sich eine Seite; den Rest holt die KI, indem sie eine Datenquelle allein durchsucht. **Erfordert AI Studio v26.11.1 oder neuer.** In älteren Versionen fielen Treffer, die nicht hineinpassten, weg, und keine spätere Seite brachte sie zurück.
 
 Was hilft:
 

@@ -75,11 +75,13 @@ Two settings of a data source decide how much text the AI receives from it:
 
 For files and folders, both are under "Show Expert Settings". On an ERI server, the server decides how long a match is.
 
+Files and folders return at most this many matches. **Requires AI Studio v26.11.1 or newer.** Older versions could return up to twice as many, because the search by meaning and the search by words each brought their own matches.
+
 With classic RAG, AI Studio sends all matches of all chosen data sources along with your message and shortens none of them. With matches of 8,192 tokens, the default of 10 matches can already hold about 80,000 tokens per data source. That's more than many models take, especially models you run yourself. The provider then turns the message down, and AI Studio reports that the text "was longer than the selected model accepts".
 
 "AI-based data validation" keeps only the matches that fit your question best. It asks the AI once for each match, though, so many matches mean many requests. It appears in the chat once you switch on "Enable the retrieval context validation agent?" under "Agent: Retrieval Context Validation Options" in the settings.
 
-Semantic Search gets the matches page by page, with as many matches per page as the setting allows. A single search returns at most 100,000 characters; see [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#limits). Matches that don't fit are left out, and no later page brings them back. More matches therefore give the AI no more text.
+Semantic Search gets the matches page by page. A single search returns at most 100,000 characters; see [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#limits). Matches that don't fit start the next page, which the AI can ask for, so it reaches every match. AI Studio shortens a match longer than a whole page and tells the AI so. When the AI searches several data sources at once, they share one page; the AI gets the rest by searching a data source alone. **Requires AI Studio v26.11.1 or newer.** In older versions, matches that didn't fit were left out, and no later page brought them back.
 
 What helps:
 
