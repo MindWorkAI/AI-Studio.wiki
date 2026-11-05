@@ -4,7 +4,7 @@ Diese Seite erklärt, was AI Studio auf Ihrem Gerät behält, was es wohin sende
 
 ## Was auf Ihrem Gerät bleibt
 
-Ihre Chats, Einstellungen, die Indizes Ihrer Datenquellen, die Transkripte Ihrer Aufnahmen und Ihre visuellen Briefings bleiben auf Ihrem Gerät, in den Ordnern von AI Studio; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]]. Sie sind nicht verschlüsselt, also so sicher wie Ihr Benutzerkonto.
+Ihre Chats, Einstellungen, die Indexe Ihrer Datenquellen, die Transkripte Ihrer Aufnahmen und Ihre visuellen Briefings bleiben auf Ihrem Gerät, in den Ordnern von AI Studio; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]]. Sie sind nicht verschlüsselt, also so sicher wie Ihr Benutzerkonto.
 
 ## Was Ihr Gerät verlässt
 

@@ -44,11 +44,11 @@ Geben Sie den „ERI v1 Server-Hostname“ und den „Port“ ein und klicken Si
 
 Die Adresse und die Art der Anmeldung erhalten Sie von Ihrer IT-Abteilung. Um selbst einen ERI-Server zu bauen, siehe [[ERI-Server|Assistent-ERI-Server]].
 
-## Indizieren
+## Indexieren
 
-AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite „Datenquellen“ zeigt den Fortschritt jeder Datenquelle: wie viele Dateien indiziert sind, welche noch warten und welche übersprungen wurden und warum, zum Beispiel weil ein PDF keinen lesbaren Text hat, eine Datei zu groß ist oder eine Aufnahme einen Anbieter für Transkriptionen braucht. Bilder werden nicht indiziert.
+AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite „Datenquellen“ zeigt den Fortschritt jeder Datenquelle: wie viele Dateien indexiert sind, welche noch warten und welche übersprungen wurden und warum, zum Beispiel weil ein PDF keinen lesbaren Text hat, eine Datei zu groß ist oder eine Aufnahme einen Anbieter für Transkriptionen braucht. Bilder werden nicht indexiert.
 
-AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indizieren abgeschlossen ist.
+AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indexieren abgeschlossen ist.
 
 ## Datenquellen im Chat nutzen
 
@@ -84,7 +84,7 @@ Die semantische Suche holt die Treffer seitenweise, mit so vielen Treffern je Se
 Was hilft:
 
 - Behalten Sie die standardmäßigen 10 Treffer.
-- Senken Sie das „Token-Limit“. Dann passen mehr Treffer in eine Nachricht und in eine Suche. AI Studio indiziert die Datenquelle danach neu, was mit einem Anbieter für Einbettungen in der Cloud Geld kostet.
+- Senken Sie das „Token-Limit“. Dann passen mehr Treffer in eine Nachricht und in eine Suche. AI Studio indexiert die Datenquelle danach neu, was mit einem Anbieter für Einbettungen in der Cloud Geld kostet.
 - Wählen Sie bei klassischem RAG weniger Datenquellen oder ein Modell mit größerem Kontextfenster.
 
 ## Wie es weitergeht
