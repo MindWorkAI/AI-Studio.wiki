@@ -44,11 +44,11 @@ Geben Sie den „Hostname des ERI-v1-Servers“ und den „Port“ ein und klick
 
 Die Adresse und die Art der Anmeldung erhalten Sie von Ihrer IT-Abteilung. Um selbst einen ERI-Server zu bauen, siehe [[ERI-Server|Assistent-ERI-Server]].
 
-## Indizieren
+## Indexieren
 
-AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite „Datenquellen“ zeigt den Fortschritt jeder Datenquelle: wie viele Dateien indiziert sind, welche noch warten und welche übersprungen wurden und warum, zum Beispiel weil ein PDF keinen lesbaren Text hat, eine Datei zu groß ist oder eine Aufnahme einen Anbieter für Transkriptionen braucht. Bilder werden nicht indiziert.
+AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite „Datenquellen“ zeigt den Fortschritt jeder Datenquelle: wie viele Dateien indexiert sind, welche noch warten und welche übersprungen wurden und warum, zum Beispiel weil ein PDF keinen lesbaren Text hat, eine Datei zu groß ist oder eine Aufnahme einen Anbieter für Transkriptionen braucht. Bilder werden nicht indexiert.
 
-AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indizieren abgeschlossen ist.
+AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indexieren abgeschlossen ist.
 
 ## Datenquellen im Chat nutzen
 
@@ -65,6 +65,27 @@ Datenquellen, die der gewählte Anbieter nicht sehen darf, sind ausgegraut oder 
 ## Quellen in der Antwort
 
 Die Stellen, die die KI erhalten hat, stehen unter ihrer Antwort als „Von den Datenanbietern bereitgestellte Quellen“. Der Knopf mit dem Auge zeigt genau, was die KI aus einer Quelle erhalten hat. Bei Dokumenten mit Seiten öffnen die Seitenzahlen das Dokument an dieser Seite.
+
+## Grenzen
+
+Zwei Einstellungen einer Datenquelle bestimmen, wie viel Text die KI aus ihr erhält:
+
+- „Wie viele Treffer möchten Sie maximal pro Abfrage erhalten?“: standardmäßig 10, mindestens 10.
+- „Token-Limit“: wie lang ein einzelner Treffer sein darf. Standardmäßig darf ein Treffer so lang sein, wie der Anbieter für Einbettungen auf einmal verarbeitet. Das Feld nennt diese Grenze, oft 8.192 Token.
+
+Bei Dateien und Ordnern finden Sie beide unter „Experten-Einstellungen anzeigen“. Bei einem ERI-Server bestimmt der Server, wie lang ein Treffer ist.
+
+Mit klassischem RAG schickt AI Studio alle Treffer aller gewählten Datenquellen mit Ihrer Nachricht und kürzt keinen davon. Bei Treffern von 8.192 Token können schon die standardmäßigen 10 Treffer etwa 80.000 Token je Datenquelle umfassen. Das ist mehr, als viele Modelle verarbeiten, besonders selbst betriebene. Der Anbieter lehnt die Nachricht dann ab, und AI Studio meldet, der Text sei „länger, als das ausgewählte Modell verarbeiten kann“.
+
+Die „KI-gestützte Datenvalidierung“ behält nur die Treffer, die am besten zu Ihrer Frage passen. Sie fragt die KI aber einmal je Treffer; viele Treffer bedeuten also viele Anfragen. Sie erscheint im Chat, sobald Sie in den Einstellungen unter „Agent: Validierung der Abruf-Kontexte“ die Option „Den Validierungs-Agenten für den Abrufkontext aktivieren?“ einschalten.
+
+Die semantische Suche holt die Treffer seitenweise, mit so vielen Treffern je Seite, wie die Einstellung erlaubt. Eine Suche liefert höchstens 100.000 Zeichen; siehe [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#grenzen). Treffer, die nicht hineinpassen, fallen weg, und keine spätere Seite bringt sie zurück. Mehr Treffer geben der KI deshalb nicht mehr Text.
+
+Was hilft:
+
+- Behalten Sie die standardmäßigen 10 Treffer.
+- Senken Sie das „Token-Limit“. Dann passen mehr Treffer in eine Nachricht und in eine Suche. AI Studio indexiert die Datenquelle danach neu, was mit einem Anbieter für Einbettungen in der Cloud Geld kostet.
+- Wählen Sie bei klassischem RAG weniger Datenquellen oder ein Modell mit größerem Kontextfenster.
 
 ## Wie es weitergeht
 

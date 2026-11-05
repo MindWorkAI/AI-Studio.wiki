@@ -66,6 +66,27 @@ Data sources that the selected provider may not see are greyed out or missing. T
 
 The passages the AI received are listed below its answer, as "Sources provided by the data providers". The eye button shows exactly what the AI received from a source. For documents with pages, the page numbers open the document at that page.
 
+## Limits
+
+Two settings of a data source decide how much text the AI receives from it:
+
+- "How many matches do you want at most per query?": 10 by default, and at least 10.
+- "Token limit": how long a single match may be. By default, a match may be as long as the embedding provider takes at once. The field names this limit, often 8,192 tokens.
+
+For files and folders, both are under "Show Expert Settings". On an ERI server, the server decides how long a match is.
+
+With classic RAG, AI Studio sends all matches of all chosen data sources along with your message and shortens none of them. With matches of 8,192 tokens, the default of 10 matches can already hold about 80,000 tokens per data source. That's more than many models take, especially models you run yourself. The provider then turns the message down, and AI Studio reports that the text "was longer than the selected model accepts".
+
+"AI-based data validation" keeps only the matches that fit your question best. It asks the AI once for each match, though, so many matches mean many requests. It appears in the chat once you switch on "Enable the retrieval context validation agent?" under "Agent: Retrieval Context Validation Options" in the settings.
+
+Semantic Search gets the matches page by page, with as many matches per page as the setting allows. A single search returns at most 100,000 characters; see [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#limits). Matches that don't fit are left out, and no later page brings them back. More matches therefore give the AI no more text.
+
+What helps:
+
+- Keep the default of 10 matches.
+- Lower the "Token limit". More matches then fit into a message and into a search. AI Studio indexes the data source again afterward, which costs money with an embedding provider in the cloud.
+- With classic RAG, choose fewer data sources or a model with a larger context window.
+
 ## Where to go next
 
 - [[Tools in the Chat|Tools-in-the-Chat]]: Semantic Search and the other tools.

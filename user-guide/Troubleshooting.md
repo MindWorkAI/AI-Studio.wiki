@@ -61,6 +61,7 @@ See [Secure storage for API keys](https://github.com/MindWorkAI/AI-Studio/wiki/I
 - **A folder "cannot be reached":** connect the drive it is on. AI Studio removes nothing from the index meanwhile.
 - "Your data sources cannot be used with the selected providers": the data sources demand a provider you trust more. Choose another provider.
 - "An ERI server reports 'Connection failed.'": check the address and port, and ask your IT department.
+- The text "was longer than the selected model accepts" in a chat with data sources: the matches don't fit into the model. See [Limits](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources#limits).
 
 ## Updates
 

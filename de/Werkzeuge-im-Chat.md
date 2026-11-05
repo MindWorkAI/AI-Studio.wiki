@@ -137,6 +137,26 @@ Webseiten können versteckte Anweisungen enthalten, die die KI zu etwas bringen 
 
 Die meisten Assistenten blenden die Werkzeugauswahl aus; der Assistent [[Programmieren|Assistent-Programmieren]] und der [[Folien-Assistent]] zeigen sie. In den Optionen eines Assistenten blendet „Werkzeugauswahl in diesem Assistenten anzeigen?“ sie ein oder aus, und „Standardwerkzeuge für diesen Assistenten“ wählt die Werkzeuge, mit denen er beginnt. Manche Assistenten, etwa die [[Dokumentenanalyse|Assistent-Dokumentenanalyse]], nehmen ihre Werkzeuge stattdessen aus einem Regelwerk.
 
+## Grenzen
+
+Jede Antwort hat zwei Grenzen für Werkzeuge:
+
+- Bis zu 15 Werkzeugaufrufe. Jeder Aufruf zählt, auch einer, der fehlschlug oder gesperrt wurde.
+- Bis zu 300.000 Zeichen für die Ergebnisse aller Werkzeugaufrufe der Antwort zusammen, je nach Sprache etwa 75.000 bis 100.000 Token.
+
+Ist eine Grenze erreicht, kann die KI keine weiteren Werkzeuge aufrufen. Sie antwortet dann mit den Ergebnissen, die sie schon hat, und die Antwort nennt trotzdem die Quellen. Ihre nächste Nachricht beginnt wieder mit den vollen Grenzen.
+
+Außerdem begrenzt jedes Werkzeug, wie viel Text ein einzelner Aufruf liefert. Längere Ergebnisse kürzt AI Studio.
+
+| Werkzeug | Text je Aufruf | Einstellung |
+|---|---|---|
+| „Websuche“ | 100.000 Zeichen für alle Seiten einer Suche zusammen | „Maximale Gesamtanzahl Zeichen“, bis zu 200.000 |
+| „Webseite lesen“ | 30.000 Zeichen der Seite | „Maximale Inhaltszeichen“, bis zu 100.000 |
+| „Confluence durchsuchen“ | 30.000 Zeichen an Suchergebnissen | Keine |
+| „Semantische Suche“ | 100.000 Zeichen an Passagen | Keine |
+
+Mit den Standardeinstellungen können schon drei Websuchen die 300.000 Zeichen aufbrauchen. Reicht das für eine Frage nicht, fragen Sie nach ihren Teilen in einzelnen Nachrichten. Oder senken Sie die Einstellungen oben: Jeder Aufruf liefert dann weniger Text, sodass mehr Aufrufe hineinpassen.
+
 ## Wie es weitergeht
 
 - [[Datenquellen]]: die KI Ihre eigenen Dokumente durchsuchen lassen.
