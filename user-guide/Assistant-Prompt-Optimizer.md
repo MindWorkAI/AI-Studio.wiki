@@ -31,7 +31,7 @@ Then:
 
 ## Your own guideline
 
-Does your team have its own rules for prompts? Switch on "Use custom prompt guide", and attach your guideline as a file. "View" shows its content. The assistant then optimizes along your guideline. The recommendation fields don't apply in this case.
+Does your team have its own rules for prompts? Switch on "Use custom prompt guide". Then click "Load the prompt guide from file", or drop your guideline onto the marked area that appears. **Requires AI Studio v26.11.1 or newer.** In older versions, click the paperclip next to the switch to attach your guideline. "View" shows its content. The assistant then optimizes along your guideline. The recommendation fields don't apply in this case.
 
 ## Options
 

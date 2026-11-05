@@ -31,7 +31,7 @@ Danach:
 
 ## Ihr eigener Leitfaden
 
-Hat Ihr Team eigene Regeln für Prompts? Schalten Sie „Benutzerdefinierten Prompting-Leitfaden verwenden“ ein und hängen Sie Ihren Leitfaden als Datei an. „Anzeigen“ zeigt seinen Inhalt. Der Assistent optimiert dann nach Ihrem Leitfaden. Die Empfehlungsfelder entfallen in diesem Fall.
+Hat Ihr Team eigene Regeln für Prompts? Schalten Sie „Benutzerdefinierten Prompting-Leitfaden verwenden“ ein. Klicken Sie dann auf „Prompting-Leitfaden aus Datei laden“ oder legen Sie Ihren Leitfaden in dem markierten Bereich ab, der dann erscheint. **Erfordert AI Studio v26.11.1 oder neuer.** In älteren Versionen hängen Sie Ihren Leitfaden über die Büroklammer neben dem Schalter an. „Anzeigen“ zeigt seinen Inhalt. Der Assistent optimiert dann nach Ihrem Leitfaden. Die Empfehlungsfelder entfallen in diesem Fall.
 
 ## Optionen
 
