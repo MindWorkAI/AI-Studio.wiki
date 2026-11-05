@@ -66,6 +66,27 @@ Datenquellen, die der gewählte Anbieter nicht sehen darf, sind ausgegraut oder 
 
 Die Stellen, die die KI erhalten hat, stehen unter ihrer Antwort als „Von den Datenanbietern bereitgestellte Quellen“. Der Knopf mit dem Auge zeigt genau, was die KI aus einer Quelle erhalten hat. Bei Dokumenten mit Seiten öffnen die Seitenzahlen das Dokument an dieser Seite.
 
+## Grenzen
+
+Zwei Einstellungen einer Datenquelle bestimmen, wie viel Text die KI aus ihr erhält:
+
+- „Wie viele Treffer möchten Sie maximal pro Abfrage erhalten?“: standardmäßig 10, mindestens 10.
+- „Token-Limit“: wie lang ein einzelner Treffer sein darf. Standardmäßig darf ein Treffer so lang sein, wie der Anbieter für Einbettungen auf einmal verarbeitet. Das Feld nennt diese Grenze, oft 8.192 Token.
+
+Bei Dateien und Ordnern finden Sie beide unter „Experten-Einstellungen anzeigen“. Bei einem ERI-Server bestimmt der Server, wie lang ein Treffer ist.
+
+Mit klassischem RAG schickt AI Studio alle Treffer aller gewählten Datenquellen mit Ihrer Nachricht und kürzt keinen davon. Bei Treffern von 8.192 Token können schon die standardmäßigen 10 Treffer etwa 80.000 Token je Datenquelle umfassen. Das ist mehr, als viele Modelle verarbeiten, besonders selbst betriebene. Der Anbieter lehnt die Nachricht dann ab, und AI Studio meldet, der Text sei „länger, als das ausgewählte Modell verarbeiten kann“.
+
+Die „KI-gestützte Datenvalidierung“ behält nur die Treffer, die am besten zu Ihrer Frage passen. Sie fragt die KI aber einmal je Treffer; viele Treffer bedeuten also viele Anfragen. Sie erscheint im Chat, sobald Sie in den Einstellungen unter „Agent: Validierung der Abruf-Kontexte“ die Option „Den Validierungs-Agenten für den Abrufkontext aktivieren?“ einschalten.
+
+Die semantische Suche holt die Treffer seitenweise, mit so vielen Treffern je Seite, wie die Einstellung erlaubt. Eine Suche liefert höchstens 100.000 Zeichen; siehe [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#grenzen). Treffer, die nicht hineinpassen, fallen weg, und keine spätere Seite bringt sie zurück. Mehr Treffer geben der KI deshalb nicht mehr Text.
+
+Was hilft:
+
+- Behalten Sie die standardmäßigen 10 Treffer.
+- Senken Sie das „Token-Limit“. Dann passen mehr Treffer in eine Nachricht und in eine Suche. AI Studio indiziert die Datenquelle danach neu, was mit einem Anbieter für Einbettungen in der Cloud Geld kostet.
+- Wählen Sie bei klassischem RAG weniger Datenquellen oder ein Modell mit größerem Kontextfenster.
+
 ## Wie es weitergeht
 
 - [[Werkzeuge im Chat|Werkzeuge-im-Chat]]: die semantische Suche und die übrigen Werkzeuge.

@@ -61,6 +61,7 @@ Siehe [Sichere Ablage von API-Schlüsseln](https://github.com/MindWorkAI/AI-Stud
 - **Ein Ordner oder eine Datei ist „nicht erreichbar“:** Verbinden Sie das Laufwerk, auf dem sie liegen. AI Studio entfernt währenddessen nichts aus dem Index.
 - „Ihre Datenquellen können … nicht mit den ausgewählten Anbietern verwendet werden“: Die Datenquellen verlangen einen Anbieter, dem Sie mehr vertrauen. Wählen Sie einen anderen Anbieter.
 - „Ein ERI-Server meldet ‚Verbindung fehlgeschlagen.‘“: Prüfen Sie Adresse und Port und fragen Sie Ihre IT-Abteilung.
+- Der Text war „länger, als das ausgewählte Modell verarbeiten kann“, in einem Chat mit Datenquellen: Die Treffer passen nicht in das Modell. Siehe [Grenzen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen#grenzen).
 
 ## Updates
 
