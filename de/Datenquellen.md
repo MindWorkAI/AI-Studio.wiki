@@ -77,7 +77,7 @@ Bei Dateien und Ordnern finden Sie beide unter „Experten-Einstellungen anzeige
 
 Dateien und Ordner liefern höchstens so viele Treffer. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen konnten bis zu doppelt so viele liefern, weil die Suche nach Bedeutung und die Suche nach Wörtern je eigene Treffer beitrugen.
 
-Mit klassischem RAG schickt AI Studio alle Treffer aller gewählten Datenquellen mit Ihrer Nachricht und kürzt keinen davon. Bei Treffern von 8.192 Token können schon die standardmäßigen 10 Treffer etwa 80.000 Token je Datenquelle umfassen. Das ist mehr, als viele Modelle verarbeiten, besonders selbst betriebene. Der Anbieter lehnt die Nachricht dann ab, und AI Studio meldet, der Text sei „länger, als das ausgewählte Modell verarbeiten kann“.
+Mit klassischem RAG schickt AI Studio die Treffer aller gewählten Datenquellen mit Ihrer Nachricht. Bei Treffern von 8.192 Token können schon die standardmäßigen 10 Treffer etwa 80.000 Token je Datenquelle umfassen. Das ist mehr, als viele Modelle verarbeiten, besonders selbst betriebene. AI Studio schickt darum nur so viele Treffer, wie in die Hälfte des Kontextfensters des Modells passen; der Rest bleibt für den Chat und die Antwort. Kennt AI Studio das Kontextfenster nicht, schickt es höchstens 100.000 Zeichen. Bei einem selbst betriebenen Modell können Sie das Fenster unter „Modellbeschränkungen überschreiben“ angeben; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]]. Die Datenquellen wechseln sich ab: zuerst der beste Treffer jeder Datenquelle, dann der zweitbeste und so fort. Einen Treffer, der länger ist als die ganze Grenze, kürzt AI Studio. Treffer, die nicht passen, fallen weg, und AI Studio sagt Ihnen das bei jeder Antwort. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen schickten alle Treffer, und der Anbieter lehnte die Nachricht ab, wenn es zu viele waren. Ein langer Chat mit großen Anhängen kann trotzdem mehr sein, als das Modell verarbeitet; siehe [[Fehlerbehebung]].
 
 Die „KI-gestützte Datenvalidierung“ behält nur die Treffer, die am besten zu Ihrer Frage passen. Sie fragt die KI aber einmal je Treffer; viele Treffer bedeuten also viele Anfragen. Sie erscheint im Chat, sobald Sie in den Einstellungen unter „Agent: Validierung der Abruf-Kontexte“ die Option „Den Validierungs-Agenten für den Abrufkontext aktivieren?“ einschalten.
 
@@ -87,7 +87,7 @@ Was hilft:
 
 - Behalten Sie die standardmäßigen 10 Treffer.
 - Senken Sie das „Token-Limit“. Dann passen mehr Treffer in eine Nachricht und in eine Suche. AI Studio indexiert die Datenquelle danach neu, was mit einem Anbieter für Einbettungen in der Cloud Geld kostet.
-- Wählen Sie bei klassischem RAG weniger Datenquellen oder ein Modell mit größerem Kontextfenster.
+- Schalten Sie bei klassischem RAG die „Semantische Suche“ ein, wählen Sie weniger Datenquellen oder ein Modell mit größerem Kontextfenster. Dann erreichen mehr Treffer die KI.
 
 ## Wie es weitergeht
 

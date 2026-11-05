@@ -77,7 +77,7 @@ For files and folders, both are under "Show Expert Settings". On an ERI server, 
 
 Files and folders return at most this many matches. **Requires AI Studio v26.11.1 or newer.** Older versions could return up to twice as many, because the search by meaning and the search by words each brought their own matches.
 
-With classic RAG, AI Studio sends all matches of all chosen data sources along with your message and shortens none of them. With matches of 8,192 tokens, the default of 10 matches can already hold about 80,000 tokens per data source. That's more than many models take, especially models you run yourself. The provider then turns the message down, and AI Studio reports that the text "was longer than the selected model accepts".
+With classic RAG, AI Studio sends the matches of all chosen data sources along with your message. With matches of 8,192 tokens, the default of 10 matches can already hold about 80,000 tokens per data source. That's more than many models take, especially models you run yourself. AI Studio therefore sends only as many matches as fit into half of the model's context window; the rest stays for the chat and the answer. When AI Studio doesn't know the context window, it sends at most 100,000 characters. For a model you run yourself, you can state its window under "Override Model Limits"; see [[Providers and Models|Providers-and-Models]]. The data sources take turns: first the best match of each, then the second best, and so on. AI Studio shortens a match longer than the whole limit. Matches that don't fit are left out, and AI Studio tells you so with each answer. **Requires AI Studio v26.11.1 or newer.** Older versions sent all matches, and the provider turned the message down when they were too many. A long chat with large attachments can still exceed what the model takes; see [[Troubleshooting]].
 
 "AI-based data validation" keeps only the matches that fit your question best. It asks the AI once for each match, though, so many matches mean many requests. It appears in the chat once you switch on "Enable the retrieval context validation agent?" under "Agent: Retrieval Context Validation Options" in the settings.
 
@@ -87,7 +87,7 @@ What helps:
 
 - Keep the default of 10 matches.
 - Lower the "Token limit". More matches then fit into a message and into a search. AI Studio indexes the data source again afterward, which costs money with an embedding provider in the cloud.
-- With classic RAG, choose fewer data sources or a model with a larger context window.
+- With classic RAG, switch on "Semantic Search", choose fewer data sources, or choose a model with a larger context window. More matches then reach the AI.
 
 ## Where to go next
 
