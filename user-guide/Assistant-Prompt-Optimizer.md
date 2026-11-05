@@ -37,6 +37,8 @@ Does your team have its own rules for prompts? Switch on "Use custom prompt guid
 
 In "Assistant: Prompt Optimizer Options", "Preselect prompt optimizer options?" lets you start with your preferred language, important aspects, and provider.
 
+"Preselect a custom prompt guide" keeps your own guideline there, so you don't load it each time. The assistant reads the current content of the file whenever you open it or click "Reset". Leave the field empty to use the default guide. Your organization may preselect a guide for everybody; the assistant then shows "Use the prompt recommendations from the prompt guide of your organization." **Requires AI Studio v26.11.1 or newer.**
+
 ## Where to go next
 
 - [[Assistants]]

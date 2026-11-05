@@ -37,6 +37,8 @@ Hat Ihr Team eigene Regeln für Prompts? Schalten Sie „Benutzerdefinierten Pro
 
 In „Assistent: Optionen für die Prompt-Optimierung“ lässt „Optionen für den Prompt-Optimierer vorauswählen?“ Sie mit Ihrer bevorzugten Sprache, Ihren wichtigen Aspekten und Ihrem Anbieter beginnen.
 
+„Benutzerdefinierten Prompting-Leitfaden vorauswählen“ hinterlegt dort Ihren eigenen Leitfaden, damit Sie ihn nicht jedes Mal laden müssen. Der Assistent liest den aktuellen Inhalt der Datei, sobald Sie ihn öffnen oder auf „Zurücksetzen“ klicken. Lassen Sie das Feld leer, um den Standard-Leitfaden zu verwenden. Ihre Organisation kann einen Leitfaden für alle vorgeben; der Assistent zeigt dann „Verwenden Sie die Prompt-Empfehlungen aus dem Prompting-Leitfaden Ihrer Organisation.“ **Erfordert AI Studio v26.11.1 oder neuer.**
+
 ## Wie es weitergeht
 
 - [[Assistenten]]

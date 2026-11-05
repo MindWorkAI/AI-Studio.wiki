@@ -1,4 +1,4 @@
-This page shows how you prepare AI Studio for the work of your colleagues: which assistants they see, which chat templates, profiles, and policies they get, what the start page tells them, which assistant plugins you approve, and how the Slide Assistant uses your corporate design.
+This page shows how you prepare AI Studio for the work of your colleagues: which assistants they see, which chat templates, profiles, and policies they get, what the start page tells them, which assistant plugins you approve, how the Slide Assistant uses your corporate design, and which prompt guide the Prompt Optimizer follows.
 
 ## Assistants
 
@@ -36,6 +36,7 @@ Every assistant has settings of its own, behind the gear on its tile, including 
 |---|---|---|
 | Batch Processing | `DataBatchProcessing.MinimumProviderConfidence` | Only while `DataBatchProcessing.PreselectOptions` is `true`; lock that as well |
 | Assistant Builder | `DataAssistantBuilder.MinimumProviderConfidence` | Only while `DataAssistantBuilder.PreselectOptions` is `true`; lock that as well |
+| Prompt Optimizer | `DataPromptOptimizer.MinimumProviderConfidence` | Only while `DataPromptOptimizer.PreselectOptions` is `true`; lock that as well. **Requires AI Studio v26.11.1 or newer.** |
 | Visual Briefing | `DataVisualBriefing.MinimumProviderConfidence` | Always |
 | Document Analysis | `MinimumProviderConfidence` in each policy, see below | Always for that policy |
 
@@ -204,6 +205,25 @@ CONFIG["SETTINGS"]["DataSlideBuilder.PreselectedPictureLibraryPath.AllowUserOver
 ```
 
 The same rules apply as for the template. For a large library, a network share is the better place, because every device downloads your whole archive.
+
+## The Prompt Optimizer with your prompt guide
+
+The Prompt Optimizer improves prompts along a guideline. Instead of its default guide, it can follow the prompt guide of your organization, for example, a Markdown, PDF, or Word document. **Requires AI Studio v26.11.1 or newer.**
+
+Put the guide next to your `plugin.lua`, or in a folder below it, and name it relative to the plugin:
+
+```lua
+CONFIG["SETTINGS"]["DataPromptOptimizer.PreselectedCustomPromptGuidePath"] = "Prompting-Guide.md"
+CONFIG["SETTINGS"]["DataPromptOptimizer.PreselectOptions"] = true
+```
+
+- Without `AllowUserOverride`, the guide is locked: users can neither switch it off nor load another one in the assistant, which then shows "Use the prompt recommendations from the prompt guide of your organization." With `DataPromptOptimizer.PreselectedCustomPromptGuidePath.AllowUserOverride` set to `true`, your guide is preselected, and users may choose another one.
+- The guide is one of the preselections of the Prompt Optimizer, so it applies only while preselections are on. Lock `DataPromptOptimizer.PreselectOptions` to `true` so that nobody works without it.
+- A locked empty path makes everybody use the default guide.
+- The path must stay inside the plugin folder. An absolute path, for example, on a network share, works as well, as long as every device can read it.
+- The assistant reads the current content of the guide whenever somebody opens it or clicks "Reset". When a locked guide can't be read, the assistant doesn't optimize and shows "The prompt guide of your organization could not be loaded."
+
+The example plugin lists the further preselections of the Prompt Optimizer, such as the language of the optimized prompt and the provider, each with `AllowUserOverride`.
 
 ## Where to go next
 
