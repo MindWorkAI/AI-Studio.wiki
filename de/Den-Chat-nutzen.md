@@ -7,7 +7,7 @@ Im Chat unterhalten Sie sich mit dem KI-Modell Ihrer Wahl. Diese Seite erklärt 
 - **Der Titel** zeigt, wohin der Chat gehört: „Chat im Arbeitsbereich“ mit dem Namen des Arbeitsbereichs oder „Selbstlöschender Chat“ für einen Chat außerhalb der Arbeitsbereiche.
 - **Die Anbieterauswahl** unter dem Titel legt fest, welches Modell antwortet. Sie können sie zwischen zwei Nachrichten wechseln.
 - **Das Eingabefeld** nennt in seiner Beschriftung den Anbieter, den Sie nutzen. Darunter zeigt ein Zähler, wie viele Token der Chat verbraucht.
-- **Die Werkzeugleiste** unter dem Eingabefeld enthält die Knöpfe für neue Chats, Vorlagen, Anhänge, Formatierung, Profile, Werkzeuge und Datenquellen.
+- **Die Werkzeugleiste** unter dem Eingabefeld enthält die Knöpfe für neue Chats, Vorlagen, Anhänge, Formatierung, den System-Prompt, Profile, Werkzeuge und Datenquellen.
 
 Am rechten Ende der Werkzeugleiste erinnert AI Studio Sie: „LLMs können Fehler machen. Überprüfen Sie wichtige Informationen.“
 
@@ -37,6 +37,18 @@ Nutzt das Modell Werkzeuge, zeigt ein Kasten „Verwendetes Werkzeug:“ und den
 Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zum Beispiel „ca. 12.000 von 128.000 Token“, einschließlich Ihrer aktuellen Nachricht und des Anteils der Werkzeuge. Er färbt sich orange, wenn der Chat 80 Prozent dessen verbraucht, was das Modell verarbeiten kann, und rot, wenn er alles verbraucht oder mehr Bilder enthält, als das Modell annimmt. Lange Chats werden dann langsam, teuer oder scheitern; beginnen Sie einen neuen Chat oder entfernen Sie Nachrichten, die Sie nicht mehr brauchen.
 
 „ca.“ bedeutet, dass AI Studio die Zahl schätzt. Es zählt mit einem eigenen Tokenizer, der bei Fließtext um einige Prozent von dem des Modells abweicht, bei Code auch stärker. Sobald der Anbieter meldet, wie viele Token der Chat verbraucht hat, meist mit der ersten Antwort, ist die Zahl exakt, und „ca.“ verschwindet. Es erscheint wieder, wenn Sie eine Nachricht löschen oder zu einem anderen Modell wechseln, und bleibt bei Anbietern stehen, die nichts melden. Der Anteil der Nachricht, die Sie gerade schreiben („plus ca. … für Ihre Nachricht“), und, solange Werkzeuge arbeiten, deren Anteil („davon ca. … aus Werkzeugen“) bleiben immer Schätzungen. Ist die Vorschaufunktion für Datenquellen eingeschaltet, macht eine Tokenizer-Datei für das Modell in den [Experten-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Anbieter-und-Modelle#experten-einstellungen) des Anbieters die Zahl von Anfang an exakt.
+
+## Der System-Prompt
+
+Das Auge in der Werkzeugleiste, „Den vollständigen System-Prompt anzeigen, den die KI erhält“, öffnet den System-Prompt des Chats: die Anweisungen, die die KI vor Ihrer Unterhaltung erhält. AI Studio setzt ihn aus bis zu fünf Teilen zusammen und zeigt jeden unter einer eigenen Überschrift, in der Reihenfolge, in der die KI sie liest:
+
+- das aktuelle Datum und die aktuelle Uhrzeit;
+- den Standard-Prompt von AI Studio oder den Prompt Ihrer Chat-Vorlage, der ihn ersetzt;
+- Daten aus Ihren Datenquellen;
+- Ihr Profil, sofern die Chat-Vorlage Profile erlaubt;
+- die Anweisungen für Ihre Werkzeuge, so formuliert, wie sie für diesen Chat gelten.
+
+Die Daten aus Ihren Datenquellen hat AI Studio mit Ihrer letzten Nachricht gesendet. Bei klassischem RAG durchsucht AI Studio Ihre Datenquellen erneut, wenn Sie Ihre nächste Nachricht senden, und ersetzt diesen Teil; bei der semantischen Suche erhält die KI, was sie findet, als Ergebnis ihrer Suche. Welche Textstellen eine Antwort erhalten hat, zeigen ihre [Quellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen#quellen-in-der-antwort). Jeden Teil können Sie einzeln kopieren, den ganzen Prompt mit „Vollständigen Prompt kopieren“. **Erfordert AI Studio v26.11.1 oder neuer.**
 
 ## Mit Nachrichten arbeiten
 
