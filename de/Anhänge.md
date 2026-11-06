@@ -24,6 +24,8 @@ Sie können auch weitere Dateien in dieses Fenster ziehen.
 
 Eine gesendete Nachricht zeigt in ihrer Kopfzeile „Anzahl der Anhänge“. Ein Klick darauf zeigt die Dateien dieser Nachricht.
 
+Der Knopf neben der Büroklammer, „Alle an diesen Chat angehängten Dateien anzeigen“, öffnet die Dateien aller gesendeten Nachrichten in einer Liste, nach Ordnern sortiert; Dateien, die Sie noch nicht gesendet haben, zeigt weiterhin die Büroklammer. Haben Sie eine Datei in mehreren Versionen gesendet, zeigt die Liste jede davon mit „Version vom …“, dem Zeitpunkt, zu dem die Datei gespeichert wurde, die neueste zuerst. „Vorschau dessen, was wir an die KI senden.“ zeigt den Text, den die KI aus einer Datei erhalten hat; bei einer inzwischen verschobenen oder gelöschten Datei leistet „Den Text anzeigen, den die KI aus dieser Datei erhalten hat.“ dasselbe. Aus dieser Liste können Sie keine Dateien entfernen. **Erfordert AI Studio v26.11.1 oder neuer.**
+
 ## Dateien, die sich später ändern
 
 AI Studio liest ein Dokument einmal, wenn Sie es zum ersten Mal senden, und behält den Text. Spätere Nachrichten tragen diesen Text, auch wenn Sie die Datei inzwischen ändern, verschieben oder löschen.

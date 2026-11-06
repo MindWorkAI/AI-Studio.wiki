@@ -24,6 +24,8 @@ You can also drop more files into this window.
 
 A sent message shows "Number of attachments" in its header. Click it to see the files of this message.
 
+The button next to the paperclip, "Show all files attached to this chat", opens the files of all sent messages in one list, sorted by folder; files you haven't sent yet stay with the paperclip. When you sent a file in several versions, the list shows each of them with "Version from …", the time the file was saved, the latest first. "Preview what we send to the AI." shows the text the AI received from a file, and for a file you moved or deleted since, "Show the text the AI received from this file." does the same. You can't remove files from this list. **Requires AI Studio v26.11.1 or newer.**
+
 ## Files that change later
 
 AI Studio reads a document once, when you first send it, and keeps the text. Later messages carry this text, even if you change, move, or delete the file meanwhile.
