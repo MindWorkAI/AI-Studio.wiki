@@ -50,7 +50,7 @@ The analysis appears below the form. "Export result" suggests the name of the po
 
 ## For administrators
 
-With "Show administration settings?" switched on in "Settings" → "App Options", "Export policy as configuration section" copies the policy, so that your IT department can roll it out to everyone. "Hide the policy definition when distributed via configuration plugin?" then hides the rules from your colleagues. See [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-analysis-policies).
+With "Show administration settings?" switched on in "Settings" → "App Options", "Export policy as configuration section" copies the policy, so that your IT department can roll it out to everyone. "Hide the policy definition when distributed via configuration plugin?" then hides the rules from your colleagues. This keeps the assistant simple for them, but it doesn't keep the rules a secret: a chat which continues an analysis gets the whole policy as its system prompt, where your colleagues can read it. **Requires AI Studio v26.11.1 or newer.** See [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-analysis-policies).
 
 ## Where to go next
 

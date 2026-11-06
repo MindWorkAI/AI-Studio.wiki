@@ -43,7 +43,7 @@ Die Ergebniskarte hat zwei Symbole:
 
 Unter dem Ergebnis finden Sie:
 
-- „Senden an …“: schickt das Ergebnis an einen anderen Assistenten, wo es im Eingabefeld landet, oder mit „Neuer Chat“ in einen neuen Chat, in dem Sie das Gespräch mit der KI fortsetzen können.
+- „Senden an …“: schickt das Ergebnis an einen anderen Assistenten, wo es im Eingabefeld landet, oder mit „Neuer Chat“ in einen neuen Chat, in dem Sie das Gespräch mit der KI fortsetzen können. Die meisten Assistenten geben diesem Chat ihre Rolle und Ihre Einstellungen mit, damit die KI Ihre Rückfragen zum Ergebnis beantwortet; siehe [Der System-Prompt](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#der-system-prompt). **Erfordert AI Studio v26.11.1 oder neuer.**
 - „Ergebnis kopieren“: kopiert das Ergebnis.
 - „Zurücksetzen“: leert Formular und Ergebnis und stellt die vorausgewählten Werte wieder her.
 

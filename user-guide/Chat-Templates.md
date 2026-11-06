@@ -35,7 +35,7 @@ Everything a template preselects stays changeable in the chat.
 
 Click the template button in the chat and choose a template. AI Studio starts a new chat with it. The predefined input appears in the input field, and the files of the template are attached.
 
-To start every new chat with a certain template, open "Chat Options" with the gear icon, switch on "Preselect chat options?", and choose under "Preselect one of your chat templates?".
+To start every new chat with a certain template, open "Chat Options" with the gear icon, switch on "Preselect chat options?", and choose under "Preselect one of your chat templates?". A chat which you start from the result of an assistant uses no template, not even the preselected one. Versions older than v26.11.1 still show the preselected template in such a chat, and its predefined message in the input field, although the AI doesn't receive the template.
 
 ## Editing, deleting, and importing
 

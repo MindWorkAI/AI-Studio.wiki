@@ -43,10 +43,12 @@ The counter below the input field shows how many tokens the chat uses, for examp
 The eye in the toolbar, "Show the complete system prompt the AI receives", opens the system prompt of the chat: the instructions the AI receives ahead of your conversation. AI Studio assembles it from up to five parts and shows each under its own heading, in the order in which the AI reads them:
 
 - the current date and time;
-- the default prompt of AI Studio, or the prompt of your chat template, which replaces it;
+- the default prompt of AI Studio, the prompt of your chat template, which replaces it, or the prompt of an assistant;
 - data from your data sources;
 - your profile, unless the chat template doesn't allow profiles;
 - the instructions for your tools, worded for this chat.
+
+A chat which you start from the result of an assistant, for example, with "Send to ..." and "New Chat", gets the prompt which the assistant chooses for it: the default prompt of AI Studio, the system prompt of the assistant, or a chat prompt which the assistant writes for your follow-up questions. A chat prompt keeps the role of the assistant and the settings you chose, such as the language, but not its rules for the result, such as a fixed format. The heading of this part names the assistant, and for a chat prompt, a note below it says that it differs from the instructions with which the assistant created its result. **Requires AI Studio v26.11.1 or newer.**
 
 The data from your data sources is what AI Studio sent with your last message. With classic RAG, AI Studio searches your data sources again when you send your next message and replaces this part; with Semantic Search, the AI receives what it finds as the result of its search. Which passages an answer received, its [sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources#sources-in-the-answer) show. You can copy each part on its own, or the whole prompt with "Copy the complete prompt". **Requires AI Studio v26.11.1 or newer.**
 

@@ -103,7 +103,8 @@ CONFIG["DOCUMENT_ANALYSIS_POLICIES"][#CONFIG["DOCUMENT_ANALYSIS_POLICIES"]+1] = 
 - `MinimumProviderConfidence` keeps providers below that level away from this policy.
 - `AllowedToolIds` is a limit, not a preselection: tools that aren't listed can't be used with this policy. An empty or missing list means no tools.
 - `PreselectedProvider` and `PreselectedProfile` preselect a provider or a profile of your configuration.
-- `HidePolicyDefinition = true` shows users only the document selection, not the rules.
+- `HidePolicyDefinition = true` shows users only the document selection, not the rules. This keeps the assistant simple, but it doesn't keep the rules a secret.
+- A chat which continues an analysis gets the whole policy as its system prompt, also with `HidePolicyDefinition = true`, and users can read it there. **Requires AI Studio v26.11.1 or newer.**
 
 The Batch Processing Assistant can use these policies as well.
 

@@ -43,7 +43,7 @@ The result card has two icons:
 
 Below the result, you find:
 
-- "Send to ...": sends the result to another assistant, where it lands in the input field, or to a "New Chat", where you can continue the conversation with the AI.
+- "Send to ...": sends the result to another assistant, where it lands in the input field, or to a "New Chat", where you can continue the conversation with the AI. Most assistants give this chat their role and the settings you chose, so that the AI answers your follow-up questions about the result; see [The system prompt](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#the-system-prompt). **Requires AI Studio v26.11.1 or newer.**
 - "Copy result": copies the result.
 - "Reset": clears the form and the result, and restores the preselected values.
 

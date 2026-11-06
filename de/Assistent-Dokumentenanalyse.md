@@ -50,7 +50,7 @@ Die Analyse erscheint unter dem Formular. „Ergebnis exportieren“ schlägt de
 
 ## Für Administratoren
 
-Ist „Optionen für die Administration anzeigen?“ unter „Einstellungen“ → „App-Einstellungen“ eingeschaltet, kopiert „Regelwerk als Konfigurationsabschnitt exportieren“ das Regelwerk, damit Ihre IT-Abteilung es an alle verteilen kann. „Die Definition des Regelwerks ausblenden, wenn diese über ein Konfigurations-Plugin verteilt wird?“ verbirgt dann die Regeln vor Ihren Kolleginnen und Kollegen. Siehe [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-analysis-policies) (Englisch).
+Ist „Optionen für die Administration anzeigen?“ unter „Einstellungen“ → „App-Einstellungen“ eingeschaltet, kopiert „Regelwerk als Konfigurationsabschnitt exportieren“ das Regelwerk, damit Ihre IT-Abteilung es an alle verteilen kann. „Die Definition des Regelwerks ausblenden, wenn diese über ein Konfigurations-Plugin verteilt wird?“ verbirgt dann die Regeln vor Ihren Kolleginnen und Kollegen. Das hält den Assistenten für sie einfach, macht die Regeln aber nicht geheim: Ein Chat, der eine Analyse fortsetzt, erhält das ganze Regelwerk als System-Prompt, wo Ihre Kolleginnen und Kollegen es lesen können. **Erfordert AI Studio v26.11.1 oder neuer.** Siehe [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-analysis-policies) (Englisch).
 
 ## Wie es weitergeht
 

@@ -11,7 +11,11 @@ The External Retrieval Interface (ERI) lets AI Studio search the data of your or
 
 ## Writing assistant plugins
 
-Assistant plugins are assistants written in Lua, with their own forms and prompts. The [reference for assistant plugins](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/README.md) describes every component, with a [template](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/plugin.lua) and an [example](https://github.com/MindWorkAI/AI-Studio/tree/main/app/MindWork%20AI%20Studio/Plugins/assistants/examples). The Assistant Builder in AI Studio creates such plugins from a description. How organizations approve and roll out plugins is on [[Assistants and Templates|Assistants-and-Templates]].
+Assistant plugins are assistants written in Lua, with their own forms and prompts. The [reference for assistant plugins](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/README.md) describes every component, with a [template](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/plugin.lua) and an [example](https://github.com/MindWorkAI/AI-Studio/tree/main/app/MindWork%20AI%20Studio/Plugins/assistants/examples). The Assistant Builder in AI Studio creates such plugins from a description.
+
+A plugin also decides which system prompt a chat gets when a user sends its result to "New Chat": the default prompt of AI Studio, the system prompt of the plugin, or a prompt written for the chat. Without a choice, the chat gets the default prompt of AI Studio. The reference describes the keys `ChatSystemPrompt` and `CustomChatSystemPrompt` in its section [Continuing in a Chat](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/README.md#continuing-in-a-chat). **Requires AI Studio v26.11.1 or newer.**
+
+How organizations approve and roll out plugins is on [[Assistants and Templates|Assistants-and-Templates]].
 
 ## Describing models
 

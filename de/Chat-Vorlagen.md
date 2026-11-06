@@ -35,7 +35,7 @@ Alles, was eine Vorlage vorauswählt, bleibt im Chat änderbar.
 
 Klicken Sie im Chat auf den Vorlagen-Knopf und wählen Sie eine Vorlage. AI Studio beginnt damit einen neuen Chat. Die vordefinierte Eingabe erscheint im Eingabefeld, und die Dateien der Vorlage sind angehängt.
 
-Um jeden neuen Chat mit einer bestimmten Vorlage zu beginnen, öffnen Sie mit dem Zahnrad die „Chat-Optionen“, schalten „Chat-Optionen vorauswählen?“ ein und wählen unter „Eine Ihrer Chat-Vorlagen vorab auswählen?“.
+Um jeden neuen Chat mit einer bestimmten Vorlage zu beginnen, öffnen Sie mit dem Zahnrad die „Chat-Optionen“, schalten „Chat-Optionen vorauswählen?“ ein und wählen unter „Eine Ihrer Chat-Vorlagen vorab auswählen?“. Ein Chat, den Sie aus dem Ergebnis eines Assistenten starten, nutzt keine Vorlage, auch nicht die vorausgewählte. Versionen vor v26.11.1 zeigen in einem solchen Chat trotzdem die vorausgewählte Vorlage und ihre vordefinierte Nachricht im Eingabefeld an, obwohl die KI die Vorlage nicht erhält.
 
 ## Bearbeiten, löschen und importieren
 

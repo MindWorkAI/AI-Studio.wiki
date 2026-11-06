@@ -43,10 +43,12 @@ Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zu
 Das Auge in der Werkzeugleiste, „Den vollständigen System-Prompt anzeigen, den die KI erhält“, öffnet den System-Prompt des Chats: die Anweisungen, die die KI vor Ihrer Unterhaltung erhält. AI Studio setzt ihn aus bis zu fünf Teilen zusammen und zeigt jeden unter einer eigenen Überschrift, in der Reihenfolge, in der die KI sie liest:
 
 - das aktuelle Datum und die aktuelle Uhrzeit;
-- den Standard-Prompt von AI Studio oder den Prompt Ihrer Chat-Vorlage, der ihn ersetzt;
+- den Standard-Prompt von AI Studio, den Prompt Ihrer Chat-Vorlage, der ihn ersetzt, oder den Prompt eines Assistenten;
 - Daten aus Ihren Datenquellen;
 - Ihr Profil, sofern die Chat-Vorlage Profile erlaubt;
 - die Anweisungen für Ihre Werkzeuge, so formuliert, wie sie für diesen Chat gelten.
+
+Ein Chat, den Sie aus dem Ergebnis eines Assistenten starten, zum Beispiel mit „Senden an …“ und „Neuer Chat“, erhält den Prompt, den der Assistent für ihn wählt: den Standard-Prompt von AI Studio, den System-Prompt des Assistenten oder einen Chat-Prompt, den der Assistent für Ihre Rückfragen schreibt. Ein Chat-Prompt behält die Rolle des Assistenten und Ihre Einstellungen, etwa die Sprache, nicht aber seine Regeln für das Ergebnis, etwa ein festes Format. Die Überschrift dieses Teils nennt den Assistenten, und bei einem Chat-Prompt weist ein Hinweis darunter darauf hin, dass er sich von den Anweisungen unterscheidet, mit denen der Assistent sein Ergebnis erstellt hat. **Erfordert AI Studio v26.11.1 oder neuer.**
 
 Die Daten aus Ihren Datenquellen hat AI Studio mit Ihrer letzten Nachricht gesendet. Bei klassischem RAG durchsucht AI Studio Ihre Datenquellen erneut, wenn Sie Ihre nächste Nachricht senden, und ersetzt diesen Teil; bei der semantischen Suche erhält die KI, was sie findet, als Ergebnis ihrer Suche. Welche Textstellen eine Antwort erhalten hat, zeigen ihre [Quellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen#quellen-in-der-antwort). Jeden Teil können Sie einzeln kopieren, den ganzen Prompt mit „Vollständigen Prompt kopieren“. **Erfordert AI Studio v26.11.1 oder neuer.**
 
