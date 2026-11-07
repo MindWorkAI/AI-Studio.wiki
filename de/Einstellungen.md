@@ -32,6 +32,7 @@ Manche Einstellungen liegen woanders:
 
 - „Sprachverhalten“: der Sprache Ihres Systems folgen oder selbst eine „Sprache“ wählen.
 - „Farbschema“: Ihrem System folgen oder immer hell oder dunkel.
+- „Größe der Benutzeroberfläche auf diesem Bildschirm“: wie groß AI Studio auf dem Bildschirm erscheint, auf dem sein Fenster gerade ist. „Systemskalierung“ richtet sich nach Ihrem Betriebssystem; mit „Benutzerdefiniert“ wählen Sie einen Prozentwert per Schieberegler. Auf dem Bildschirm eines Laptops zeigt „App-Standard“, dort die Voreinstellung, AI Studio auf jedem Laptop in derselben Größe. AI Studio merkt sich die Größe für jeden Bildschirm und wechselt zu ihr, wenn Sie sein Fenster auf einen anderen Bildschirm verschieben. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen folgen immer der Skalierung Ihres Betriebssystems.
 - „Verhalten der Navigationsleiste“: ob sich die Navigationsleiste ausklappt und ob sie Tooltips zeigt.
 - „Startseite“: die Seite, mit der AI Studio öffnet, ab dem nächsten Start.
 - „Rechtschreibprüfung aktivieren?“: Rechtschreibprüfung in allen Eingabefeldern. Je nach System finden Sie Korrekturen per Rechtsklick auf ein Wort.

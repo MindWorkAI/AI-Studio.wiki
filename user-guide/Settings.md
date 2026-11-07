@@ -32,6 +32,7 @@ Some settings live elsewhere:
 
 - "Language behavior": follow the language of your system, or choose a "Language" yourself.
 - "Color theme": follow your system, or always light or dark.
+- "Interface size on this screen": how large AI Studio appears on the screen its window is on. "System scaling" follows your operating system; with "Custom", you choose a percentage with a slider. On the screen of a laptop, "App default", the default there, shows AI Studio in the same size on every laptop. AI Studio remembers the size for each screen and switches to it when you move its window to another screen. **Requires AI Studio v26.11.1 or newer.** Older versions always follow the scaling of your operating system.
 - "Navigation bar behavior": whether the navigation bar expands, and whether it shows tooltips.
 - "Start page": the page AI Studio opens with, from the next start on.
 - "Enable spellchecking?": spellchecking in all input fields. Depending on your system, right-click a word for corrections.
