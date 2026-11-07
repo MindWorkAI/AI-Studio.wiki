@@ -55,7 +55,7 @@ The tool selection is always shown in this assistant: the model can use the sele
 
 ## Options
 
-In "Assistant: Slide Assistant Options", "Preselect Slide Assistant options?" is on from the start. It lets every presentation start with your important aspects, language, audience, occasion, template, footer, maximum of bullet points, empty picture placeholders, layouts for kinds of slides, slides of the template, picture library, minimum confidence, provider, and profile. The title, the content, and the number of slides can't be preselected. "Default tools for this assistant" chooses the tools it starts with.
+In "Assistant: Slide Assistant Options", "Preselect Slide Assistant options?" is on from the start. It lets every presentation start with your important aspects, language, audience, occasion, template, footer, maximum of bullet points, empty picture placeholders, layouts for kinds of slides, slides of the template, picture library, minimum confidence, provider, and profile. The title, the content, and the number of slides can't be preselected. The button at the end of the field "Preselect a PowerPoint template" removes the template again, so the assistant plans an outline only. **Requires AI Studio v26.11.1 or newer.** "Default tools for this assistant" chooses the tools it starts with.
 
 Your organization may preselect its template and picture library for you. If they can't be reached, for example, because a network drive is offline, the assistant says so and plans without them. For IT departments, see [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-slide-assistant-in-your-corporate-design).
 
