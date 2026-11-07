@@ -34,7 +34,7 @@ In the chat itself, you find the same functions in the toolbar, see [[Using the 
 
 "Configure your workspaces" opens "Your Workspaces Configuration":
 
-- "Workspace behavior": "Store chats automatically", the default, saves a chat as soon as you send its first message. With "Store chats manually", you save with "Save chat", and AI Studio asks before you leave unsaved changes. "Disable workspaces" hides the workspace list.
+- "Workspace behavior": "Store chats automatically", the default, saves a chat as soon as you send its first message. With "Store chats manually", you save with "Save chat", and AI Studio asks before you leave unsaved changes. "Disable workspaces" hides the workspace list and stores no chats: a chat is gone once you leave it. In both modes, AI Studio also asks before you leave a chat whose answer is still being written, and stops that answer. **Requires AI Studio v26.11.1 or newer.** Older versions stored chats in both modes anyway; once you use workspaces again, chats stored this way outside a workspace appear among your disappearing chats.
 - "Workspace maintenance": when AI Studio deletes disappearing chats, after 7 days up to one year, or never.
 - "Workspace display behavior": whether the list appears as an overlay over the chat, as a sidebar you can hide, which is the default, or as a sidebar that is always visible.
 

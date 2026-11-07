@@ -34,7 +34,7 @@ Im Chat selbst finden Sie dieselben Funktionen in der Werkzeugleiste, siehe [[De
 
 „Arbeitsbereiche konfigurieren“ öffnet „Konfiguration Ihrer Arbeitsbereiche“:
 
-- „Arbeitsbereich-Verhalten“: „Chats automatisch speichern“, die Voreinstellung, speichert einen Chat, sobald Sie seine erste Nachricht senden. Mit „Chats manuell speichern“ speichern Sie mit „Chat speichern“, und AI Studio fragt nach, bevor Sie ungespeicherte Änderungen verlassen. „Arbeitsbereiche deaktivieren“ blendet die Liste der Arbeitsbereiche aus.
+- „Arbeitsbereich-Verhalten“: „Chats automatisch speichern“, die Voreinstellung, speichert einen Chat, sobald Sie seine erste Nachricht senden. Mit „Chats manuell speichern“ speichern Sie mit „Chat speichern“, und AI Studio fragt nach, bevor Sie ungespeicherte Änderungen verlassen. „Arbeitsbereiche deaktivieren“ blendet die Liste der Arbeitsbereiche aus und speichert keine Chats: Ein Chat ist weg, sobald Sie ihn verlassen. In beiden Modi fragt AI Studio auch nach, bevor Sie einen Chat verlassen, dessen Antwort noch geschrieben wird, und stoppt diese Antwort. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen speicherten Chats in beiden Modi trotzdem; sobald Sie wieder Arbeitsbereiche nutzen, erscheinen so gespeicherte Chats außerhalb eines Arbeitsbereichs unter Ihren selbstlöschenden Chats.
 - „Arbeitsbereich-Wartung“: wann AI Studio selbstlöschende Chats löscht, nach 7 Tagen bis zu einem Jahr oder nie.
 - „Verhalten der Arbeitsbereichs-Anzeige“: ob die Liste als Overlay über dem Chat erscheint, als Seitenleiste, die Sie ausblenden können, was die Voreinstellung ist, oder als Seitenleiste, die immer sichtbar ist.
 
