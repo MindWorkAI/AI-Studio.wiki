@@ -28,6 +28,8 @@ Click "Add Provider" and fill in the dialog from top to bottom:
 
 Click "Add" to save the provider. To change it later, use "Edit"; the button then reads "Update".
 
+Hetzner moved its service to a new address on November 10, 2026. Since then, "Hetzner (Experimental)" works only with AI Studio v26.11.1 or newer. After the update, your Hetzner providers work again without any change.
+
 ## Expert settings
 
 "Show Expert Settings" reveals settings for special cases. Wrong values can break the model, so change them only when you know what the model can do:

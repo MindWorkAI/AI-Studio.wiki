@@ -28,6 +28,8 @@ Klicken Sie auf „Anbieter hinzufügen“ und füllen Sie den Dialog von oben n
 
 Mit „Hinzufügen“ speichern Sie den Anbieter. Um ihn später zu ändern, nutzen Sie „Bearbeiten“; der Knopf heißt dann „Aktualisieren“.
 
+Hetzner hat seinen Dienst am 10. November 2026 unter eine neue Adresse verlegt. Seitdem funktioniert „Hetzner (Experimental)“ nur noch mit AI Studio v26.11.1 oder neuer. Nach dem Update funktionieren Ihre Hetzner-Anbieter wieder, ohne dass Sie etwas ändern müssen.
+
 ## Experten-Einstellungen
 
 „Experten-Einstellungen anzeigen“ blendet Einstellungen für Sonderfälle ein. Falsche Werte können das Modell unbrauchbar machen; ändern Sie sie also nur, wenn Sie wissen, was das Modell kann:
