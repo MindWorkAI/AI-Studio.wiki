@@ -44,6 +44,8 @@ The model first lists the files of the server, then writes them one at a time, a
 
 AI Studio writes only inside the base directory. When you generate again, it first deletes the files it wrote last time; your own files stay, unless the model writes a file with the same name. It doesn't ask before it writes or deletes. Therefore, keep the base directory in a Git repository, and commit or revert all changes before each run.
 
+When AI Studio doesn't write a file, it tells you which one and why: its path leads outside the base directory, the answer of the model holds no complete code block for it, or writing failed, in which case the log names the reason. It still writes the other files. When AI Studio can't read the list of files in the answer, it creates no files and leaves those of the last run as they are; try again. **Requires AI Studio v26.11.1 or newer.** Older versions mention such files only in the log.
+
 ## Options
 
 In "Assistant: ERI Server Options", "Preselect ERI server options?" enables presets and auto-save, and lets you choose a minimum confidence and a profile. The other settings live in the presets of the assistant.

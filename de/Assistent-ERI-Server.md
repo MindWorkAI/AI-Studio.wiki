@@ -44,6 +44,8 @@ Das Modell listet zuerst die Dateien des Servers auf, schreibt sie dann einzeln 
 
 AI Studio schreibt nur innerhalb des Basisverzeichnisses. Erzeugen Sie erneut, löscht es zuerst die Dateien, die es beim letzten Mal geschrieben hat; Ihre eigenen Dateien bleiben, es sei denn, das Modell schreibt eine Datei mit demselben Namen. Vor dem Schreiben oder Löschen fragt AI Studio nicht nach. Führen Sie das Basisverzeichnis darum in einem Git-Repository und committen oder verwerfen Sie alle Änderungen vor jedem Durchlauf.
 
+Schreibt AI Studio eine Datei nicht, nennt es Ihnen die Datei und den Grund: Ihr Pfad führt aus dem Basisverzeichnis hinaus, die Antwort des Modells enthält keinen vollständigen Codeblock für sie, oder das Schreiben ist fehlgeschlagen; den Grund dafür nennt dann das Protokoll. Die übrigen Dateien schreibt es trotzdem. Kann AI Studio die Liste der Dateien in der Antwort nicht lesen, legt es keine Dateien an und lässt die des letzten Durchlaufs, wie sie sind; versuchen Sie es dann erneut. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen vermerken solche Dateien nur im Protokoll.
+
 ## Optionen
 
 In „Assistent: ERI-Serveroptionen“ ermöglicht „ERI-Serveroptionen vorauswählen?“ Voreinstellungen und automatisches Speichern und lässt Sie ein Mindestvertrauen und ein Profil wählen. Die übrigen Einstellungen liegen in den Voreinstellungen des Assistenten.
