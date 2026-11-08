@@ -9,6 +9,7 @@ AI Studio backs up all your data into one file and restores it, for example, on 
 - Your own plugins.
 - The indexes of your data sources and the transcripts of your recordings.
 - Your visual briefings.
+- Your preparations in the BeyondFacts Lab. **Requires AI Studio v26.11.2 or newer.**
 
 A backup leaves out:
 

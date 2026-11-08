@@ -10,7 +10,7 @@ Hide the built-in assistants your organization doesn't need:
 CONFIG["SETTINGS"]["DataApp.HiddenAssistants"] = { "BIAS_DAY_ASSISTANT", "JOB_POSTING_ASSISTANT" }
 ```
 
-The values are `GRAMMAR_SPELLING_ASSISTANT`, `ICON_FINDER_ASSISTANT`, `REWRITE_ASSISTANT`, `PROMPT_OPTIMIZER_ASSISTANT`, `TRANSLATION_ASSISTANT`, `AGENDA_ASSISTANT`, `CODING_ASSISTANT`, `TEXT_SUMMARIZER_ASSISTANT`, `SWOT_ANALYSIS_ASSISTANT`, `EMAIL_ASSISTANT`, `LEGAL_CHECK_ASSISTANT`, `SYNONYMS_ASSISTANT`, `MY_TASKS_ASSISTANT`, `JOB_POSTING_ASSISTANT`, `BIAS_DAY_ASSISTANT`, `ERI_ASSISTANT`, `DOCUMENT_ANALYSIS_ASSISTANT`, `SLIDE_BUILDER_ASSISTANT`, `LOG_VIEWER_ASSISTANT`, `VISUAL_BRIEFING_ASSISTANT`, `BATCH_PROCESSING_ASSISTANT`, and `I18N_ASSISTANT`. The list is always locked, and a configuration with a higher priority replaces it as a whole.
+The values are `GRAMMAR_SPELLING_ASSISTANT`, `ICON_FINDER_ASSISTANT`, `REWRITE_ASSISTANT`, `PROMPT_OPTIMIZER_ASSISTANT`, `TRANSLATION_ASSISTANT`, `AGENDA_ASSISTANT`, `CODING_ASSISTANT`, `TEXT_SUMMARIZER_ASSISTANT`, `SWOT_ANALYSIS_ASSISTANT`, `EMAIL_ASSISTANT`, `LEGAL_CHECK_ASSISTANT`, `SYNONYMS_ASSISTANT`, `MY_TASKS_ASSISTANT`, `JOB_POSTING_ASSISTANT`, `BIAS_DAY_ASSISTANT`, `ERI_ASSISTANT`, `DOCUMENT_ANALYSIS_ASSISTANT`, `SLIDE_BUILDER_ASSISTANT`, `LOG_VIEWER_ASSISTANT`, `VISUAL_BRIEFING_ASSISTANT`, `BATCH_PROCESSING_ASSISTANT`, `BEYOND_FACTS_LAB_ASSISTANT` (requires AI Studio v26.11.2 or newer), and `I18N_ASSISTANT`. The list is always locked, and a configuration with a higher priority replaces it as a whole.
 
 ### Preview features
 
@@ -27,6 +27,7 @@ CONFIG["SETTINGS"]["DataApp.EnabledPreviewFeatures"] = { "PRE_RAG_2024", "PRE_VI
 | `PRE_VISUAL_BRIEFING_ASSISTANT_2026` | The Visual Briefing Assistant (beta) |
 | `PRE_MAILBOXES_2026` | Mailboxes as data sources (prototype); needs `PRE_RAG_2024` as well |
 | `PRE_MATHEMATICS_2026` | The tool collection `mathematics` (prototype), see [Tools and Web Access](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access). **Requires AI Studio v26.11.1 or newer.** |
+| `PRE_BEYOND_FACTS_LAB_2026` | The BeyondFacts Lab (prototype), see [The BeyondFacts Lab](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-beyondfacts-lab). **Requires AI Studio v26.11.2 or newer.** |
 
 ### Minimum confidence of assistants
 
@@ -39,8 +40,19 @@ Every assistant has settings of its own, behind the gear on its tile, including 
 | Prompt Optimizer | `DataPromptOptimizer.MinimumProviderConfidence` | Only while `DataPromptOptimizer.PreselectOptions` is `true`; lock that as well. **Requires AI Studio v26.11.1 or newer.** |
 | Visual Briefing | `DataVisualBriefing.MinimumProviderConfidence` | Always |
 | Document Analysis | `MinimumProviderConfidence` in each policy, see below | Always for that policy |
+| BeyondFacts Lab | `DataBeyondFactsLab.MinimumProviderConfidence` | Always, but never below `MEDIUM`, see below. **Requires AI Studio v26.11.2 or newer.** |
 
 For every other assistant, use the global minimum, see [[Confidence and Data Security|Confidence-and-Data-Security]]. The example plugin lists further preselections of these assistants, such as their default provider or the output language.
+
+### The BeyondFacts Lab
+
+**Requires AI Studio v26.11.2 or newer.** The BeyondFacts Lab guides researchers step by step through the preparation of a challenging appearance, such as a panel discussion or an interview; see [[BeyondFacts Lab|Assistant-BeyondFacts-Lab]]. It is a prototype: users see it only when they may choose prototypes and switch on `PRE_BEYOND_FACTS_LAB_2026`. Its preparations usually hold unpublished research, so the lab never accepts a provider below the confidence `MEDIUM`. You can manage these settings:
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataBeyondFactsLab.MinimumProviderConfidence` | A confidence level; a value below `MEDIUM` has no effect, and `HIGH` leaves only self-hosted models in the built-in confidence schemes | `MEDIUM` |
+| `DataBeyondFactsLab.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`, which new preparations start with | none |
+| `DataBeyondFactsLab.AddressForm` | `FORMAL` or `INFORMAL`: how the lab addresses users in languages with a formal and an informal address, such as German | `FORMAL` |
 
 ## Chat templates
 

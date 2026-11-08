@@ -44,6 +44,7 @@
   - [[Visual Briefing (beta)|Assistant-Visual-Briefing]]
 - Learning
   - [[Bias of the Day|Assistant-Bias-of-the-Day]]
+  - [[BeyondFacts Lab (prototype)|Assistant-BeyondFacts-Lab]]
 - Software Engineering
   - [[Coding|Assistant-Coding]]
   - [[ERI Server (beta)|Assistant-ERI-Server]]

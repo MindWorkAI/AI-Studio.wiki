@@ -1,0 +1,59 @@
+Deutsch: [[Assistent BeyondFacts Lab|Assistent-BeyondFacts-Lab]]
+
+**Requires AI Studio v26.11.2 or newer.** The "BeyondFacts Lab" (prototype) helps researchers prepare step by step for a challenging appearance, such as a panel discussion, an interview, or a hearing. Each event gets a preparation of its own, which leads you through seven steps and shows you which key details are still missing. Lara Wüster of the Technical University of Munich (TUM) designed the concept and the content of the lab.
+
+## Switching it on
+
+The lab is a prototype, so switch it on first. In "Settings" → "App Options":
+
+1. Under "Preview feature visibility", choose "Show also prototype features: these are works in progress; expect bugs and missing features".
+2. Under "Select preview features", choose "BeyondFacts Lab: Prepare for challenging conversations about your research, step by step".
+
+Its tile then appears under "Learning". See also [[What AI Studio Offers|What-AI-Studio-Offers]].
+
+## The notes
+
+When you open the lab for the first time, it shows notes on data protection and on how to read its results. Confirm them with "I have read the notes". The notes appear again whenever their text changes, and after you switch AI Studio to another language.
+
+## Preparations
+
+The lab keeps one preparation for each event. "Your preparations" lists them, with the time of their last change, and marks those with "Details missing":
+
+- "New preparation" asks for a name, such as the title of a panel discussion.
+- "Rename" and "Delete" act on the open preparation. Deleting removes the preparation with everything in it for good.
+- "The event has taken place" marks the event as over. The lab shows the date on which you switched it on.
+
+AI Studio saves every change at once, in the folder `beyondFactsLab` of its data folder. Backups of AI Studio include it; see [[Backup and Restore|Backup-and-Restore]].
+
+When AI Studio can't read a preparation, for example because a newer version of AI Studio stored it, the list shows it as unavailable. AI Studio leaves its files unchanged, and you can delete it.
+
+## The seven steps
+
+A preparation has seven steps, which you can open in any order:
+
+| Step | What it is about |
+|---|---|
+| "Event details" | What the event is about, for whom, and what you were asked to contribute |
+| "Knowledge and uncertainty" | What you know for sure, what is uncertain, and where your expertise ends |
+| "Goals and role" | What you want to achieve, and in which role you speak |
+| "Values and perspectives" | What matters to you, what touches you, and what moves others |
+| "Strategy" | How you convey evidence, trade-offs between values, and open questions |
+| "Test situation" | Critical questions and opposing positions to play through |
+| "Results and materials" | What you take away from your preparation |
+
+Under "Your details", each step asks for what it needs, mostly in text fields; some steps offer suggestions or a choice, such as the "Type of questions" in the test situation. You can leave any field empty. Fields marked with * are key details: while one of them is empty, the step shows "Details missing".
+
+## Options
+
+The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
+
+- "Form of address": how the lab addresses you in languages with a formal and an informal address, such as German. It starts with "Formal address (Sie in German)".
+- "Select a minimum confidence level": your preparations usually contain unpublished research, so the lab accepts only providers with at least the confidence "Medium", whatever you choose here. You can raise the minimum, for example, to use only self-hosted models; see [[Provider Confidence|Provider-Confidence]].
+- "Preselected provider": the provider that new preparations start with.
+
+Your organization may set these options for you.
+
+## Where to go next
+
+- [[Assistants]]
+- [[Provider Confidence|Provider-Confidence]]

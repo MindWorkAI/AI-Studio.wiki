@@ -44,6 +44,7 @@
   - [[Visuelle Briefings (Beta)|Assistent-Visuelle-Briefings]]
 - Lernen
   - [[Vorurteil des Tages|Assistent-Vorurteil-des-Tages]]
+  - [[BeyondFacts Lab (Prototyp)|Assistent-BeyondFacts-Lab]]
 - Software-Entwicklung
   - [[Programmieren|Assistent-Programmieren]]
   - [[ERI-Server (Beta)|Assistent-ERI-Server]]

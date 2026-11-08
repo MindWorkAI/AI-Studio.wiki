@@ -36,6 +36,7 @@ Assistants handle common tasks without you writing a prompt. You fill in a form,
 | | [Slide Assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Slide-Assistant) | Turns texts and documents into slides, also as a PowerPoint file in the design of your template. |
 | | [Visual Briefing (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Visual-Briefing) | Turns documents, data, images, audio, and video into an interactive briefing for your audience. |
 | Learning | [Bias of the Day](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Bias-of-the-Day) | Introduces you to one cognitive bias every day. |
+| | [BeyondFacts Lab (prototype)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab) | Helps researchers prepare step by step for a challenging appearance, such as a panel discussion. **Requires AI Studio v26.11.2 or newer.** |
 | Software Engineering | [Coding](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Coding) | Helps you write and debug code. |
 | | [ERI Server (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-ERI-Server) | Generates a server that connects your organization's data to AI Studio. |
 | AI Studio Development | [Localization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Localization) | Translates the texts of AI Studio into other languages. |
