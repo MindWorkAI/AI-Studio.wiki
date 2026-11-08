@@ -52,7 +52,7 @@ For every other assistant, use the global minimum, see [[Confidence and Data Sec
 |---|---|---|
 | `DataBeyondFactsLab.MinimumProviderConfidence` | A confidence level; a value below `MEDIUM` has no effect, and `HIGH` leaves only self-hosted models in the built-in confidence schemes | `MEDIUM` |
 | `DataBeyondFactsLab.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`, which new preparations start with | none |
-| `DataBeyondFactsLab.AddressForm` | `FORMAL` or `INFORMAL`: how the lab addresses users in languages with a formal and an informal address, such as German | `FORMAL` |
+| `DataBeyondFactsLab.AddressForm` | `FORMAL` or `INFORMAL`: how the lab addresses users in languages with a formal and an informal address, such as German; in a language with one form of address only, such as English, it has no effect, and the options of the lab do not show it | `FORMAL` |
 
 ## Chat templates
 

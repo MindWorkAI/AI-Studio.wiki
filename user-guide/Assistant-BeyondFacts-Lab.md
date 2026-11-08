@@ -47,7 +47,7 @@ Under "Your details", each step asks for what it needs, mostly in text fields; s
 
 The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
 
-- "Form of address": how the lab addresses you in languages with a formal and an informal address, such as German. It starts with "Formal address (Sie in German)".
+- "Form of address": whether the lab addresses you formally or informally. The option shows only when AI Studio speaks a language with both forms of address, such as German. It starts with the formal address; when you switch, all texts of the lab change right away.
 - "Select a minimum confidence level": your preparations usually contain unpublished research, so the lab accepts only providers with at least the confidence "Medium", whatever you choose here. You can raise the minimum, for example, to use only self-hosted models; see [[Provider Confidence|Provider-Confidence]].
 - "Preselected provider": the provider that new preparations start with.
 

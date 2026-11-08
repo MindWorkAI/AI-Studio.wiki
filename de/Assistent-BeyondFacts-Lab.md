@@ -47,7 +47,7 @@ Unter „Ihre Angaben“ fragt jeder Schritt, was er braucht, meist in Textfelde
 
 Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen für das BeyondFacts Lab“:
 
-- „Anrede“: wie das Lab Sie in Sprachen anspricht, die eine formelle und eine informelle Anrede kennen, etwa im Deutschen. Zu Beginn steht sie auf „Formelle Anrede (Sie)“.
+- „Anrede“: ob das Lab Sie siezt oder duzt. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Zu Beginn steht sie auf „Formelle Anrede (Sie)“; wählen Sie „Informelle Anrede (du)“, wechseln alle Texte des Labs sofort zum Du.
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Ihre Vorbereitungen enthalten meist unveröffentlichte Forschung, darum akzeptiert das Lab nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“, gleich, was Sie hier wählen. Sie können die Untergrenze anheben, etwa um nur selbst gehostete Modelle zu verwenden; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
 - „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen beginnen.
 
