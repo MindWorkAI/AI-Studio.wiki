@@ -53,7 +53,7 @@ The model also needs a context window of at least 32,000 tokens, because the gui
 
 Below "Your details", each step has a "Conversation" with the lab. It asks about your preparation along the guide "(Geistes-)Wissenschaft im öffentlichen Diskurs" by Lara Wüster:
 
-- "Start the conversation" lets the lab begin: it takes up what your details already say and asks for what is missing. You can also write first, under "Your message", and then choose "Send".
+- "Start the conversation" lets the lab begin: it takes up what your details already say and asks for what is missing. You can also write first, under "Your message", and send it as in the chat: with the arrow at the end of the field, or with the "Shortcut to send input" of the "Chat Options".
 - "Stop" ends the answer the lab is writing.
 - "Start over" deletes the conversation of the step after asking you. Your details stay as they are.
 - You can copy each message, and export each answer of the lab ("Export message").

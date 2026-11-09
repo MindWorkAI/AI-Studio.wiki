@@ -53,7 +53,7 @@ Das Modell braucht außerdem ein Kontextfenster von mindestens 32.000 Token, wei
 
 Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es fragt Sie entlang des Leitfadens „(Geistes-)Wissenschaft im öffentlichen Diskurs“ von Lara Wüster zu Ihrer Vorbereitung:
 
-- Mit „Gespräch beginnen“ eröffnet das Lab: Es greift auf, was Ihre Angaben schon sagen, und fragt nach dem, was fehlt. Sie können auch zuerst schreiben, unter „Ihre Nachricht“, und dann „Senden“ wählen.
+- Mit „Gespräch beginnen“ eröffnet das Lab: Es greift auf, was Ihre Angaben schon sagen, und fragt nach dem, was fehlt. Sie können auch zuerst schreiben, unter „Ihre Nachricht“, und wie im Chat senden: mit dem Pfeil am Ende des Felds oder mit der „Tastenkombination zum Senden der Eingabe“ aus den „Chat-Optionen“.
 - „Stoppen“ beendet die Antwort, die das Lab gerade schreibt.
 - „Neu beginnen“ löscht nach einer Rückfrage das Gespräch des Schritts. Ihre Angaben bleiben unverändert.
 - Sie können jede Nachricht kopieren und jede Antwort des Labs exportieren („Nachricht exportieren“).
