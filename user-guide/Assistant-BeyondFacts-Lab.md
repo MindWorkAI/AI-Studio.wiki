@@ -64,9 +64,9 @@ The model also needs a context window of at least 32,000 tokens, because the gui
 
 ## Material
 
-Beside the steps, or below them in a narrow window, the area "Material" holds documents for your preparation, such as notes, a talk draft, a paper, or the invitation. Material applies to all steps: the lab reads it in every conversation of the preparation and asks you about it.
+Beside the steps, the area "Material" holds documents for your preparation, such as notes, a talk draft, a paper, or the invitation. It stays in view while you scroll through a conversation; in a narrow window, it stands below the step. Material applies to all steps: the lab reads it in every conversation of the preparation and asks you about it.
 
-- Drag documents onto the area, or click the paperclip and choose them. The lab takes documents such as PDF, Word, Excel, PowerPoint, OpenDocument, Markdown, and text files, up to 100 MB each.
+- Drag documents anywhere onto the page of the lab, or click the paperclip in the area and choose them. The lab takes documents such as PDF, Word, Excel, PowerPoint, OpenDocument, Markdown, and text files, up to 100 MB each.
 - The lab reads each document once, when you add it, and keeps its text in the preparation. A later change to the document on your computer doesn't reach the lab: remove the material and add the document again. A document whose content the material holds already, the lab doesn't add twice.
 - Under each material, the list shows its size and the day you added it. "Some parts of it could not be read." means that the lab got only part of its text.
 - AI Studio removes hidden instructions from the text before the lab reads it, as it does for attachments, see [Protection against prompt injection](https://github.com/MindWorkAI/AI-Studio/wiki/Privacy-and-Security#protection-against-prompt-injection). "Suspicious passages removed: …" says how many passages it removed.

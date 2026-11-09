@@ -64,9 +64,9 @@ Das Modell braucht außerdem ein Kontextfenster von mindestens 32.000 Token, wei
 
 ## Material
 
-Neben den Schritten, in einem schmalen Fenster darunter, nimmt der Bereich „Material“ Dokumente für Ihre Vorbereitung auf, etwa Notizen, einen Vortragstext, ein Paper oder die Einladung. Material gilt für alle Schritte: Das Lab liest es in jedem Gespräch der Vorbereitung mit und stellt Ihnen Fragen dazu.
+Neben den Schritten nimmt der Bereich „Material“ Dokumente für Ihre Vorbereitung auf, etwa Notizen, einen Vortragstext, ein Paper oder die Einladung. Er bleibt sichtbar, während Sie durch ein Gespräch scrollen; in einem schmalen Fenster steht er unter dem Schritt. Material gilt für alle Schritte: Das Lab liest es in jedem Gespräch der Vorbereitung mit und stellt Ihnen Fragen dazu.
 
-- Ziehen Sie Dokumente auf den Bereich, oder klicken Sie auf die Büroklammer und wählen Sie sie aus. Das Lab nimmt Dokumente wie PDF-, Word-, Excel-, PowerPoint-, OpenDocument-, Markdown- und Textdateien an, jeweils bis 100 MB.
+- Ziehen Sie Dokumente an eine beliebige Stelle der Seite des Labs, oder klicken Sie im Bereich auf die Büroklammer und wählen Sie sie aus. Das Lab nimmt Dokumente wie PDF-, Word-, Excel-, PowerPoint-, OpenDocument-, Markdown- und Textdateien an, jeweils bis 100 MB.
 - Das Lab liest jedes Dokument einmal, wenn Sie es hinzufügen, und bewahrt seinen Text in der Vorbereitung auf. Ändern Sie das Dokument auf Ihrem Rechner später, erfährt das Lab davon nichts: Entfernen Sie das Material, und fügen Sie das Dokument erneut hinzu. Ein Dokument, dessen Inhalt das Material schon enthält, fügt das Lab nicht doppelt hinzu.
 - Unter jedem Material zeigt die Liste seine Größe und den Tag, an dem Sie es hinzugefügt haben. „Einige Teile davon konnten nicht gelesen werden.“ bedeutet, dass das Lab nur einen Teil seines Texts erhalten hat.
 - AI Studio entfernt versteckte Anweisungen aus dem Text, bevor das Lab ihn liest, wie bei Anhängen, siehe [Schutz vor Prompt Injection](https://github.com/MindWorkAI/AI-Studio/wiki/Datenschutz-und-Sicherheit#schutz-vor-prompt-injection). „Verdächtige Passagen entfernt: …“ sagt, wie viele Passagen es entfernt hat.
