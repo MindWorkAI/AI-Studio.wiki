@@ -1,6 +1,6 @@
 Deutsch: [[Assistent BeyondFacts Lab|Assistent-BeyondFacts-Lab]]
 
-**Requires AI Studio v26.11.2 or newer.** The "BeyondFacts Lab" (prototype) helps researchers prepare step by step for a challenging appearance, such as a panel discussion, an interview, or a hearing. Each event gets a preparation of its own, which leads you through seven steps and shows you which key details are still missing. Lara Wüster of the Technical University of Munich (TUM) designed the concept and the content of the lab.
+**Requires AI Studio v26.11.2 or newer.** The "BeyondFacts Lab" (prototype) helps researchers prepare step by step for a challenging appearance, such as a panel discussion, an interview, or a hearing. Each event gets a preparation of its own, which leads you through seven steps and shows you which key details are still missing. In each step, the lab guides you with questions in a conversation. Lara Wüster of the Technical University of Munich (TUM) designed the concept and the content of the lab.
 
 ## Switching it on
 
@@ -43,13 +43,36 @@ A preparation has seven steps, which you can open in any order:
 
 Under "Your details", each step asks for what it needs, mostly in text fields; some steps offer suggestions or a choice, such as the "Type of questions" in the test situation. You can leave any field empty. Fields marked with * are key details: while one of them is empty, the step shows "Details missing".
 
+## The provider
+
+Above the steps, "Provider" chooses the AI which holds the conversations of the preparation. The lab remembers your choice for each preparation. The list offers only providers with at least the confidence "Medium"; see "Select a minimum confidence level" under [Options](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#options).
+
+The model also needs a context window of at least 32,000 tokens, because the guide of the lab alone takes about 20,000. The lab refuses a smaller model and asks you to select another provider. A model whose context window AI Studio doesn't know is accepted; you can enter its window under "Override Model Limits", see [[Providers and Models|Providers-and-Models]].
+
+## The conversation
+
+Below "Your details", each step has a "Conversation" with the lab. It asks about your preparation along the guide "(Geistes-)Wissenschaft im öffentlichen Diskurs" by Lara Wüster:
+
+- "Start the conversation" lets the lab begin: it takes up what your details already say and asks for what is missing. You can also write first, under "Your message", and then choose "Send".
+- "Stop" ends the answer the lab is writing.
+- "Start over" deletes the conversation of the step after asking you. Your details stay as they are.
+- You can copy each message, and export each answer of the lab ("Export message").
+
+Each step keeps its conversation, so you can continue it later. Deleting the preparation deletes its conversations as well.
+
+**What the lab knows.** With every message, the lab reads your details of all steps, so a change under "Your details" counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. The lab neither searches the web nor reads web pages or your data sources, and it uses no profile. What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
+
+**Language.** The lab answers in the language of AI Studio, or in the language you write in. In German, it addresses you as "Form of address" sets, see [Options](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#options).
+
+**Length.** Below the conversation, the lab shows how many tokens of the context window of the model it takes. Once it takes most of the window, the lab warns you that you'll soon have to start over. Once the window is full, the lab stops sending: start the conversation over, or select a provider whose model reads more at once. When AI Studio doesn't know the context window of the model, the lab shows only the tokens of the conversation.
+
 ## Options
 
 The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
 
 - "Form of address": whether the lab addresses you formally or informally. The option shows only when AI Studio speaks a language with both forms of address, such as German. It starts with the formal address; when you switch, all texts of the lab change right away.
 - "Select a minimum confidence level": your preparations usually contain unpublished research, so the lab accepts only providers with at least the confidence "Medium", whatever you choose here. You can raise the minimum, for example, to use only self-hosted models; see [[Provider Confidence|Provider-Confidence]].
-- "Preselected provider": the provider that new preparations start with.
+- "Preselected provider": the provider that new preparations start with. A preparation keeps the provider you select for it, as long as its confidence suffices.
 
 Your organization may set these options for you.
 

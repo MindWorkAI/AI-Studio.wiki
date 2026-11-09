@@ -1,6 +1,6 @@
 English: [[Assistant BeyondFacts Lab|Assistant-BeyondFacts-Lab]]
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Das „BeyondFacts Lab“ (Prototyp) hilft Forschenden, sich Schritt für Schritt auf einen herausfordernden Auftritt vorzubereiten, etwa eine Podiumsdiskussion, ein Interview oder eine Anhörung. Jede Veranstaltung bekommt eine eigene Vorbereitung, die Sie durch sieben Schritte führt und Ihnen zeigt, welche wichtigen Angaben noch fehlen. Konzept und Inhalte des Labs stammen von Lara Wüster von der Technischen Universität München (TUM).
+**Erfordert AI Studio v26.11.2 oder neuer.** Das „BeyondFacts Lab“ (Prototyp) hilft Forschenden, sich Schritt für Schritt auf einen herausfordernden Auftritt vorzubereiten, etwa eine Podiumsdiskussion, ein Interview oder eine Anhörung. Jede Veranstaltung bekommt eine eigene Vorbereitung, die Sie durch sieben Schritte führt und Ihnen zeigt, welche wichtigen Angaben noch fehlen. In jedem Schritt führt Sie das Lab in einem Gespräch mit Fragen. Konzept und Inhalte des Labs stammen von Lara Wüster von der Technischen Universität München (TUM).
 
 ## Einschalten
 
@@ -43,13 +43,36 @@ Eine Vorbereitung hat sieben Schritte, die Sie in beliebiger Reihenfolge öffnen
 
 Unter „Ihre Angaben“ fragt jeder Schritt, was er braucht, meist in Textfeldern; manche Schritte bieten Vorschläge oder eine Auswahl, etwa die „Art der Fragen“ in der Testsituation. Sie können jedes Feld leer lassen. Mit * markierte Felder sind wichtige Angaben: Solange eines davon leer ist, zeigt der Schritt „Angaben fehlen“.
 
+## Der Anbieter
+
+Über den Schritten wählen Sie unter „Anbieter“ die KI, die die Gespräche der Vorbereitung führt. Das Lab merkt sich Ihre Wahl für jede Vorbereitung. Die Liste bietet nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“ an; siehe „Wählen Sie ein minimales Vertrauensniveau aus“ unter [Optionen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#optionen).
+
+Das Modell braucht außerdem ein Kontextfenster von mindestens 32.000 Token, weil allein der Leitfaden des Labs etwa 20.000 umfasst. Ein kleineres Modell lehnt das Lab ab und bittet Sie, einen anderen Anbieter auszuwählen. Ein Modell, dessen Kontextfenster AI Studio nicht kennt, akzeptiert es; Sie können sein Fenster unter „Modellbeschränkungen überschreiben“ eintragen, siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+
+## Das Gespräch
+
+Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es fragt Sie entlang des Leitfadens „(Geistes-)Wissenschaft im öffentlichen Diskurs“ von Lara Wüster zu Ihrer Vorbereitung:
+
+- Mit „Gespräch beginnen“ eröffnet das Lab: Es greift auf, was Ihre Angaben schon sagen, und fragt nach dem, was fehlt. Sie können auch zuerst schreiben, unter „Ihre Nachricht“, und dann „Senden“ wählen.
+- „Stoppen“ beendet die Antwort, die das Lab gerade schreibt.
+- „Neu beginnen“ löscht nach einer Rückfrage das Gespräch des Schritts. Ihre Angaben bleiben unverändert.
+- Sie können jede Nachricht kopieren und jede Antwort des Labs exportieren („Nachricht exportieren“).
+
+Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen können. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Gespräche.
+
+**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten; eine Änderung unter „Ihre Angaben“ zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Das Lab sucht nicht im Web und liest weder Webseiten noch Ihre Datenquellen, und es verwendet kein Profil. Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
+
+**Sprache.** Das Lab antwortet in der Sprache von AI Studio oder in der Sprache, in der Sie schreiben. Auf Deutsch spricht es Sie so an, wie es die „Anrede“ festlegt, siehe [Optionen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#optionen).
+
+**Länge.** Unter dem Gespräch zeigt das Lab, wie viele Token des Kontextfensters des Modells es belegt. Belegt es den größten Teil, warnt das Lab Sie, dass Sie es bald neu beginnen müssen. Ist das Fenster voll, sendet das Lab nicht mehr: Beginnen Sie das Gespräch neu, oder wählen Sie einen Anbieter, dessen Modell mehr auf einmal verarbeitet. Kennt AI Studio das Kontextfenster des Modells nicht, zeigt das Lab nur die Token des Gesprächs.
+
 ## Optionen
 
 Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen für das BeyondFacts Lab“:
 
 - „Anrede“: ob das Lab Sie siezt oder duzt. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Zu Beginn steht sie auf „Formelle Anrede (Sie)“; wählen Sie „Informelle Anrede (du)“, wechseln alle Texte des Labs sofort zum Du.
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Ihre Vorbereitungen enthalten meist unveröffentlichte Forschung, darum akzeptiert das Lab nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“, gleich, was Sie hier wählen. Sie können die Untergrenze anheben, etwa um nur selbst gehostete Modelle zu verwenden; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
-- „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen beginnen.
+- „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen beginnen. Eine Vorbereitung behält den Anbieter, den Sie für sie auswählen, solange sein Vertrauensniveau ausreicht.
 
 Ihre Organisation kann diese Optionen für Sie festlegen.
 
