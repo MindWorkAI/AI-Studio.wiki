@@ -62,6 +62,24 @@ Above the steps, "Provider" chooses the AI which holds the conversations of the 
 
 The model also needs a context window of at least 32,000 tokens, because the guide of the lab alone takes about 20,000. The lab refuses a smaller model and asks you to select another provider. A model whose context window AI Studio doesn't know is accepted; you can enter its window under "Override Model Limits", see [[Providers and Models|Providers-and-Models]].
 
+## Material
+
+Beside the steps, or below them in a narrow window, the area "Material" holds documents for your preparation, such as notes, a talk draft, a paper, or the invitation. Material applies to all steps: the lab reads it in every conversation of the preparation and asks you about it.
+
+- Drag documents onto the area, or click the paperclip and choose them. The lab takes documents such as PDF, Word, Excel, PowerPoint, OpenDocument, Markdown, and text files, up to 100 MB each.
+- The lab reads each document once, when you add it, and keeps its text in the preparation. A later change to the document on your computer doesn't reach the lab: remove the material and add the document again. A document whose content the material holds already, the lab doesn't add twice.
+- Under each material, the list shows its size and the day you added it. "Some parts of it could not be read." means that the lab got only part of its text.
+- AI Studio removes hidden instructions from the text before the lab reads it, as it does for attachments, see [Protection against prompt injection](https://github.com/MindWorkAI/AI-Studio/wiki/Privacy-and-Security#protection-against-prompt-injection). "Suspicious passages removed: …" says how many passages it removed.
+- "Remove material" removes a material after asking you. The document on your computer stays as it is.
+
+Under "Notes on how to use your materials" in the step "Knowledge and uncertainty", you can tell the lab how to use your material, for example, that one paper is the basis for the content. When the lab draws on a material, it names it. When the material answers a missing detail, the lab proposes the answer, and you can enter it under "Your details".
+
+**Which provider may see it.** Every message of a step sends your material to the provider of the preparation, so add only what you may process with that provider.
+
+**How much the model reads.** Every message of a step carries your material, together with the guide and your details. The material gets at most half of what these leave free in the context window of the model, so that room stays for the conversation, and at most about 100,000 tokens; when AI Studio doesn't know the context window, it gets about 10,000 tokens. When your material is longer, the lab shares the room out evenly: a short material comes whole, and of the long ones, the lab sends only the beginning and tells the model so. Under such a material, the list says "Only its first … % fits into the context window of the selected model." or "Nothing of it fits into the context window of the selected model; the model learns only its name." A provider whose model reads more at once gets more of your material.
+
+When AI Studio can't read a material, for example because a newer version of AI Studio stored it, the list shows "Material which cannot be opened". AI Studio leaves its files unchanged, and you can remove it.
+
 ## The conversation
 
 Below "Your details", each step has a "Conversation" with the lab. It asks about your preparation along the guide "(Geistes-)Wissenschaft im öffentlichen Diskurs" by Lara Wüster:
@@ -73,7 +91,7 @@ Below "Your details", each step has a "Conversation" with the lab. It asks about
 
 Each step keeps its conversation, so you can continue it later. Deleting the preparation deletes its conversations as well.
 
-**What the lab knows.** With every message, the lab reads your details of all steps, so a change under "Your details" counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. The lab neither searches the web nor reads web pages or your data sources, and it uses no profile. What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
+**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. The lab neither searches the web nor reads web pages or your data sources, and it uses no profile. What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
 
 **Language.** The lab answers in the language of AI Studio, or in the language you write in. In German, it addresses you as "Form of address" sets, see [Options](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#options).
 

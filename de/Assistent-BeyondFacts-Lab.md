@@ -62,6 +62,24 @@ Unter „Ihre Angaben“ fragt jeder Schritt, was er braucht, meist in Textfelde
 
 Das Modell braucht außerdem ein Kontextfenster von mindestens 32.000 Token, weil allein der Leitfaden des Labs etwa 20.000 umfasst. Ein kleineres Modell lehnt das Lab ab und bittet Sie, einen anderen Anbieter auszuwählen. Ein Modell, dessen Kontextfenster AI Studio nicht kennt, akzeptiert es; Sie können sein Fenster unter „Modellbeschränkungen überschreiben“ eintragen, siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
 
+## Material
+
+Neben den Schritten, in einem schmalen Fenster darunter, nimmt der Bereich „Material“ Dokumente für Ihre Vorbereitung auf, etwa Notizen, einen Vortragstext, ein Paper oder die Einladung. Material gilt für alle Schritte: Das Lab liest es in jedem Gespräch der Vorbereitung mit und stellt Ihnen Fragen dazu.
+
+- Ziehen Sie Dokumente auf den Bereich, oder klicken Sie auf die Büroklammer und wählen Sie sie aus. Das Lab nimmt Dokumente wie PDF-, Word-, Excel-, PowerPoint-, OpenDocument-, Markdown- und Textdateien an, jeweils bis 100 MB.
+- Das Lab liest jedes Dokument einmal, wenn Sie es hinzufügen, und bewahrt seinen Text in der Vorbereitung auf. Ändern Sie das Dokument auf Ihrem Rechner später, erfährt das Lab davon nichts: Entfernen Sie das Material, und fügen Sie das Dokument erneut hinzu. Ein Dokument, dessen Inhalt das Material schon enthält, fügt das Lab nicht doppelt hinzu.
+- Unter jedem Material zeigt die Liste seine Größe und den Tag, an dem Sie es hinzugefügt haben. „Einige Teile davon konnten nicht gelesen werden.“ bedeutet, dass das Lab nur einen Teil seines Texts erhalten hat.
+- AI Studio entfernt versteckte Anweisungen aus dem Text, bevor das Lab ihn liest, wie bei Anhängen, siehe [Schutz vor Prompt Injection](https://github.com/MindWorkAI/AI-Studio/wiki/Datenschutz-und-Sicherheit#schutz-vor-prompt-injection). „Verdächtige Passagen entfernt: …“ sagt, wie viele Passagen es entfernt hat.
+- „Material entfernen“ entfernt ein Material nach einer Rückfrage. Das Dokument auf Ihrem Rechner bleibt unverändert.
+
+Unter „Hinweise zur Nutzung Ihrer Materialien“ im Schritt „Wissen und Unsicherheit“ können Sie dem Lab sagen, wie es Ihr Material nutzen soll, etwa, dass ein bestimmtes Paper die inhaltliche Grundlage ist. Stützt sich das Lab auf ein Material, nennt es dieses. Beantwortet das Material eine fehlende Angabe, schlägt das Lab die Antwort vor, und Sie können sie unter „Ihre Angaben“ eintragen.
+
+**Welcher Anbieter es sieht.** Jede Nachricht eines Schritts sendet Ihr Material an den Anbieter der Vorbereitung; fügen Sie darum nur hinzu, was Sie mit diesem Anbieter verarbeiten dürfen.
+
+**Wie viel das Modell liest.** Jede Nachricht eines Schritts enthält Ihr Material, zusammen mit dem Leitfaden und Ihren Angaben. Das Material erhält höchstens die Hälfte dessen, was diese im Kontextfenster des Modells frei lassen, damit Platz für das Gespräch bleibt, und höchstens etwa 100.000 Token; kennt AI Studio das Kontextfenster nicht, erhält es etwa 10.000 Token. Ist Ihr Material länger, teilt das Lab den Platz gleichmäßig auf: Ein kurzes Material kommt vollständig mit, von den langen sendet das Lab nur den Anfang und sagt das dem Modell. Unter einem solchen Material steht dann „Nur die ersten … % davon passen in das Kontextfenster des ausgewählten Modells.“ oder „Nichts davon passt in das Kontextfenster des ausgewählten Modells; das Modell erfährt nur seinen Namen.“ Ein Anbieter, dessen Modell mehr auf einmal verarbeitet, erhält mehr von Ihrem Material.
+
+Kann AI Studio ein Material nicht lesen, etwa weil eine neuere Version von AI Studio es gespeichert hat, zeigt die Liste „Material, das nicht geöffnet werden kann“. AI Studio lässt seine Dateien unverändert, und Sie können es entfernen.
+
 ## Das Gespräch
 
 Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es fragt Sie entlang des Leitfadens „(Geistes-)Wissenschaft im öffentlichen Diskurs“ von Lara Wüster zu Ihrer Vorbereitung:
@@ -73,7 +91,7 @@ Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es f
 
 Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen können. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Gespräche.
 
-**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten; eine Änderung unter „Ihre Angaben“ zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Das Lab sucht nicht im Web und liest weder Webseiten noch Ihre Datenquellen, und es verwendet kein Profil. Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
+**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Das Lab sucht nicht im Web und liest weder Webseiten noch Ihre Datenquellen, und es verwendet kein Profil. Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
 
 **Sprache.** Das Lab antwortet in der Sprache von AI Studio oder in der Sprache, in der Sie schreiben. Auf Deutsch spricht es Sie so an, wie es die „Anrede“ festlegt, siehe [Optionen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#optionen).
 
