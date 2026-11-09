@@ -15,6 +15,19 @@ Seine Kachel erscheint dann unter „Lernen“. Siehe auch [[Was AI Studio biete
 
 Wenn Sie das Lab zum ersten Mal öffnen, zeigt es Hinweise zum Datenschutz und dazu, wie Sie seine Ergebnisse lesen sollten. Bestätigen Sie sie mit „Ich habe die Hinweise gelesen“. Die Hinweise erscheinen erneut, sobald sich ihr Text ändert und nachdem Sie AI Studio auf eine andere Sprache umgestellt haben.
 
+## Der Einstieg
+
+Über „Ihre Vorbereitungen“ helfen Ihnen zwei Bereiche beim Einstieg:
+
+- „Mit dem Lab arbeiten“ erklärt, wofür das Lab gedacht ist und wofür nicht, dass eine Vorbereitung etwa 30 bis 60 Minuten dauert, wie Sie vorgehen und woran Sie gute Ergebnisse erkennen. Der Bereich ist aufgeklappt, solange Sie noch keine Vorbereitung haben.
+- „Passt das Lab zu meiner Aufgabe?“ enthält ein Gespräch, in dem Sie Ihre Aufgabe beschreiben und das Lab Ihnen sagt, ob es passt und wie Sie damit arbeiten. Das Lab bereitet dort Ihren Auftritt nicht vor und übernimmt das Gespräch nicht in eine Vorbereitung.
+
+Dieses Gespräch funktioniert wie das Gespräch eines Schritts, siehe [Das Gespräch](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#das-gespräch), mit wenigen Unterschieden:
+
+- Es hat einen eigenen „Anbieter“, der mit dem zuletzt im Gespräch verwendeten Anbieter beginnt, sonst mit dem unter „Vorausgewählter Anbieter“ in den Optionen. Die Liste bietet dieselben Anbieter an wie für eine Vorbereitung.
+- Es kommt ohne den Leitfaden des Labs aus, darum genügt jedes Modell; die Untergrenze von 32.000 Token gilt nur für die Schritte.
+- Das Lab bewahrt ein solches Gespräch auf, ebenfalls im Ordner `beyondFactsLab`. „Neu beginnen“ löscht es.
+
 ## Vorbereitungen
 
 Das Lab bewahrt für jede Veranstaltung eine Vorbereitung auf. „Ihre Vorbereitungen“ listet sie mit dem Zeitpunkt ihrer letzten Änderung auf und kennzeichnet die, bei denen „Angaben fehlen“:
@@ -72,7 +85,7 @@ Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen fü
 
 - „Anrede“: ob das Lab Sie siezt oder duzt. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Zu Beginn steht sie auf „Formelle Anrede (Sie)“; wählen Sie „Informelle Anrede (du)“, wechseln alle Texte des Labs sofort zum Du.
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Ihre Vorbereitungen enthalten meist unveröffentlichte Forschung, darum akzeptiert das Lab nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“, gleich, was Sie hier wählen. Sie können die Untergrenze anheben, etwa um nur selbst gehostete Modelle zu verwenden; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
-- „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen beginnen. Eine Vorbereitung behält den Anbieter, den Sie für sie auswählen, solange sein Vertrauensniveau ausreicht.
+- „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen und das Gespräch „Passt das Lab zu meiner Aufgabe?“ beginnen. Eine Vorbereitung behält den Anbieter, den Sie für sie auswählen, solange sein Vertrauensniveau ausreicht.
 
 Ihre Organisation kann diese Optionen für Sie festlegen.
 

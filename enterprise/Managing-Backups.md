@@ -16,7 +16,7 @@ Both are `true` by default. A backup holds the chats, the text of indexed docume
 - the user's own plugins, such as assistants they built;
 - the tokenizers chosen for providers;
 - the projects of the Visual Briefing Assistant;
-- the preparations of the BeyondFacts Lab, in the folder `beyondFactsLab` (requires AI Studio v26.11.2 or newer);
+- the preparations and conversations of the BeyondFacts Lab, in the folder `beyondFactsLab` (requires AI Studio v26.11.2 or newer);
 - the local index of data sources and mailboxes with its embeddings, so that nothing has to be embedded again. Indexing pauses while a backup copies it.
 
 What stays out:

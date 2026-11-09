@@ -15,6 +15,19 @@ Its tile then appears under "Learning". See also [[What AI Studio Offers|What-AI
 
 When you open the lab for the first time, it shows notes on data protection and on how to read its results. Confirm them with "I have read the notes". The notes appear again whenever their text changes, and after you switch AI Studio to another language.
 
+## Getting started
+
+Above "Your preparations", two areas help you start:
+
+- "Working with the lab" explains what the lab is for and what not, that a preparation takes about 30 to 60 minutes, how to proceed, and how to recognize good results. It is open while you have no preparation yet.
+- "Is the lab right for my task?" holds a conversation in which you describe your task, and the lab tells you whether it fits and how to work with it. The lab doesn't prepare your appearance there, and it doesn't carry the conversation over into a preparation.
+
+This conversation works like the conversation of a step, see [The conversation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-conversation), with a few differences:
+
+- It has a "Provider" of its own, which starts with the provider the conversation used last, or else with the "Preselected provider". The list offers the same providers as for a preparation.
+- It leaves out the guide of the lab, so any model will do; the minimum of 32,000 tokens applies to the steps only.
+- The lab keeps one such conversation, also in the folder `beyondFactsLab`. "Start over" deletes it.
+
 ## Preparations
 
 The lab keeps one preparation for each event. "Your preparations" lists them, with the time of their last change, and marks those with "Details missing":
@@ -72,7 +85,7 @@ The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
 
 - "Form of address": whether the lab addresses you formally or informally. The option shows only when AI Studio speaks a language with both forms of address, such as German. It starts with the formal address; when you switch, all texts of the lab change right away.
 - "Select a minimum confidence level": your preparations usually contain unpublished research, so the lab accepts only providers with at least the confidence "Medium", whatever you choose here. You can raise the minimum, for example, to use only self-hosted models; see [[Provider Confidence|Provider-Confidence]].
-- "Preselected provider": the provider that new preparations start with. A preparation keeps the provider you select for it, as long as its confidence suffices.
+- "Preselected provider": the provider that new preparations and the conversation "Is the lab right for my task?" start with. A preparation keeps the provider you select for it, as long as its confidence suffices.
 
 Your organization may set these options for you.
 

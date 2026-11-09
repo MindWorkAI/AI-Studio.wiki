@@ -51,10 +51,10 @@ For every other assistant, use the global minimum, see [[Confidence and Data Sec
 | Setting | Values | Default |
 |---|---|---|
 | `DataBeyondFactsLab.MinimumProviderConfidence` | A confidence level; a value below `MEDIUM` has no effect, and `HIGH` leaves only self-hosted models in the built-in confidence schemes | `MEDIUM` |
-| `DataBeyondFactsLab.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`, which new preparations start with | none |
+| `DataBeyondFactsLab.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`, which new preparations and the conversation "Is the lab right for my task?" start with | none |
 | `DataBeyondFactsLab.AddressForm` | `FORMAL` or `INFORMAL`: how the lab addresses users in languages with a formal and an informal address, such as German; in a language with one form of address only, such as English, it has no effect, and the options of the lab do not show it | `FORMAL` |
 
-The lab also needs a model with a context window of at least 32,000 tokens, because its guide alone takes about 20,000. It refuses a smaller model, and accepts one whose context window AI Studio doesn't know; describe the window of your own models as in [Describing your own models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys#describing-your-own-models). The conversations of the lab use no tools, no web search, and no data sources.
+The steps of a preparation also need a model with a context window of at least 32,000 tokens, because the guide of the lab alone takes about 20,000. The lab refuses a smaller model there, and accepts one whose context window AI Studio doesn't know; describe the window of your own models as in [Describing your own models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys#describing-your-own-models). The conversation "Is the lab right for my task?", in which users find out whether the lab fits their task, leaves out the guide and runs with any model. The conversations of the lab use no tools, no web search, and no data sources.
 
 ## Chat templates
 

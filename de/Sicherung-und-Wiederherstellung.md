@@ -9,7 +9,7 @@ AI Studio sichert alle Ihre Daten in eine Datei und stellt sie wieder her, zum B
 - Ihre eigenen Plugins.
 - Die Indexe Ihrer Datenquellen und die Transkripte Ihrer Aufnahmen.
 - Ihre visuellen Briefings.
-- Ihre Vorbereitungen im BeyondFacts Lab. **Erfordert AI Studio v26.11.2 oder neuer.**
+- Ihre Vorbereitungen und Gespräche im BeyondFacts Lab. **Erfordert AI Studio v26.11.2 oder neuer.**
 
 Eine Sicherung lässt aus:
 
