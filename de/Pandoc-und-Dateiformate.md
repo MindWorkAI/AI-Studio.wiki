@@ -42,7 +42,7 @@ Den Anbieter für Transkriptionen wählen Sie unter „Einstellungen“ → „A
 
 ## Antworten exportieren
 
-Jede Antwort der KI hat ein Speichern-Symbol, „KI-Antwort exportieren“; in Assistenten heißt es „Ergebnis exportieren“. Sie können die Antwort so speichern:
+Jede Antwort der KI hat ein Export-Symbol, „KI-Antwort exportieren“; in Assistenten heißt es „Ergebnis exportieren“. Sie können die Antwort so speichern:
 
 | Format | Braucht Pandoc |
 |---|---|

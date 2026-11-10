@@ -42,7 +42,7 @@ You choose the transcription provider in "Settings" → "App Options" → "Selec
 
 ## Exporting answers
 
-Each answer of the AI has a save icon, "Export AI response"; in assistants, it is called "Export result". You can save the answer as:
+Each answer of the AI has an export icon, "Export AI response"; in assistants, it is called "Export result". You can save the answer as:
 
 | Format | Needs Pandoc |
 |---|---|
