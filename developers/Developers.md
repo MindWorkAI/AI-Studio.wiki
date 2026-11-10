@@ -15,6 +15,8 @@ Assistant plugins are assistants written in Lua, with their own forms and prompt
 
 A plugin also decides which system prompt a chat gets when a user sends its result to "New Chat": the default prompt of AI Studio, the system prompt of the plugin, or a prompt written for the chat. Without a choice, the chat gets the default prompt of AI Studio. The reference describes the keys `ChatSystemPrompt` and `CustomChatSystemPrompt` in its section [Continuing in a Chat](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/README.md#continuing-in-a-chat). **Requires AI Studio v26.11.1 or newer.**
 
+Every prop which takes an icon accepts a Lucide icon as `"lucide:"` followed by its name on [lucide.dev](https://lucide.dev/icons/), such as `"lucide:house"`. AI Studio itself uses Lucide icons, so such a plugin looks like the rest of the app. The names of MudBlazor icons, such as `"Icons.Material.Filled.Home"`, keep working. The reference describes both in its section [Icons](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/assistants/README.md#icons). **Requires AI Studio v26.11.2 or newer.**
+
 How organizations approve and roll out plugins is on [[Assistants and Templates|Assistants-and-Templates]].
 
 ## Describing models
