@@ -56,6 +56,8 @@ Eine Vorbereitung hat sieben Schritte, die Sie in beliebiger Reihenfolge öffnen
 
 Unter „Ihre Angaben“ fragt jeder Schritt, was er braucht, meist in Textfeldern; manche Schritte bieten Vorschläge oder eine Auswahl, etwa die „Art der Fragen“ in der Testsituation. Sie können jedes Feld leer lassen. Mit * markierte Felder sind wichtige Angaben: Solange eines davon leer ist, zeigt der Schritt „Angaben fehlen“.
 
+Sobald Sie den Arbeitsstand eines Schritts bestätigen, markieren die Schritte oben ihn als erledigt; „Veraltet“ oder „Angaben geändert“ bittet Sie, ihn erneut zu prüfen, siehe [Der Arbeitsstand](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#der-arbeitsstand). **Erfordert AI Studio v26.11.2 oder neuer.**
+
 ## Der Anbieter
 
 Über den Schritten wählen Sie unter „Anbieter“ die KI, die die Gespräche der Vorbereitung führt. Das Lab merkt sich Ihre Wahl für jede Vorbereitung. Die Liste bietet nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“ an; siehe „Wählen Sie ein minimales Vertrauensniveau aus“ unter [Optionen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#optionen).
@@ -103,11 +105,26 @@ Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es f
 
 Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen können. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Gespräche.
 
-**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Das Lab sucht nicht im Web und liest weder Webseiten noch Ihre Datenquellen, und es verwendet kein Profil. Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
+**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Ab AI Studio v26.11.2 liest das Lab außerdem die Arbeitsstände, die Sie bestätigt haben, nie einen Entwurf; auch der Abschnitt „Persönliche Betroffenheit“ eines Arbeitsstands erreicht nur das Gespräch von „Werte und Perspektiven“. Das Lab sucht nicht im Web und liest weder Webseiten noch Ihre Datenquellen, und es verwendet kein Profil. Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
 
 **Sprache.** Das Lab antwortet in der Sprache von AI Studio oder in der Sprache, in der Sie schreiben. Auf Deutsch spricht es Sie so an, wie es die „Anrede“ festlegt, siehe [Optionen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#optionen).
 
 **Länge.** Unter dem Gespräch zeigt das Lab, wie viele Token des Kontextfensters des Modells es belegt. Belegt es den größten Teil, warnt das Lab Sie, dass Sie es bald neu beginnen müssen. Ist das Fenster voll, sendet das Lab nicht mehr: Beginnen Sie das Gespräch neu, oder wählen Sie einen Anbieter, dessen Modell mehr auf einmal verarbeitet. Kennt AI Studio das Kontextfenster des Modells nicht, zeigt das Lab nur die Token des Gesprächs.
+
+## Der Arbeitsstand
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Unter dem Gespräch hat jeder Schritt einen „Arbeitsstand“: was in dem Schritt herausgekommen ist, in Abschnitten, die zum Schritt passen, etwa „Gesicherte Erkenntnisse“ und „Unsicherheiten und Grenzen“ in „Wissen und Unsicherheit“. Die späteren Schritte bauen auf den Arbeitsständen auf, die Sie bestätigt haben.
+
+- Mit „Arbeitsstand erstellen“ schreibt das Lab einen Entwurf aus dem Gespräch, Ihren Angaben und Ihrem Material; „Stoppen“ beendet das Schreiben. Das Lab soll nur festhalten, was Sie gesagt, angegeben oder bestätigt haben, und einen Abschnitt leer lassen, solange das Gespräch ihn nicht geklärt hat; prüfen Sie den Entwurf trotzdem.
+- Sie prüfen und bearbeiten jeden Abschnitt des Entwurfs. „Bestätigen“ macht ihn zu dem Arbeitsstand, auf dem die späteren Schritte aufbauen; „Entwurf verwerfen“ entfernt den Entwurf.
+- Ein bestätigter Arbeitsstand bleibt änderbar: „Bearbeiten“ macht ihn wieder zum Entwurf, und „Zurückziehen“ nimmt ihn zurück, sodass die späteren Schritte nicht mehr darauf aufbauen; sein Text bleibt als Entwurf erhalten.
+- Mit „Neu erstellen“ schreibt das Lab einen neuen Entwurf, der einen früheren Entwurf ersetzt. Ein bestätigter Arbeitsstand bleibt, bis Sie den neuen Entwurf bestätigen.
+
+**Vorschläge für Ihre Angaben.** Beim Schreiben des Entwurfs schlägt das Lab außerdem Werte für leere Textfelder in „Ihre Angaben“ vor, wo das Gespräch oder Ihr Material sie eindeutig nennt. Sie erscheinen unter „Vorschläge für Ihre Angaben“: „Übernehmen“ trägt einen Wert in sein Feld ein, „Verwerfen“ entfernt den Vorschlag. Bis Sie einen Vorschlag übernehmen, bleiben Ihre Angaben unverändert. Für Ihre „Persönliche Betroffenheit“ und für Felder mit einer Auswahl schlägt das Lab nichts vor.
+
+**Veraltete Arbeitsstände.** Bestätigen Sie den Arbeitsstand eines früheren Schritts zum ersten Mal oder erneut, oder ziehen Sie ihn zurück, gilt jeder Arbeitsstand eines späteren Schritts, den Sie zuvor bestätigt haben, als veraltet: Der Schritt zeigt „Veraltet“, und das Lab bittet Sie, seinen Arbeitsstand zu prüfen. „Erneut bestätigen“ bestätigt ihn, wie er ist. Ändern Sie „Ihre Angaben“ eines Schritts, nachdem Sie seinen Arbeitsstand bestätigt haben, zeigt der Schritt den schwächeren Hinweis „Angaben geändert“.
+
+Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeitsstände“ Ihre bestätigten Arbeitsstände auf und markiert die veralteten. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Arbeitsstände.
 
 ## Optionen
 
@@ -126,12 +143,12 @@ Ihre Organisation kann diese Optionen für Sie festlegen.
 
 1. Öffnen Sie die Optionen des Labs und klicken Sie auf „Experten-Einstellungen anzeigen“.
 2. Klicken Sie auf „Mitgelieferte Prompts in den Testordner kopieren“. AI Studio kopiert die Prompts Ihrer Version in den Ordner `beyondFactsLab/promptOverrides` seines Datenordners; eine Datei, die schon dort liegt, bleibt unverändert. „Testordner öffnen“ zeigt den Ordner.
-3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“ und `Knowledge/beyondfacts-paper.md` den Leitfaden.
+3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand und `Knowledge/beyondfacts-paper.md` den Leitfaden.
 4. Schalten Sie „Prompts aus dem Testordner verwenden?“ ein.
 
 Ab Ihrer nächsten Nachricht ersetzt eine Datei im Testordner den gleichnamigen Prompt; alle anderen Prompts kommen aus AI Studio. Eine leere Datei ersetzt nichts, und Dateien mit anderen Namen übergeht das Lab. Solange sich eine Datei vom Prompt unterscheidet, den sie ersetzt, zeigen jeder Schritt und das Gespräch „Passt das Lab zu meiner Aufgabe?“ den Hinweis „Das Lab verwendet derzeit experimentelle Anweisungen aus seinem Testordner.“ Schalten Sie die Option aus, um zu den Prompts von AI Studio zurückzukehren; Ihre Dateien bleiben erhalten.
 
-Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md` und `Prompts/onboarding.md`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
+Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md`, `Prompts/onboarding.md` und `Prompts/work-state.md`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
 
 Ihre Kopien folgen keinen Updates von AI Studio. Um mit den Prompts einer neuen Version zu beginnen, kopieren Sie sie in einen leeren Testordner. Sicherungen von AI Studio schließen den Testordner ein. Ihre Organisation kann die Option ausschalten.
 

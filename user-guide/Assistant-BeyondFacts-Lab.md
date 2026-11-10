@@ -56,6 +56,8 @@ A preparation has seven steps, which you can open in any order:
 
 Under "Your details", each step asks for what it needs, mostly in text fields; some steps offer suggestions or a choice, such as the "Type of questions" in the test situation. You can leave any field empty. Fields marked with * are key details: while one of them is empty, the step shows "Details missing".
 
+Once you confirm the work state of a step, the steps at the top mark it as done; "Outdated" or "Details changed" asks you to check it again, see [The work state](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-work-state). **Requires AI Studio v26.11.2 or newer.**
+
 ## The provider
 
 Above the steps, "Provider" chooses the AI which holds the conversations of the preparation. The lab remembers your choice for each preparation. The list offers only providers with at least the confidence "Medium"; see "Select a minimum confidence level" under [Options](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#options).
@@ -103,11 +105,26 @@ Below "Your details", each step has a "Conversation" with the lab. It asks about
 
 Each step keeps its conversation, so you can continue it later. Deleting the preparation deletes its conversations as well.
 
-**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. The lab neither searches the web nor reads web pages or your data sources, and it uses no profile. What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
+**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. From AI Studio v26.11.2 on, the lab also reads the work states you confirmed, never a draft; the section "Personal involvement" of a work state, too, reaches only the conversation of "Values and perspectives". The lab neither searches the web nor reads web pages or your data sources, and it uses no profile. What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
 
 **Language.** The lab answers in the language of AI Studio, or in the language you write in. In German, it addresses you as "Form of address" sets, see [Options](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#options).
 
 **Length.** Below the conversation, the lab shows how many tokens of the context window of the model it takes. Once it takes most of the window, the lab warns you that you'll soon have to start over. Once the window is full, the lab stops sending: start the conversation over, or select a provider whose model reads more at once. When AI Studio doesn't know the context window of the model, the lab shows only the tokens of the conversation.
+
+## The work state
+
+**Requires AI Studio v26.11.2 or newer.** Below the conversation, each step has a "Work state": what the step yielded, in sections that fit the step, such as "Established findings" and "Uncertainties and limits" in "Knowledge and uncertainty". The later steps build on the work states you confirmed.
+
+- "Create work state" lets the lab write a draft from the conversation, your details, and your material; "Stop" ends the writing. The lab is meant to record only what you said, entered, or agreed to, and to leave a section empty while the conversation hasn't clarified it; check the draft all the same.
+- You check and edit each section of the draft. "Confirm" makes it the work state the later steps build on; "Discard draft" removes the draft.
+- A confirmed work state stays open to change: "Edit" turns it into a draft again, and "Withdraw" takes it back, so that the later steps no longer build on it; its text stays as a draft.
+- "Create anew" lets the lab write a new draft, which replaces an earlier draft. A confirmed work state stays until you confirm the new draft.
+
+**Suggestions for your details.** While writing the draft, the lab also suggests values for empty text fields of "Your details", where the conversation or your material gives them clearly. They appear under "Suggestions for your details": "Take over" enters a value into its field, and "Dismiss" removes the suggestion. Until you take a suggestion over, your details stay as they are. The lab suggests nothing for your "Personal involvement" and for fields with a choice.
+
+**Outdated work states.** When you confirm the work state of an earlier step for the first time or anew, or withdraw it, each work state of a later step that you confirmed before counts as outdated: the step shows "Outdated", and the lab asks you to check its work state. "Confirm again" confirms it as it is. When you change "Your details" of a step after confirming its work state, the step shows the weaker notice "Details changed".
+
+Beside the steps, below the material, "Work states confirmed by you" lists your confirmed work states and marks the outdated ones. Deleting the preparation deletes its work states as well.
 
 ## Options
 
@@ -126,12 +143,12 @@ Your organization may set these options for you.
 
 1. Open the options of the lab and click "Show Expert Settings".
 2. Click "Copy the built-in prompts into the test folder". AI Studio copies the prompts of your version into the folder `beyondFactsLab/promptOverrides` of its data folder; a file that is already there stays as it is. "Open test folder" shows the folder.
-3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", and `Knowledge/beyondfacts-paper.md` holds the guide.
+3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, and `Knowledge/beyondfacts-paper.md` holds the guide.
 4. Switch on "Use prompts from the test folder?".
 
 From your next message on, a file in the test folder replaces the prompt of the same name; every other prompt comes from AI Studio. An empty file replaces nothing, and the lab ignores files with other names. While a file differs from the prompt it replaces, each step and the conversation "Is the lab right for my task?" show the notice "The lab currently uses experimental instructions from its test folder." Switch the option off to return to the prompts of AI Studio; your files stay.
 
-Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md` and `Prompts/onboarding.md`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
+Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md`, `Prompts/onboarding.md`, and `Prompts/work-state.md`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
 
 Your copies don't follow updates of AI Studio. To start from the prompts of a new version, copy them into an empty test folder. Backups of AI Studio include the test folder. Your organization may switch the option off.
 
