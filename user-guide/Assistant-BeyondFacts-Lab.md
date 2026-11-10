@@ -116,8 +116,24 @@ The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
 - "Form of address": whether the lab addresses you formally or informally. The option shows only when AI Studio speaks a language with both forms of address, such as German. It starts with the formal address; when you switch, all texts of the lab change right away.
 - "Select a minimum confidence level": your preparations usually contain unpublished research, so the lab accepts only providers with at least the confidence "Medium", whatever you choose here. You can raise the minimum, for example, to use only self-hosted models; see [[Provider Confidence|Provider-Confidence]].
 - "Preselected provider": the provider that new preparations and the conversation "Is the lab right for my task?" start with. A preparation keeps the provider you select for it, as long as its confidence suffices.
+- "Show Expert Settings": settings for whoever develops the lab further, see [Testing changed prompts](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#testing-changed-prompts). You don't need them to prepare an appearance. **Requires AI Studio v26.11.2 or newer.**
 
 Your organization may set these options for you.
+
+## Testing changed prompts
+
+**Requires AI Studio v26.11.2 or newer.** The lab follows instructions for the model, its prompts, which come with AI Studio. Whoever develops the lab further, such as the research team behind it, can try changed prompts without a new version of AI Studio:
+
+1. Open the options of the lab and click "Show Expert Settings".
+2. Click "Copy the built-in prompts into the test folder". AI Studio copies the prompts of your version into the folder `beyondFactsLab/promptOverrides` of its data folder; a file that is already there stays as it is. "Open test folder" shows the folder.
+3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", and `Knowledge/beyondfacts-paper.md` holds the guide.
+4. Switch on "Use prompts from the test folder?".
+
+From your next message on, a file in the test folder replaces the prompt of the same name; every other prompt comes from AI Studio. An empty file replaces nothing, and the lab ignores files with other names. While a file differs from the prompt it replaces, each step and the conversation "Is the lab right for my task?" show the notice "The lab currently uses experimental instructions from its test folder." Switch the option off to return to the prompts of AI Studio; your files stay.
+
+Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md` and `Prompts/onboarding.md`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
+
+Your copies don't follow updates of AI Studio. To start from the prompts of a new version, copy them into an empty test folder. Backups of AI Studio include the test folder. Your organization may switch the option off.
 
 ## Where to go next
 

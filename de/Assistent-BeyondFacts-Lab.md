@@ -116,8 +116,24 @@ Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen fü
 - „Anrede“: ob das Lab Sie siezt oder duzt. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Zu Beginn steht sie auf „Formelle Anrede (Sie)“; wählen Sie „Informelle Anrede (du)“, wechseln alle Texte des Labs sofort zum Du.
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Ihre Vorbereitungen enthalten meist unveröffentlichte Forschung, darum akzeptiert das Lab nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“, gleich, was Sie hier wählen. Sie können die Untergrenze anheben, etwa um nur selbst gehostete Modelle zu verwenden; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
 - „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen und das Gespräch „Passt das Lab zu meiner Aufgabe?“ beginnen. Eine Vorbereitung behält den Anbieter, den Sie für sie auswählen, solange sein Vertrauensniveau ausreicht.
+- „Experten-Einstellungen anzeigen“: Einstellungen für alle, die das Lab weiterentwickeln, siehe [Geänderte Prompts testen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#geänderte-prompts-testen). Zur Vorbereitung eines Auftritts brauchen Sie sie nicht. **Erfordert AI Studio v26.11.2 oder neuer.**
 
 Ihre Organisation kann diese Optionen für Sie festlegen.
+
+## Geänderte Prompts testen
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Das Lab folgt Anweisungen an das Modell, seinen Prompts, die mit AI Studio kommen. Wer das Lab weiterentwickelt, etwa das Forschungsteam dahinter, kann geänderte Prompts ohne neue Version von AI Studio ausprobieren:
+
+1. Öffnen Sie die Optionen des Labs und klicken Sie auf „Experten-Einstellungen anzeigen“.
+2. Klicken Sie auf „Mitgelieferte Prompts in den Testordner kopieren“. AI Studio kopiert die Prompts Ihrer Version in den Ordner `beyondFactsLab/promptOverrides` seines Datenordners; eine Datei, die schon dort liegt, bleibt unverändert. „Testordner öffnen“ zeigt den Ordner.
+3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“ und `Knowledge/beyondfacts-paper.md` den Leitfaden.
+4. Schalten Sie „Prompts aus dem Testordner verwenden?“ ein.
+
+Ab Ihrer nächsten Nachricht ersetzt eine Datei im Testordner den gleichnamigen Prompt; alle anderen Prompts kommen aus AI Studio. Eine leere Datei ersetzt nichts, und Dateien mit anderen Namen übergeht das Lab. Solange sich eine Datei vom Prompt unterscheidet, den sie ersetzt, zeigen jeder Schritt und das Gespräch „Passt das Lab zu meiner Aufgabe?“ den Hinweis „Das Lab verwendet derzeit experimentelle Anweisungen aus seinem Testordner.“ Schalten Sie die Option aus, um zu den Prompts von AI Studio zurückzukehren; Ihre Dateien bleiben erhalten.
+
+Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md` und `Prompts/onboarding.md`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
+
+Ihre Kopien folgen keinen Updates von AI Studio. Um mit den Prompts einer neuen Version zu beginnen, kopieren Sie sie in einen leeren Testordner. Sicherungen von AI Studio schließen den Testordner ein. Ihre Organisation kann die Option ausschalten.
 
 ## Wie es weitergeht
 
