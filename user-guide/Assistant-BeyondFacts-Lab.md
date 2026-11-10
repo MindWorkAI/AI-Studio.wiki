@@ -120,7 +120,7 @@ Each step keeps its conversation, so you can continue it later. Deleting the pre
 - A confirmed work state stays open to change: "Edit" turns it into a draft again, and "Withdraw" takes it back, so that the later steps no longer build on it; its text stays as a draft.
 - "Create anew" lets the lab write a new draft, which replaces an earlier draft. A confirmed work state stays until you confirm the new draft.
 
-**Suggestions for your details.** While writing the draft, the lab also suggests values for empty text fields of "Your details", where the conversation or your material gives them clearly. They appear under "Suggestions for your details": "Take over" enters a value into its field, and "Dismiss" removes the suggestion. Until you take a suggestion over, your details stay as they are. The lab suggests nothing for your "Personal involvement" and for fields with a choice.
+**Suggestions for your details.** While writing the draft, the lab also suggests values for empty text fields of "Your details", where the conversation or your material gives them clearly. They appear under "Suggestions for your details": "Take over" enters a value into its field, and "Dismiss" removes the suggestion. Until you take a suggestion over, your details stay as they are. For a field with a single choice, such as "Is the event public?", the lab suggests one of its options. It suggests nothing for your "Personal involvement" and for fields where you can choose several options, such as the "Suggestions" in "Goals and role".
 
 **Outdated work states.** When you confirm the work state of an earlier step for the first time or anew, or withdraw it, each work state of a later step that you confirmed before counts as outdated: the step shows "Outdated", and the lab asks you to check its work state. "Confirm again" confirms it as it is. When you change "Your details" of a step after confirming its work state, the step shows the weaker notice "Details changed".
 
@@ -138,7 +138,15 @@ Beside the steps, below the material, "Work states confirmed by you" lists your 
 
 **What the agents receive.** The agents receive only the public details about the event, which the form of "Event details" marks with a symbol: "Format of the event", "Topic of the event", "Date and time", "Place", "Other participants", and "Link to the event". Your other details, your material, your work states, and your conversations stay in your preparation and never reach a search. Above the research, the step lists the details the agents receive. So enter in these fields only what is public anyway.
 
-**Starting the research.** The agents start on their own once you confirm the work state of "Event details", provided you entered a public detail and the lab can research; the lab then says "The lab now researches the event on the web, with the public details about it only. You find the result in the step 'Strategy'." They research each topic which has no research yet or whose public details changed since. You can also start them yourself:
+**Events which are not public.** Under "Is the event public?" in "Event details", you say whether the event is public. The lab asks about it in the conversation when your details and your material leave it open. When you choose "Not public", for example for an internal meeting or a closed examination, the lab never researches the event, because its details aren't public either:
+
+- The form says "The event is not public. Therefore, the lab does not research it on the web, and none of your details reach a search, not even those marked with a symbol."
+- Instead of the research, the step "Strategy" says "The event is not public. Therefore, the lab does not research it on the web, and none of your details reach a search. If the event is public after all, change this in the step 'Event details'." It shows no earlier research either, and its conversation no longer reads it. When you choose "Public" again, the earlier research returns.
+- When the work state of "Event details" suggests whether the event is public, the research doesn't start on its own until you decide: take the suggestion over and confirm the work state again, or dismiss it and start the research in "Strategy".
+
+While the field is empty, the lab researches as described below.
+
+**Starting the research.** The agents start on their own once you confirm the work state of "Event details", provided you entered a public detail, didn't choose "Not public", and the lab can research; the lab then says "The lab now researches the event on the web, with the public details about it only. You find the result in the step 'Strategy'." They research each topic which has no research yet or whose public details changed since. You can also start them yourself:
 
 - "Start the research", or "Research all topics again" once there is research, lets the three agents research at the same time.
 - Each topic has a panel of its own, and only one is open at a time. Its header shows "Not researched yet", "Researching", "Researched on …", or "Outdated". "Research this topic" or "Research this topic again" lets the agent of that topic research anew; "Stop" ends its research.
