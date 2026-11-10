@@ -128,7 +128,7 @@ Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeits
 
 ## Ihre Materialien
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Der letzte Schritt, „Ergebnisse und Materialien“, bietet unter seinem Arbeitsstand fünf Materialien an, unter „Was möchten Sie mitnehmen?“. Das Info-Symbol neben jedem Namen sagt, was es enthält:
+**Erfordert AI Studio v26.11.2 oder neuer.** Der letzte Schritt, „Ergebnisse und Materialien“, bietet unter seinem Arbeitsstand fünf Materialien an, unter „Was möchten Sie mitnehmen?“. Jedes Material hat ein eigenes Panel, und es ist immer nur eines offen. Der Kopf eines Panels zeigt, wo das Material steht, etwa „Entwurf“, „Bestätigt“ oder „Veraltet“, und das Info-Symbol neben seinem Namen sagt, was es enthält:
 
 | Material | Was es enthält |
 |---|---|
@@ -138,14 +138,15 @@ Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeits
 | „Fragen und Antwortansätze“ | Kritische Nachfragen aus der Testsituation, Ihre Ansätze, sie zu beantworten, und die Punkte, auf die Sie keine belastbare Antwort haben |
 | „Offene Punkte und nächste Schritte“ | Was Sie vor Ihrem Auftritt noch recherchieren, mit anderen klären oder selbst entscheiden müssen |
 
-- „Erstellen“ schreibt einen Entwurf. Die Reflexionsmappe setzt AI Studio wörtlich aus Ihren bestätigten Arbeitsständen zusammen, ohne Modell. Die anderen vier schreibt das Modell der Vorbereitung aus Ihren bestätigten Arbeitsständen, Ihren Angaben, Ihrem Material und dem Gespräch des letzten Schritts; „Stoppen“ beendet das Schreiben.
+- „Alle Materialien parallel erstellen“ über den Panels erstellt alle fünf auf einmal, und das Modell schreibt vier davon gleichzeitig. Hat ein Material schon einen Entwurf, fragt das Lab, bevor es ihn ersetzt.
+- „Erstellen“ in einem Panel schreibt einen Entwurf dieses Materials. Die Reflexionsmappe setzt AI Studio wörtlich aus Ihren bestätigten Arbeitsständen zusammen, ohne Modell. Die anderen vier schreibt das Modell der Vorbereitung aus Ihren bestätigten Arbeitsständen, Ihren Angaben, Ihrem Material und dem Gespräch des letzten Schritts; „Stoppen“ beendet das Schreiben.
 - Der Entwurf erscheint als Vorschau. Mit „Bearbeiten“ ändern Sie seinen Text, „Vorschau anzeigen“ zeigt ihn wieder an. „Bestätigen“ macht ihn zu der Fassung, die Sie exportieren; „Entwurf verwerfen“ entfernt den Entwurf.
-- Ein bestätigtes Material bietet je Dokumentformat eine Schaltfläche an, etwa für Word und OpenDocument. Der Export braucht Pandoc, siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]. Mit „KI-generierte Inhalte kennzeichnen?“ in den [[Einstellungen]] endet das Dokument mit dem Hinweis, dass KI es erstellt hat.
+- Ein bestätigtes Material bietet „Exportieren“ an, dessen Menü die Formate aufführt: Word, OpenDocument und LaTeX sowie Markdown und HTML. Alle außer Markdown brauchen Pandoc, siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]. Mit „KI-generierte Inhalte kennzeichnen?“ in den [[Einstellungen]] endet das Dokument mit dem Hinweis, dass KI es erstellt hat.
 - „Bearbeiten“ macht aus einem bestätigten Material wieder einen Entwurf. „Neu erstellen“ schreibt einen neuen Entwurf, der einen früheren Entwurf ersetzt; die bestätigte Fassung bleibt, bis Sie den neuen Entwurf bestätigen.
 
 **Worauf die Materialien aufbauen.** Es zählen nur bestätigte Arbeitsstände, nie Entwürfe. Solange ein Schritt keinen bestätigten Arbeitsstand hat, nennt ihn ein Hinweis über den Materialien: Das Lab schreibt die Materialien trotzdem, lässt die Themen dieses Schritts offen, statt zu raten, und führt den Schritt unter den offenen Punkten auf. Bestätigen Sie einen Arbeitsstand zum ersten Mal oder erneut, oder ziehen Sie ihn zurück, nachdem das Lab ein Material geschrieben hat, sagt das Material, dass sich ein Arbeitsstand geändert hat: Erstellen Sie es neu, oder prüfen Sie, ob es noch passt.
 
-**Persönliche Angaben.** Die Reflexionsmappe lässt Ihre „Persönliche Betroffenheit“ weg, es sei denn, Sie schalten vor „Erstellen“ „Persönliche Angaben aufnehmen“ ein. „Gespräche als Anhang aufnehmen“ fügt die Gespräche der Schritte an; ohne „Persönliche Angaben aufnehmen“ lässt es das Gespräch von „Werte und Perspektiven“ weg, das persönliche Angaben enthalten kann. Das Modell, das die anderen vier Materialien schreibt, bekommt Ihre „Persönliche Betroffenheit“ nicht.
+**Persönliche Angaben.** Die Reflexionsmappe lässt Ihre „Persönliche Betroffenheit“ weg, es sei denn, Sie schalten in ihrem Panel „Persönliche Angaben aufnehmen“ ein, bevor Sie sie erstellen; auch „Alle Materialien parallel erstellen“ folgt diesen Schaltern. „Gespräche als Anhang aufnehmen“ fügt die Gespräche der Schritte an; ohne „Persönliche Angaben aufnehmen“ lässt es das Gespräch von „Werte und Perspektiven“ weg, das persönliche Angaben enthalten kann. Das Modell, das die anderen vier Materialien schreibt, bekommt Ihre „Persönliche Betroffenheit“ nicht.
 
 Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Materialien.
 

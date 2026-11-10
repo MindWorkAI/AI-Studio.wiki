@@ -128,7 +128,7 @@ Beside the steps, below the material, "Work states confirmed by you" lists your 
 
 ## Your materials
 
-**Requires AI Studio v26.11.2 or newer.** The last step, "Results and materials", offers five materials below its work state, under "What would you like to take away?". The info symbol beside each name says what it contains:
+**Requires AI Studio v26.11.2 or newer.** The last step, "Results and materials", offers five materials below its work state, under "What would you like to take away?". Each material has a panel of its own, and only one is open at a time. The header of a panel shows where the material stands, such as "Draft", "Confirmed", or "Outdated", and the info symbol beside its name says what it contains:
 
 | Material | What it contains |
 |---|---|
@@ -138,14 +138,15 @@ Beside the steps, below the material, "Work states confirmed by you" lists your 
 | "Questions and answers" | Critical questions from the test situation, your approaches to answering them, and the points on which you have no reliable answer |
 | "Open points and next steps" | What you still have to research, clarify with others, or decide yourself before you appear |
 
-- "Create" writes a draft. AI Studio puts the reflection folder together from your confirmed work states word for word, without a model. The model of the preparation writes the other four from your confirmed work states, your details, your material, and the conversation of the last step; "Stop" ends the writing.
+- "Create all materials in parallel" above the panels creates all five at once, and the model writes four of them at the same time. When a material already has a draft, the lab asks before it replaces it.
+- "Create" in a panel writes a draft of that material. AI Studio puts the reflection folder together from your confirmed work states word for word, without a model. The model of the preparation writes the other four from your confirmed work states, your details, your material, and the conversation of the last step; "Stop" ends the writing.
 - The draft shows as a preview. "Edit" lets you change its text, and "Show preview" shows it again. "Confirm" makes it the version you export; "Discard draft" removes the draft.
-- A confirmed material offers one button for each document format, such as Word and OpenDocument. The export needs Pandoc, see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. With "Add a notice to AI-generated content?" in the [[Settings]], the document ends with the notice that AI generated it.
+- A confirmed material offers "Export", whose menu lists the formats: Word, OpenDocument, and LaTeX, and Markdown and HTML. All of them but Markdown need Pandoc, see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. With "Add a notice to AI-generated content?" in the [[Settings]], the document ends with the notice that AI generated it.
 - "Edit" turns a confirmed material into a draft again. "Create anew" writes a new draft, which replaces an earlier draft; the confirmed version stays until you confirm the new draft.
 
 **What the materials build on.** Only confirmed work states count, never drafts. While a step has no confirmed work state, a notice above the materials names it: the lab writes the materials all the same, leaves the topics of that step open instead of guessing, and lists the step among the open points. When you confirm a work state for the first time or anew, or withdraw it, after the lab wrote a material, the material says that a work state changed: create it anew, or check whether it still fits.
 
-**Personal disclosures.** The reflection folder leaves out your "Personal involvement" unless you switch on "Include personal disclosures" before "Create". "Add the conversations as an appendix" adds the conversations of the steps; without "Include personal disclosures", it leaves out the conversation of "Values and perspectives", which may contain personal disclosures. The model which writes the other four materials doesn't get your "Personal involvement".
+**Personal disclosures.** The reflection folder leaves out your "Personal involvement" unless you switch on "Include personal disclosures" in its panel before you create it; "Create all materials in parallel" follows these switches, too. "Add the conversations as an appendix" adds the conversations of the steps; without "Include personal disclosures", it leaves out the conversation of "Values and perspectives", which may contain personal disclosures. The model which writes the other four materials doesn't get your "Personal involvement".
 
 Deleting the preparation deletes its materials as well.
 
