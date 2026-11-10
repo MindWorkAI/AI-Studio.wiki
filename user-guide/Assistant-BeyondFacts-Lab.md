@@ -9,7 +9,7 @@ The lab is a prototype, so switch it on first. In "Settings" → "App Options":
 1. Under "Preview feature visibility", choose "Show also prototype features: these are works in progress; expect bugs and missing features".
 2. Under "Select preview features", choose "BeyondFacts Lab: Prepare for challenging conversations about your research, step by step".
 
-Its tile then appears under "Learning". See also [[What AI Studio Offers|What-AI-Studio-Offers]].
+Its tile then appears under "Learning & Reflecting"; before v26.11.2, the category was called "Learning". See also [[What AI Studio Offers|What-AI-Studio-Offers]].
 
 ## The notes
 
@@ -126,6 +126,29 @@ Each step keeps its conversation, so you can continue it later. Deleting the pre
 
 Beside the steps, below the material, "Work states confirmed by you" lists your confirmed work states and marks the outdated ones. Deleting the preparation deletes its work states as well.
 
+## Your materials
+
+**Requires AI Studio v26.11.2 or newer.** The last step, "Results and materials", offers five materials below its work state, under "What would you like to take away?". The info symbol beside each name says what it contains:
+
+| Material | What it contains |
+|---|---|
+| "Reflection folder" | All your confirmed work states, your material, the open questions, and your revisions, word for word; on request with the conversations as an appendix |
+| "Position paper" | One page on what you stand for and why: your key statements, your reasons, the trade-offs between values, and the limits of your expertise |
+| "Conversation guide" | The opening, your key messages, questions to others, and wordings for uncertainty or disagreement, for a talk, a pitch, a hearing, or a panel |
+| "Questions and answers" | Critical questions from the test situation, your approaches to answering them, and the points on which you have no reliable answer |
+| "Open points and next steps" | What you still have to research, clarify with others, or decide yourself before you appear |
+
+- "Create" writes a draft. AI Studio puts the reflection folder together from your confirmed work states word for word, without a model. The model of the preparation writes the other four from your confirmed work states, your details, your material, and the conversation of the last step; "Stop" ends the writing.
+- The draft shows as a preview. "Edit" lets you change its text, and "Show preview" shows it again. "Confirm" makes it the version you export; "Discard draft" removes the draft.
+- A confirmed material offers one button for each document format, such as Word and OpenDocument. The export needs Pandoc, see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. With "Add a notice to AI-generated content?" in the [[Settings]], the document ends with the notice that AI generated it.
+- "Edit" turns a confirmed material into a draft again. "Create anew" writes a new draft, which replaces an earlier draft; the confirmed version stays until you confirm the new draft.
+
+**What the materials build on.** Only confirmed work states count, never drafts. While a step has no confirmed work state, a notice above the materials names it: the lab writes the materials all the same, leaves the topics of that step open instead of guessing, and lists the step among the open points. When you confirm a work state for the first time or anew, or withdraw it, after the lab wrote a material, the material says that a work state changed: create it anew, or check whether it still fits.
+
+**Personal disclosures.** The reflection folder leaves out your "Personal involvement" unless you switch on "Include personal disclosures" before "Create". "Add the conversations as an appendix" adds the conversations of the steps; without "Include personal disclosures", it leaves out the conversation of "Values and perspectives", which may contain personal disclosures. The model which writes the other four materials doesn't get your "Personal involvement".
+
+Deleting the preparation deletes its materials as well.
+
 ## Options
 
 The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
@@ -143,12 +166,12 @@ Your organization may set these options for you.
 
 1. Open the options of the lab and click "Show Expert Settings".
 2. Click "Copy the built-in prompts into the test folder". AI Studio copies the prompts of your version into the folder `beyondFactsLab/promptOverrides` of its data folder; a file that is already there stays as it is. "Open test folder" shows the folder.
-3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, and `Knowledge/beyondfacts-paper.md` holds the guide.
+3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, `Prompts/results` holds the requests for the four materials the model writes, and `Knowledge/beyondfacts-paper.md` holds the guide.
 4. Switch on "Use prompts from the test folder?".
 
 From your next message on, a file in the test folder replaces the prompt of the same name; every other prompt comes from AI Studio. An empty file replaces nothing, and the lab ignores files with other names. While a file differs from the prompt it replaces, each step and the conversation "Is the lab right for my task?" show the notice "The lab currently uses experimental instructions from its test folder." Switch the option off to return to the prompts of AI Studio; your files stay.
 
-Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md`, `Prompts/onboarding.md`, and `Prompts/work-state.md`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
+Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md`, `Prompts/onboarding.md`, `Prompts/work-state.md`, and the files in `Prompts/results`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
 
 Your copies don't follow updates of AI Studio. To start from the prompts of a new version, copy them into an empty test folder. Backups of AI Studio include the test folder. Your organization may switch the option off.
 

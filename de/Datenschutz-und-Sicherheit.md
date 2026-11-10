@@ -35,7 +35,7 @@ Hat AI Studio etwas entfernt, weist eine Meldung darauf hin. Ist „Details anze
 
 ## KI-generierte Inhalte kennzeichnen
 
-Mit „KI-generierte Inhalte kennzeichnen?“ in den [[Einstellungen]] enden Antworten, die Sie kopieren oder exportieren, mit „Dieser Inhalt wurde mit künstlicher Intelligenz (KI) erstellt.“ Das gilt auch für die Dateien der Stapelverarbeitung. Code-Blöcke, einzelne Tabellen, visuelle Briefings und die Ergebnisse von Prompt-Optimierer und Assistenten-Builder bleiben unverändert. Regeln wie die KI-Verordnung der EU können einen solchen Hinweis verlangen, etwa wenn Sie einen Text veröffentlichen. Die Option ist standardmäßig ausgeschaltet.
+Mit „KI-generierte Inhalte kennzeichnen?“ in den [[Einstellungen]] enden Antworten, die Sie kopieren oder exportieren, mit „Dieser Inhalt wurde mit künstlicher Intelligenz (KI) erstellt.“ Das gilt auch für die Dateien der Stapelverarbeitung und ab v26.11.2 für die Materialien des BeyondFacts Lab. Code-Blöcke, einzelne Tabellen, visuelle Briefings und die Ergebnisse von Prompt-Optimierer und Assistenten-Builder bleiben unverändert. Regeln wie die KI-Verordnung der EU können einen solchen Hinweis verlangen, etwa wenn Sie einen Text veröffentlichen. Die Option ist standardmäßig ausgeschaltet.
 
 ## Funktionsnutzung für Betreiber selbst gehosteter Server
 

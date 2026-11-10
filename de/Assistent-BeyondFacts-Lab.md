@@ -9,7 +9,7 @@ Das Lab ist ein Prototyp; schalten Sie es darum zuerst ein. Unter „Einstellung
 1. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Prototyp-Funktionen anzeigen: Diese befinden sich noch in der Entwicklung; Fehler und fehlende Funktionen sind zu erwarten“.
 2. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktion „BeyondFacts Lab: Sich Schritt für Schritt auf herausfordernde Gespräche über die eigene Forschung vorbereiten“.
 
-Seine Kachel erscheint dann unter „Lernen“. Siehe auch [[Was AI Studio bietet|Was-AI-Studio-bietet]].
+Seine Kachel erscheint dann unter „Lernen & Reflektieren“; vor v26.11.2 hieß die Kategorie „Lernen“. Siehe auch [[Was AI Studio bietet|Was-AI-Studio-bietet]].
 
 ## Die Hinweise
 
@@ -126,6 +126,29 @@ Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen könn
 
 Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeitsstände“ Ihre bestätigten Arbeitsstände auf und markiert die veralteten. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Arbeitsstände.
 
+## Ihre Materialien
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Der letzte Schritt, „Ergebnisse und Materialien“, bietet unter seinem Arbeitsstand fünf Materialien an, unter „Was möchten Sie mitnehmen?“. Das Info-Symbol neben jedem Namen sagt, was es enthält:
+
+| Material | Was es enthält |
+|---|---|
+| „Reflexionsmappe“ | Alle Ihre bestätigten Arbeitsstände, Ihr Material, die offenen Fragen und Ihre Überarbeitungen, wörtlich; auf Wunsch mit den Gesprächen als Anhang |
+| „Positionsblatt“ | Eine Seite dazu, was Sie vertreten und warum: Ihre zentralen Aussagen, Ihre Begründungen, die Abwägungen zwischen Werten und die Grenzen Ihrer Expertise |
+| „Gesprächsleitfaden“ | Der Einstieg, Ihre zentralen Botschaften, Fragen an andere und Formulierungen für Unsicherheit oder Meinungsverschiedenheiten, für einen Vortrag, einen Pitch, eine Anhörung oder ein Podium |
+| „Fragen und Antwortansätze“ | Kritische Nachfragen aus der Testsituation, Ihre Ansätze, sie zu beantworten, und die Punkte, auf die Sie keine belastbare Antwort haben |
+| „Offene Punkte und nächste Schritte“ | Was Sie vor Ihrem Auftritt noch recherchieren, mit anderen klären oder selbst entscheiden müssen |
+
+- „Erstellen“ schreibt einen Entwurf. Die Reflexionsmappe setzt AI Studio wörtlich aus Ihren bestätigten Arbeitsständen zusammen, ohne Modell. Die anderen vier schreibt das Modell der Vorbereitung aus Ihren bestätigten Arbeitsständen, Ihren Angaben, Ihrem Material und dem Gespräch des letzten Schritts; „Stoppen“ beendet das Schreiben.
+- Der Entwurf erscheint als Vorschau. Mit „Bearbeiten“ ändern Sie seinen Text, „Vorschau anzeigen“ zeigt ihn wieder an. „Bestätigen“ macht ihn zu der Fassung, die Sie exportieren; „Entwurf verwerfen“ entfernt den Entwurf.
+- Ein bestätigtes Material bietet je Dokumentformat eine Schaltfläche an, etwa für Word und OpenDocument. Der Export braucht Pandoc, siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]. Mit „KI-generierte Inhalte kennzeichnen?“ in den [[Einstellungen]] endet das Dokument mit dem Hinweis, dass KI es erstellt hat.
+- „Bearbeiten“ macht aus einem bestätigten Material wieder einen Entwurf. „Neu erstellen“ schreibt einen neuen Entwurf, der einen früheren Entwurf ersetzt; die bestätigte Fassung bleibt, bis Sie den neuen Entwurf bestätigen.
+
+**Worauf die Materialien aufbauen.** Es zählen nur bestätigte Arbeitsstände, nie Entwürfe. Solange ein Schritt keinen bestätigten Arbeitsstand hat, nennt ihn ein Hinweis über den Materialien: Das Lab schreibt die Materialien trotzdem, lässt die Themen dieses Schritts offen, statt zu raten, und führt den Schritt unter den offenen Punkten auf. Bestätigen Sie einen Arbeitsstand zum ersten Mal oder erneut, oder ziehen Sie ihn zurück, nachdem das Lab ein Material geschrieben hat, sagt das Material, dass sich ein Arbeitsstand geändert hat: Erstellen Sie es neu, oder prüfen Sie, ob es noch passt.
+
+**Persönliche Angaben.** Die Reflexionsmappe lässt Ihre „Persönliche Betroffenheit“ weg, es sei denn, Sie schalten vor „Erstellen“ „Persönliche Angaben aufnehmen“ ein. „Gespräche als Anhang aufnehmen“ fügt die Gespräche der Schritte an; ohne „Persönliche Angaben aufnehmen“ lässt es das Gespräch von „Werte und Perspektiven“ weg, das persönliche Angaben enthalten kann. Das Modell, das die anderen vier Materialien schreibt, bekommt Ihre „Persönliche Betroffenheit“ nicht.
+
+Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Materialien.
+
 ## Optionen
 
 Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen für das BeyondFacts Lab“:
@@ -143,12 +166,12 @@ Ihre Organisation kann diese Optionen für Sie festlegen.
 
 1. Öffnen Sie die Optionen des Labs und klicken Sie auf „Experten-Einstellungen anzeigen“.
 2. Klicken Sie auf „Mitgelieferte Prompts in den Testordner kopieren“. AI Studio kopiert die Prompts Ihrer Version in den Ordner `beyondFactsLab/promptOverrides` seines Datenordners; eine Datei, die schon dort liegt, bleibt unverändert. „Testordner öffnen“ zeigt den Ordner.
-3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand und `Knowledge/beyondfacts-paper.md` den Leitfaden.
+3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand, `Prompts/results` die Anfragen für die vier Materialien, die das Modell schreibt, und `Knowledge/beyondfacts-paper.md` den Leitfaden.
 4. Schalten Sie „Prompts aus dem Testordner verwenden?“ ein.
 
 Ab Ihrer nächsten Nachricht ersetzt eine Datei im Testordner den gleichnamigen Prompt; alle anderen Prompts kommen aus AI Studio. Eine leere Datei ersetzt nichts, und Dateien mit anderen Namen übergeht das Lab. Solange sich eine Datei vom Prompt unterscheidet, den sie ersetzt, zeigen jeder Schritt und das Gespräch „Passt das Lab zu meiner Aufgabe?“ den Hinweis „Das Lab verwendet derzeit experimentelle Anweisungen aus seinem Testordner.“ Schalten Sie die Option aus, um zu den Prompts von AI Studio zurückzukehren; Ihre Dateien bleiben erhalten.
 
-Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md`, `Prompts/onboarding.md` und `Prompts/work-state.md`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
+Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md`, `Prompts/onboarding.md`, `Prompts/work-state.md` und den Dateien in `Prompts/results`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
 
 Ihre Kopien folgen keinen Updates von AI Studio. Um mit den Prompts einer neuen Version zu beginnen, kopieren Sie sie in einen leeren Testordner. Sicherungen von AI Studio schließen den Testordner ein. Ihre Organisation kann die Option ausschalten.
 
