@@ -105,7 +105,7 @@ Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es f
 
 Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen können. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Gespräche.
 
-**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Ab AI Studio v26.11.2 liest das Lab außerdem die Arbeitsstände, die Sie bestätigt haben, nie einen Entwurf; auch der Abschnitt „Persönliche Betroffenheit“ eines Arbeitsstands erreicht nur das Gespräch von „Werte und Perspektiven“. Das Lab sucht nicht im Web und liest weder Webseiten noch Ihre Datenquellen, und es verwendet kein Profil. Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
+**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts. Ab AI Studio v26.11.2 liest das Lab außerdem die Arbeitsstände, die Sie bestätigt haben, nie einen Entwurf; auch der Abschnitt „Persönliche Betroffenheit“ eines Arbeitsstands erreicht nur das Gespräch von „Werte und Perspektiven“. Die Gespräche suchen selbst nie im Web, lesen nie Ihre Datenquellen und verwenden kein Profil. Ab AI Studio v26.11.2 können sie Webseiten lesen, deren Adressen im Gespräch stehen, etwa Ihren „Link zur Veranstaltung“ oder einen Link, den Sie schreiben, sofern das Modell Werkzeuge verwenden kann und das Werkzeug „Webseite lesen“ verfügbar ist; die Websuche bleibt der Recherche des Labs vorbehalten, siehe [Recherche im Web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#recherche-im-web). Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
 
 **Sprache.** Das Lab antwortet in der Sprache von AI Studio oder in der Sprache, in der Sie schreiben. Auf Deutsch spricht es Sie so an, wie es die „Anrede“ festlegt, siehe [Optionen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#optionen).
 
@@ -125,6 +125,29 @@ Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen könn
 **Veraltete Arbeitsstände.** Bestätigen Sie den Arbeitsstand eines früheren Schritts zum ersten Mal oder erneut, oder ziehen Sie ihn zurück, gilt jeder Arbeitsstand eines späteren Schritts, den Sie zuvor bestätigt haben, als veraltet: Der Schritt zeigt „Veraltet“, und das Lab bittet Sie, seinen Arbeitsstand zu prüfen. „Erneut bestätigen“ bestätigt ihn, wie er ist. Ändern Sie „Ihre Angaben“ eines Schritts, nachdem Sie seinen Arbeitsstand bestätigt haben, zeigt der Schritt den schwächeren Hinweis „Angaben geändert“.
 
 Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeitsstände“ Ihre bestätigten Arbeitsstände auf und markiert die veralteten. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Arbeitsstände.
+
+## Recherche im Web
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Im Schritt „Strategie“ recherchieren Agenten des Labs unter „Recherche“ im Web zu Ihrer Veranstaltung. Jedes Thema hat einen eigenen Agenten, weil eine Antwort eines Modells Werkzeuge nur begrenzt oft aufrufen kann:
+
+| Thema | Wonach der Agent sucht |
+|---|---|
+| „Die Veranstaltung“ | Veranstalter, Format und Zeitplan, Moderation sowie frühere Ausgaben der Veranstaltung |
+| „Teilnehmende“ | Wer sonst noch spricht oder moderiert, in welcher Rolle, und welche öffentlichen Positionen diese Personen zum Thema vertreten haben |
+| „Debatte und Framing“ | Wie die Öffentlichkeit das Thema diskutiert: Positionen, Streitpunkte und das Framing anderer |
+
+**Was die Agenten erhalten.** Die Agenten erhalten nur die öffentlichen Angaben zur Veranstaltung, die das Formular der „Rahmendaten“ mit einem Symbol kennzeichnet: „Format der Veranstaltung“, „Thema der Veranstaltung“, „Datum und Uhrzeit“, „Ort“, „Weitere Teilnehmende“ und „Link zur Veranstaltung“. Ihre übrigen Angaben, Ihr Material, Ihre Arbeitsstände und Ihre Gespräche bleiben in Ihrer Vorbereitung und erreichen nie eine Suche. Über der Recherche listet der Schritt die Angaben auf, die die Agenten erhalten. Tragen Sie in diese Felder darum nur ein, was ohnehin öffentlich ist.
+
+**Die Recherche starten.** Die Agenten starten von selbst, sobald Sie den Arbeitsstand der „Rahmendaten“ bestätigen, sofern Sie eine öffentliche Angabe eingetragen haben und das Lab recherchieren kann; das Lab sagt dann „Das Lab recherchiert jetzt im Web zur Veranstaltung, nur mit den öffentlichen Angaben dazu. Das Ergebnis finden Sie im Schritt ‚Strategie‘.“ Sie recherchieren jedes Thema, zu dem es noch keine Recherche gibt oder dessen öffentliche Angaben sich seither geändert haben. Sie können die Agenten auch selbst starten:
+
+- „Recherche starten“, oder „Alle Themen erneut recherchieren“, sobald es eine Recherche gibt, lässt die drei Agenten gleichzeitig recherchieren.
+- Jedes Thema hat ein eigenes Panel, und es ist immer nur eines offen. Sein Kopf zeigt „Noch nicht recherchiert“, „Recherche läuft“, „Recherchiert am …“ oder „Veraltet“. „Dieses Thema recherchieren“ oder „Dieses Thema erneut recherchieren“ lässt den Agenten dieses Themas neu recherchieren; „Stoppen“ beendet seine Recherche.
+- Ein Panel zeigt, was der Agent gefunden hat, mit seinen Quellen als Links. Darunter listet „Suchanfragen an die Websuche“ jede Suchanfrage auf, die AI Studio verlassen hat, und „Geöffnete Webseiten“ jede Seite, die der Agent gelesen hat.
+- Eine abgeschlossene Recherche ersetzt die frühere ihres Themas. Ändern Sie danach eine öffentliche Angabe, zeigt das Panel „Die öffentlichen Angaben haben sich seit dieser Recherche geändert. Sie können dieses Thema erneut recherchieren.“
+
+**Was die Agenten brauchen.** Sie verwenden den Anbieter der Vorbereitung und die Werkzeuge „Websuche“ und „Webseite lesen“ von AI Studio, siehe [Werkzeuge einrichten](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#werkzeuge-einrichten). Die „Websuche“ muss eingerichtet und eingeschaltet sein, das Modell muss Werkzeuge verwenden können, und der Anbieter braucht das Mindestvertrauen des Werkzeugs. Sonst nennt der Schritt den Grund, etwa „Das Werkzeug ‚Websuche‘ ist noch nicht eingerichtet. Daher kann das Lab nicht im Web zur Veranstaltung recherchieren. Damit das Lab recherchieren kann, richten Sie das Werkzeug in den Werkzeugeinstellungen ein.“ Ihre Organisation kann die Werkzeuge ausschalten.
+
+**Was das Gespräch damit macht.** Nur das Gespräch der „Strategie“ liest die Recherche, zusammen mit ihrem Datum, und es sagt Ihnen, wenn die Recherche veraltet ist oder fehlt. Verstehen Sie die Recherche als Ausgangspunkt: Prüfen Sie ihre Quellen, bevor Sie sich darauf verlassen. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Recherche.
 
 ## Ihre Materialien
 
@@ -167,12 +190,12 @@ Ihre Organisation kann diese Optionen für Sie festlegen.
 
 1. Öffnen Sie die Optionen des Labs und klicken Sie auf „Experten-Einstellungen anzeigen“.
 2. Klicken Sie auf „Mitgelieferte Prompts in den Testordner kopieren“. AI Studio kopiert die Prompts Ihrer Version in den Ordner `beyondFactsLab/promptOverrides` seines Datenordners; eine Datei, die schon dort liegt, bleibt unverändert. „Testordner öffnen“ zeigt den Ordner.
-3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand, `Prompts/results` die Anfragen für die vier Materialien, die das Modell schreibt, und `Knowledge/beyondfacts-paper.md` den Leitfaden.
+3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand, `Prompts/results` die Anfragen für die vier Materialien, die das Modell schreibt, `Prompts/research` die Anfrage an die Recherche-Agenten mit einer Datei je Thema und `Knowledge/beyondfacts-paper.md` den Leitfaden.
 4. Schalten Sie „Prompts aus dem Testordner verwenden?“ ein.
 
 Ab Ihrer nächsten Nachricht ersetzt eine Datei im Testordner den gleichnamigen Prompt; alle anderen Prompts kommen aus AI Studio. Eine leere Datei ersetzt nichts, und Dateien mit anderen Namen übergeht das Lab. Solange sich eine Datei vom Prompt unterscheidet, den sie ersetzt, zeigen jeder Schritt und das Gespräch „Passt das Lab zu meiner Aufgabe?“ den Hinweis „Das Lab verwendet derzeit experimentelle Anweisungen aus seinem Testordner.“ Schalten Sie die Option aus, um zu den Prompts von AI Studio zurückzukehren; Ihre Dateien bleiben erhalten.
 
-Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md`, `Prompts/onboarding.md`, `Prompts/work-state.md` und den Dateien in `Prompts/results`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
+Platzhalter wie `{{DETAILS}}` wirken nur dort, wo das Lab sie ausfüllt: in `Prompts/core.md`, `Prompts/onboarding.md`, `Prompts/work-state.md`, `Prompts/research/research.md` und den Dateien in `Prompts/results`, dieselben wie in den mitgelieferten Prompts. Enthält eine Datei einen Platzhalter, den das Lab dort nicht ausfüllt, sendet das Lab nichts und nennt Datei und Platzhalter.
 
 Ihre Kopien folgen keinen Updates von AI Studio. Um mit den Prompts einer neuen Version zu beginnen, kopieren Sie sie in einen leeren Testordner. Sicherungen von AI Studio schließen den Testordner ein. Ihre Organisation kann die Option ausschalten.
 

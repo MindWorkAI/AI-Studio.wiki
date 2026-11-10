@@ -101,6 +101,8 @@ A web search, or an address the AI writes itself, could carry internal content t
 
 Lock it to `ONLY_CONFIGURED_SERVICES` when the AI mustn't even choose which of the given links to follow. Data sources and mailboxes restrict a chat in the same way, see [[Confidence and Data Security|Confidence-and-Data-Security]].
 
+The conversations of the BeyondFacts Lab are restricted to at least `ONLY_LINKS_FROM_CHAT` from the start, also when the level is `UNRESTRICTED`, because a preparation may hold unpublished research. The lab searches the web in a research of its own, which receives only the public details about the event; switching Web Search off, or raising its minimum confidence above that of the provider, switches this research off as well. See [Research on the web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#research-on-the-web). **Requires AI Studio v26.11.2 or newer.**
+
 ## Exporting tool settings
 
 You can set a tool up in "Tool Settings" and export it, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]. The export asks more than others:

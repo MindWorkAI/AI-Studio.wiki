@@ -105,7 +105,7 @@ Below "Your details", each step has a "Conversation" with the lab. It asks about
 
 Each step keeps its conversation, so you can continue it later. Deleting the preparation deletes its conversations as well.
 
-**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. From AI Studio v26.11.2 on, the lab also reads the work states you confirmed, never a draft; the section "Personal involvement" of a work state, too, reaches only the conversation of "Values and perspectives". The lab neither searches the web nor reads web pages or your data sources, and it uses no profile. What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
+**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step. From AI Studio v26.11.2 on, the lab also reads the work states you confirmed, never a draft; the section "Personal involvement" of a work state, too, reaches only the conversation of "Values and perspectives". The conversations never search the web themselves, never read your data sources, and use no profile. From AI Studio v26.11.2 on, they can read web pages whose addresses stand in the conversation, such as your "Link to the event" or a link you write, when the model can use tools and the tool "Read Web Page" is available; the web search is left to the research of the lab, see [Research on the web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#research-on-the-web). What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
 
 **Language.** The lab answers in the language of AI Studio, or in the language you write in. In German, it addresses you as "Form of address" sets, see [Options](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#options).
 
@@ -125,6 +125,29 @@ Each step keeps its conversation, so you can continue it later. Deleting the pre
 **Outdated work states.** When you confirm the work state of an earlier step for the first time or anew, or withdraw it, each work state of a later step that you confirmed before counts as outdated: the step shows "Outdated", and the lab asks you to check its work state. "Confirm again" confirms it as it is. When you change "Your details" of a step after confirming its work state, the step shows the weaker notice "Details changed".
 
 Beside the steps, below the material, "Work states confirmed by you" lists your confirmed work states and marks the outdated ones. Deleting the preparation deletes its work states as well.
+
+## Research on the web
+
+**Requires AI Studio v26.11.2 or newer.** In the step "Strategy", research agents of the lab look into your event on the web, under "Research". Each topic has an agent of its own, because one answer of a model may call tools only a limited number of times:
+
+| Topic | What the agent looks for |
+|---|---|
+| "The event" | Organizer, format and schedule, moderation, and earlier editions of the event |
+| "Participants" | Who else speaks or moderates, in which role, and which public positions they have taken on the topic |
+| "Debate and framing" | How the topic is discussed in public: positions, points of dispute, and the framing of others |
+
+**What the agents receive.** The agents receive only the public details about the event, which the form of "Event details" marks with a symbol: "Format of the event", "Topic of the event", "Date and time", "Place", "Other participants", and "Link to the event". Your other details, your material, your work states, and your conversations stay in your preparation and never reach a search. Above the research, the step lists the details the agents receive. So enter in these fields only what is public anyway.
+
+**Starting the research.** The agents start on their own once you confirm the work state of "Event details", provided you entered a public detail and the lab can research; the lab then says "The lab now researches the event on the web, with the public details about it only. You find the result in the step 'Strategy'." They research each topic which has no research yet or whose public details changed since. You can also start them yourself:
+
+- "Start the research", or "Research all topics again" once there is research, lets the three agents research at the same time.
+- Each topic has a panel of its own, and only one is open at a time. Its header shows "Not researched yet", "Researching", "Researched on …", or "Outdated". "Research this topic" or "Research this topic again" lets the agent of that topic research anew; "Stop" ends its research.
+- A panel shows what the agent found, with its sources as links. Below, "Queries sent to the web search" lists each query that left AI Studio, and "Web pages opened" each page the agent read.
+- A finished research replaces the earlier one of its topic. When you change a public detail afterward, the panel shows "The public details changed since this research. You can research this topic again."
+
+**What the agents need.** They use the provider of the preparation and the tools "Web Search" and "Read Web Page" of AI Studio, see [Setting up tools](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#setting-up-tools). "Web Search" has to be set up and switched on, the model has to be able to use tools, and the provider needs the minimum confidence of the tool. Otherwise, the step names the reason, such as "The tool 'Web Search' is not set up yet. Therefore, the lab cannot research the event on the web. To let the lab research, set the tool up in the tool settings." Your organization may switch the tools off.
+
+**What the conversation does with it.** Only the conversation of "Strategy" reads the research, together with its date, and it tells you when the research is outdated or missing. Treat the research as a starting point: check its sources before you rely on it. Deleting the preparation deletes its research as well.
 
 ## Your materials
 
@@ -167,12 +190,12 @@ Your organization may set these options for you.
 
 1. Open the options of the lab and click "Show Expert Settings".
 2. Click "Copy the built-in prompts into the test folder". AI Studio copies the prompts of your version into the folder `beyondFactsLab/promptOverrides` of its data folder; a file that is already there stays as it is. "Open test folder" shows the folder.
-3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, `Prompts/results` holds the requests for the four materials the model writes, and `Knowledge/beyondfacts-paper.md` holds the guide.
+3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, `Prompts/results` holds the requests for the four materials the model writes, `Prompts/research` holds the request for the research agents with one file per topic, and `Knowledge/beyondfacts-paper.md` holds the guide.
 4. Switch on "Use prompts from the test folder?".
 
 From your next message on, a file in the test folder replaces the prompt of the same name; every other prompt comes from AI Studio. An empty file replaces nothing, and the lab ignores files with other names. While a file differs from the prompt it replaces, each step and the conversation "Is the lab right for my task?" show the notice "The lab currently uses experimental instructions from its test folder." Switch the option off to return to the prompts of AI Studio; your files stay.
 
-Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md`, `Prompts/onboarding.md`, `Prompts/work-state.md`, and the files in `Prompts/results`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
+Placeholders such as `{{DETAILS}}` work only where the lab fills them: in `Prompts/core.md`, `Prompts/onboarding.md`, `Prompts/work-state.md`, `Prompts/research/research.md`, and the files in `Prompts/results`, the same ones as in the built-in prompts. When a file holds a placeholder the lab doesn't fill there, the lab sends nothing and names the file and the placeholder.
 
 Your copies don't follow updates of AI Studio. To start from the prompts of a new version, copy them into an empty test folder. Backups of AI Studio include the test folder. Your organization may switch the option off.
 
