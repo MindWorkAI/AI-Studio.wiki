@@ -31,6 +31,7 @@ Manche Einstellungen liegen woanders:
 „Sprache und Aussehen“
 
 - „Sprachverhalten“: der Sprache Ihres Systems folgen oder selbst eine „Sprache“ wählen.
+- „Anrede“: ob AI Studio Sie siezt oder duzt, mit „Formelle Anrede (Sie)“ oder „Informelle Anrede (du)“. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Nach einem Wechsel ändern sich alle Texte sofort, ebenso die Gespräche des BeyondFacts Lab. **Erfordert AI Studio v26.11.2 oder neuer.**
 - „Farbschema“: Ihrem System folgen oder immer hell oder dunkel.
 - „Größe der Benutzeroberfläche auf diesem Bildschirm“: wie groß AI Studio auf dem Bildschirm erscheint, auf dem sein Fenster gerade ist. „Systemskalierung“ richtet sich nach Ihrem Betriebssystem; mit „Benutzerdefiniert“ wählen Sie einen Prozentwert per Schieberegler. Auf dem Bildschirm eines Laptops zeigt „App-Standard“, dort die Voreinstellung, AI Studio auf jedem Laptop in derselben Größe. AI Studio merkt sich die Größe für jeden Bildschirm und wechselt zu ihr, wenn Sie sein Fenster auf einen anderen Bildschirm verschieben. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen folgen immer der Skalierung Ihres Betriebssystems.
 - „Verhalten der Navigationsleiste“: ob sich die Navigationsleiste ausklappt und ob sie Tooltips zeigt.

@@ -12,6 +12,7 @@
 | Your rules, accepted by everybody | `CONFIG["MANDATORY_INFOS"]` |
 | A welcome of your own | `CONFIG["INTRODUCTIONS"]`, the start page, and the built-in panels |
 | Labeled output | `DataApp.AddAIGeneratedContentDisclosure` |
+| One form of address for everybody | `DataApp.AddressForm`: `FORMAL`, the default, or `INFORMAL`, for languages with both forms, such as German; in English, it has no effect. **Requires AI Studio v26.11.2 or newer.** |
 
 ## The configuration
 
