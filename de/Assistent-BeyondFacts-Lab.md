@@ -181,6 +181,21 @@ Solange das Feld leer ist, recherchiert das Lab wie unten beschrieben.
 
 Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Materialien.
 
+## Teilen mit dem Forschungsteam
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Sie können eine Vorbereitung mit dem Forschungsteam des Labs um Lara Wüster (TUM) teilen, damit es das Lab weiterentwickeln kann. Das Teilen ist freiwillig. „Mit dem Forschungsteam teilen“ über der Vorbereitung öffnet den Dialog jederzeit. Das Lab öffnet ihn auch von selbst, sobald Sie den Arbeitsstand von „Ergebnisse und Materialien“ zum ersten Mal bestätigen, und bedankt sich dann zuerst.
+
+**Was die Datei enthält.** Ihre Angaben, Ihre bestätigten Arbeitsstände und die Gespräche aller Schritte, wie Sie sie gesehen haben, außerdem die vier Materialien, die das Modell geschrieben und Sie bestätigt haben. Einige Zeilen beschreiben die Sitzung: die Version von AI Studio, das Datum, wie viele Dokumente, Aufnahmen und Bilder Sie hinzugefügt haben und zu welchen Themen das Lab recherchiert hat. Die Datei enthält nie den Namen der Vorbereitung, Ihr Material oder seine Dateinamen, die Recherche im Web, Entwürfe, die Reflexionsmappe oder Termin, Ort und Webseite der Veranstaltung. Ihre „Persönliche Betroffenheit“ und das Gespräch von „Werte und Perspektiven“ bleiben draußen, es sei denn, Sie schalten „Persönliche Angaben aufnehmen“ ein.
+
+**Was AI Studio entfernt.** Bevor Sie teilen, ersetzt AI Studio, was seine Regeln erkennen, durch Platzhalter wie „[Person 1]“ oder „[Link]“: Links, E-Mail-Adressen, Pfade von Dateien und Ordnern, Telefonnummern sowie die Namen und Begriffe, die Sie im Dialog eintragen:
+
+- „Ihr Name“ und „Namen weiterer Personen, einer pro Zeile“: Das Lab schlägt die Namen anderer Teilnehmender vor, die es kennt, aus „Weitere Teilnehmende“, aus der Recherche zu den Teilnehmenden und aus den bestätigten Arbeitsständen. Prüfen Sie sie, und ergänzen Sie Ihren eigenen Namen. Ein Name wird mit seinen Titeln ersetzt, im Genitiv, mit ausgeschriebenen oder weggelassenen Umlauten und so, wie er in Webadressen steht, etwa `anna-mueller`; Vor- und Nachname werden auch einzeln ersetzt, sofern sie mit einem Großbuchstaben beginnen. Ein Teil, den sich mehrere Personen teilen, wird zu „[Person]“.
+- „Weitere Begriffe, einer pro Zeile“: alles andere, was auf Sie oder die Veranstaltung hinweist, etwa Ihre Institution, der Name der Veranstaltung oder ein Ort.
+
+Die Regeln können etwas übersehen, etwa einen Namen, den Sie nicht eingetragen haben, eine Beschreibung, die Sie verrät, oder eine ungewöhnlich geschriebene Telefonnummer. Deshalb zeigt „Vorschau erstellen“ das Ergebnis in einem Feld, das Sie bearbeiten können; sobald Sie das Feld verlassen, anonymisiert AI Studio Ihre Änderungen erneut. „Was AI Studio ersetzt hat“ listet jeden Platzhalter mit dem auf, was er ersetzt. Der Dialog speichert nichts, weder die Namen noch die Vorschau.
+
+**Versenden.** „Exportieren“ speichert die Vorschau als Datei, in denselben Formaten wie die Materialien. „E-Mail an das Forschungsteam vorbereiten“ öffnet Ihr E-Mail-Programm mit der Adresse des Forschungsteams, einem Betreff und einem kurzen Text; hängen Sie dort die Datei an, und senden Sie die E-Mail. Ihr E-Mail-Programm sendet sie von Ihrer eigenen Adresse, sodass das Forschungsteam sieht, wer sie sendet: AI Studio anonymisiert nur den Inhalt der Datei.
+
 ## Optionen
 
 Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen für das BeyondFacts Lab“:

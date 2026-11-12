@@ -181,6 +181,21 @@ While the field is empty, the lab researches as described below.
 
 Deleting the preparation deletes its materials as well.
 
+## Sharing with the research team
+
+**Requires AI Studio v26.11.2 or newer.** You can share a preparation with the research team of the lab around Lara Wüster (TUM), so that it can develop the lab further. Sharing is voluntary. "Share with the research team" above the preparation opens the dialog at any time. The lab also opens it once you confirm the work state of "Results and materials" for the first time, and then thanks you first.
+
+**What the file holds.** Your details, your confirmed work states, and the conversations of all steps as you saw them, as well as the four materials which the model wrote and you confirmed. A few lines describe the session: the version of AI Studio, the date, how many documents, recordings, and images you added, and on which topics the lab researched. The file never holds the name of the preparation, your material or its file names, the research on the web, drafts, the reflection folder, or the date, the place, and the web page of the event. Your "Personal involvement" and the conversation of "Values and perspectives" stay out unless you switch on "Include personal disclosures".
+
+**What AI Studio removes.** Before you share, AI Studio replaces what its rules recognize with placeholders, such as "[Person 1]" or "[Link]": links, e-mail addresses, paths of files and folders, phone numbers, and the names and terms you enter in the dialog:
+
+- "Your name" and "Names of other people, one per line": the lab suggests the names of other participants it knows, from "Other participants", from the research on the participants, and from the confirmed work states. Check them, and add your own name. A name is replaced with its titles, in the genitive, with umlauts written out or left out, and as it appears in web addresses, such as `anna-mueller`; its first and its last name are replaced on their own as well, as long as they begin with a capital letter. A part which several people share becomes "[Person]".
+- "Further terms, one per line": everything else which points to you or to the event, such as your institution, the name of the event, or a place.
+
+The rules can miss something, such as a name you didn't enter, a description which gives you away, or a phone number written in an unusual way. Therefore, "Create preview" shows the result in a field which you can edit; when you leave the field, AI Studio anonymizes your changes once more. "What AI Studio replaced" lists each placeholder with what it replaced. The dialog stores nothing, neither the names nor the preview.
+
+**Sending it.** "Export" saves the preview as a file, in the same formats as the materials. "Prepare the mail to the research team" opens your mail program with the address of the research team, a subject, and a short text; attach the file there, and send the mail. Your mail program sends it from your own address, so the research team sees who sends it: AI Studio anonymizes only the content of the file.
+
 ## Options
 
 The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
