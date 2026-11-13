@@ -89,7 +89,13 @@ Once you saw the result, you are no longer blind. The result shows the tasks you
 - "Judges": how often each judge chose the same as you, and how the judges rank the models.
 - "Speed": how long each model took until the first token and until the complete answer. Only the mode "Answer Variance" measures this.
 
-"Delete the results of “Answer Variance”" deletes the stored results of the mode "Answer Variance". Your presets and comparison series stay; you delete a series in the list of your series.
+At the bottom of the dialog, you delete what you chose to count. AI Studio asks you first:
+
+- "All results": "Delete all results and comparison series" deletes the stored results of the mode "Answer Variance" and all your comparison series with their chats, also those whose result you haven't seen yet. This way, you start over.
+- "Answer Variance": "Delete the results of “Answer Variance”" deletes only the stored results of this mode.
+- "Everyday Tasks": "Delete all comparison series" deletes all your comparison series with their chats, also those whose result you haven't seen yet, since the results of this mode come from the series themselves.
+
+Your presets stay in any case. You delete a single series in the list of your series.
 
 ## Options
 

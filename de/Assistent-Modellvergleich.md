@@ -89,7 +89,13 @@ Sobald Sie das Ergebnis gesehen haben, vergleichen Sie nicht mehr blind. Aufgabe
 - „Richter“: wie oft jeder Richter dasselbe gewählt hat wie Sie und wie die Richter die Modelle reihen.
 - „Geschwindigkeit“: wie lange jedes Modell bis zum ersten Token und bis zur vollständigen Antwort gebraucht hat. Das misst nur der Modus „Antwortvarianz“.
 
-„Ergebnisse der „Antwortvarianz“ löschen“ löscht die gespeicherten Ergebnisse des Modus „Antwortvarianz“. Ihre Voreinstellungen und Vergleichsreihen bleiben; eine Vergleichsreihe löschen Sie in der Liste Ihrer Vergleichsreihen.
+Unten im Dialog löschen Sie, was Sie zählen lassen. AI Studio fragt vorher nach:
+
+- „Alle Ergebnisse“: „Alle Ergebnisse und Vergleichsreihen löschen“ löscht die gespeicherten Ergebnisse des Modus „Antwortvarianz“ und alle Ihre Vergleichsreihen samt Chats, auch die, deren Ergebnis Sie noch nicht gesehen haben. So beginnen Sie von vorn.
+- „Antwortvarianz“: „Ergebnisse der „Antwortvarianz“ löschen“ löscht nur die gespeicherten Ergebnisse dieses Modus.
+- „Alltagsaufgaben“: „Alle Vergleichsreihen löschen“ löscht alle Ihre Vergleichsreihen samt Chats, auch die, deren Ergebnis Sie noch nicht gesehen haben, denn die Ergebnisse dieses Modus stammen aus den Vergleichsreihen selbst.
+
+Ihre Voreinstellungen bleiben in jedem Fall. Eine einzelne Vergleichsreihe löschen Sie in der Liste Ihrer Vergleichsreihen.
 
 ## Optionen
 
