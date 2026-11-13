@@ -9,7 +9,7 @@ English: [[Assistant Model Comparison|Assistant-Model-Comparison]]
 
 ## Antworten vergleichen
 
-1. Wählen Sie unter „Einrichtung“ das „Erste Modell“ und das „Zweite Modell“. Sie können auch zweimal dasselbe Modell wählen, um zu sehen, wie stark seine Antworten schwanken.
+1. Wählen Sie unter „Einrichtung“ je ein Modell für „Erstes Modell“ und „Zweites Modell“. Sie können auch zweimal dasselbe Modell wählen, um zu sehen, wie stark seine Antworten schwanken.
 2. Wählen Sie die „Anzahl der Durchläufe“. Jeder Durchlauf schickt Ihre Anfrage erneut an beide Modelle; mehr Durchläufe zeigen also, wie beständig sie antworten.
 3. Geben Sie unter „Ihre Anfrage“ „Ihre Frage oder Aufgabe“ ein. Unter „Kontext (optional)“ ergänzen Sie einen Text, den beide Modelle dazu erhalten, etwa ein Dokument zum Zusammenfassen; „Kontext aus Datei laden“ lädt ihn aus einer Datei.
 4. Optional: Schalten Sie „Richter (optional)“ ein und wählen Sie ein „Richtermodell“. Ein drittes Modell vergleicht dann beide Antworten jedes Durchlaufs. Unter „Worauf soll der Richter besonders achten? (optional)“ nennen Sie, worauf es Ihnen ankommt.
@@ -30,7 +30,7 @@ Ein Benchmark kann Ihnen nicht sagen, welches Modell Ihnen bei Ihrer eigenen Arb
 ### Eine Vergleichsreihe beginnen
 
 1. Klicken Sie auf „Neue Vergleichsreihe“.
-2. Geben Sie den „Name der Vergleichsreihe“ ein und wählen Sie das „Erste Modell“ und das „Zweite Modell“.
+2. Geben Sie unter „Name der Vergleichsreihe“ einen Namen ein und wählen Sie je ein Modell für „Erstes Modell“ und „Zweites Modell“.
 3. Optional: Schalten Sie „Richter (optional)“ ein und wählen Sie ein drittes Modell. Nach Ihrer eigenen Entscheidung liest es beide Chats einer Aufgabe und gibt sein eigenes Urteil ab.
 4. Wählen Sie ein Profil, die „Werkzeuge“ und, wenn Sie Datenquellen nutzen, die „Datenquellen“. AI Studio bietet nur an, was beide Modelle verwenden dürfen, und beide Modelle arbeiten mit derselben Auswahl.
 5. Klicken Sie auf „Vergleichsreihe erstellen“.
@@ -62,7 +62,7 @@ Sobald Sie das Ergebnis gesehen haben, vergleichen Sie nicht mehr blind. Aufgabe
 
 „Ergebnisse aller Vergleiche“ oben in beiden Modi zeigt, was all Ihre Vergleiche über die Modelle sagen. Wählen Sie, ob „Alle Ergebnisse“ zählen, nur „Verglichene Antworten“ oder nur „Echte Aufgaben“. Eine Vergleichsreihe zählt erst, wenn Sie ihr Ergebnis gesehen haben, und nur mit den Aufgaben, die Sie davor entschieden haben.
 
-- „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn der „Wahrscheinliche Bereich“ seines Anteils an Siegen ganz über der Hälfte liegt.
+- „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn sein Anteil an Siegen unter „Wahrscheinlicher Bereich“ ganz über der Hälfte liegt.
 - „Paare“: wie zwei Modelle gegeneinander abgeschnitten haben, nach Ihren Stimmen und nach den Urteilen der Richter.
 - „Richter“: wie oft jeder Richter dasselbe gewählt hat wie Sie und wie die Richter die Modelle reihen.
 - „Geschwindigkeit“: wie lange jedes Modell bis zum ersten Token und bis zur vollständigen Antwort gebraucht hat. Das misst nur „Antworten vergleichen“.
