@@ -38,11 +38,14 @@ Every assistant has settings of its own, behind the gear on its tile, including 
 | Batch Processing | `DataBatchProcessing.MinimumProviderConfidence` | Only while `DataBatchProcessing.PreselectOptions` is `true`; lock that as well |
 | Assistant Builder | `DataAssistantBuilder.MinimumProviderConfidence` | Only while `DataAssistantBuilder.PreselectOptions` is `true`; lock that as well |
 | Prompt Optimizer | `DataPromptOptimizer.MinimumProviderConfidence` | Only while `DataPromptOptimizer.PreselectOptions` is `true`; lock that as well. **Requires AI Studio v26.11.1 or newer.** |
+| Model Comparison | `DataModelComparison.MinimumProviderConfidence` | Only while `DataModelComparison.PreselectOptions` is `true`; lock that as well. It applies to both compared models and to the judge. **Requires AI Studio v26.11.2 or newer.** |
 | Visual Briefing | `DataVisualBriefing.MinimumProviderConfidence` | Always |
 | Document Analysis | `MinimumProviderConfidence` in each policy, see below | Always for that policy |
 | BeyondFacts Lab | `DataBeyondFactsLab.MinimumProviderConfidence` | Always, but never below `MEDIUM`, see below. **Requires AI Studio v26.11.2 or newer.** |
 
 For every other assistant, use the global minimum, see [[Confidence and Data Security|Confidence-and-Data-Security]]. The example plugin lists further preselections of these assistants, such as their default provider or the output language.
+
+The [[Model Comparison|Assistant-Model-Comparison]] assistant preselects two models: `DataModelComparison.PreselectedProvider`, which every new preset and comparison series starts with as its first model, and `DataModelComparison.PreselectedJudgeProvider` for the judge. Each takes the ID of a provider from `CONFIG["LLM_PROVIDERS"]`, an empty text for the provider preselected for the whole app, or `00000000-0000-0000-0000-000000000000` for no model, which is the default. A preselected judge also switches the judge on. Both apply only while `DataModelComparison.PreselectOptions` is `true`. **Requires AI Studio v26.11.2 or newer.**
 
 ### The BeyondFacts Lab
 

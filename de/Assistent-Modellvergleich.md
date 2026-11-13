@@ -2,50 +2,66 @@ English: [[Assistant Model Comparison|Assistant-Model-Comparison]]
 
 **Erfordert AI Studio v26.11.2 oder neuer.** Der Assistent „Modellvergleich“ vergleicht zwei Modelle blind: Sie beurteilen, was sie schreiben, ohne zu wissen, welches Modell es geschrieben hat. Öffnen Sie „Assistenten“ → „Modellvergleich“ und wählen Sie, was Sie herausfinden möchten:
 
-- „Antworten vergleichen“: Beide Modelle beantworten dieselbe Anfrage, einmal oder viele Male hintereinander. Sie erfahren, welches Modell besser antwortet und wie beständig.
-- „An echten Aufgaben vergleichen“: Sie bearbeiten eine eigene Aufgabe mit einem Modell und danach mit dem anderen. Sie erfahren, welches Modell Ihnen bei Ihrer täglichen Arbeit mehr hilft.
+- „Antworttest“: Beide Modelle beantworten dieselbe Anfrage, einmal oder viele Male hintereinander. Sie erfahren, welches Modell besser antwortet und wie beständig.
+- „Praxistest“: Sie bearbeiten eine eigene Aufgabe mit einem Modell und danach mit dem anderen. Sie erfahren, welches Modell Ihnen bei Ihrer täglichen Arbeit mehr hilft.
 
 „Modus wechseln“ oben im Assistenten führt zurück zu dieser Wahl.
 
-## Antworten vergleichen
+## Antworttest
 
-1. Wählen Sie unter „Einrichtung“ je ein Modell für „Erstes Modell“ und „Zweites Modell“. Sie können auch zweimal dasselbe Modell wählen, um zu sehen, wie stark seine Antworten schwanken.
+### Voreinstellungen
+
+Im Antworttest arbeiten Sie immer in einer Voreinstellung. Sie behält die Modelle, den Richter mit seinen Kriterien, Ihre Anfrage, das Material und die Anzahl der Durchläufe, damit Sie denselben Vergleich später wiederholen können, etwa sobald ein neues Modell verfügbar ist. AI Studio speichert Ihre Änderungen von selbst. Wenn Sie den Antworttest zum ersten Mal öffnen, legt AI Studio eine Voreinstellung für Sie an.
+
+- Die Liste oben wechselt zwischen Ihren Voreinstellungen, und „Voreinstellung hinzufügen“ legt eine weitere an.
+- Unter „Name der Voreinstellung“ benennen Sie die gewählte Voreinstellung um. Ein Name hat 6 bis 60 Zeichen, und keine zwei Voreinstellungen teilen sich einen.
+- „Diese Voreinstellung löschen“ entfernt die gewählte Voreinstellung.
+
+### Einen Vergleich durchführen
+
+1. Wählen Sie unter „Modelle“ je ein Modell für „Erstes Modell“ und „Zweites Modell“. Sie können auch zweimal dasselbe Modell wählen, um zu sehen, wie stark seine Antworten schwanken.
 2. Wählen Sie die „Anzahl der Durchläufe“. Jeder Durchlauf schickt Ihre Anfrage erneut an beide Modelle; mehr Durchläufe zeigen also, wie beständig sie antworten.
-3. Geben Sie unter „Ihre Anfrage“ „Ihre Frage oder Aufgabe“ ein. Unter „Kontext (optional)“ ergänzen Sie einen Text, den beide Modelle dazu erhalten, etwa ein Dokument zum Zusammenfassen; „Kontext aus Datei laden“ lädt ihn aus einer Datei.
-4. Optional: Schalten Sie „Richter (optional)“ ein und wählen Sie ein „Richtermodell“. Ein drittes Modell vergleicht dann beide Antworten jedes Durchlaufs. Unter „Worauf soll der Richter besonders achten? (optional)“ nennen Sie, worauf es Ihnen ankommt.
+3. Geben Sie unter „Ihre Anfrage“ „Ihre Frage oder Aufgabe“ ein. Unter „Material (optional)“ ergänzen Sie einen Text, mit dem beide Modelle arbeiten, etwa ein Dokument zum Zusammenfassen; „Material aus einer Datei laden“ liest ihn aus einer Datei.
+4. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Ein drittes Modell vergleicht dann beide Antworten jedes Durchlaufs. Unter „Worauf soll der Richter besonders achten? (optional)“ nennen Sie, worauf es Ihnen ankommt.
 5. Klicken Sie auf „Vergleichen“.
+
+Beide Modelle erhalten Ihre Anfrage und das Material und sonst nichts: keine Werkzeuge, keine Datenquellen, keine Postfächer und keine Webseiten. Um zu vergleichen, wie gut Ihnen zwei Modelle damit helfen, nutzen Sie den Praxistest.
 
 Jeder Durchlauf zeigt beide Antworten nebeneinander als „Antwort A“ und „Antwort B“, in zufälliger Reihenfolge. Wählen Sie „Antwort A ist besser“, „Antwort B ist besser“ oder „Beide sind gleich gut“. „Diesen Durchlauf überspringen“ und „Verbleibende Stimmen überspringen“ machen ohne Ihre Stimme weiter.
 
 Sobald alle Durchläufe fertig sind, zeigt AI Studio, welches Modell welche Antwort geschrieben hat: Ihre Stimmen, die Urteile des Richters und jeden Durchlauf mit beiden Antworten und ihren Zeiten. Der Richter erfährt nie, welches Modell welche Antwort geschrieben hat, und seine Urteile sehen Sie erst am Ende, damit sie Ihre Stimmen nicht beeinflussen.
 
-### Voreinstellungen
+## Praxistest
 
-„Als neue Voreinstellung speichern“ unter „Voreinstellungen“ behält die Modelle, den Richter, Ihre Anfrage, den Kontext und die Anzahl der Durchläufe. „Gespeicherte Voreinstellung laden“ holt sie zurück, etwa um denselben Vergleich mit einem neueren Modell zu wiederholen. „Voreinstellung aktualisieren“ speichert Ihre Änderungen in die geladene Voreinstellung, und „Diese Voreinstellung löschen“ entfernt sie.
-
-## An echten Aufgaben vergleichen
-
-Ein Benchmark kann Ihnen nicht sagen, welches Modell Ihnen bei Ihrer eigenen Arbeit am besten hilft. In diesem Modus bearbeiten Sie echte Aufgaben mit beiden Modellen, mit Rückfragen, Werkzeugen und Datenquellen, und entscheiden, welcher Chat Ihnen mehr geholfen hat. Eine Vergleichsreihe sammelt diese Aufgaben über Tage oder Wochen, bis Sie das Ergebnis sehen möchten.
+Ein Benchmark kann Ihnen nicht sagen, welches Modell Ihnen bei Ihrer eigenen Arbeit am besten hilft. Im Praxistest bearbeiten Sie echte Aufgaben mit beiden Modellen, mit Rückfragen, Werkzeugen und Datenquellen, und entscheiden, welcher Chat Ihnen mehr geholfen hat. Eine Vergleichsreihe sammelt diese Aufgaben über Tage oder Wochen, bis Sie das Ergebnis sehen möchten.
 
 ### Eine Vergleichsreihe beginnen
 
 1. Klicken Sie auf „Neue Vergleichsreihe“.
 2. Geben Sie unter „Name der Vergleichsreihe“ einen Namen ein und wählen Sie je ein Modell für „Erstes Modell“ und „Zweites Modell“.
-3. Optional: Schalten Sie „Richter (optional)“ ein und wählen Sie ein drittes Modell. Nach Ihrer eigenen Entscheidung liest es beide Chats einer Aufgabe und gibt sein eigenes Urteil ab.
-4. Wählen Sie ein Profil, die „Werkzeuge“ und, wenn Sie Datenquellen nutzen, die „Datenquellen“. AI Studio bietet nur an, was beide Modelle verwenden dürfen, und beide Modelle arbeiten mit derselben Auswahl.
+3. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Nach Ihrer eigenen Entscheidung liest es beide Chats einer Aufgabe und gibt sein eigenes Urteil ab.
+4. Wählen Sie unter „Profil, Werkzeuge und Datenquellen“ ein Profil, die Werkzeuge und, wenn Sie Datenquellen nutzen, die Datenquellen. Beide Modelle arbeiten mit derselben Auswahl, daher bietet AI Studio nur an, was beide verwenden dürfen: Das Modell mit dem geringeren Vertrauensniveau entscheidet, und die Werkzeugauswahl führt die übrigen Werkzeuge mit Begründung auf.
 5. Klicken Sie auf „Vergleichsreihe erstellen“.
+
+Können beide Modelle die Datenquellen selbst durchsuchen, tun sie das, sobald eine Frage es verlangt („Semantische Suche“). Andernfalls durchsucht AI Studio die Datenquellen bei jeder Nachricht, für beide Modelle gleich. So erhält keines der Modelle Textstellen, nach denen das andere selbst suchen muss.
+
+### Eine Vergleichsreihe aus einer bestehenden beginnen
+
+„Neue Vergleichsreihe mit dieser Einrichtung starten“, neben einer Vergleichsreihe in der Liste oder oben in einer geöffneten Vergleichsreihe, öffnet denselben Dialog mit den Modellen, dem Richter, dem Profil, den Werkzeugen und den Datenquellen dieser Vergleichsreihe. Ändern Sie, was Sie möchten, etwa ein Modell gegen ein neues, und klicken Sie auf „Vergleichsreihe erstellen“. Die Aufgaben bleiben in ihrer Vergleichsreihe. Was nicht mehr verfügbar ist, etwa ein gelöschtes Profil oder ein Anbieter, der inzwischen ein anderes Modell verwendet, fällt weg, und der Dialog nennt es Ihnen.
 
 ### Eine Aufgabe bearbeiten
 
+Der Bereich „So läuft eine Aufgabe ab“ oben in einer Vergleichsreihe fasst diese Schritte zusammen. Er bleibt geöffnet, bis Sie Ihre erste Aufgabe entschieden haben.
+
 1. Öffnen Sie die Vergleichsreihe und klicken Sie auf „Aufgabe starten“. AI Studio wählt zufällig, mit welchem Modell Sie zuerst arbeiten.
 2. Bearbeiten Sie Ihre Aufgabe wie in einem Chat: Stellen Sie Rückfragen, hängen Sie Dateien an und lassen Sie das Modell seine Werkzeuge nutzen. Bilder können Sie nur anhängen, wenn beide Modelle sie lesen können.
-3. Klicken Sie auf „Ich bin mit diesem Modell fertig“. Das andere Modell erhält sofort Ihre erste Nachricht, und Sie bearbeiten dieselbe Aufgabe mit ihm.
+3. Klicken Sie auf „Ich bin mit diesem Modell fertig“. Das andere Modell erhält sofort Ihre erste Nachricht samt Dateien, und Sie bearbeiten dieselbe Aufgabe mit ihm.
 4. Klicken Sie erneut auf „Ich bin mit diesem Modell fertig“. Beide Chats erscheinen als „Chat 1“ und „Chat 2“. Wählen Sie „Chat 1 war hilfreicher“, „Chat 2 war hilfreicher“ oder „Beide haben gleich gut geholfen“.
 5. Hat die Vergleichsreihe einen Richter, liest er jetzt beide Chats. Hat er kein brauchbares Urteil abgegeben oder haben Sie die Vergleichsreihe verlassen, bevor er fertig war, fragt „Richter fragen“ ihn erneut.
 
 Wählen Sie danach „Weitere Aufgabe testen“ oder „Ergebnis anzeigen“. Sie können auch aufhören und an einem anderen Tag weitermachen: „Zurück zu allen Vergleichsreihen“ führt zur Liste Ihrer Vergleichsreihen, und „Öffnen“ bringt Sie dorthin zurück, wo Sie aufgehört haben. „Aufgabe verwerfen“ entfernt eine Aufgabe mit beiden Chats, und sie zählt nicht zum Ergebnis.
 
-Wird der Anbieter eines der beiden Modelle gelöscht oder verwendet er ein anderes Modell als zu Beginn der Vergleichsreihe, können Sie in dieser Vergleichsreihe keine weitere Aufgabe beginnen.
+Wird der Anbieter eines der beiden Modelle gelöscht oder verwendet er ein anderes Modell als zu Beginn der Vergleichsreihe, können Sie in dieser Vergleichsreihe keine weitere Aufgabe beginnen. Beginnen Sie stattdessen eine neue Vergleichsreihe mit ihrer Einrichtung und wählen Sie das Modell neu.
 
 ### Das Ergebnis
 
@@ -54,24 +70,33 @@ Wird der Anbieter eines der beiden Modelle gelöscht oder verwendet er ein ander
 - wie oft jedes Modell gewonnen hat und ob eines davon schon eindeutig besser ist;
 - wie oft das Modell im ersten Chat gewonnen hat und wie oft das im zweiten: Im zweiten Chat kennen Sie die Aufgabe besser, was diesem Modell helfen kann;
 - wie oft der Richter dasselbe gewählt hat wie Sie;
-- Ihren Aufwand je Modell: wie viele Nachrichten Sie im Durchschnitt geschrieben haben und wie lange Sie mit ihm gearbeitet haben.
+- „Ihr Aufwand je Modell“: wie viele Nachrichten Sie im Durchschnitt geschrieben haben und wie lange Sie mit ihm gearbeitet haben. Für die Zeit nimmt AI Studio den Median, damit ein über Nacht offener Chat sie nicht verzerrt.
 
 Sobald Sie das Ergebnis gesehen haben, vergleichen Sie nicht mehr blind. Aufgaben, die Sie danach entscheiden, zeigt das Ergebnis getrennt an, und sie zählen weder für das Ergebnis der Vergleichsreihe noch für die Ergebnisse aller Vergleiche. „Ergebnis ausblenden“ blendet es wieder aus.
 
 ## Ergebnisse aller Vergleiche
 
-„Ergebnisse aller Vergleiche“ oben in beiden Modi zeigt, was all Ihre Vergleiche über die Modelle sagen. Wählen Sie, ob „Alle Ergebnisse“ zählen, nur „Verglichene Antworten“ oder nur „Echte Aufgaben“. Eine Vergleichsreihe zählt erst, wenn Sie ihr Ergebnis gesehen haben, und nur mit den Aufgaben, die Sie davor entschieden haben.
+„Ergebnisse aller Vergleiche“ oben in beiden Modi zeigt, was all Ihre Vergleiche über die Modelle sagen. Wählen Sie, ob „Alle Ergebnisse“ zählen oder nur „Antworttest“ oder „Praxistest“. Eine Vergleichsreihe zählt erst, wenn Sie ihr Ergebnis gesehen haben, und nur mit den Aufgaben, die Sie davor entschieden haben.
 
-- „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn sein Anteil an Siegen unter „Wahrscheinlicher Bereich“ ganz über der Hälfte liegt.
+- „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn die Spanne unter „Wahrscheinlicher Bereich“ ganz über der Hälfte liegt.
 - „Paare“: wie zwei Modelle gegeneinander abgeschnitten haben, nach Ihren Stimmen und nach den Urteilen der Richter.
 - „Richter“: wie oft jeder Richter dasselbe gewählt hat wie Sie und wie die Richter die Modelle reihen.
-- „Geschwindigkeit“: wie lange jedes Modell bis zum ersten Token und bis zur vollständigen Antwort gebraucht hat. Das misst nur „Antworten vergleichen“.
+- „Geschwindigkeit“: wie lange jedes Modell bis zum ersten Token und bis zur vollständigen Antwort gebraucht hat. Das misst nur der Antworttest.
 
-„Ergebnisse der verglichenen Antworten löschen“ löscht die gespeicherten Ergebnisse von „Antworten vergleichen“. Ihre Voreinstellungen und Vergleichsreihen bleiben; eine Vergleichsreihe löschen Sie in der Liste Ihrer Vergleichsreihen.
+„Ergebnisse des Antworttests löschen“ löscht die gespeicherten Ergebnisse des Antworttests. Ihre Voreinstellungen und Vergleichsreihen bleiben; eine Vergleichsreihe löschen Sie in der Liste Ihrer Vergleichsreihen.
+
+## Optionen
+
+Das Zahnrad oben in beiden Modi öffnet „Assistent: Optionen für den Modellvergleich“. Die Optionen gelten, solange „Optionen für den Modellvergleich vorauswählen?“ eingeschaltet ist:
+
+- „Wählen Sie ein minimales Vertrauensniveau aus“: das Vertrauensniveau, das jedes verglichene Modell und jeder Richter braucht.
+- „Vorausgewähltes Modell“: Jede neue Voreinstellung und jede neue Vergleichsreihe beginnt mit diesem Modell als erstem Modell, etwa mit dem Modell, mit dem Sie täglich arbeiten und gegen das Sie neue Modelle testen möchten. „Kein Modell vorausgewählt“ überlässt die Wahl Ihnen, und „App-Standard verwenden“ nimmt den Anbieter, der für die ganze App vorausgewählt ist.
+- „Vorausgewähltes Richtermodell“: dasselbe für den Richter. Ein vorausgewähltes Richtermodell schaltet den Richter auch ein; ohne eines bleibt der Richter aus, bis Sie ihn einschalten.
+- „Vorausgewählte Voreinstellung“: Der Antworttest öffnet sich mit dieser Voreinstellung.
 
 ## Was AI Studio speichert
 
-AI Studio speichert Ihre Voreinstellungen, die Ergebnisse Ihrer verglichenen Antworten und Ihre Vergleichsreihen mit ihren Chats. Die Ergebnisse verglichener Antworten behalten nur einen kurzen Anfang Ihrer Frage, nicht die Antworten. All das ist Teil Ihrer Datensicherungen; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]].
+AI Studio speichert Ihre Voreinstellungen, die Ergebnisse Ihrer Antworttests und Ihre Vergleichsreihen mit ihren Chats. Die Ergebnisse des Antworttests behalten nur einen kurzen Anfang Ihrer Frage, nicht die Antworten. All das ist Teil Ihrer Datensicherungen; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]].
 
 ## Tipps
 
