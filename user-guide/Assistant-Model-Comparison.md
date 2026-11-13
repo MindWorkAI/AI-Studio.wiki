@@ -49,6 +49,10 @@ When both models can search the data sources themselves, they do so with "Semant
 
 "Start a new series with this setup", next to a series in the list or at the top of an opened series, opens the same dialog with the models, the judge, the profile, the tools, and the data sources of that series. Its name gets a number, such as Weekly reports (2), since every series needs a name of its own. Change what you like, for example, replace one model with a new one, and click "Create series". The tasks stay in their series. Parts which are no longer available, such as a deleted profile or a provider which uses another model now, are left out, and the dialog tells you which.
 
+### Renaming a series
+
+"Rename series", next to a series in the list or next to the name of an opened series, gives the series a new name. As for a new series, no other series may have it.
+
 ### Working on a task
 
 "How a task works" at the top of a series sums up these steps. It stays open until you decided your first task.
@@ -58,7 +62,7 @@ When both models can search the data sources themselves, they do so with "Semant
 1. Open the series and click "Start a task". AI Studio chooses at random which model you work with first.
 2. Work on your task as in a chat: ask follow-up questions, attach files, and let the model use its tools. You can attach images only when both models can read them.
 3. Click "I'm done with this model". The other model receives your first message with its files right away, and you work on the same task with it.
-4. Click "I'm done with this model" again. Both chats appear as "Chat 1" and "Chat 2". Choose "Chat 1 helped more", "Chat 2 helped more", or "Both helped equally".
+4. Click "I'm done with this model" again. Both chats appear side by side as "Chat 1" and "Chat 2", in a narrow window one below the other. Choose "Chat 1 helped more" below the first chat, "Chat 2 helped more" below the second one, or "Both helped equally" between them.
 5. If the series has a judge, it reads both chats now. When it gave no usable verdict, or you left the series before it was done, "Ask the judge" asks it again.
 
 Then choose "Test another task", or "Show the result". You can also stop and continue another day: "Back to all series" leads to the list of your series, and "Open" brings you back to where you left off. "Discard task" removes a task with both its chats, and it doesn't count toward the result.
@@ -69,19 +73,19 @@ When the provider of one of the two models is deleted, or uses another model tha
 
 "Show the result" tells you which model answered in which chat, and shows:
 
-- how often each model won, and whether one of them is already clearly better;
+- how often each model won, as a chart and as a table, and whether one of them is already clearly better;
 - how often the model in the first chat won, and how often the one in the second chat: in the second chat, you know the task better, which may help that model;
 - how often the judge chose the same as you;
-- "Your effort with each model": how many messages you wrote on average, and how long you worked with it. For the time, AI Studio takes the median, so that a chat left open overnight doesn't distort it.
+- "Your effort with each model": how many messages you wrote on average, and how long you worked with it, each as a chart and together in a table. For the time, AI Studio takes the median, so that a chat left open overnight doesn't distort it.
 
-Once you saw the result, you are no longer blind. The result shows the tasks you decide afterward apart, and they count neither for the result of the series nor for the results of all comparisons. "Hide the result" hides it again.
+Once you saw the result, you are no longer blind. The result shows the tasks you decide afterward apart, and they count neither for the result of the series nor for the results of all comparisons. Therefore, "Test another task" asks you each time whether to go on in this series anyway. To compare blindly again, start a new series with the setup of this one. "Hide the result" hides the result again.
 
 ## Results of all comparisons
 
 "Results of all comparisons" at the top of both modes shows what all your comparisons say about the models. Choose whether to count "All results", or only "Answer Variance" or "Everyday Tasks". A comparison series counts only once you saw its result, and only with the tasks you decided before.
 
 - "Your votes": how often each model won by your votes. Under "Assessment", a model is "Clearly better", "Clearly worse", or "Not yet clear". With few comparisons, chance plays a large part, so a model counts as clearly better only when the "Likely range" of its "Share of wins" lies entirely above one half.
-- "Pairs": how two models fared against each other, by your votes and by the verdicts of the judges.
+- "Pairs": how two models fared against each other, by your votes and by the verdicts of the judges, as a chart and as a table.
 - "Judges": how often each judge chose the same as you, and how the judges rank the models.
 - "Speed": how long each model took until the first token and until the complete answer. Only the mode "Answer Variance" measures this.
 
