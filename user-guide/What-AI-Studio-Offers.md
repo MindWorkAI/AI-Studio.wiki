@@ -23,6 +23,7 @@ Assistants handle common tasks without you writing a prompt. You fill in a form,
 | | [Rewrite & Improve](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Rewrite-and-Improve) | Rewrites and improves a text in a style you choose. |
 | | [Prompt Optimizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Prompt-Optimizer) | Improves a prompt along a structured guideline. |
 | | [Synonyms](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Synonyms) | Finds synonyms for a word or phrase. |
+| | [Model Comparison](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Model-Comparison) | Compares two models blindly, on the same request or on your own tasks. **Requires AI Studio v26.11.2 or newer.** |
 | | [Assistant Builder (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Builder) | Creates assistants of your own. |
 | Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-E-Mail) | Writes an e-mail for a given context. |
 | | [SWOT Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-SWOT-Analysis) | Finds strengths, weaknesses, opportunities, threats, and next steps in your information. |

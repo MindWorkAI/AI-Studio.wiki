@@ -23,6 +23,7 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 | | [Umformulieren & Verbessern](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Umformulieren-und-Verbessern) | Formuliert einen Text in einem Stil Ihrer Wahl um und verbessert ihn. |
 | | [Prompt-Optimierer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Prompt-Optimierer) | Verbessert einen Prompt nach einem strukturierten Leitfaden. |
 | | [Synonyme](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Synonyme) | Findet Synonyme für ein Wort oder eine Wendung. |
+| | [Modellvergleich](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Modellvergleich) | Vergleicht zwei Modelle blind, an derselben Anfrage oder an Ihren eigenen Aufgaben. **Erfordert AI Studio v26.11.2 oder neuer.** |
 | | [Assistenten-Builder (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten-Builder) | Erstellt eigene Assistenten. |
 | Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-E-Mail) | Schreibt eine E-Mail für einen bestimmten Zusammenhang. |
 | | [SWOT-Analyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-SWOT-Analyse) | Findet in Ihren Informationen Stärken, Schwächen, Chancen, Risiken und nächste Schritte. |

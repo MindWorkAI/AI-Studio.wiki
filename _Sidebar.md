@@ -29,6 +29,7 @@
   - [[Rewrite & Improve|Assistant-Rewrite-and-Improve]]
   - [[Prompt Optimizer|Assistant-Prompt-Optimizer]]
   - [[Synonyms|Assistant-Synonyms]]
+  - [[Model Comparison|Assistant-Model-Comparison]]
   - [[Assistant Builder (beta)|Assistant-Builder]]
 - Business
   - [[E-Mail|Assistant-E-Mail]]

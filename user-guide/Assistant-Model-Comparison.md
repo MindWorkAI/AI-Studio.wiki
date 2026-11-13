@@ -1,0 +1,86 @@
+Deutsch: [[Assistent Modellvergleich|Assistent-Modellvergleich]]
+
+**Requires AI Studio v26.11.2 or newer.** The "Model Comparison" assistant compares two models blindly: you judge what they write without knowing which model wrote it. Open "Assistants" → "Model Comparison" and choose what you want to find out:
+
+- "Compare answers": both models answer the same request, once or many times in a row. You learn which model answers better, and how consistently.
+- "Compare on real tasks": you work on a task of your own with one model, and then with the other. You learn which model helps you more with your daily work.
+
+"Switch mode" at the top of the assistant leads back to this choice.
+
+## Compare answers
+
+1. Under "Setup", choose the "First model" and the "Second model". You can also choose the same model twice to see how much its answers vary.
+2. Choose the "Number of runs". Each run sends your request to both models again, so more runs show how consistently they answer.
+3. Under "Your request", enter "Your question or task". Under "Context (optional)", add a text which both models receive with it, such as a document to summarize; "Load the context from file" loads it from a file.
+4. Optional: switch on "Judge (optional)" and choose a "Judge model". A third model then compares both answers of each run. Under "What should the judge pay particular attention to? (optional)", name what matters to you.
+5. Click "Compare".
+
+Each run shows both answers side by side as "Answer A" and "Answer B", in random order. Choose "Answer A is better", "Answer B is better", or "Both are equally good". "Skip this run" and "Skip remaining votes" continue without your vote.
+
+Once all runs are done, AI Studio shows which model wrote which answer: your votes, the verdicts of the judge, and each run with both answers and their times. The judge never learns which model wrote which answer, and you see its verdicts only at the end, so that they don't sway your votes.
+
+### Presets
+
+"Save as new preset" under "Presets" keeps the models, the judge, your request, the context, and the number of runs. "Load a saved preset" brings them back, for example, to run the same comparison again with a newer model. "Update preset" saves your changes to the loaded preset, and "Delete this preset" removes it.
+
+## Compare on real tasks
+
+A benchmark can't tell you which model helps you best with your own work. In this mode, you work on real tasks with both models, with follow-up questions, tools, and data sources, and decide which chat helped you more. A comparison series collects these tasks over days or weeks, until you want to see the result.
+
+### Starting a comparison series
+
+1. Click "New comparison series".
+2. Enter the "Name of the series", and choose the "First model" and the "Second model".
+3. Optional: switch on "Judge (optional)" and choose a third model. After your own decision, it reads both chats of a task and gives its own verdict.
+4. Choose a profile, the "Tools", and, if you use data sources, the "Data sources". AI Studio offers only what both models may use, and both models work with the same choice.
+5. Click "Create series".
+
+### Working on a task
+
+1. Open the series and click "Start a task". AI Studio chooses at random which model you work with first.
+2. Work on your task as in a chat: ask follow-up questions, attach files, and let the model use its tools. You can attach images only when both models can read them.
+3. Click "I'm done with this model". The other model receives your first message right away, and you work on the same task with it.
+4. Click "I'm done with this model" again. Both chats appear as "Chat 1" and "Chat 2". Choose "Chat 1 helped more", "Chat 2 helped more", or "Both helped equally".
+5. If the series has a judge, it reads both chats now. When it gave no usable verdict, or you left the series before it was done, "Ask the judge" asks it again.
+
+Then choose "Test another task", or "Show the result". You can also stop and continue another day: "Back to all series" leads to the list of your series, and "Open" brings you back to where you left off. "Discard task" removes a task with both its chats, and it doesn't count toward the result.
+
+When the provider of one of the two models is deleted, or uses another model than when the series began, you can't start another task in that series.
+
+### The result
+
+"Show the result" tells you which model answered in which chat, and shows:
+
+- how often each model won, and whether one of them is already clearly better;
+- how often the model in the first chat won, and how often the one in the second chat: in the second chat, you know the task better, which may help that model;
+- how often the judge chose the same as you;
+- your effort with each model: how many messages you wrote on average, and how long you worked with it.
+
+Once you saw the result, you are no longer blind. The result shows the tasks you decide afterward apart, and they count neither for the result of the series nor for the results of all comparisons. "Hide the result" hides it again.
+
+## Results of all comparisons
+
+"Results of all comparisons" at the top of both modes shows what all your comparisons say about the models. Choose whether to count "All results", only "Compared answers", or only "Real tasks". A comparison series counts only once you saw its result, and only with the tasks you decided before.
+
+- "Your votes": how often each model won by your votes. Under "Assessment", a model is "Clearly better", "Clearly worse", or "Not yet clear". With few comparisons, chance plays a large part, so a model counts as clearly better only when the "Likely range" of its share of wins lies entirely above one half.
+- "Pairs": how two models fared against each other, by your votes and by the verdicts of the judges.
+- "Judges": how often each judge chose the same as you, and how the judges rank the models.
+- "Speed": how long each model took until the first token and until the complete answer. Only "Compare answers" measures this.
+
+"Delete the results of compared answers" deletes the stored results of "Compare answers". Your presets and comparison series stay; you delete a series in the list of your series.
+
+## What AI Studio keeps
+
+AI Studio keeps your presets, the results of your compared answers, and your comparison series with their chats. The results of compared answers keep only a short preview of your question, not the answers. All of them are part of your data backups; see [[Backup and Restore|Backup-and-Restore]].
+
+## Tips
+
+- Compare the models on several different requests and tasks: many runs of the same request tell you a lot about that request, but little about others.
+- Both models of a series get the same instruction not to name themselves, and AI Studio leaves out the provider in its messages. If a provider reports an error in its own words, that text may still name it.
+- Choose a judge model that reads long texts, since it reads both chats of a task at once.
+
+## Where to go next
+
+- [[Assistants]]
+- [[Providers and Models|Providers-and-Models]]
+- [[Backup and Restore|Backup-and-Restore]]

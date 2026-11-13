@@ -29,6 +29,7 @@
   - [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]]
   - [[Prompt-Optimierer|Assistent-Prompt-Optimierer]]
   - [[Synonyme|Assistent-Synonyme]]
+  - [[Modellvergleich|Assistent-Modellvergleich]]
   - [[Assistenten-Builder (Beta)|Assistenten-Builder]]
 - Business
   - [[E-Mail|Assistent-E-Mail]]
