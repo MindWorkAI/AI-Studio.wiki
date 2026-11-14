@@ -5,13 +5,13 @@ English: [[Assistant Model Comparison|Assistant-Model-Comparison]]
 - „Antwortvarianz“: Beide Modelle beantworten dieselbe Anfrage, einmal oder viele Male hintereinander. Sie erfahren, welches Modell besser antwortet und wie stark seine Antworten schwanken.
 - „Alltagsaufgaben“: Sie bearbeiten eine eigene Aufgabe mit einem Modell und danach mit dem anderen. Sie erfahren, welches Modell Ihnen bei Ihrer täglichen Arbeit mehr hilft.
 
-„Modus wechseln“ oben im Assistenten führt zurück zu dieser Wahl.
+„Modus wechseln“ oben im Assistenten führt zurück zu dieser Wahl. Schon die Wahl selbst zeigt oben „Ergebnisse aller Vergleiche“ und das Zahnrad der Optionen.
 
 ## Antwortvarianz
 
 ### Voreinstellungen
 
-Im Modus „Antwortvarianz“ arbeiten Sie immer in einer Voreinstellung. Sie behält die Modelle, den Richter mit seinen Kriterien, Ihre Anfrage, das Material und die Anzahl der Durchläufe, damit Sie denselben Vergleich später wiederholen können, etwa sobald ein neues Modell verfügbar ist. AI Studio speichert Ihre Änderungen von selbst. Wenn Sie diesen Modus zum ersten Mal öffnen, legt AI Studio eine Voreinstellung für Sie an.
+Im Modus „Antwortvarianz“ arbeiten Sie immer in einer Voreinstellung. Sie behält die Modelle, den Richter mit Ihren Erwartungen, Ihre Anfrage, das Material und die Anzahl der Durchläufe, damit Sie denselben Vergleich später wiederholen können, etwa sobald ein neues Modell verfügbar ist. AI Studio speichert Ihre Änderungen von selbst. Wenn Sie diesen Modus zum ersten Mal öffnen, legt AI Studio eine Voreinstellung für Sie an.
 
 - Die Liste oben wechselt zwischen Ihren Voreinstellungen, und „Voreinstellung hinzufügen“ legt eine weitere an.
 - Unter „Name der Voreinstellung“ benennen Sie die gewählte Voreinstellung um. Ein Name hat 6 bis 60 Zeichen, und keine zwei Voreinstellungen teilen sich einen.
@@ -22,7 +22,7 @@ Im Modus „Antwortvarianz“ arbeiten Sie immer in einer Voreinstellung. Sie be
 1. Wählen Sie unter „Modelle“ je ein Modell für „Erstes Modell“ und „Zweites Modell“. Sie können auch zweimal dasselbe Modell wählen, um zu sehen, wie stark seine Antworten schwanken. Ist „Vertrauensniveau des Anbieters anzeigen?“ eingeschaltet, öffnet das Schild neben jedem Modell die „Vertrauenskarte“ seines Anbieters.
 2. Wählen Sie die „Anzahl der Durchläufe“. Jeder Durchlauf schickt Ihre Anfrage erneut an beide Modelle; mehr Durchläufe zeigen also, wie beständig sie antworten.
 3. Geben Sie unter „Ihre Anfrage“ „Ihre Frage oder Aufgabe“ ein. Unter „Material (optional)“ ergänzen Sie einen Text, mit dem beide Modelle arbeiten, etwa ein Dokument zum Zusammenfassen; „Material aus einer Datei laden“ liest ihn aus einer Datei.
-4. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Ein drittes Modell vergleicht dann beide Antworten jedes Durchlaufs. Unter „Worauf soll der Richter besonders achten? (optional)“ nennen Sie, worauf es Ihnen ankommt.
+4. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Ein drittes Modell vergleicht dann beide Antworten jedes Durchlaufs. Unter „Ihre Erwartungen, Werte und Ziele“ beschreiben Sie, was für Sie eine gute Antwort ist; siehe [Ihre Erwartungen an den Richter](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Modellvergleich#ihre-erwartungen-an-den-richter).
 5. Klicken Sie auf „Vergleichen“.
 
 Beide Modelle erhalten Ihre Anfrage und das Material und sonst nichts: keine Werkzeuge, keine Datenquellen, keine Postfächer und keine Webseiten. Um zu vergleichen, wie gut Ihnen zwei Modelle damit helfen, nutzen Sie den Modus „Alltagsaufgaben“.
@@ -39,7 +39,7 @@ Ein Benchmark kann Ihnen nicht sagen, welches Modell Ihnen bei Ihrer eigenen Arb
 
 1. Klicken Sie auf „Neue Vergleichsreihe“.
 2. Geben Sie unter „Name der Vergleichsreihe“ einen Namen ein, den keine andere Vergleichsreihe hat, und wählen Sie je ein Modell für „Erstes Modell“ und „Zweites Modell“. Wie im Modus „Antwortvarianz“ öffnet das Schild neben jedem Modell die „Vertrauenskarte“ seines Anbieters.
-3. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Nach Ihrer eigenen Entscheidung liest es beide Chats einer Aufgabe und gibt sein eigenes Urteil ab.
+3. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Nach Ihrer eigenen Entscheidung liest es beide Chats einer Aufgabe und gibt sein eigenes Urteil ab. Unter „Ihre Erwartungen, Werte und Ziele“ beschreiben Sie, was für Sie eine gute Antwort ist; siehe [Ihre Erwartungen an den Richter](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Modellvergleich#ihre-erwartungen-an-den-richter).
 4. Wählen Sie unter „Profil, Werkzeuge und Datenquellen“ ein Profil, die Werkzeuge und, wenn Sie Datenquellen nutzen, die Datenquellen. Beide Modelle arbeiten mit derselben Auswahl, daher bietet AI Studio nur an, was beide verwenden dürfen: Das Modell mit dem geringeren Vertrauensniveau entscheidet, und die Werkzeugauswahl führt die übrigen Werkzeuge mit Begründung auf.
 5. Klicken Sie auf „Vergleichsreihe erstellen“.
 
@@ -47,7 +47,7 @@ Können beide Modelle die Datenquellen selbst durchsuchen, tun sie das, sobald e
 
 ### Eine Vergleichsreihe aus einer bestehenden beginnen
 
-„Neue Vergleichsreihe mit diesen Einstellungen starten“, neben einer Vergleichsreihe in der Liste oder oben in einer geöffneten Vergleichsreihe, öffnet denselben Dialog mit den Modellen, dem Richter, dem Profil, den Werkzeugen und den Datenquellen dieser Vergleichsreihe. Ihr Name erhält eine Nummer, etwa Wochenberichte (2), da jede Vergleichsreihe einen eigenen Namen braucht. Ändern Sie, was Sie möchten, etwa ein Modell gegen ein neues, und klicken Sie auf „Vergleichsreihe erstellen“. Die Aufgaben bleiben in ihrer Vergleichsreihe. Was nicht mehr verfügbar ist, etwa ein gelöschtes Profil oder ein Anbieter, der inzwischen ein anderes Modell verwendet, fällt weg, und der Dialog nennt es Ihnen.
+„Neue Vergleichsreihe mit diesen Einstellungen starten“, neben einer Vergleichsreihe in der Liste oder oben in einer geöffneten Vergleichsreihe, öffnet denselben Dialog mit den Modellen, dem Richter samt Ihren Erwartungen, dem Profil, den Werkzeugen und den Datenquellen dieser Vergleichsreihe. Ihr Name erhält eine Nummer, etwa Wochenberichte (2), da jede Vergleichsreihe einen eigenen Namen braucht. Ändern Sie, was Sie möchten, etwa ein Modell gegen ein neues, und klicken Sie auf „Vergleichsreihe erstellen“. Die Aufgaben bleiben in ihrer Vergleichsreihe. Was nicht mehr verfügbar ist, etwa ein gelöschtes Profil oder ein Anbieter, der inzwischen ein anderes Modell verwendet, fällt weg, und der Dialog nennt es Ihnen.
 
 ### Eine Vergleichsreihe umbenennen
 
@@ -80,9 +80,17 @@ Wird der Anbieter eines der beiden Modelle gelöscht oder verwendet er ein ander
 
 Sobald Sie das Ergebnis gesehen haben, vergleichen Sie nicht mehr blind. Aufgaben, die Sie danach entscheiden, zeigt das Ergebnis getrennt an, und sie zählen weder für das Ergebnis der Vergleichsreihe noch für die Ergebnisse aller Vergleiche. Deshalb fragt „Weitere Aufgabe testen“ Sie jedes Mal, ob Sie in dieser Vergleichsreihe trotzdem weitermachen möchten. Um wieder blind zu vergleichen, beginnen Sie eine neue Vergleichsreihe mit den Einstellungen dieser Reihe. „Ergebnis ausblenden“ blendet das Ergebnis wieder aus.
 
+## Ihre Erwartungen an den Richter
+
+Was eine gute Antwort ist, entscheiden Sie, nicht eine KI. Ohne Ihre Vorgaben urteilt ein Richter nach dem, was er im Training gelernt hat: nach den Werten, Vorlieben und dem Bias derer, die ihn trainiert haben, etwa eines Anbieters in den USA oder in China. Ist eine lange, ausführliche Antwort besser als eine kurze? Soll eine Antwort ihre Quellen nennen? Das können nur Sie sagen. Beschreiben Sie dem Richter deshalb in beiden Modi unter „Ihre Erwartungen, Werte und Ziele“, was Sie erwarten, was Ihnen wichtig ist und was Sie erreichen möchten, etwa: Ich bevorzuge kurze Antworten, die auf den Punkt kommen. Der Richter legt Ihre Beschreibung an jeden Durchlauf und jede Aufgabe gleich an, vor allen eigenen Vorlieben.
+
+Lassen Sie „Beschreiben Sie dem Richter Ihre Erwartungen, Werte und Ziele“ leer, warnt Sie AI Studio, dass der Richter dann nach seinen eigenen Maßstäben urteilt. Um trotzdem zu vergleichen, schalten Sie „Ich bestätige, dass ich das oben Genannte gelesen und verstanden habe“ ein; der Schalter zeigt dann „Ja, eine KI darf für mich entscheiden, was gut und richtig ist“. Ohne eines von beiden beginnen weder „Vergleichen“ noch „Vergleichsreihe erstellen“, und AI Studio öffnet „Richter (optional)“ für Sie.
+
+Eine Voreinstellung behält Ihre Beschreibung zusammen mit dem Richter. Eine Vergleichsreihe legt sie wie ihre Modelle fest, damit alle Urteile einer Vergleichsreihe denselben Maßstäben folgen, und „Neue Vergleichsreihe mit diesen Einstellungen starten“ übernimmt sie. Ihre Bestätigung gilt nur, bis Sie AI Studio schließen, und jede neue Vergleichsreihe fragt erneut danach.
+
 ## Ergebnisse aller Vergleiche
 
-„Ergebnisse aller Vergleiche“ oben in beiden Modi zeigt, was all Ihre Vergleiche über die Modelle sagen. Wählen Sie, ob „Alle Ergebnisse“ zählen oder nur „Antwortvarianz“ oder „Alltagsaufgaben“. Eine Vergleichsreihe zählt erst, wenn Sie ihr Ergebnis gesehen haben, und nur mit den Aufgaben, die Sie davor entschieden haben.
+„Ergebnisse aller Vergleiche“ oben in der Moduswahl und in beiden Modi zeigt, was all Ihre Vergleiche über die Modelle sagen. Wählen Sie, ob „Alle Ergebnisse“ zählen oder nur „Antwortvarianz“ oder „Alltagsaufgaben“. Eine Vergleichsreihe zählt erst, wenn Sie ihr Ergebnis gesehen haben, und nur mit den Aufgaben, die Sie davor entschieden haben.
 
 - „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn die Spanne unter „Wahrscheinlicher Bereich“ ganz über der Hälfte liegt.
 - „Paare“: wie zwei Modelle gegeneinander abgeschnitten haben, nach Ihren Stimmen und nach den Urteilen der Richter, als Diagramm und als Tabelle.
@@ -99,7 +107,7 @@ Ihre Voreinstellungen bleiben in jedem Fall. Eine einzelne Vergleichsreihe lösc
 
 ## Optionen
 
-Das Zahnrad oben in beiden Modi öffnet „Assistent: Optionen für den Modellvergleich“. Die Optionen gelten, solange „Optionen für den Modellvergleich vorauswählen?“ eingeschaltet ist:
+Das Zahnrad oben in der Moduswahl und in beiden Modi öffnet „Assistent: Optionen für den Modellvergleich“. Die Optionen gelten, solange „Optionen für den Modellvergleich vorauswählen?“ eingeschaltet ist:
 
 - „Wählen Sie ein minimales Vertrauensniveau aus“: das Vertrauensniveau, das jedes verglichene Modell und jeder Richter braucht.
 - „Vorausgewähltes Modell“: Jede neue Voreinstellung und jede neue Vergleichsreihe beginnt mit diesem Modell als erstem Modell, etwa mit dem Modell, mit dem Sie täglich arbeiten und gegen das Sie neue Modelle testen möchten. „Kein Modell vorausgewählt“ überlässt die Wahl Ihnen, und „App-Standard verwenden“ nimmt den Anbieter, der für die ganze App vorausgewählt ist.
