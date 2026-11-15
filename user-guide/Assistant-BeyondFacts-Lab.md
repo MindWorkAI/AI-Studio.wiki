@@ -28,6 +28,8 @@ This conversation works like the conversation of a step, see [The conversation](
 - It leaves out the guide of the lab, so any model will do; the minimum of 32,000 tokens applies to the steps only.
 - The lab keeps one such conversation, also in the folder `beyondFactsLab`. "Start over" deletes it.
 
+**Requires AI Studio v26.11.2 or newer.** When your organization has set guidelines for public appearances, a third area shows them, see [Guidelines from your organization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#guidelines-from-your-organization).
+
 ## Preparations
 
 The lab keeps one preparation for each event. "Your preparations" lists them, with the time of their last change, and marks those with "Details missing":
@@ -185,7 +187,7 @@ Deleting the preparation deletes its materials as well.
 
 **Requires AI Studio v26.11.2 or newer.** You can share a preparation with the research team of the lab around Lara Wüster (TUM), so that it can develop the lab further. Sharing is voluntary. "Share with the research team" above the preparation opens the dialog at any time. The lab also opens it once you confirm the work state of "Results and materials" for the first time, and then thanks you first.
 
-**What the file holds.** Your details, your confirmed work states, and the conversations of all steps as you saw them, as well as the four materials which the model wrote and you confirmed. A few lines describe the session: the version of AI Studio, the date, how many documents, recordings, and images you added, and on which topics the lab researched. The file never holds the name of the preparation, your material or its file names, the research on the web, drafts, the reflection folder, or the date, the place, and the web page of the event. Your "Personal involvement" and the conversation of "Values and perspectives" stay out unless you switch on "Include personal disclosures?".
+**What the file holds.** Your details, your confirmed work states, and the conversations of all steps as you saw them, as well as the four materials which the model wrote and you confirmed. A few lines describe the session: the version of AI Studio, the date, how many documents, recordings, and images you added, and on which topics the lab researched. The file never holds the name of the preparation, your material or its file names, the research on the web, drafts, the reflection folder, the date, the place, and the web page of the event, or the guidelines of your organization. Your "Personal involvement" and the conversation of "Values and perspectives" stay out unless you switch on "Include personal disclosures?".
 
 **What AI Studio removes.** Before you share, AI Studio replaces what its rules recognize with placeholders, such as "[Person 1]" or "[Link]": links, e-mail addresses, paths of files and folders, phone numbers, and the names and terms you enter in the dialog:
 
@@ -195,6 +197,17 @@ Deleting the preparation deletes its materials as well.
 The rules can miss something, such as a name you didn't enter, a description which gives you away, or a phone number written in an unusual way. Therefore, "Create preview" shows the result in a field which you can edit; when you leave the field, AI Studio anonymizes your changes once more. "What AI Studio replaced" lists each placeholder with what it replaced. The dialog stores nothing, neither the names nor the preview.
 
 **Sending it.** "Create export" saves the preview as a Markdown file, a plain text which every text editor opens, so that the research team gets every session in the same format. "Prepare the mail to the research team" opens your mail program with the address of the research team, a subject, and a short text; attach the file there, and send the mail. Your mail program sends it from your own address, so the research team sees who sends it: AI Studio anonymizes only the content of the file. The research institution stores your pseudonymized data so that nobody can link it to you or to your sender address.
+
+## Guidelines from your organization
+
+**Requires AI Studio v26.11.2 or newer.** Your organization can set guidelines for public appearances, such as to contact the press office before every public event. Only your IT department sets them, through a configuration of AI Studio; the options of the lab offer no field for them. Without such guidelines, nothing of this section shows.
+
+- "Guidelines from your organization" above "Your preparations" shows them word for word. The area opens whenever you open the lab, and you can close it.
+- The conversations of the steps know them as information: along with the first message of each conversation, the lab hands them to the model, marked as guidelines of your organization, and the conversation points them out where they matter, for example in the strategy. They add to the rules of the lab: where they contradict them, the rules of the lab apply, and the conversation points out the contradiction. The conversation "Is the lab right for my task?" and the research on the web don't get them.
+- The material "Open points and next steps" ends with them, word for word, in its preview and in the export.
+- Sharing with the research team leaves them out, since they would reveal your organization.
+
+When your organization changes its guidelines, the lab shows the new ones right away, and the conversations of the steps know them from their next message on.
 
 ## Options
 
@@ -212,7 +225,7 @@ Your organization may set these options for you.
 
 1. Open the options of the lab and click "Show Expert Settings".
 2. Click "Copy the built-in prompts into the test folder". AI Studio copies the prompts of your version into the folder `beyondFactsLab/promptOverrides` of its data folder; a file that is already there stays as it is. "Open test folder" shows the folder.
-3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, `Prompts/results` holds the requests for the four materials the model writes, `Prompts/research` holds the request for the research agents with one file per topic, and `Knowledge/beyondfacts-paper.md` holds the guide.
+3. Change a file. `Prompts/core.md` holds what all steps share, `Prompts/steps` holds one file per step, numbered in the order of the steps, `Prompts/onboarding.md` holds the conversation "Is the lab right for my task?", `Prompts/work-state.md` holds the request for a work state, `Prompts/results` holds the requests for the four materials the model writes, `Prompts/research` holds the request for the research agents with one file per topic, `Prompts/snippets` holds the instruction for the form of address and the one for the guidelines of your organization, which the lab sends only when your organization has set guidelines, and `Knowledge/beyondfacts-paper.md` holds the guide.
 4. Switch on "Use prompts from the test folder?".
 
 From your next message on, a file in the test folder replaces the prompt of the same name; every other prompt comes from AI Studio. An empty file replaces nothing, and the lab ignores files with other names. While a file differs from the prompt it replaces, each step and the conversation "Is the lab right for my task?" show the notice "The lab currently uses experimental instructions from its test folder." Switch the option off to return to the prompts of AI Studio; your files stay.

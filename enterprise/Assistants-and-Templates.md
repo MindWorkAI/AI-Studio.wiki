@@ -56,6 +56,16 @@ The [[Model Comparison|Assistant-Model-Comparison]] assistant preselects two mod
 | `DataBeyondFactsLab.MinimumProviderConfidence` | A confidence level; a value below `MEDIUM` has no effect, and `HIGH` leaves only self-hosted models in the built-in confidence schemes | `MEDIUM` |
 | `DataBeyondFactsLab.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`, which new preparations and the conversation "Is the lab right for my task?" start with | none |
 | `DataBeyondFactsLab.AllowPromptOverrides` | `true` or `false`: whether files in the test folder of the lab replace its prompts, see [Testing changed prompts](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#testing-changed-prompts); it serves the further development of the lab, and preparing an appearance doesn't need it. Set it to `false` to keep users with the prompts which come with AI Studio | `false` |
+| `DataBeyondFactsLab.OrganizationRules` | Guidelines of your organization for public appearances, in Markdown, with at most 2,000 characters; the lab ignores longer text, see below | none |
+
+**Guidelines for public appearances.** `DataBeyondFactsLab.OrganizationRules` gives your researchers guidelines for public appearances, such as to contact the press office before every public event. The lab shows them word for word in a panel of their own, ends the material "Open points and next steps" with them, and hands them to the conversations of the steps as information, along with the first message. They inform; they don't instruct the model: the lab never puts them into the system prompt, and where they contradict the rules of the lab, the rules of the lab apply, and the conversation points out the contradiction. Neither the conversation "Is the lab right for my task?" nor the research on the web gets them, and sharing a session with the research team leaves them out. The options of the lab offer no field for them, so only a configuration plugin sets them. A change reaches the lab right away; the conversations know it from their next message on. Without guidelines, the prompts of the lab don't mention them at all, so that smaller models get no instructions they don't need.
+
+```lua
+CONFIG["SETTINGS"]["DataBeyondFactsLab.OrganizationRules"] = [[
+- Before every public event, contact the press office: press@example.org
+- Speak on behalf of the institute only after consulting your head of department.
+]]
+```
 
 The steps of a preparation also need a model with a context window of at least 32,000 tokens, because the guide of the lab alone takes about 20,000. The lab refuses a smaller model there, and accepts one whose context window AI Studio doesn't know; describe the window of your own models as in [Describing your own models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys#describing-your-own-models). The conversation "Is the lab right for my task?", in which users find out whether the lab fits their task, leaves out the guide and runs with any model. The conversations of the lab use no tools, no web search, and no data sources.
 

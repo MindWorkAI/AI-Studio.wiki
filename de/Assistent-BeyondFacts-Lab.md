@@ -28,6 +28,8 @@ Dieses Gespräch funktioniert wie das Gespräch eines Schritts, siehe [Das Gespr
 - Es kommt ohne den Leitfaden des Labs aus, darum genügt jedes Modell; die Untergrenze von 32.000 Token gilt nur für die Schritte.
 - Das Lab bewahrt ein solches Gespräch auf, ebenfalls im Ordner `beyondFactsLab`. „Neu beginnen“ löscht es.
 
+**Erfordert AI Studio v26.11.2 oder neuer.** Hat Ihre Organisation Vorgaben für öffentliche Auftritte festgelegt, zeigt ein dritter Bereich sie an, siehe [Vorgaben Ihrer Organisation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#vorgaben-ihrer-organisation).
+
 ## Vorbereitungen
 
 Das Lab bewahrt für jede Veranstaltung eine Vorbereitung auf. „Ihre Vorbereitungen“ listet sie mit dem Zeitpunkt ihrer letzten Änderung auf und kennzeichnet die, bei denen „Angaben fehlen“:
@@ -185,7 +187,7 @@ Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Materialien.
 
 **Erfordert AI Studio v26.11.2 oder neuer.** Sie können eine Vorbereitung mit dem Forschungsteam des Labs um Lara Wüster (TUM) teilen, damit es das Lab weiterentwickeln kann. Das Teilen ist freiwillig. „Mit dem Forschungsteam teilen“ über der Vorbereitung öffnet den Dialog jederzeit. Das Lab öffnet ihn auch von selbst, sobald Sie den Arbeitsstand von „Ergebnisse und Materialien“ zum ersten Mal bestätigen, und bedankt sich dann zuerst.
 
-**Was die Datei enthält.** Ihre Angaben, Ihre bestätigten Arbeitsstände und die Gespräche aller Schritte, wie Sie sie gesehen haben, außerdem die vier Materialien, die das Modell geschrieben und Sie bestätigt haben. Einige Zeilen beschreiben die Sitzung: die Version von AI Studio, das Datum, wie viele Dokumente, Aufnahmen und Bilder Sie hinzugefügt haben und zu welchen Themen das Lab recherchiert hat. Die Datei enthält nie den Namen der Vorbereitung, Ihr Material oder seine Dateinamen, die Recherche im Web, Entwürfe, die Reflexionsmappe oder Termin, Ort und Webseite der Veranstaltung. Ihre „Persönliche Betroffenheit“ und das Gespräch von „Werte und Perspektiven“ bleiben draußen, es sei denn, Sie schalten „Persönliche Angaben aufnehmen?“ ein.
+**Was die Datei enthält.** Ihre Angaben, Ihre bestätigten Arbeitsstände und die Gespräche aller Schritte, wie Sie sie gesehen haben, außerdem die vier Materialien, die das Modell geschrieben und Sie bestätigt haben. Einige Zeilen beschreiben die Sitzung: die Version von AI Studio, das Datum, wie viele Dokumente, Aufnahmen und Bilder Sie hinzugefügt haben und zu welchen Themen das Lab recherchiert hat. Die Datei enthält nie den Namen der Vorbereitung, Ihr Material oder seine Dateinamen, die Recherche im Web, Entwürfe, die Reflexionsmappe, Termin, Ort und Webseite der Veranstaltung oder die Vorgaben Ihrer Organisation. Ihre „Persönliche Betroffenheit“ und das Gespräch von „Werte und Perspektiven“ bleiben draußen, es sei denn, Sie schalten „Persönliche Angaben aufnehmen?“ ein.
 
 **Was AI Studio entfernt.** Bevor Sie teilen, ersetzt AI Studio, was seine Regeln erkennen, durch Platzhalter wie „[Person 1]“ oder „[Link]“: Links, E-Mail-Adressen, Pfade von Dateien und Ordnern, Telefonnummern sowie die Namen und Begriffe, die Sie im Dialog eintragen:
 
@@ -195,6 +197,17 @@ Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Materialien.
 Die Regeln können etwas übersehen, etwa einen Namen, den Sie nicht eingetragen haben, eine Beschreibung, die Sie verrät, oder eine ungewöhnlich geschriebene Telefonnummer. Deshalb zeigt „Vorschau erstellen“ das Ergebnis in einem Feld, das Sie bearbeiten können; sobald Sie das Feld verlassen, anonymisiert AI Studio Ihre Änderungen erneut. „Was AI Studio ersetzt hat“ listet jeden Platzhalter mit dem auf, was er ersetzt. Der Dialog speichert nichts, weder die Namen noch die Vorschau.
 
 **Versenden.** „Export erstellen“ speichert die Vorschau als Markdown-Datei, einen reinen Text, den jeder Texteditor öffnet; so erhält das Forschungsteam jede Sitzung im selben Format. „E-Mail an das Forschungsteam vorbereiten“ öffnet Ihr E-Mail-Programm mit der Adresse des Forschungsteams, einem Betreff und einem kurzen Text; hängen Sie dort die Datei an, und senden Sie die E-Mail. Ihr E-Mail-Programm sendet sie von Ihrer eigenen Adresse, sodass das Forschungsteam sieht, wer sie sendet: AI Studio anonymisiert nur den Inhalt der Datei. Die Forschungseinrichtung speichert Ihre pseudonymisierten Daten so, dass kein Zusammenhang mit Ihnen und Ihrer Absenderadresse möglich ist.
+
+## Vorgaben Ihrer Organisation
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Ihre Organisation kann Vorgaben für öffentliche Auftritte festlegen, etwa vor jeder öffentlichen Veranstaltung die Pressestelle zu kontaktieren. Nur Ihre IT-Abteilung legt sie fest, über eine Konfiguration von AI Studio; die Optionen des Labs haben dafür kein Feld. Ohne solche Vorgaben erscheint nichts aus diesem Abschnitt.
+
+- „Vorgaben Ihrer Organisation“ über „Ihre Vorbereitungen“ zeigt sie wortgleich. Der Bereich ist bei jedem Öffnen des Labs aufgeklappt, und Sie können ihn zuklappen.
+- Die Gespräche der Schritte kennen sie zur Information: Mit der ersten Nachricht jedes Gesprächs gibt das Lab sie dem Modell, gekennzeichnet als Vorgaben Ihrer Organisation, und das Gespräch weist auf sie hin, wo sie wichtig sind, etwa bei der Strategie. Sie ergänzen die Regeln des Labs: Widersprechen sie ihnen, gelten die Regeln des Labs, und das Gespräch weist auf den Widerspruch hin. Das Gespräch „Passt das Lab zu meiner Aufgabe?“ und die Recherche im Web erhalten sie nicht.
+- Das Material „Offene Punkte und nächste Schritte“ endet mit ihnen, wortgleich, in seiner Vorschau und im Export.
+- Das Teilen mit dem Forschungsteam lässt sie weg, da sie Ihre Organisation verraten würden.
+
+Ändert Ihre Organisation ihre Vorgaben, zeigt das Lab die neuen sofort, und die Gespräche der Schritte kennen sie ab ihrer nächsten Nachricht.
 
 ## Optionen
 
@@ -212,7 +225,7 @@ Ihre Organisation kann diese Optionen für Sie festlegen.
 
 1. Öffnen Sie die Optionen des Labs und klicken Sie auf „Experten-Einstellungen anzeigen“.
 2. Klicken Sie auf „Mitgelieferte Prompts in den Testordner kopieren“. AI Studio kopiert die Prompts Ihrer Version in den Ordner `beyondFactsLab/promptOverrides` seines Datenordners; eine Datei, die schon dort liegt, bleibt unverändert. „Testordner öffnen“ zeigt den Ordner.
-3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand, `Prompts/results` die Anfragen für die vier Materialien, die das Modell schreibt, `Prompts/research` die Anfrage an die Recherche-Agenten mit einer Datei je Thema und `Knowledge/beyondfacts-paper.md` den Leitfaden.
+3. Ändern Sie eine Datei. `Prompts/core.md` enthält, was alle Schritte gemeinsam haben, `Prompts/steps` eine Datei je Schritt, nummeriert in der Reihenfolge der Schritte, `Prompts/onboarding.md` das Gespräch „Passt das Lab zu meiner Aufgabe?“, `Prompts/work-state.md` die Anfrage für einen Arbeitsstand, `Prompts/results` die Anfragen für die vier Materialien, die das Modell schreibt, `Prompts/research` die Anfrage an die Recherche-Agenten mit einer Datei je Thema, `Prompts/snippets` die Anweisung zur Anrede und die zu den Vorgaben Ihrer Organisation, die das Lab nur mitschickt, wenn Ihre Organisation Vorgaben festgelegt hat, und `Knowledge/beyondfacts-paper.md` den Leitfaden.
 4. Schalten Sie „Prompts aus dem Testordner verwenden?“ ein.
 
 Ab Ihrer nächsten Nachricht ersetzt eine Datei im Testordner den gleichnamigen Prompt; alle anderen Prompts kommen aus AI Studio. Eine leere Datei ersetzt nichts, und Dateien mit anderen Namen übergeht das Lab. Solange sich eine Datei vom Prompt unterscheidet, den sie ersetzt, zeigen jeder Schritt und das Gespräch „Passt das Lab zu meiner Aufgabe?“ den Hinweis „Das Lab verwendet derzeit experimentelle Anweisungen aus seinem Testordner.“ Schalten Sie die Option aus, um zu den Prompts von AI Studio zurückzukehren; Ihre Dateien bleiben erhalten.
