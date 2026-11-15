@@ -67,7 +67,7 @@ CONFIG["SETTINGS"]["DataBeyondFactsLab.OrganizationRules"] = [[
 ]]
 ```
 
-The steps of a preparation also need a model with a context window of at least 32,000 tokens, because the guide of the lab alone takes about 20,000. The lab refuses a smaller model there, and accepts one whose context window AI Studio doesn't know; describe the window of your own models as in [Describing your own models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys#describing-your-own-models). The conversation "Is the lab right for my task?", in which users find out whether the lab fits their task, leaves out the guide and runs with any model. The conversations of the lab use no tools, no web search, and no data sources.
+The steps of a preparation also need a model with a context window of at least 32,000 tokens, because the guide of the lab alone takes about 20,000. The lab refuses a smaller model there, and accepts one whose context window AI Studio doesn't know; describe the window of your own models as in [Describing your own models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys#describing-your-own-models). The conversation "Is the lab right for my task?", in which users find out whether the lab fits their task, leaves out the guide and runs with any model. The conversations of the lab use no data sources, and they never search the web themselves: the conversations of the steps only read web pages whose addresses stand in them, and research agents of their own search the web, see [[Tools and Web Access|Tools-and-Web-Access]].
 
 ## Chat templates
 
