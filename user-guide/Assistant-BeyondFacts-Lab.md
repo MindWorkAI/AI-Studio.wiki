@@ -52,7 +52,7 @@ A preparation has seven steps, which you can open in any order:
 | "Knowledge and uncertainty" | What you know for sure, what is uncertain, and where your expertise ends |
 | "Goals and role" | What you want to achieve, and in which role you speak |
 | "Values and perspectives" | What matters to you, what touches you, and what moves others |
-| "Strategy" | How you convey evidence, trade-offs between values, and open questions |
+| "Strategy" | How you convey evidence, trade-offs between values, and open questions; for a public event, with research on the web |
 | "Test situation" | Critical questions and opposing positions to play through |
 | "Results and materials" | What you take away from your preparation |
 
@@ -164,6 +164,9 @@ While the field is empty, the lab researches as described below.
 - Each topic has a panel of its own, and only one is open at a time. Its header shows "Not researched yet", "Researching", "Researched on …", or "Outdated". "Research this topic" or "Research this topic again" lets the agent of that topic research anew; "Stop" ends its research.
 - A panel shows what the agent found, with its sources as links. Below, "Queries sent to the web search" lists each query that left AI Studio, and "Web pages opened" each page the agent read.
 - A finished research replaces the earlier one of its topic. When you change a public detail afterward, the panel shows "The public details changed since this research. You can research this topic again."
+- Each search returns the texts of its result pages, and all results of one agent share a limited budget of text, so the agents ask for few results per search. When an agent uses up its searches and pages before it writes a result, the earlier research stays, and the lab says "The research agent used up its searches and pages before it wrote a result. Please try again, or try another provider."
+
+**The list of participants.** The agent of "Participants" starts from "Other participants". Where you enter only a function, such as the editor-in-chief of a newspaper, it looks up who holds that function now and names the page which shows it. When an institution hosts the event itself, such as a press conference of a university, the list may add up to three people of its leadership, marked as likely involved but not confirmed; their research doesn't claim that they take part, and the conversation of "Strategy" asks you whether they do.
 
 **Research on individual participants.** Below the topics, "Research on individual participants" lets you choose whom of the list of participants the lab researches in depth. The research never starts on its own; you start it for the people you choose:
 

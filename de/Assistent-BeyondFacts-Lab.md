@@ -52,7 +52,7 @@ Eine Vorbereitung hat sieben Schritte, die Sie in beliebiger Reihenfolge öffnen
 | „Wissen und Unsicherheit“ | Was Sie sicher wissen, was unsicher ist und wo Ihre Expertise endet |
 | „Ziele und Rolle“ | Was Sie erreichen möchten und in welcher Rolle Sie sprechen |
 | „Werte und Perspektiven“ | Was Ihnen wichtig ist, was Sie berührt und was andere bewegt |
-| „Strategie“ | Wie Sie Evidenz, Wertabwägungen und offene Fragen vermitteln |
+| „Strategie“ | Wie Sie Evidenz, Wertabwägungen und offene Fragen vermitteln; bei einer öffentlichen Veranstaltung mit Recherche im Web |
 | „Testsituation“ | Kritische Nachfragen und Gegenpositionen, die Sie durchspielen |
 | „Ergebnisse und Materialien“ | Was Sie aus Ihrer Vorbereitung mitnehmen |
 
@@ -164,6 +164,9 @@ Solange das Feld leer ist, recherchiert das Lab wie unten beschrieben.
 - Jedes Thema hat ein eigenes Panel, und es ist immer nur eines offen. Sein Kopf zeigt „Noch nicht recherchiert“, „Recherche läuft“, „Recherchiert am …“ oder „Veraltet“. „Dieses Thema recherchieren“ oder „Dieses Thema erneut recherchieren“ lässt den Agenten dieses Themas neu recherchieren; „Stoppen“ beendet seine Recherche.
 - Ein Panel zeigt, was der Agent gefunden hat, mit seinen Quellen als Links. Darunter listet „Suchanfragen an die Websuche“ jede Suchanfrage auf, die AI Studio verlassen hat, und „Geöffnete Webseiten“ jede Seite, die der Agent gelesen hat.
 - Eine abgeschlossene Recherche ersetzt die frühere ihres Themas. Ändern Sie danach eine öffentliche Angabe, zeigt das Panel „Die öffentlichen Angaben haben sich seit dieser Recherche geändert. Sie können dieses Thema erneut recherchieren.“
+- Jede Suche liefert die Texte ihrer Trefferseiten, und alle Ergebnisse eines Agenten teilen sich ein begrenztes Budget an Text; deshalb fordern die Agenten je Suche nur wenige Treffer an. Hat ein Agent seine Suchanfragen und Seiten aufgebraucht, bevor er ein Ergebnis geschrieben hat, bleibt die frühere Recherche erhalten, und das Lab sagt „Der Recherche-Agent hat seine Suchanfragen und Seiten aufgebraucht, bevor er ein Ergebnis geschrieben hat. Bitte versuchen Sie es erneut oder wählen Sie einen anderen Anbieter.“
+
+**Die Liste der Teilnehmenden.** Der Agent von „Teilnehmende“ beginnt mit „Weitere Teilnehmende“. Tragen Sie dort nur eine Funktion ein, etwa die Chefredaktion einer Zeitung, sucht er heraus, wer diese Funktion derzeit innehat, und nennt die Seite, die das belegt. Veranstaltet eine Institution die Veranstaltung selbst, etwa eine Pressekonferenz einer Hochschule, kann die Liste bis zu drei Personen ihrer Leitung enthalten, gekennzeichnet als vermutlich beteiligt, aber nicht bestätigt; ihre Recherche behauptet nicht, dass sie teilnehmen, und das Gespräch der „Strategie“ fragt Sie, ob sie dabei sind.
 
 **Recherche zu einzelnen Teilnehmenden.** Unter den Themen wählen Sie in „Recherche zu einzelnen Teilnehmenden“, wen aus der Liste der Teilnehmenden das Lab genauer recherchiert. Diese Recherche startet nie von selbst; Sie starten sie für die Personen, die Sie wählen:
 
