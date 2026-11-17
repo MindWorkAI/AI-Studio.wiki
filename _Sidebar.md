@@ -18,6 +18,7 @@
 - [[Attachments]]
 - [[Tools in the Chat|Tools-in-the-Chat]]
 - [[Data Sources|Data-Sources]]
+- [[Mailboxes (prototype)|Mailboxes]]
 - [[Voice Input|Voice-Input]]
 
 *Assistants*
