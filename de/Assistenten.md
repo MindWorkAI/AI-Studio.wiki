@@ -4,7 +4,7 @@ English: [[Assistants]]
 
 ## Die Seite Assistenten
 
-Öffnen Sie „Assistenten“ in der Navigationsleiste. Die Seite ordnet die Assistenten in „Allgemein“, „Business“, „Lernen & Reflektieren“, „Software-Entwicklung“ und „AI-Studio-Entwicklung“. Assistenten, die Sie oder Ihre Organisation als Plugin installiert haben, erscheinen unter „Installierte Assistenten“.
+Öffnen Sie „Assistenten“ in der Navigationsleiste. Die Seite ordnet die Assistenten in Kategorien: zuerst „Allgemein“, „Business“, „Lernen & Reflektieren“ und „Softwareentwicklung“, dann weitere Kategorien, die Assistenten-Plugins mitbringen, und zuletzt „AI-Studio-Entwicklung“. Assistenten, die Sie oder Ihre Organisation als Plugin installiert haben, erscheinen unter ihren Kategorien, neben den eingebauten Assistenten; siehe [Assistenten-Plugins](#assistenten-plugins). **Erfordert AI Studio v26.11.2 oder neuer;** ältere Versionen zeigen sie alle unter „Installierte Assistenten“.
 
 Jede Kachel hat zwei Knöpfe:
 
@@ -13,7 +13,21 @@ Jede Kachel hat zwei Knöpfe:
 
 Während ein Assistent arbeitet, zeigt seine Kachel ein Abzeichen: Er läuft noch, sein Ergebnis ist fertig, oder er ist gescheitert oder wurde abgebrochen.
 
-Einige Assistenten sind Beta-Funktionen und erscheinen erst, wenn Sie die Vorschaufunktionen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]]. Ihre Organisation kann außerdem Assistenten ausblenden, die sie nicht braucht.
+Einige Assistenten sind Beta-Funktionen und erscheinen erst, wenn Sie die Vorschaufunktionen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]]. Ihre Organisation kann außerdem Assistenten ausblenden, die sie nicht braucht, oder ganze Kategorien deaktivieren. Eine Kategorie, die Ihre Organisation deaktiviert hat, können Sie nicht einblenden.
+
+## Kategorien einklappen und ausblenden
+
+**Erfordert AI Studio v26.11.2 oder neuer.**
+
+- Klicken Sie auf die Überschrift einer Kategorie, um sie einzuklappen, etwa wenn Sie ihre Assistenten selten brauchen. Ein weiterer Klick klappt sie wieder aus. AI Studio merkt sich, welche Kategorien Sie eingeklappt haben.
+- Klicken Sie auf das Auge neben der Überschrift, „Diese Kategorie ausblenden“, um eine Kategorie auszublenden, die Sie nicht brauchen. Eine Meldung erscheint: „Sie können die ausgeblendeten Kategorien in den Assistenten-Einstellungen wieder aktivieren.“ Sie bleibt stehen, bis Sie sie schließen, und ihr Zahnrad öffnet diese Einstellungen direkt.
+
+Das Zahnrad neben der Überschrift der Seite, „Assistenten-Einstellungen öffnen“, öffnet die „Assistenten-Einstellungen“:
+
+- „Was soll mit den Assistenten aus Kategorien geschehen, die Sie eingeklappt haben?“ und „Was soll mit den Assistenten aus Kategorien geschehen, die Sie ausgeblendet haben?“ entscheiden, ob AI Studio diese Assistenten an anderer Stelle anbietet. Wählen Sie „Biete mir die Assistenten weiterhin an, z. B. im Menü „Senden an …““ oder „Behandle die Assistenten so, als wären sie nicht vorhanden, z. B. nicht im Menü „Senden an …““. Standardmäßig bietet AI Studio die Assistenten eingeklappter Kategorien weiter an und lässt die ausgeblendeter Kategorien weg. Ihre Organisation kann beide Optionen vorgeben oder sperren.
+- Unter „Kategorien“ blendet ein Schalter je Kategorie sie ein oder aus. Die Liste enthält die Kategorien, die die Seite zeigt, und die, die Sie ausgeblendet haben.
+
+Haben Sie alle Kategorien ausgeblendet, weist die Seite darauf hin und nennt das Zahnrad.
 
 ## Einen Assistenten nutzen
 
@@ -64,14 +78,16 @@ Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änder
 
 ## Alle Assistenten
 
-| Gruppe | Assistent |
+| Kategorie | Assistent |
 |---|---|
 | Allgemein | [Texte zusammenfassen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Texte-zusammenfassen), [Übersetzung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Übersetzung), [Grammatik & Rechtschreibung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Grammatik-und-Rechtschreibung), [Umformulieren & Verbessern](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Umformulieren-und-Verbessern), [Prompt-Optimierer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Prompt-Optimierer), [Synonyme](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Synonyme), [Modellvergleich](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Modellvergleich), [Assistenten-Builder (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten-Builder) |
 | Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-E-Mail), [SWOT-Analyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-SWOT-Analyse), [Dokumentenanalyse](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Dokumentenanalyse), [Stapelverarbeitung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Stapelverarbeitung), [Meine Aufgaben](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Meine-Aufgaben), [Agenda-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Agenda), [Stellenanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Stellenanzeige), [Rechtliche Prüfung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Rechtliche-Prüfung), [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Icon-Finder), [Folien-Assistent](https://github.com/MindWorkAI/AI-Studio/wiki/Folien-Assistent), [Visuelle Briefings (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Visuelle-Briefings) |
 | Lernen & Reflektieren | [Vorurteil des Tages](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Vorurteil-des-Tages), [BeyondFacts Lab (Prototyp)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab) |
-| Software-Entwicklung | [Programmieren](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Programmieren), [ERI-Server (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-ERI-Server) |
+| Softwareentwicklung | [Programmieren](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Programmieren), [ERI-Server (Beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-ERI-Server) |
 | AI-Studio-Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung), [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) |
 
-## Installierte Assistenten
+## Assistenten-Plugins
 
-Assistenten-Plugins bringen eigene Assistenten, geschrieben von Ihrer Organisation oder von anderen. Bevor AI Studio einen solchen Assistenten startet, prüft es das Plugin auf Sicherheitsrisiken. Ihre Organisation kann Plugins für Sie freigeben. Manche Plugins öffnen statt eines Formulars direkt einen Chat. Siehe [[Plugins verwalten|Plugins-verwalten]].
+Assistenten-Plugins bringen eigene Assistenten, geschrieben von Ihrer Organisation oder von anderen. Jeder erscheint unter den Kategorien, die sein Plugin nennt, etwa „Business“, und unter jeder Überschrift nur einmal. Ein Plugin kann auch eine eigene Kategorie nennen, etwa „Raumfahrt“: AI Studio zeigt diesen Namen so, wie das Plugin ihn schreibt, in jeder Sprache, und ordnet solche Kategorien vor „AI-Studio-Entwicklung“ ein. **Erfordert AI Studio v26.11.2 oder neuer;** ältere Versionen zeigen alle Assistenten-Plugins unter „Installierte Assistenten“.
+
+Bevor AI Studio einen solchen Assistenten startet, prüft es das Plugin auf Sicherheitsrisiken. Ihre Organisation kann Plugins für Sie freigeben. Manche Plugins öffnen statt eines Formulars direkt einen Chat. Siehe [[Plugins verwalten|Plugins-verwalten]].

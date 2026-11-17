@@ -68,6 +68,7 @@ Watch these settings in particular:
 | Setting | What a partial list costs you |
 |---|---|
 | `DataApp.HiddenAssistants` | Assistants hidden by the base configuration become **visible** again |
+| `DataApp.DisabledAssistantCategories`, `DataApp.DisabledCustomAssistantCategories` | Categories of assistants disabled by the base configuration become **available** again |
 | `DataApp.ProhibitedProviders` | Providers prohibited by the base configuration become **usable** again |
 | `DataSourceSecuritySettings.TrustedProviderIds` | Providers trusted by the base configuration lose that status |
 | `DataApp.ExternalHttpCustomRootCertificateAllowedHosts` | Hosts of the base configuration no longer trust your root certificates |
@@ -148,7 +149,7 @@ CONFIG["SETTINGS"]["DataApp.StartPage"] = "CHAT"
 CONFIG["SETTINGS"]["DataApp.StartPage.AllowUserOverride"] = true
 ```
 
-`AllowUserOverride` doesn't apply to settings that hold a set of values. These stay locked: `DataApp.HiddenAssistants`, `DataApp.ProhibitedProviders`, `DataSourceSecuritySettings.TrustedProviderIds`, `DataTools.DisabledToolIds`, and `DataApp.ExternalHttpCustomRootCertificateAllowedHosts`.
+`AllowUserOverride` doesn't apply to settings that hold a set of values. These stay locked: `DataApp.HiddenAssistants`, `DataApp.DisabledAssistantCategories`, `DataApp.DisabledCustomAssistantCategories`, `DataApp.ProhibitedProviders`, `DataSourceSecuritySettings.TrustedProviderIds`, `DataTools.DisabledToolIds`, and `DataApp.ExternalHttpCustomRootCertificateAllowedHosts`.
 
 Objects such as providers, chat templates, profiles, and data sources that you roll out are read-only for users. Users can still add their own, unless you prevent that, for example, with `DataApp.AllowUserToAddProvider`.
 

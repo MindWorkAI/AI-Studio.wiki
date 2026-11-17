@@ -68,6 +68,7 @@ The "Information" page shows the path of the log file `events.log`, which lies i
 - The approval refers to the hash of the plugin. After any change to its Lua files, the hash changes, and the approval no longer applies. The security card of the plugin shows the current and the approved hash.
 - AI Studio honors approvals only from configurations below `.config` or `.config-tests`.
 - `Activate` enables only plugins your organization rolled out, see [[Assistants and Templates|Assistants-and-Templates]].
+- `DataApp.DisabledAssistantCategories` or `DataApp.DisabledCustomAssistantCategories` disables every category of the plugin, and your organization didn't deploy it itself. The tooltip of its switch on the "Plugins" page names the categories. **Requires AI Studio v26.11.2 or newer.**
 
 ## Still stuck?
 

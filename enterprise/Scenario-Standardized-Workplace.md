@@ -6,7 +6,7 @@
 
 | What | How |
 |---|---|
-| Only the assistants you need | `DataApp.HiddenAssistants` |
+| Only the assistants you need | `DataApp.HiddenAssistants`, and for whole categories, such as entertainment plugins from the internet, `DataApp.DisabledAssistantCategories` (requires AI Studio v26.11.2 or newer) |
 | Templates and profiles for common tasks | `CONFIG["CHAT_TEMPLATES"]`, `CONFIG["PROFILES"]`, preselected in the chat |
 | Your own assistants, ready to use | Assistant plugins in the archive, approved with `Activate` |
 | Your rules, accepted by everybody | `CONFIG["MANDATORY_INFOS"]` |

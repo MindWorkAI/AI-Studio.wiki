@@ -4,7 +4,7 @@ Deutsch: [[Assistenten]]
 
 ## The Assistants page
 
-Open "Assistants" in the navigation bar. The page groups the assistants into "General", "Business", "Learning & Reflecting", "Software Engineering", and "AI Studio Development". Assistants that you or your organization installed as plugins appear under "Installed Assistants".
+Open "Assistants" in the navigation bar. The page groups the assistants into categories: "General", "Business", "Learning & Reflecting", and "Software Development" first, then further categories which assistant plugins bring, and "AI Studio Development" last. Assistants that you or your organization installed as plugins appear under their categories, next to the built-in assistants; see [Assistant plugins](#assistant-plugins). **Requires AI Studio v26.11.2 or newer;** older versions show all of them under "Installed Assistants".
 
 Each tile has two buttons:
 
@@ -13,7 +13,21 @@ Each tile has two buttons:
 
 While an assistant works, its tile shows a badge: it's still running, its result is ready, or it failed or was canceled.
 
-Some assistants are beta features and only appear once you switch on the preview features; see [[What AI Studio Offers|What-AI-Studio-Offers]]. Your organization may also hide assistants it doesn't need.
+Some assistants are beta features and only appear once you switch on the preview features; see [[What AI Studio Offers|What-AI-Studio-Offers]]. Your organization may also hide assistants it doesn't need, or disable whole categories. You can't show a category your organization disabled.
+
+## Collapsing and hiding categories
+
+**Requires AI Studio v26.11.2 or newer.**
+
+- Click the heading of a category to collapse it, for example, when you rarely need its assistants. Click it again to expand it. AI Studio remembers which categories you collapsed.
+- Click the eye next to the heading, "Hide this category", to hide a category you don't need. A message appears: "You can re-enable the hidden categories in the assistant settings." It stays until you close it, and its gear opens these settings right away.
+
+The gear next to the heading of the page, "Open the assistant settings", opens the "Assistant Settings":
+
+- "What should happen to assistants of categories you collapsed?" and "What should happen to assistants of categories you hid?" decide whether AI Studio offers these assistants elsewhere. Choose "Keep offering me the assistants, e.g., in the "Send to ..." menu" or "Treat the assistants as if they did not exist, e.g., not in the "Send to ..." menu". By default, AI Studio keeps offering the assistants of collapsed categories and leaves out those of hidden ones. Your organization may preset or lock both options.
+- Below "Categories", a switch per category shows or hides it. The list holds the categories the page shows and the ones you hid.
+
+When you hid every category, the page says so and points you to the gear.
 
 ## Using an assistant
 
@@ -64,14 +78,16 @@ The gear icon in the assistant, or on its tile, opens its options. Changes apply
 
 ## All assistants
 
-| Group | Assistant |
+| Category | Assistant |
 |---|---|
 | General | [Text Summarizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Text-Summarizer), [Translation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation), [Grammar & Spelling](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Grammar-and-Spelling), [Rewrite & Improve](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Rewrite-and-Improve), [Prompt Optimizer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Prompt-Optimizer), [Synonyms](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Synonyms), [Model Comparison](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Model-Comparison), [Assistant Builder (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Builder) |
 | Business | [E-Mail](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-E-Mail), [SWOT Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-SWOT-Analysis), [Document Analysis](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Document-Analysis), [Batch Processing](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Batch-Processing), [My Tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-My-Tasks), [Agenda Planner](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Agenda-Planner), [Job Posting](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Job-Posting), [Legal Check](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Legal-Check), [Icon Finder](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Icon-Finder), [Slide Assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Slide-Assistant), [Visual Briefing (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Visual-Briefing) |
 | Learning & Reflecting | [Bias of the Day](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Bias-of-the-Day), [BeyondFacts Lab (prototype)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab) |
-| Software Engineering | [Coding](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Coding), [ERI Server (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-ERI-Server) |
+| Software Development | [Coding](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Coding), [ERI Server (beta)](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-ERI-Server) |
 | AI Studio Development | [Localization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Localization), [Log Viewer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Log-Viewer) |
 
-## Installed assistants
+## Assistant plugins
 
-Assistant plugins add assistants of their own, written by your organization or by others. Before AI Studio starts such an assistant, it checks the plugin for security risks. Your organization may approve plugins for you. Some plugins open a chat directly instead of a form. See [[Plugins]].
+Assistant plugins add assistants of their own, written by your organization or by others. Each one appears under the categories its plugin names, for example, "Business", and only once under each heading. A plugin may also name a category of its own, such as "Space Travel": AI Studio shows that name as the plugin writes it, in every language, and places such categories before "AI Studio Development". **Requires AI Studio v26.11.2 or newer;** older versions show all assistant plugins under "Installed Assistants".
+
+Before AI Studio starts such an assistant, it checks the plugin for security risks. Your organization may approve plugins for you. Some plugins open a chat directly instead of a form. See [[Plugins]].

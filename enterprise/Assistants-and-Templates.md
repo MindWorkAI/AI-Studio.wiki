@@ -12,6 +12,50 @@ CONFIG["SETTINGS"]["DataApp.HiddenAssistants"] = { "BIAS_DAY_ASSISTANT", "JOB_PO
 
 The values are `GRAMMAR_SPELLING_ASSISTANT`, `ICON_FINDER_ASSISTANT`, `REWRITE_ASSISTANT`, `PROMPT_OPTIMIZER_ASSISTANT`, `TRANSLATION_ASSISTANT`, `AGENDA_ASSISTANT`, `CODING_ASSISTANT`, `TEXT_SUMMARIZER_ASSISTANT`, `SWOT_ANALYSIS_ASSISTANT`, `EMAIL_ASSISTANT`, `LEGAL_CHECK_ASSISTANT`, `SYNONYMS_ASSISTANT`, `MY_TASKS_ASSISTANT`, `JOB_POSTING_ASSISTANT`, `BIAS_DAY_ASSISTANT`, `ERI_ASSISTANT`, `DOCUMENT_ANALYSIS_ASSISTANT`, `SLIDE_BUILDER_ASSISTANT`, `LOG_VIEWER_ASSISTANT`, `VISUAL_BRIEFING_ASSISTANT`, `BATCH_PROCESSING_ASSISTANT`, `BEYOND_FACTS_LAB_ASSISTANT` (requires AI Studio v26.11.2 or newer), `MODEL_COMPARISON_ASSISTANT` (requires AI Studio v26.11.2 or newer), and `I18N_ASSISTANT`. The list is always locked, and a configuration with a higher priority replaces it as a whole.
 
+### Disabling categories of assistants
+
+**Requires AI Studio v26.11.2 or newer.** `DataApp.HiddenAssistants` covers only the built-in assistants. To keep whole categories off the devices of your colleagues, for example, entertainment plugins from the internet, disable the categories:
+
+```lua
+CONFIG["SETTINGS"]["DataApp.DisabledAssistantCategories"] = { "ENTERTAINMENT", "GAMING" }
+CONFIG["SETTINGS"]["DataApp.DisabledCustomAssistantCategories"] = { "Fun & Games" }
+```
+
+- An assistant of a disabled category disappears everywhere: from the "Assistants" page, from the "Send to ..." menu, and from links and direct chat launchers that would open it. On the "Plugins" page, its switch stays off and locked. The Assistant Builder no longer offers the category and rejects drafts that name it.
+- `DataApp.DisabledAssistantCategories` takes the keys of the categories: `COMMON`, `BUSINESS`, `EDUCATION`, `SOFTWARE_DEVELOPMENT`, `AI_STUDIO_DEVELOPMENT`, `INDUSTRY`, `UTILITY`, `GAMING`, `ENTERTAINMENT`, `SOCIAL`, `SHOPPING`, `TRAVEL`, `HEALTH`, `FITNESS`, `FOOD`, `PARTY`, `SPORTS`, `NEWS`, `WEATHER`, `MUSIC`, `POLITICAL`, `SCIENCE`, `TECHNOLOGY`, `ART`, `FICTION`, `WRITING`, `CONTENT_CREATION`, and `CUSTOM`. `COMMON` is the category "General"; it disables `CORE` as well, since both share that heading. `CUSTOM` disables every category a plugin names itself.
+- `DataApp.DisabledCustomAssistantCategories` takes the names of single custom categories, compared without regard to case.
+- An assistant plugin with several categories stays available while one of them is not disabled.
+- Assistant plugins your organization deployed itself are never disabled by their categories: those below `.config` or `.config-tests`, and those marked with `DEPLOYED_USING_CONFIG_SERVER = true` whose code you approved in `DataAssistantPluginAudit.EnterpriseApprovedPlugins`; see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals). The marker alone doesn't count, since any plugin from the internet can set it.
+- Both lists are always locked, and a configuration with a higher priority replaces them as a whole. Older versions of AI Studio ignore them, so every device needs v26.11.2 or newer.
+
+The built-in assistants have one category each, the one they appear under on the "Assistants" page:
+
+| Category | Built-in assistants |
+|---|---|
+| `COMMON` ("General") | `TEXT_SUMMARIZER_ASSISTANT`, `TRANSLATION_ASSISTANT`, `GRAMMAR_SPELLING_ASSISTANT`, `REWRITE_ASSISTANT`, `PROMPT_OPTIMIZER_ASSISTANT`, `SYNONYMS_ASSISTANT`, `MODEL_COMPARISON_ASSISTANT`, and the "Assistant Builder" |
+| `BUSINESS` ("Business") | `EMAIL_ASSISTANT`, `SWOT_ANALYSIS_ASSISTANT`, `DOCUMENT_ANALYSIS_ASSISTANT`, `BATCH_PROCESSING_ASSISTANT`, `MY_TASKS_ASSISTANT`, `AGENDA_ASSISTANT`, `JOB_POSTING_ASSISTANT`, `LEGAL_CHECK_ASSISTANT`, `ICON_FINDER_ASSISTANT`, `SLIDE_BUILDER_ASSISTANT`, `VISUAL_BRIEFING_ASSISTANT` |
+| `EDUCATION` ("Learning & Reflecting") | `BIAS_DAY_ASSISTANT`, `BEYOND_FACTS_LAB_ASSISTANT` |
+| `SOFTWARE_DEVELOPMENT` ("Software Development") | `CODING_ASSISTANT`, `ERI_ASSISTANT` |
+| `AI_STUDIO_DEVELOPMENT` ("AI Studio Development") | `I18N_ASSISTANT`, `LOG_VIEWER_ASSISTANT` |
+
+So disabling `COMMON` also removes the "Assistant Builder". To remove single built-in assistants instead, use `DataApp.HiddenAssistants`.
+
+### Collapsed and hidden categories
+
+**Requires AI Studio v26.11.2 or newer.** Users can collapse and hide categories on the "Assistants" page; that choice stays theirs. You can preset, though, whether AI Studio keeps offering the assistants of such categories elsewhere, for example, in the "Send to ..." menu:
+
+```lua
+CONFIG["SETTINGS"]["DataAssistantsPage.CollapsedCategoryAssistants"] = "KEEP_OFFERING"
+CONFIG["SETTINGS"]["DataAssistantsPage.HiddenCategoryAssistants"] = "TREAT_AS_ABSENT"
+```
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataAssistantsPage.CollapsedCategoryAssistants` | `KEEP_OFFERING` or `TREAT_AS_ABSENT` | `KEEP_OFFERING` |
+| `DataAssistantsPage.HiddenCategoryAssistants` | `KEEP_OFFERING` or `TREAT_AS_ABSENT` | `TREAT_AS_ABSENT` |
+
+Both are locked unless you add `.AllowUserOverride = true`, for example, `CONFIG["SETTINGS"]["DataAssistantsPage.HiddenCategoryAssistants.AllowUserOverride"] = true`.
+
 ### Preview features
 
 Some assistants and functions are previews. `DataApp.PreviewVisibility` sets the level of previews users may choose from, and `DataApp.EnabledPreviewFeatures` switches previews on. The second one adds up across your configurations:

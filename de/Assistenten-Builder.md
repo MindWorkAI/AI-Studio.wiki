@@ -18,6 +18,8 @@ Unter „Was für eine Art von Assistent soll dies sein?“ wählen Sie:
 3. Optional: Legen Sie unter „Erweiterte Optionen“ den Namen, die Kategorie, typische Eingaben, das erwartete Ergebnis, die Art der Felder, die Ausgabesprache, die Nutzung von Profilen, zusätzliche Regeln und einen Beispiel-Prompt fest. Was Sie offenlassen, entscheidet das Modell.
 4. Wählen Sie einen Anbieter und klicken Sie auf „Entwurf für Assistenten erstellen“. Nutzen Sie dafür ein leistungsfähiges Modell.
 
+Die Kategorie entscheidet, unter welcher Überschrift die Seite „Assistenten“ Ihren Assistenten zeigt. Wählen Sie unter „Kategorie (optional)“ eine der Kategorien von AI Studio oder „Sonstiges“ für eine eigene Kategorie, die Sie unter „Benutzerdefinierte Assistentenkategorie“ benennen. Mit „Das Modell entscheiden lassen“ wählt das Modell die passende Kategorie. Der Entwurf nennt die Kategorie, Sie können sie dort also noch ändern. Kategorien, die Ihre Organisation deaktiviert hat, stehen nicht zur Wahl. **Erfordert AI Studio v26.11.2 oder neuer;** ältere Versionen zeigen jeden Assistenten des Builders unter „Installierte Assistenten“.
+
 ## Schritt 2: Den Entwurf prüfen
 
 AI Studio schreibt zuerst einen lesbaren Entwurf des Assistenten: seinen Namen, seine Eingaben, sein Ergebnis, seine Prompt-Strategie, seine Werkzeuge und Hinweise zur Sicherheit. Er öffnet sich im Dialog „Assistentenentwurf“:

@@ -43,7 +43,7 @@ Assistants handle common tasks without you writing a prompt. You fill in a form,
 | AI Studio Development | [Localization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Localization) | Translates the texts of AI Studio into other languages. |
 | | [Log Viewer](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Log-Viewer) | Shows and filters the log files of AI Studio. |
 
-Assistants that you or your organization install as plugins appear under "Installed Assistants".
+Assistants that you or your organization install as plugins appear under their categories, next to the built-in assistants, and may bring categories of their own. You can collapse or hide categories you rarely need; see [[Assistants]]. **Requires AI Studio v26.11.2 or newer;** older versions show all of them under "Installed Assistants".
 
 ## Tools
 

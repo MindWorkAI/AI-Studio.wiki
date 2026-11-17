@@ -43,7 +43,7 @@ Assistenten erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben. S
 | AI-Studio-Entwicklung | [Lokalisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Lokalisierung) | Übersetzt die Texte von AI Studio in andere Sprachen. |
 | | [Protokollanzeige](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Protokollanzeige) | Zeigt und filtert die Protokolldateien von AI Studio. |
 
-Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen unter „Installierte Assistenten“.
+Assistenten, die Sie oder Ihre Organisation als Plugin installieren, erscheinen unter ihren Kategorien, neben den eingebauten Assistenten, und können eigene Kategorien mitbringen. Kategorien, die Sie selten brauchen, können Sie einklappen oder ausblenden; siehe [[Assistenten]]. **Erfordert AI Studio v26.11.2 oder neuer;** ältere Versionen zeigen sie alle unter „Installierte Assistenten“.
 
 ## Werkzeuge
 

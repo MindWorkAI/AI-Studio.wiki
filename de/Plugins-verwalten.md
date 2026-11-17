@@ -5,14 +5,14 @@ Plugins erweitern AI Studio. Öffnen Sie „Plugins“ in der Navigationsleiste,
 ## Arten von Plugins
 
 - **Sprach-Plugins** übersetzen die Oberfläche. AI Studio bringt Englisch (US) und Deutsch mit; beide sind immer eingeschaltet.
-- **Assistenten-Plugins** bringen weitere Assistenten, die auf der Seite „Assistenten“ unter „Installierte Assistenten“ erscheinen. Sie erstellen sie mit dem [[Assistenten-Builder]] (Beta), erhalten sie von Kolleginnen und Kollegen, oder Ihre Organisation stellt sie bereit. Manche öffnen statt eines Formulars direkt einen Chat.
+- **Assistenten-Plugins** bringen weitere Assistenten, die auf der Seite „Assistenten“ unter ihren Kategorien erscheinen, etwa „Business“; siehe [Assistenten-Plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten#assistenten-plugins). Versionen vor v26.11.2 zeigen sie unter „Installierte Assistenten“. Sie erstellen sie mit dem [[Assistenten-Builder]] (Beta), erhalten sie von Kolleginnen und Kollegen, oder Ihre Organisation stellt sie bereit. Manche öffnen statt eines Formulars direkt einen Chat.
 - **Konfigurations-Plugins** richten Anbieter, Datenquellen, Chat-Vorlagen, Profile und Einstellungen ein und können Einstellungen sperren. Meist stellt Ihre IT-Abteilung sie bereit; siehe [[Enterprise IT|Enterprise-IT]] (Englisch). Sie sind immer eingeschaltet.
 
 ## Die Seite Plugins
 
 Die Seite führt die Plugins unter „Aktivierte Plugins“, „Deaktivierte Plugins“ und „Interne Plugins“ auf, jeweils mit Symbol, Name, Version und Beschreibung. Je nach Plugin bietet seine Zeile:
 
-- Einen Schalter zum Ein- und Ausschalten, für Assistenten- und Sprach-Plugins.
+- Einen Schalter zum Ein- und Ausschalten, für Assistenten- und Sprach-Plugins. Hat Ihre Organisation jede Kategorie eines Assistenten-Plugins deaktiviert, bleibt sein Schalter aus und gesperrt, und sein Tooltip nennt die Kategorie, etwa „Ihre Organisation hat die Kategorie „Unterhaltung“ dieses Assistenten deaktiviert.“ Löschen können Sie ein solches Plugin weiterhin. **Erfordert AI Studio v26.11.2 oder neuer.**
 - „Plugin-Informationen“: die Angaben seiner Autorinnen und Autoren, etwa Art, Version, Autoren, Support-Kontakt und Plugin-ID.
 - Einen Knopf, der die Website des Plugins öffnet oder eine Mail an seine Autoren schreibt.
 - „Assistenten-Plugin bearbeiten“ und „Assistenten-Plugin mit KI überarbeiten“, für Assistenten-Plugins auf Ihrem Gerät.

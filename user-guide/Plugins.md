@@ -5,14 +5,14 @@ Plugins extend AI Studio. Open "Plugins" in the navigation bar to see, install, 
 ## Kinds of plugins
 
 - **Language plugins** translate the user interface. AI Studio comes with English (US) and German; both are always on.
-- **Assistant plugins** add assistants, which appear under "Installed Assistants" on the Assistants page. You create them with the [[Assistant Builder|Assistant-Builder]] (beta), get them from colleagues, or your organization provides them. Some open a chat directly instead of a form.
+- **Assistant plugins** add assistants, which appear under their categories on the Assistants page, for example, "Business"; see [Assistant plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#assistant-plugins). Older versions than v26.11.2 show them under "Installed Assistants". You create them with the [[Assistant Builder|Assistant-Builder]] (beta), get them from colleagues, or your organization provides them. Some open a chat directly instead of a form.
 - **Configuration plugins** set up providers, data sources, chat templates, profiles, and settings, and can lock settings. Usually your IT department provides them; see [[Enterprise IT|Enterprise-IT]]. They are always on.
 
 ## The Plugins page
 
 The page lists the plugins under "Enabled Plugins", "Disabled Plugins", and "Internal Plugins", each with its icon, name, version, and description. Depending on the plugin, its row offers:
 
-- A switch to enable or disable it, for assistant and language plugins.
+- A switch to enable or disable it, for assistant and language plugins. When your organization disabled every category of an assistant plugin, its switch stays off and locked, and its tooltip names the category, for example, "Your organization disabled the category 'Entertainment' of this assistant". You can still delete such a plugin. **Requires AI Studio v26.11.2 or newer.**
 - "Plugin information": the details its authors state, such as the type, version, authors, support contact, and plugin ID.
 - A button to open the website of the plugin or to send a mail to its authors.
 - "Edit assistant plugin" and "Revise assistant plugin with AI", for assistant plugins on your device.
