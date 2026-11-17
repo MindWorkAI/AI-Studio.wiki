@@ -136,14 +136,14 @@ A chat reads a file attached to a message once, when the message is sent first, 
 
 ## Mailboxes (prototype)
 
-Mailboxes are a prototype: enable `PRE_MAILBOXES_2026` together with `PRE_RAG_2024` in `DataApp.EnabledPreviewFeatures`. Users add a mailbox as a data source, with their own username and password for an IMAP server. AI Studio synchronizes it every 16 minutes and keeps a local index, which the tool collection `mailboxes` searches and reads.
+Mailboxes are a prototype: enable `PRE_MAILBOXES_2026` together with `PRE_RAG_2024` in `DataApp.EnabledPreviewFeatures`. Users add a mailbox as a data source, with their own username and password for an IMAP server. AI Studio synchronizes it every 16 minutes and keeps a local index, which the tool collection `mailboxes` searches and reads. What users see is described on [[Mailboxes]].
 
 | Setting | Effect |
 |---|---|
 | `DataApp.AllowUserToAddMailbox` | `false` keeps users from adding mailboxes. Mailboxes they added before stay. |
 | `DataMailboxes.MinimumOutboundDataRestriction` | The least strict outbound level a mailbox may have. New mailboxes start with `ONLY_CONFIGURED_SERVICES`, because mails come from strangers. |
-| `DataMailboxes.AllowOnlyOrganizationMailServers` | `true` allows mailboxes only on the mail servers your configurations offer. A mailbox on another server stops synchronizing at once; its index stays. |
-| `CONFIG["MAILBOX_PROVIDERS"]` | Your mail servers, offered first in the mailbox dialog: `Id`, `Name`, `Host`, `TransportSecurity` (`SSL_ON_CONNECT` or `STARTTLS`), `Port`, and optionally `UsernameHint` and `HelpUrl`. |
+| `DataMailboxes.AllowOnlyOrganizationMailServers` | `true` allows mailboxes only on the mail servers your configurations offer. Users then choose one of them, and can't change its host, port, or encryption. A mailbox on another server stops synchronizing at once, and the AI no longer reads it; its index stays. |
+| `CONFIG["MAILBOX_PROVIDERS"]` | Your mail servers, offered in the mailbox dialog ahead of the well-known providers: `Id` (a GUID), `Name`, and `Host`, and optionally `TransportSecurity` (`SSL_ON_CONNECT`, the default, or `STARTTLS`), `Port` (by default 993 or 143, matching the encryption), `UsernameHint`, and `HelpUrl`. AI Studio leaves out an entry with an invalid field as a whole. |
 | `DataTools.DisabledToolIds` with `mailboxes` | Keeps the AI from reading any mailbox. |
 
 Every mailbox also requires a confidence level of its own, which both the chat provider and the embedding provider must meet.
