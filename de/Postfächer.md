@@ -88,7 +88,7 @@ Mit einem Ordner entscheidet „Gesendete E-Mails und Entwürfe einbeziehen?“,
 - „Token-Limit“ und „Token-Überlappung“: wie AI Studio Ihre E-Mails vor dem Einbetten in Stücke teilt. Standardmäßig darf ein Stück so lang sein, wie der Einbettungsanbieter auf einmal annimmt.
 - „Wie viele E-Mails möchten Sie maximal pro Suche erhalten?“: standardmäßig 10 und mindestens 10.
 
-Klicken Sie am Ende auf „Hinzufügen“. AI Studio beginnt sofort, das Postfach abzugleichen.
+Klicken Sie am Ende auf „Hinzufügen“. AI Studio beginnt sofort, das Postfach zu synchronisieren; siehe [Synchronisierung](https://github.com/MindWorkAI/AI-Studio/wiki/Postfächer#synchronisierung).
 
 ## Ein Postfach ändern, umbenennen oder löschen
 
@@ -96,11 +96,112 @@ Die Tabelle Ihrer Datenquellen führt jedes Postfach mit den Knöpfen „Bearbei
 
 - Sobald AI Studio E-Mails eines Postfachs indexiert hat, lassen sich Server, Benutzername und Ordner nicht mehr ändern. Ein anderes Konto oder ein anderer Ordner enthält andere E-Mails; fügen Sie dafür ein weiteres Postfach hinzu.
 - Alles andere lässt sich ändern. Ein neuer Einbettungsanbieter, ein neues Token-Limit oder eine neue Überlappung und geänderte Einstellungen zu Anhängen lassen AI Studio alle E-Mails neu indexieren. Es fragt vorher nach, denn das dauert und kostet mit einem Einbettungsanbieter in der Cloud Geld.
-- Ein geänderter Zeitraum oder der Schalter für gesendete E-Mails und Entwürfe wirkt sofort: AI Studio gleicht das Postfach ab, sobald Sie speichern.
+- Ein geänderter Zeitraum oder der Schalter für gesendete E-Mails und Entwürfe wirkt sofort: AI Studio synchronisiert das Postfach, sobald Sie speichern.
 - Benennen Sie ein Postfach um, bleibt sein Passwort erhalten. AI Studio speichert es unter dem neuen Namen und löscht den alten Eintrag.
 - „Löschen“ entfernt den Index des Postfachs und sein gespeichertes Passwort aus AI Studio. Ihre E-Mails bleiben unverändert auf dem Server.
 
+## Synchronisierung
+
+Solange AI Studio läuft, synchronisiert es jedes Postfach alle 16 Minuten: Es holt neue E-Mails, merkt sich, welche Sie verschoben, gekennzeichnet oder gelesen haben, und entfernt die gelöschten aus seinem Index.
+
+- **Die neuesten E-Mails zuerst.** AI Studio arbeitet ein Postfach in Schritten von höchstens 500 E-Mails oder 5 Minuten ab, damit Ihre anderen Datenquellen zwischendurch an die Reihe kommen. Die erste Synchronisierung eines großen Postfachs kann Stunden dauern. Die neuesten E-Mails findet die KI schon währenddessen.
+- **Ihre E-Mails bleiben, wie sie sind.** AI Studio liest sie, ohne sie als gelesen zu markieren, und ändert nichts auf dem Server. Die einzige Ausnahme ist ein Ordner, den Sie selbst in den Einstellungen des Postfachs anlegen.
+- **Jede E-Mail wird nur einmal eingebettet.** Verschieben Sie eine E-Mail in einen anderen Ordner, merkt sich AI Studio lediglich, wo sie jetzt liegt.
+- **Nach dem Ruhezustand und ohne Netz.** Wacht Ihr Computer auf, synchronisiert AI Studio binnen einer Minute. Erreicht es den Server nicht, etwa weil Ihr VPN aus ist, versucht es es nach 1, 2, 4 und 8 Minuten erneut und danach mit den regulären Runden.
+
+Der Schalter „Automatische Aktualisierung lokaler Datenquellen“ in den Einstellungen der Datenquellen gilt auch für Postfächer. Ist er aus, synchronisiert AI Studio ein Postfach nur, wenn Sie es verlangen: mit „Aktualisieren“ in der Tabelle der Datenquellen oder mit „Diese Datenquelle aktualisieren“ auf der Seite „Datenquellen“.
+
+## Die Seite „Datenquellen“
+
+Die Seite „Datenquellen“ in der Navigationsleiste zeigt jedes Postfach mit seinem Fortschritt, zum Beispiel „1.234 von 5.678 E-Mails sind indexiert.“, und „Letzte vollständige Synchronisierung:“ mit der Uhrzeit. Solange die erste Synchronisierung nicht fertig ist, steht stattdessen das da. Eine Liste nennt die E-Mails, die sich nicht indexieren ließen, mit ihrem Betreff; AI Studio versucht sie bei der nächsten Synchronisierung erneut.
+
+Manche Lagen brauchen Sie, und die Seite zeigt die Knöpfe dafür.
+
+### Wenn die Anmeldung scheitert
+
+Lehnt der Server das Passwort ab, meldet sich AI Studio bei diesem Postfach nicht mehr an, auch nicht nach einem Neustart. Sonst könnte ein Passwort, das Sie anderswo geändert haben, Ihr Konto nach wenigen Versuchen sperren. Die Seite zeigt, wann die Anmeldung scheiterte, und zwei Knöpfe:
+
+- „Passwort ändern“: öffnet die Einstellungen des Postfachs. Geben Sie Ihr aktuelles Passwort ein und speichern Sie es.
+- „Anmeldung erneut versuchen“: versucht es genau einmal, etwa nachdem Ihre IT-Abteilung Ihr Konto entsperrt hat.
+
+Ist der Server gar nicht erreichbar, hört AI Studio nicht auf: Das ist keine gescheiterte Anmeldung.
+
+### Wenn viele E-Mails den Index verlassen würden
+
+Würde eine Synchronisierung auf einmal mindestens 100 E-Mails und mindestens ein Fünftel des Index eines Postfachs entfernen, wartet sie auf Sie. Das passiert etwa, nachdem Sie einen kürzeren Zeitraum oder einen anderen Ordner gewählt haben oder wenn ein Ordner auf dem Server umbenannt wurde. Auf dem Server bleiben die E-Mails unverändert. Sollten sie später wieder hinzukommen, müssen sie erneut eingebettet werden. Das kostet Zeit und mit einem Einbettungsanbieter in der Cloud auch Geld.
+
+- „Aus dem Index entfernen“: stimmt zu, genau die angezeigte Zahl zu entfernen. Hat sich die Zahl inzwischen geändert, fragt AI Studio nach der nächsten Synchronisierung erneut.
+- „Einstellungen des Postfachs ändern“: zum Beispiel, um wieder den längeren Zeitraum zu wählen.
+
+Neue E-Mails kommen währenddessen weiter dazu.
+
+### Weitere Meldungen
+
+- Der Server führt den Ordner, auf den das Postfach beschränkt ist, nicht mehr auf: Vielleicht wurde er umbenannt oder gelöscht. AI Studio entfernt nichts aus dem Index. Geben Sie dem Ordner auf dem Server seinen alten Namen zurück oder fügen Sie das Postfach neu hinzu.
+- Ihre Organisation erlaubt Postfächer nur auf ihren eigenen Mailservern, und der Server dieses Postfachs gehört nicht dazu: AI Studio verbindet sich nicht mit ihm, und die KI liest dieses Postfach nicht.
+- Das Passwort ließ sich nicht aus dem Betriebssystem lesen: Geben Sie es in den Einstellungen des Postfachs erneut ein.
+
+## Verschlüsselte E-Mails
+
+Von einer E-Mail, die mit S/MIME oder PGP verschlüsselt oder mit der Rechteverwaltung von Microsoft geschützt ist, indexiert AI Studio nur den Kopf: Absender, Empfänger, Betreff und Datum. Die KI kann eine solche E-Mail finden, aber nicht lesen, und sagt Ihnen das, statt zu raten, was darin steht. Signierte E-Mails bleiben in der Regel lesbar.
+
+## Postfächer im Chat nutzen
+
+Postfächer kommen als Werkzeug in den Chat, nicht als Datenquelle: Sie erscheinen nicht unter „Wählen Sie hier die Daten aus, die Sie verwenden möchten.“, und weder klassisches RAG noch „Semantische Suche“ durchsucht sie.
+
+1. Klicken Sie im Chat in der Werkzeugleiste auf „Werkzeuge auswählen“.
+2. Wählen Sie „Postfächer“.
+
+Sie brauchen ein Modell, das Werkzeuge nutzen kann; siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]]. „Postfächer“ umfasst drei Werkzeuge, die die KI nach Bedarf nutzt:
+
+- „E-Mails durchsuchen“ durchsucht Ihre Postfächer nach Bedeutung und nach Wörtern. Es listet E-Mails auch nach Absender, Empfänger, Datum oder Ordner auf oder danach, ob sie ungelesen, gekennzeichnet, verschlüsselt oder wichtig sind oder Anhänge haben.
+- „E-Mails lesen“ liest eine E-Mail, die die KI gefunden hat, auf Wunsch samt Anhängen und vollständigem Kopf.
+- „E-Mails zählen“ zählt E-Mails, etwa die ungelesenen oder die in einem Projektordner. Es sagt der KI außerdem, wie viele E-Mails der Server enthält.
+
+Die KI erfährt auch, wie weit der Index jedes Postfachs zurückreicht und wann er zuletzt synchronisiert wurde. So kann sie Ihnen sagen, wenn eine ältere E-Mail fehlen könnte.
+
+Wie jedes Werkzeug lässt sich „Postfächer“ unter „Einstellungen“ → „Werkzeugeinstellungen“ abschalten, und dort legen Sie auch sein „Minimales Vertrauensniveau für Anbieter“ fest. Um jeden neuen Chat damit zu beginnen, wählen Sie es in den „Chat-Optionen“ unter „Standardwerkzeuge für den Chat“.
+
+### Gesendete E-Mails und Entwürfe
+
+Ihre gesendeten E-Mails und Ihre Entwürfe gehören ebenfalls zum Index; siehe [Ordner](https://github.com/MindWorkAI/AI-Studio/wiki/Postfächer#ordner). Fragen Sie zum Beispiel: „Wann habe ich zuletzt an die Reisestelle geschrieben?“ oder „Welche Entwürfe habe ich noch nicht verschickt?“
+
+Ein Entwurf ist oft erst Minuten alt. Sucht die KI nach Entwürfen und liegt die letzte vollständige Synchronisierung über eine Minute zurück, startet AI Studio eine Synchronisierung und sagt der KI, dass neue Entwürfe noch fehlen können. Findet sie einen Entwurf nicht, den Sie gerade gespeichert haben, fragen Sie kurz darauf noch einmal. Das setzt die „Automatische Aktualisierung lokaler Datenquellen“ voraus.
+
+Die KI kann einen Entwurf im Chat verbessern, ihn aber nicht speichern. Kopieren Sie den verbesserten Text in Ihr E-Mail-Programm.
+
+## Wer Ihre E-Mails sieht
+
+Die KI durchsucht ein Postfach nur, wenn sowohl der Anbieter des Chats als auch der Einbettungsanbieter das „Erforderliche Vertrauensniveau des Anbieters“ des Postfachs erfüllen. Sonst bietet AI Studio der KI das Postfach gar nicht erst an, und ohne ein solches Postfach bekommt die KI in diesem Chat keine Mail-Werkzeuge.
+
+## Wohin ein Chat nach dem Lesen von E-Mails Daten senden darf
+
+Hat die KI aus einem Postfach gelesen, wird der Chat nach der Einstellung dieses Postfachs eingeschränkt, standardmäßig auf „Nur in AI Studio konfigurierte Dienste“. Nach mehreren Postfächern zählt die strengste Einstellung. Ein eingeschränkter Chat bietet die Werkzeuge nicht mehr an, die er nicht mehr nutzen darf, und die Werkzeugauswahl erklärt, warum. Ein neuer Chat ohne E-Mails kann sie wieder nutzen. Siehe [Wohin ein Chat Daten senden darf](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#wohin-ein-chat-daten-senden-darf).
+
+## Quellen in der Antwort
+
+Die E-Mails, die die KI gefunden oder gelesen hat, stehen unter ihrer Antwort, als „Mail:“ mit Betreff, Absender und Datum. Sie sind Text ohne Link.
+
+## Schutz vor versteckten Anweisungen
+
+E-Mails können versteckte Anweisungen enthalten, die die KI zu etwas bringen sollen, worum Sie nicht gebeten haben. AI Studio nimmt den Text einer E-Mail aus dem Teil, den Sie sehen, ohne versteckte Elemente. Es entfernt solche Anweisungen, wenn es eine E-Mail indexiert, und noch einmal, bevor die KI die Ergebnisse der Mail-Werkzeuge erhält, und sagt es Ihnen. Siehe [Anhänge](https://github.com/MindWorkAI/AI-Studio/wiki/Anhänge#schutz-vor-versteckten-anweisungen).
+
+## Grenzen
+
+- **E-Mails pro Suche:** „Wie viele E-Mails möchten Sie maximal pro Suche erhalten?“, standardmäßig 10. Eine Suche liefert höchstens so viele E-Mails, Seite für Seite, und die KI kann die nächste Seite anfordern. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen konnten bis zu doppelt so viele liefern, weil die Suche nach Bedeutung und die Suche nach Wörtern je eigene E-Mails brachten.
+- **Text pro Aufruf:** „E-Mails durchsuchen“ liefert bis zu 100.000 Zeichen pro Aufruf. „E-Mails lesen“ liefert eine E-Mail oder einen Anhang in Seiten zu 30.000 Zeichen und den Kopf bis zu 20.000 Zeichen. „E-Mails zählen“ zeigt die 20 größten Gruppen.
+- **Pro Antwort:** Es gelten die Grenzen für alle Werkzeuge, bis zu 15 Werkzeugaufrufe und 300.000 Zeichen; siehe [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#grenzen).
+
+## Datenschutz
+
+- Der Index Ihrer E-Mails liegt auf Ihrem Computer, im Datenordner von AI Studio.
+- Der Einbettungsanbieter erhält den Text Ihrer E-Mails und Anhänge, wenn AI Studio sie indexiert, und Ihre Suchanfragen. Der Anbieter des Chats erhält, was die KI findet und liest. Wählen Sie das Vertrauensniveau des Postfachs entsprechend.
+- AI Studio legt das Passwort im Anmeldedaten-Speicher Ihres Betriebssystems ab.
+- Das Protokoll von AI Studio nennt Ihre Postfächer, aber weder die Betreffs Ihrer E-Mails noch Adressen.
+- Eine Sicherung enthält den Index Ihrer E-Mails, aber nicht das Passwort; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]].
+
 ## Wie es weitergeht
 
+- [[Werkzeuge im Chat|Werkzeuge-im-Chat]]: die anderen Werkzeuge und was ein Chat nach dem Lesen von E-Mails noch darf.
 - [[Datenquellen]]: Lassen Sie die KI auch Ihre eigenen Dokumente durchsuchen.
 - [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]]: Halten Sie vertrauliche E-Mails von manchen Anbietern fern.
