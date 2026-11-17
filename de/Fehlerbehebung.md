@@ -62,6 +62,9 @@ Siehe [Sichere Ablage von API-Schlüsseln](https://github.com/MindWorkAI/AI-Stud
 - „Ihre Datenquellen können … nicht mit den ausgewählten Anbietern verwendet werden“: Die Datenquellen verlangen einen Anbieter, dem Sie mehr vertrauen. Wählen Sie einen anderen Anbieter.
 - „Ein ERI-Server meldet ‚Verbindung fehlgeschlagen.‘“: Prüfen Sie Adresse und Port und fragen Sie Ihre IT-Abteilung.
 - Der Text war „länger, als das ausgewählte Modell verarbeiten kann“, in einem Chat mit Datenquellen: Die Treffer passen nicht in das Modell. Siehe [Grenzen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen#grenzen).
+- **Ein Postfach meldet sich nicht mehr an:** Nachdem der Server das Passwort abgelehnt hat, versucht AI Studio es nicht erneut, damit Ihr Konto nicht gesperrt wird. Klicken Sie auf der Seite „Datenquellen“ auf „Passwort ändern“ oder „Anmeldung erneut versuchen“; siehe [Wenn die Anmeldung scheitert](https://github.com/MindWorkAI/AI-Studio/wiki/Postfächer#wenn-die-anmeldung-scheitert).
+- „Es konnte keine verschlüsselte Verbindung zum Server hergestellt werden“ bei einem Postfach: Vermutlich verwendet Ihre Organisation eine eigene Zertifizierungsstelle. Schalten Sie unter „Einstellungen“ → „App-Einstellungen“ die Option „Zusätzliche Stammzertifikate für externe HTTPS-Anfragen verwenden?“ ein, wählen Sie das Bundle unter „Pfad zum Stammzertifikatsbundle“ und tragen Sie den Host des Mailservers unter „Zugelassene Hosts für zusätzliche Stammzertifikate“ ein. Ihre IT-Abteilung kann das auch für Sie einrichten.
+- **Ein Postfach wartet auf Ihre Zustimmung:** Eine Synchronisierung würde auf einmal viele E-Mails aus dem Index entfernen. Siehe [Wenn viele E-Mails den Index verlassen würden](https://github.com/MindWorkAI/AI-Studio/wiki/Postfächer#wenn-viele-e-mails-den-index-verlassen-würden).
 
 ## Updates
 

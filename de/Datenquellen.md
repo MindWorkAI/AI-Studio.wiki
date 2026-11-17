@@ -2,7 +2,7 @@ English: [[Data Sources|Data-Sources]]
 
 Mit **Datenquellen** antwortet die KI aus Ihren eigenen Dokumenten: aus einer Datei, aus allen Dateien eines Ordners oder aus den Daten Ihrer Organisation auf einem ERI-Server. Die KI durchsucht sie, wenn eine Frage es erfordert, und nennt die Stellen, die sie genutzt hat.
 
-Datenquellen sind eine Beta-Funktion: fast fertig, es können aber noch Fehler auftreten.
+Datenquellen sind eine Beta-Funktion: fast fertig, es können aber noch Fehler auftreten. Auch Ihre E-Mails können hinzukommen, als Postfächer, die ein eigener Prototyp sind; siehe [[Postfächer]].
 
 ## Datenquellen einschalten
 
@@ -27,6 +27,7 @@ Datenquellen auf einem ERI-Server brauchen keinen Anbieter für Einbettungen: De
 - „Lokale Datei“: eine Datei. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
 - „Lokaler Ordner“: alle Dateien eines Ordners und mit „Unterordner einbeziehen?“ auch die seiner Unterordner.
 - „Externe Daten (ERI-Server v1)“: die Daten Ihrer Organisation auf einem ERI-Server.
+- „Postfach (IMAP)“: Ihre E-Mails auf einem Mailserver. Der Eintrag erscheint, sobald Sie den Prototyp für Postfächer einschalten; siehe [[Postfächer]].
 
 ### Dateien und Ordner
 

@@ -11,6 +11,7 @@ KI-Modelle können selbstständig **Werkzeuge** nutzen: Fragen Sie etwas, das ei
 | „Confluence durchsuchen“ | Findet Seiten im Confluence-Wiki Ihrer Organisation. Muss erst eingerichtet werden. |
 | „Semantische Suche“ | Lässt die KI die Datenquellen Ihres Chats selbst durchsuchen. Sie arbeitet von allein, sobald ein Chat Datenquellen hat; siehe [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen). |
 | „Mathematik“ | Ein Prototyp: Lässt die KI exakt rechnen und mit Formeln arbeiten, direkt auf Ihrem Rechner; siehe [Mathematik](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#mathematik-prototyp). |
+| „Postfächer“ | Ein Prototyp: Lässt die KI die E-Mails in Ihren Postfächern durchsuchen, lesen und zählen; siehe [Postfächer](https://github.com/MindWorkAI/AI-Studio/wiki/Postfächer). |
 
 Eine Antwort darf bis zu 15 Werkzeugaufrufe enthalten.
 
@@ -121,13 +122,13 @@ Ihre Organisation kann Werkzeuge abschalten oder ihre Mindeststufe festlegen. Ei
 
 ## Wohin ein Chat Daten senden darf
 
-Enthält ein Chat interne Inhalte, etwa eine interne Webseite, eine Seite Ihres Confluence-Wikis oder eine Stelle aus Ihren Datenquellen, könnte eine Websuche diese Inhalte an Dritte tragen, zum Beispiel in einer Suchanfrage. AI Studio schränkt darum ein, was ein solcher Chat noch tun darf. Es gibt drei Stufen:
+Enthält ein Chat interne Inhalte, etwa eine interne Webseite, eine Seite Ihres Confluence-Wikis, eine Stelle aus Ihren Datenquellen oder eine E-Mail, könnte eine Websuche diese Inhalte an Dritte tragen, zum Beispiel in einer Suchanfrage. AI Studio schränkt darum ein, was ein solcher Chat noch tun darf. Es gibt drei Stufen:
 
 - „Nur in AI Studio konfigurierte Dienste“: Der Chat liest keine anderen Webseiten und durchsucht nicht das Web.
 - „Konfigurierte Dienste und Adressen aus dem Chat“: Der Chat darf auch Webseiten lesen, deren Adressen im Chat stehen. Das Web durchsucht er nicht. Das ist die Voreinstellung.
 - „Keine Einschränkung“: Der Chat darf jedes Werkzeug nutzen, das Sie gewählt haben.
 
-Die Stufe für interne Seiten legen Sie in den Einstellungen von „Webseite lesen“ fest, unter „Wohin ein Chat Daten senden darf, nachdem er interne Seiten gelesen hat“, und für jede Datenquelle in ihren Einstellungen. Ist ein Werkzeug in einem Chat aus diesem Grund gesperrt, erklärt die Werkzeugauswahl das. Ein neuer Chat ohne diese Inhalte kann das Werkzeug wieder nutzen.
+Die Stufe für interne Seiten legen Sie in den Einstellungen von „Webseite lesen“ fest, unter „Wohin ein Chat Daten senden darf, nachdem er interne Seiten gelesen hat“, und für jede Datenquelle und jedes Postfach in deren Einstellungen. Postfächer beginnen mit „Nur in AI Studio konfigurierte Dienste“, weil E-Mails von unbekannten Absendern stammen; siehe [[Postfächer]]. Nach mehreren Quellen zählt die strengste Stufe. Ist ein Werkzeug in einem Chat aus diesem Grund gesperrt, erklärt die Werkzeugauswahl das. Ein neuer Chat ohne diese Inhalte kann das Werkzeug wieder nutzen.
 
 ## Schutz vor versteckten Anweisungen
 
@@ -154,6 +155,8 @@ Außerdem begrenzt jedes Werkzeug, wie viel Text ein einzelner Aufruf liefert. L
 | „Webseite lesen“ | 30.000 Zeichen der Seite | „Maximale Inhaltszeichen“, bis zu 100.000 |
 | „Confluence durchsuchen“ | 30.000 Zeichen an Suchergebnissen | Keine |
 | „Semantische Suche“ | 100.000 Zeichen an Passagen | Keine |
+| „E-Mails durchsuchen“ | 100.000 Zeichen an E-Mails | Keine |
+| „E-Mails lesen“ | 30.000 Zeichen einer E-Mail oder eines Anhangs | Keine |
 
 Mit den Standardeinstellungen können schon drei Websuchen die 300.000 Zeichen aufbrauchen. Reicht das für eine Frage nicht, fragen Sie nach ihren Teilen in einzelnen Nachrichten. Oder senken Sie die Einstellungen oben: Jeder Aufruf liefert dann weniger Text, sodass mehr Aufrufe hineinpassen.
 

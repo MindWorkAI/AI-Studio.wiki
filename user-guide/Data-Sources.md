@@ -2,7 +2,7 @@ Deutsch: [[Datenquellen]]
 
 **Data sources** let the AI answer from your own documents: a file, all files of a folder, or the data of your organization on an ERI server. The AI searches them when a question calls for it, and names the passages it used.
 
-Data sources are a beta feature: almost ready, but expect some bugs.
+Data sources are a beta feature: almost ready, but expect some bugs. Your e-mails can come in as well, as mailboxes, which are a prototype of their own; see [[Mailboxes]].
 
 ## Switching data sources on
 
@@ -27,6 +27,7 @@ Open "Settings" → "Configure Data Sources", or the gear icon on the "Data sour
 - "Local File": one file. Audio and video files are transcribed first, which needs a transcription provider.
 - "Local Directory": all files of a folder, and with "Include subfolders?" also those of its subfolders.
 - "External Data (ERI-Server v1)": the data of your organization on an ERI server.
+- "Mailbox (IMAP)": your e-mails on a mail server. It appears once you switch on the prototype for mailboxes; see [[Mailboxes]].
 
 ### Files and folders
 

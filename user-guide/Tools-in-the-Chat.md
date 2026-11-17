@@ -11,6 +11,7 @@ AI models can use **tools** on their own: when you ask something a model can't a
 | "Search Confluence" | Finds pages in your organization's Confluence wiki. Needs setting up first. |
 | "Semantic Search" | Lets the AI search the data sources of your chat itself. It works on its own whenever a chat has data sources; see [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources). |
 | "Mathematics" | A prototype: lets the AI calculate exactly and work with formulas, right on your computer; see [Mathematics](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#mathematics-prototype). |
+| "Mailboxes" | A prototype: lets the AI search, read, and count the mails in your mailboxes; see [Mailboxes](https://github.com/MindWorkAI/AI-Studio/wiki/Mailboxes). |
 
 An answer may call tools up to 15 times.
 
@@ -121,13 +122,13 @@ Your organization may switch tools off or set their minimum. A lock then shows w
 
 ## Where a chat may send data
 
-Once a chat contains internal content, such as an internal web page, a page of your Confluence wiki, or a passage from your data sources, a web search could carry this content to third parties, for example, inside a search query. AI Studio therefore restricts what such a chat may still do. There are three levels:
+Once a chat contains internal content, such as an internal web page, a page of your Confluence wiki, a passage from your data sources, or a mail, a web search could carry this content to third parties, for example, inside a search query. AI Studio therefore restricts what such a chat may still do. There are three levels:
 
 - "Only services configured in AI Studio": the chat reads no other web pages and doesn't search the web.
 - "Configured services and addresses from the chat": the chat may also read web pages whose addresses stand in the chat. It doesn't search the web. This is the default.
 - "No restriction": the chat may use every tool you chose.
 
-You set the level for internal pages in the settings of Read Web Page, under "Where a chat may send data after reading internal pages", and for each data source in its settings. When a tool is blocked in a chat for this reason, the tool selection explains why. A new chat without this content can use the tool again.
+You set the level for internal pages in the settings of Read Web Page, under "Where a chat may send data after reading internal pages", and for each data source and each mailbox in its settings. Mailboxes start with "Only services configured in AI Studio", because mails come from strangers; see [[Mailboxes]]. After several sources, the strictest level counts. When a tool is blocked in a chat for this reason, the tool selection explains why. A new chat without this content can use the tool again.
 
 ## Protection against hidden instructions
 
@@ -154,6 +155,8 @@ Each tool also limits how much text a single call returns. AI Studio shortens lo
 | "Read Web Page" | 30,000 characters of the page | "Maximum Content Characters", up to 100,000 |
 | "Search Confluence" | 30,000 characters of search results | None |
 | "Semantic Search" | 100,000 characters of passages | None |
+| "Search Mails" | 100,000 characters of mails | None |
+| "Read Mail" | 30,000 characters of a mail or an attachment | None |
 
 With the default settings, three web searches can already use up the 300,000 characters. If that isn't enough for a question, ask about its parts in separate messages. Or lower the settings above: each call then returns less text, so more calls fit.
 

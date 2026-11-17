@@ -44,6 +44,7 @@ Eine Mindeststufe hält Anbieter unterhalb einer bestimmten Stufe von Ihrer Arbe
 - **Für einen Assistenten:** Öffnen Sie mit dem Zahnrad die Optionen des Assistenten, schalten Sie die Vorauswahl ein, zum Beispiel „Übersetzeroptionen vorauswählen?“, und wählen Sie unter „Wählen Sie ein minimales Vertrauensniveau aus“ die Stufe. Die Mindeststufe gilt nur, solange die Vorauswahl an ist. Der Assistent [[Dokumentenanalyse|Assistent-Dokumentenanalyse]] nimmt seine Mindeststufe stattdessen aus jedem Regelwerk.
 - **Für ein Werkzeug:** unter „Einstellungen“ → „Werkzeugeinstellungen“, Spalte „Minimales Vertrauensniveau für Anbieter“. Ein Werkzeug läuft dann nur mit Anbietern dieser Stufe oder höher.
 - **Für eine Datenquelle (Beta):** „Erforderliches Vertrauensniveau des Anbieters“ in den Einstellungen der Datenquelle. Nur Anbieter dieser Stufe oder höher sehen ihren Inhalt.
+- **Für ein Postfach (Prototyp):** „Erforderliches Vertrauensniveau des Anbieters“ in den Einstellungen des Postfachs. Sie müssen eine Stufe von „Sehr niedrig“ bis „Hoch“ wählen, und sowohl der Anbieter des Chats als auch der Anbieter für Einbettungen müssen sie erfüllen; siehe [[Postfächer]].
 
 Weichen die globale Mindeststufe und die eines Assistenten voneinander ab, zählt die höhere. Erfüllt kein Anbieter die Mindeststufe, sagt die Anbieterauswahl das, und Sie müssen in den Einstellungen einen Anbieter mit höherer Stufe einrichten.
 

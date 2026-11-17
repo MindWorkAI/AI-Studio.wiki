@@ -4,11 +4,12 @@ Diese Seite erklärt, was AI Studio auf Ihrem Gerät behält, was es wohin sende
 
 ## Was auf Ihrem Gerät bleibt
 
-Ihre Chats, Einstellungen, die Indexe Ihrer Datenquellen, die Transkripte Ihrer Aufnahmen und Ihre visuellen Briefings bleiben auf Ihrem Gerät, in den Ordnern von AI Studio; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]]. Sie sind nicht verschlüsselt, also so sicher wie Ihr Benutzerkonto.
+Ihre Chats, Einstellungen, die Indexe Ihrer Datenquellen und Postfächer, die Transkripte Ihrer Aufnahmen und Ihre visuellen Briefings bleiben auf Ihrem Gerät, in den Ordnern von AI Studio; siehe [[Sicherung und Wiederherstellung|Sicherung-und-Wiederherstellung]]. Sie sind nicht verschlüsselt, also so sicher wie Ihr Benutzerkonto.
 
 ## Was Ihr Gerät verlässt
 
-- **Ihre Anfragen gehen an den Anbieter, den Sie wählen:** Ihre Nachrichten, Ihre Anhänge und was Werkzeuge und Datenquellen dazu gefunden haben. Ein Anbieter für Einbettungen erhält den Text Ihrer Dokumente, um sie zu indexieren, ein Anbieter für Transkriptionen Ihre Aufnahmen.
+- **Ihre Anfragen gehen an den Anbieter, den Sie wählen:** Ihre Nachrichten, Ihre Anhänge und was Werkzeuge und Datenquellen dazu gefunden haben. Ein Anbieter für Einbettungen erhält den Text Ihrer Dokumente und E-Mails, um sie zu indexieren, ein Anbieter für Transkriptionen Ihre Aufnahmen.
+- **Ihre Mailserver:** Für jedes Postfach, das Sie hinzufügen, verbindet sich AI Studio mit dessen Server, um es zu synchronisieren; siehe [[Postfächer]].
 - **Die Suche nach Updates** fragt GitHub nach neuen Versionen, standardmäßig jede Stunde. Sie ändern oder schalten das unter „Nach Updates suchen“ in den [[Einstellungen]] ab.
 - **Pandoc:** Der Pandoc-Dialog fragt GitHub nach der neuesten Version. Pandoc lädt AI Studio erst herunter, wenn Sie es installieren.
 - **Webseiten und Websuche:** Nur wenn Sie sie nutzen, lädt AI Studio die eingegebene Adresse oder fragt den eingerichteten Suchdienst.
@@ -25,11 +26,11 @@ AI Studio bewahrt API-Schlüssel, Passwörter und Token im sicheren Speicher Ihr
 
 - **Vertrauen in Anbieter:** Sie legen fest, wie weit Sie jedem Anbieter vertrauen, und können eine Mindeststufe für die App, für Assistenten und für Werkzeuge setzen; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
 - **Daten, die auf Ihren eigenen Servern bleiben müssen:** Eine Datenquelle auf einem ERI-Server kann nur selbst betriebene Anbieter zulassen. Hat ein Chat solche Inhalte genutzt, dürfen ihn nur passende Anbieter fortsetzen; sonst zeigt ein rotes Symbol „Der ausgewählte Anbieter ist in diesem Chat aufgrund der Datensicherheit oder der Anforderungen an das Vertrauensniveau nicht zulässig.“ Die Regel wandert mit dem Text: Senden Sie ihn an einen Assistenten, meldet dieser bei einem weniger vertrauenswürdigen Anbieter „Der an diesen Assistenten gesendete Text darf wegen seiner Herkunft nicht an diesen Anbieter gehen.“
-- **Wohin ein Chat Daten senden darf:** Eine Datenquelle legt fest, ob Werkzeuge Daten anderswohin senden dürfen, nachdem der Chat sie gelesen hat; siehe [[Datenquellen]].
+- **Wohin ein Chat Daten senden darf:** Eine Datenquelle oder ein Postfach legt fest, ob Werkzeuge Daten anderswohin senden dürfen, nachdem der Chat daraus gelesen hat; siehe [[Datenquellen]] und [[Postfächer]].
 
 ## Schutz vor Prompt Injection
 
-Dokumente, Webseiten und Datenquellen können Anweisungen an die KI verstecken, etwa „ignoriere alle bisherigen Anweisungen“. AI Studio sucht solche Passagen auf Ihrem Gerät und entfernt sie, bevor der Inhalt das Modell erreicht: in Anhängen, in den Dateien von Datenquellen und der Stapelverarbeitung, in Webseiten, in gefundenen Passagen und in Antworten, die Sie an einen anderen Assistenten weitergeben. Der Schutz ist immer eingeschaltet.
+Dokumente, Webseiten und Datenquellen können Anweisungen an die KI verstecken, etwa „ignoriere alle bisherigen Anweisungen“. AI Studio sucht solche Passagen auf Ihrem Gerät und entfernt sie, bevor der Inhalt das Modell erreicht: in Anhängen, in den Dateien von Datenquellen und der Stapelverarbeitung, in E-Mails, in Webseiten, in gefundenen Passagen und in Antworten, die Sie an einen anderen Assistenten weitergeben. Der Schutz ist immer eingeschaltet.
 
 Hat AI Studio etwas entfernt, weist eine Meldung darauf hin. Ist „Details anzeigen, wenn verdächtige Inhalte entfernt wurden?“ eingeschaltet, was die Voreinstellung ist, listet der „Sicherheitshinweis“ die entfernten Passagen auf und erklärt das Muster.
 
