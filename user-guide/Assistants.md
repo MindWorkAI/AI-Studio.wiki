@@ -20,7 +20,7 @@ Some assistants are beta features and only appear once you switch on the preview
 **Requires AI Studio v26.11.2 or newer.**
 
 - Click the heading of a category to collapse it, for example, when you rarely need its assistants. Click it again to expand it. AI Studio remembers which categories you collapsed.
-- Click the eye next to the heading, "Hide this category", to hide a category you don't need. A message appears: "You can re-enable the hidden categories in the assistant settings." It stays until you close it, and its gear opens these settings right away.
+- Click the eye next to the heading, "Hide this category", to hide a category you don't need. AI Studio asks first: the dialog explains what hiding does to the assistants of the category and how to show it again, and it reminds you that collapsing the category might be all you want. Click "Yes" to hide it.
 
 The gear next to the heading of the page, "Open the assistant settings", opens the "Assistant Settings":
 

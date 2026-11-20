@@ -20,7 +20,7 @@ Einige Assistenten sind Beta-Funktionen und erscheinen erst, wenn Sie die Vorsch
 **Erfordert AI Studio v26.11.2 oder neuer.**
 
 - Klicken Sie auf die Überschrift einer Kategorie, um sie einzuklappen, etwa wenn Sie ihre Assistenten selten brauchen. Ein weiterer Klick klappt sie wieder aus. AI Studio merkt sich, welche Kategorien Sie eingeklappt haben.
-- Klicken Sie auf das Auge neben der Überschrift, „Diese Kategorie ausblenden“, um eine Kategorie auszublenden, die Sie nicht brauchen. Eine Meldung erscheint: „Sie können die ausgeblendeten Kategorien in den Assistenten-Einstellungen wieder aktivieren.“ Sie bleibt stehen, bis Sie sie schließen, und ihr Zahnrad öffnet diese Einstellungen direkt.
+- Klicken Sie auf das Auge neben der Überschrift, „Diese Kategorie ausblenden“, um eine Kategorie auszublenden, die Sie nicht brauchen. AI Studio fragt vorher nach: Der Dialog erklärt, was das Ausblenden mit den Assistenten der Kategorie macht und wie Sie sie wieder einblenden, und erinnert daran, dass vielleicht schon das Einklappen genügt. Mit „Ja“ blenden Sie die Kategorie aus.
 
 Das Zahnrad neben der Überschrift der Seite, „Assistenten-Einstellungen öffnen“, öffnet die „Assistenten-Einstellungen“:
 
