@@ -55,7 +55,7 @@ A minimum keeps providers below a level away from a task. AI Studio then offers 
 - **For single places, a higher one:**
   - Assistants have a minimum in their settings. You can manage it centrally for the Batch Processing Assistant, the Visual Briefing Assistant, the Assistant Builder, and for each document analysis policy, see [[Assistants and Templates|Assistants-and-Templates]]. For the other assistants, only users set it.
   - Tools have a minimum each, see [[Tools and Web Access|Tools-and-Web-Access]].
-  - Tasks which AI Studio hands to a model in the background have a minimum each, see [Background tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#background-tasks).
+  - AI tasks, which AI Studio hands to a model on its own, have a minimum each, see [AI tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#ai-tasks).
   - Each local data source and each mailbox has a required level, which users set. You can't set it centrally.
 - **The highest minimum wins** wherever several apply.
 - **A chat remembers.** Once content that requires a certain level reached a chat, for example, passages from a local data source, the chat keeps requiring that level.
@@ -65,9 +65,9 @@ CONFIG["SETTINGS"]["DataConfidence.EnforceGlobalMinimumConfidence"] = true
 CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 ```
 
-### Background tasks
+### AI tasks
 
-**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own: it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals). Each task has a provider and a minimum confidence of its own:
+**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals). Each task has a provider and a minimum confidence of its own:
 
 | Task | Provider and minimum | Applies |
 |---|---|---|

@@ -41,14 +41,14 @@ An assistant plugin brings its own instructions for the AI and may use tools, so
 
 A badge in the row of the plugin, and on its tile, shows its state. Click it for the details, or to run the check again.
 
-The check is set up in "Settings" → "Security Audit for external Assistants", called "Agent: Security Audit for external Assistants" before v26.11.2:
+The check is set up in "Settings" → "AI Task: Security Audit for external Assistants", called "Agent: Security Audit for external Assistants" before v26.11.2:
 
 - "Require a security audit before activating external Assistants?": on by default.
 - "Select a minimum confidence level": only providers of this level or higher run the checks. **Requires AI Studio v26.11.2 or newer.**
 - "Preselected provider": the model that runs the checks. With "Use the app default, otherwise the model chosen when auditing", AI Studio uses the default provider of the app, or else the model you choose in "Assistant Audit".
 - "Minimum required audit level": "Concerning" by default.
 - "Block activation below the minimum Audit-Level?": on by default. When off, AI Studio warns you but lets you enable the assistant.
-- "Automatically audit new or updated plugins in the background?": off by default.
+- "Automatically audit new or updated plugins in the background?": off by default. The checks in the background need a model: the preselected provider, or else the default provider of the app. **Requires AI Studio v26.11.2 or newer:** when neither may run them, AI Studio checks nothing in the background and tells you once, and the settings show a warning.
 
 Assistants that your organization approved need no check; they show "Approved by your organization". Your organization may also require an assistant to stay enabled.
 

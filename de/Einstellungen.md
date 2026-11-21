@@ -13,14 +13,14 @@ English: [[Settings]]
 | „App-Einstellungen“ | Sprache, Aussehen, Updates, Standardwerte und mehr; siehe unten | |
 | „Werkzeugeinstellungen“ | Welche Werkzeuge es gibt, ihre Einstellungen und ihr Mindestvertrauen | [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat) |
 | „Datenquellen konfigurieren“ (Beta) | Ihre Dateien, Ordner und ERI-Server als Datenquellen | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
-| „Wahl der Datenquellen“ (Beta) und „Validierung der Abrufkontexte“ (Beta) | Die Modelle, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
-| „Inhaltsbereinigung“ | Das Modell, das mit „Inhalte aus dem Internet lesen?“ geladene Webseiten bereinigt | [Assistenten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten) |
-| „Sicherheitsprüfung für externe Assistenten“ | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [Plugins verwalten](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten) |
+| „KI-Aufgabe: Wahl der Datenquellen“ (Beta) und „KI-Aufgabe: Validierung der Abrufkontexte“ (Beta) | Die Modelle, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
+| „KI-Aufgabe: Inhaltsbereinigung“ | Das Modell, das mit „Inhalte aus dem Internet lesen?“ geladene Webseiten bereinigt | [Assistenten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten) |
+| „KI-Aufgabe: Sicherheitsprüfung für externe Assistenten“ | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [Plugins verwalten](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten) |
 | „Datensicherung & Wiederherstellung“ | Alle Ihre Daten sichern oder wiederherstellen | [Sicherung und Wiederherstellung](https://github.com/MindWorkAI/AI-Studio/wiki/Sicherung-und-Wiederherstellung) |
 
 Die als Beta gekennzeichneten Bereiche erscheinen, sobald Sie die Datenquellen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]].
 
-Die Bereiche zur Wahl der Datenquellen, zur Validierung der Abrufkontexte, zur Inhaltsbereinigung und zur Sicherheitsprüfung legen jeweils das Modell ihrer Aufgabe fest. **Erfordert AI Studio v26.11.2 oder neuer:** Sie legen auch das Mindestvertrauen dieses Modells fest, und der leere Eintrag der Modellauswahl nennt das Modell, das AI Studio stattdessen verwendet, etwa „Modell des Chats verwenden“. Ältere Versionen nennen diese Bereiche „Agent: …“, etwa „Agent: Inhaltsbereinigung“.
+Die Bereiche, die mit „KI-Aufgabe:“ beginnen, legen jeweils das Modell einer Aufgabe fest, die AI Studio selbst an ein Modell gibt: die Wahl der Datenquellen, die Validierung der Abrufkontexte, die Inhaltsbereinigung und die Sicherheitsprüfung. **Erfordert AI Studio v26.11.2 oder neuer:** Sie legen auch das Mindestvertrauen dieses Modells fest, und der leere Eintrag der Modellauswahl nennt das Modell, das AI Studio stattdessen verwendet, etwa „Modell des Chats verwenden“. Ältere Versionen nennen diese Bereiche „Agent: …“, etwa „Agent: Inhaltsbereinigung“.
 
 Manche Einstellungen liegen woanders:
 

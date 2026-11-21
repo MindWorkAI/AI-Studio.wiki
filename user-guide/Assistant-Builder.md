@@ -50,13 +50,13 @@ Every change to the plugin needs a new security audit.
 
 ## Security settings
 
-The settings of the security audit are in "Settings" → "Agent: Security Audit for external Assistants":
+The settings of the security audit are in "Settings" → "AI Task: Security Audit for external Assistants", called "Agent: Security Audit for external Assistants" before v26.11.2:
 
 - "Require a security audit before activating external Assistants?": on by default.
 - "Preselected provider": the model that runs the audits. By default, the provider preselected for the whole app.
 - "Minimum required audit level": "Concerning" by default.
 - "Block activation below the minimum Audit-Level?": on by default.
-- "Automatically audit new or updated plugins in the background?": off by default.
+- "Automatically audit new or updated plugins in the background?": off by default. It needs a model, see [The security check of assistant plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins#the-security-check-of-assistant-plugins).
 
 These settings also apply to assistant plugins from other sources. Your organization may set them for you.
 

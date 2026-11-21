@@ -50,13 +50,13 @@ Jede Änderung am Plugin braucht ein neues Sicherheitsaudit.
 
 ## Einstellungen zur Sicherheit
 
-Die Einstellungen des Sicherheitsaudits stehen unter „Einstellungen“ → „Agent: Sicherheitsaudit für externe Assistenten“:
+Die Einstellungen des Sicherheitsaudits stehen unter „Einstellungen“ → „KI-Aufgabe: Sicherheitsprüfung für externe Assistenten“, vor v26.11.2 „Agent: Sicherheitsaudit für externe Assistenten“:
 
 - „Vor dem Aktivieren externer Assistenten ein Sicherheitsaudit verlangen?“: standardmäßig an.
 - „Vorausgewählter Anbieter“: das Modell, das die Audits durchführt. Standardmäßig der Anbieter, der für die ganze App vorausgewählt ist.
 - „Minimale erforderliche Audit-Stufe“: standardmäßig „Bedenklich“.
 - „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig an.
-- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig aus.
+- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig aus. Das braucht ein Modell, siehe [Die Sicherheitsprüfung von Assistenten-Plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten#die-sicherheitsprüfung-von-assistenten-plugins).
 
 Diese Einstellungen gelten auch für Assistenten-Plugins aus anderen Quellen. Ihre Organisation kann sie für Sie festlegen.
 

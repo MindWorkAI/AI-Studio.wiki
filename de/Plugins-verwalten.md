@@ -41,14 +41,14 @@ Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkze
 
 Ein Abzeichen in der Zeile des Plugins und auf seiner Kachel zeigt seinen Zustand. Ein Klick darauf zeigt die Einzelheiten oder startet die Prüfung erneut.
 
-Eingerichtet wird die Prüfung unter „Einstellungen“ → „Sicherheitsprüfung für externe Assistenten“, vor v26.11.2 „Agent: Sicherheitsaudit für externe Assistenten“:
+Eingerichtet wird die Prüfung unter „Einstellungen“ → „KI-Aufgabe: Sicherheitsprüfung für externe Assistenten“, vor v26.11.2 „Agent: Sicherheitsaudit für externe Assistenten“:
 
 - „Vor dem Aktivieren externer Assistenten ein Sicherheitsaudit verlangen?“: standardmäßig eingeschaltet.
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Nur Anbieter dieser Stufe oder höher führen die Prüfungen aus. **Erfordert AI Studio v26.11.2 oder neuer.**
 - „Vorausgewählter Anbieter“: das Modell, das die Prüfungen ausführt. Mit „App-Standard verwenden, sonst das bei der Prüfung gewählte Modell“ nutzt AI Studio den Standardanbieter der App und sonst das Modell, das Sie in der „Assistentenprüfung“ wählen.
 - „Minimale erforderliche Audit-Stufe“: standardmäßig „Bedenklich“.
 - „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig eingeschaltet. Ist es aus, warnt AI Studio Sie, lässt Sie den Assistenten aber einschalten.
-- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet.
+- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet. Die Prüfungen im Hintergrund brauchen ein Modell: den vorausgewählten Anbieter und sonst den Standardanbieter der App. **Erfordert AI Studio v26.11.2 oder neuer:** Darf keiner von beiden sie ausführen, prüft AI Studio im Hintergrund nichts und sagt Ihnen das einmal, und die Einstellungen zeigen eine Warnung.
 
 Assistenten, die Ihre Organisation freigegeben hat, brauchen keine Prüfung; sie zeigen „Von Ihrer Organisation freigegeben“. Ihre Organisation kann auch verlangen, dass ein Assistent eingeschaltet bleibt.
 

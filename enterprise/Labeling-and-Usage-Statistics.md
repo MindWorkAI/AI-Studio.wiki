@@ -47,7 +47,7 @@ When your organization runs its own AI servers, for example, behind a LiteLLM ga
 |---|---|
 | The chat | `MindWorkAIStudio/26.10.1 (win-x64) Component/CHAT` |
 | The Translation Assistant | `MindWorkAIStudio/26.10.1 (win-x64) Component/TRANSLATION_ASSISTANT` |
-| The agent that selects data sources | `MindWorkAIStudio/26.10.1 (win-x64) Component/AGENT_DATA_SOURCE_SELECTION` |
+| The AI task that selects data sources | `MindWorkAIStudio/26.10.1 (win-x64) Component/AGENT_DATA_SOURCE_SELECTION` |
 | An assistant plugin of your organization | `MindWorkAIStudio/26.10.1 (win-x64) Component/DYNAMIC_ASSISTANT Assistant/Cafe-Menu-Writer-Beta` |
 | Transcriptions, embeddings, and model lists | `MindWorkAIStudio/26.10.1 (win-x64)` |
 
@@ -64,8 +64,8 @@ When your organization runs its own AI servers, for example, behind a LiteLLM ga
 
 ### What the numbers mean
 
-- **They count requests, not uses.** One message in the chat may cause several requests: each round of tool calls is a request of its own, and when a chat searches its data sources with every message, agents select and check them first. Some assistants work in several steps, and the Batch Processing Assistant sends one request per file.
-- **Agents appear under their own name,** not as part of the chat.
+- **They count requests, not uses.** One message in the chat may cause several requests: each round of tool calls is a request of its own, and when a chat searches its data sources with every message, AI tasks select and check them first. Some assistants work in several steps, and the Batch Processing Assistant sends one request per file.
+- **AI tasks appear under their own name,** not as part of the chat.
 - **Transcriptions, embeddings, and model lists name only the app.** Your server sees from the endpoint which kind of request it was.
 
 ### Before you switch it on

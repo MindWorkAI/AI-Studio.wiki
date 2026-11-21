@@ -46,7 +46,7 @@ Jeder Durchlauf beginnt neu: Der Assistent erinnert sich nicht an frühere Durch
 Viele Assistenten bieten über ihrem Eingabefeld zwei Helfer:
 
 - „Dateiinhalt als Eingabe verwenden“: lädt den Text einer Datei in das Eingabefeld. Sie können eine Datei auch irgendwo auf dem Assistenten ablegen. Audio- und Videodateien werden zuerst transkribiert; dafür brauchen Sie einen Anbieter für Transkriptionen.
-- „Inhalte aus dem Internet lesen?“: lädt den Text einer Webseite. Geben Sie die Adresse unter „URL, von der der Inhalt geladen werden soll“ ein und klicken Sie auf „Abrufen“. Mit „Inhalte mit einem LLM-Agenten bereinigen?“ entfernt das Modell des Assistenten vorher Werbung und anderen Ballast. Bei Seiten hinter einer Bezahlschranke funktioniert das nicht.
+- „Inhalte aus dem Internet lesen?“: lädt den Text einer Webseite. Geben Sie die Adresse unter „URL, von der der Inhalt geladen werden soll“ ein und klicken Sie auf „Abrufen“. Mit „Inhalte mit KI bereinigen?“, vor v26.11.2 „Inhalte mit einem LLM-Agenten bereinigen?“, entfernt ein Modell vorher Werbung und anderen Ballast, standardmäßig das Modell des Assistenten. Bei Seiten hinter einer Bezahlschranke funktioniert das nicht.
 
 Beide ersetzen den Text im Eingabefeld. Manche Assistenten nennen den Datei-Knopf anders, zum Beispiel „Text aus Datei laden“.
 
