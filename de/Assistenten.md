@@ -37,6 +37,8 @@ Haben Sie alle Kategorien ausgeblendet, weist die Seite darauf hin und nennt das
 
 Das Ergebnis erscheint unter dem Formular, während das Modell es schreibt. „Generierung stoppen“ beendet es vorzeitig. Fehlt etwas, listet ein Kasten „Probleme“, was zu tun ist.
 
+**Erfordert AI Studio v26.11.2 oder neuer.** Würde eine Anfrage des Assistenten samt ihren Dateien 95 Prozent des Kontextfensters des Modells oder mehr belegen, fragt der Assistent vor dem Senden nach: „Diese Anfrage füllt das Kontextfenster des Modells fast aus“ oder, wenn sie gar nicht mehr hineinpasst, „Diese Anfrage ist zu lang für das Modell“. „Trotzdem senden“ sendet die Anfrage unverändert; die Antwort kann abbrechen, oder der Anbieter lehnt sie ab. „Abbrechen“ beendet den Durchlauf, sodass Sie weniger oder kleinere Dateien anhängen, Ihre Eingabe kürzen oder ein Modell wählen können, das längere Texte verarbeiten kann. Der Hinweis braucht das Kontextfenster des Modells, siehe „Modellbeschränkungen überschreiben“ unter [[Anbieter und Modelle|Anbieter-und-Modelle]]. Einige Assistenten, die viele eigene Anfragen senden, etwa die [[Stapelverarbeitung|Assistent-Stapelverarbeitung]], fragen nicht nach.
+
 Jeder Durchlauf beginnt neu: Der Assistent erinnert sich nicht an frühere Durchläufe, und ein neuer Durchlauf ersetzt das vorige Ergebnis. Um an einem Ergebnis im Gespräch weiterzuarbeiten, senden Sie es in einen neuen Chat; siehe unten.
 
 ## Text aus Dateien und aus dem Web laden

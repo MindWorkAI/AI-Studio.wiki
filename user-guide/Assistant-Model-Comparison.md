@@ -65,6 +65,8 @@ When both models can search the data sources themselves, they do so with "Semant
 4. Click "I'm done with this model" again. Both chats appear side by side as "Chat 1" and "Chat 2", in a narrow window one below the other. Choose "Chat 1 helped more" below the first chat, "Chat 2 helped more" below the second one, or "Both helped equally" between them.
 5. If the series has a judge, it reads both chats now. When it gave no usable verdict, or you left the series before it was done, "Ask the judge" asks it again.
 
+The chat of a task doesn't show how much of the context window of the model it takes, since that would tell the models apart. Once the conversation fills the window, the input field turns off, and below it, AI Studio says: "This conversation fills the context window of the model. Finish this chat with “I'm done with this model”, and test what is left in a new task." A message which no longer fits together with the conversation isn't sent; shorten it, or remove some of its files.
+
 Then choose "Test another task", or "Show the result". You can also stop and continue another day: "Back to all series" leads to the list of your series, and "Open" brings you back to where you left off. "Discard task" removes a task with both its chats, and it doesn't count toward the result.
 
 When the provider of one of the two models is deleted, or uses another model than when the series began, you can't start another task in that series. Start a new series with its setup instead, and choose the model anew.

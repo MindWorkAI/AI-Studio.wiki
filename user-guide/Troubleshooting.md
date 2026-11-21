@@ -15,7 +15,7 @@ AI Studio retries by itself when a provider is busy or has a temporary problem: 
 | The provider "could not be reached", or "There were some problems with the request" | Check your network, VPN, and proxy. For a provider you run yourself, check that the server runs and that the address in the provider settings is right. |
 | The request "timed out" | Try again. For long tasks, raise "Request timeout" in the [Settings](https://github.com/MindWorkAI/AI-Studio/wiki/Settings). |
 | The provider "does not know the selected model", "Something was not found", or the model "is no longer available" | Edit the provider, click "Load models", and choose a current model. |
-| The data is "too large for the selected model", or the text "was longer than the selected model accepts" | Remove attachments, start a new chat, or choose a model with a larger context window. |
+| The data is "too large for the selected model", or the text "was longer than the selected model accepts" | Remove attachments, [compress the chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat) (requires AI Studio v26.11.2 or newer), start a new chat, or choose a model with a larger context window. |
 | "The selected model is not able to use tools" | Choose a model that can, or switch tools off; the message tells you how. |
 | "The server might be down" or "The provider is overloaded" | Try again later, or choose another provider. |
 

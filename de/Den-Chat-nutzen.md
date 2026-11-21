@@ -40,6 +40,14 @@ Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zu
 
 „ca.“ bedeutet, dass AI Studio die Zahl schätzt. Es zählt mit einem eigenen Tokenizer, der bei Fließtext um einige Prozent von dem des Modells abweicht, bei Code auch stärker. Sobald der Anbieter meldet, wie viele Token der Chat verbraucht hat, meist mit der ersten Antwort, ist die Zahl exakt, und „ca.“ verschwindet. Es erscheint wieder, wenn Sie eine Nachricht löschen oder zu einem anderen Modell wechseln, und bleibt bei Anbietern stehen, die nichts melden. Der Anteil der Nachricht, die Sie gerade schreiben („plus ca. … für Ihre Nachricht“), und, solange Werkzeuge arbeiten, deren Anteil („davon ca. … aus Werkzeugen“) bleiben immer Schätzungen. Ist die Vorschaufunktion für Datenquellen eingeschaltet, macht eine Tokenizer-Datei für das Modell in den [Experten-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Anbieter-und-Modelle#experten-einstellungen) des Anbieters die Zahl von Anfang an exakt.
 
+**Erfordert AI Studio v26.11.2 oder neuer.** Sobald der Chat mit Ihrer Nachricht 95 Prozent des Kontextfensters oder mehr belegen würde, fragt AI Studio vor dem Senden nach: „Dieser Chat füllt das Kontextfenster des Modells fast aus“ oder, wenn er gar nicht mehr hineinpasst, „Dieser Chat ist zu lang für das Modell“.
+
+- „Trotzdem senden“ sendet Ihre Nachricht unverändert. Die Antwort kann abbrechen, oder der Anbieter lehnt Ihre Nachricht ab oder lässt einen Teil des Gesprächs weg.
+- „Chat komprimieren“ komprimiert den Chat, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Der neue Chat übernimmt Ihre Nachricht in sein Eingabefeld, sodass Sie sie dort senden können. Der Dialog bietet das nur an, wenn das Komprimieren genug Platz für Ihre Nachricht schafft.
+- „Abbrechen“ lässt Ihre Nachricht im Eingabefeld stehen.
+
+Der Hinweis braucht das Kontextfenster des Modells. Bei einem selbst betriebenen Modell tragen Sie es unter „Modellbeschränkungen überschreiben“ in den Einstellungen des Anbieters ein, siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+
 ## Der System-Prompt
 
 Das Auge in der Werkzeugleiste, „Den vollständigen System-Prompt anzeigen, den die KI erhält“, öffnet den System-Prompt des Chats: die Anweisungen, die die KI vor Ihrer Unterhaltung erhält. AI Studio setzt ihn aus bis zu fünf Teilen zusammen und zeigt jeden unter einer eigenen Überschrift, in der Reihenfolge, in der die KI sie liest:
@@ -89,9 +97,23 @@ Stützt sich eine Antwort auf Quellen, etwa Webseiten oder Ihre Datenquellen, st
 | „Diesen Chat löschen & einen neuen beginnen.“ | Löscht den geöffneten Chat nach einer Rückfrage und beginnt einen neuen. |
 | „Verschieben Sie den Chat in einen Arbeitsbereich oder in einen anderen, falls er sich bereits in einem befindet“ | Verschiebt den Chat in einen Arbeitsbereich Ihrer Wahl. |
 | „Diesen Chat kopieren & in der Kopie fortfahren.“ | Kopiert den Chat unter einem neuen Namen und öffnet die Kopie. |
+| „Diesen Chat komprimieren & mit seiner Zusammenfassung in einen neuen Chat wechseln.“ | Setzt den Chat mit einer Zusammenfassung in einem neuen Chat fort, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Erfordert AI Studio v26.11.2 oder neuer. |
 | „Chat speichern“ | Speichert den Chat, wenn Sie Chats manuell speichern. |
 
 Ein neuer Chat erhält seinen Namen aus den ersten zehn Wörtern Ihrer ersten Nachricht. Umbenennen können Sie ihn in der Liste der Arbeitsbereiche; siehe [[Arbeitsbereiche und Chat-Suche|Arbeitsbereiche-und-Chat-Suche]].
+
+## Einen Chat komprimieren
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Ein langer Chat wird langsam und teuer, und irgendwann passt er nicht mehr in das Kontextfenster des Modells. Mit „Diesen Chat komprimieren & mit seiner Zusammenfassung in einen neuen Chat wechseln.“ in der Werkzeugleiste fasst die KI den Chat zusammen, und das Gespräch geht in einem neuen Chat weiter:
+
+- Der neue Chat enthält die Zusammenfassung, Ihre letzte Nachricht mit ihren Dateien und die letzte Antwort der KI. Die Zusammenfassung steht vor Ihrer letzten Nachricht, die so bleibt, wie Sie sie geschrieben haben, ebenso wie die Antwort.
+- Er behält das Profil, die Chat-Vorlage, den Anbieter, die Werkzeuge und die Datenquellen Ihres Chats und wird nach ihm benannt, zum Beispiel „Projektplan (Fortsetzung)“.
+- Die Zusammenfassung bezieht den Text der angehängten Dokumente und Transkripte ein. Von Bildern behält sie, was im Gespräch über sie gesagt wurde. Ein Hinweis über der Zusammenfassung erinnert Sie daran, dass sie die im ursprünglichen Chat angehängten Dateien nur beschreibt: Hängen Sie eine Datei erneut an, wenn die KI ihren vollständigen Inhalt braucht.
+- Ihr ursprünglicher Chat bleibt unverändert, sodass Sie jederzeit zum ganzen Gespräch zurückkehren können.
+
+Der Dialog „Chat komprimieren“ fragt nach dem „Name des neuen Chats“, und unter „Worauf soll die Zusammenfassung besonders achten? (optional)“ können Sie der Zusammenfassung einen Schwerpunkt geben. „Komprimieren & wechseln“ startet. Ein langer Chat wird in mehreren Teilen zusammengefasst, was eine Weile dauert. Hat Ihre letzte Nachricht keine Antwort bekommen, zum Beispiel weil der Chat für das Modell zu lang geworden war, übernimmt der neue Chat diese Nachricht in sein Eingabefeld, sodass Sie sie dort senden können.
+
+Das Komprimieren braucht Arbeitsbereiche, eine Antwort der KI und ein Modell mit einem Kontextfenster von mindestens 8.192 Token. Bei einem kleineren Modell bleibt der Knopf ausgeschaltet, und sein Tooltip nennt den Grund.
 
 ## Chat-Optionen
 

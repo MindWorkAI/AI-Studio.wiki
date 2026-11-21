@@ -37,6 +37,8 @@ When you hid every category, the page says so and points you to the gear.
 
 The result appears below the form while the model writes it. "Stop generation" ends it early. If something is missing, a box "Issues" lists what to fix.
 
+**Requires AI Studio v26.11.2 or newer.** When a request of the assistant, together with its files, would take 95 percent of the context window of the model or more, the assistant asks before sending it: "This request nearly fills the context window of the model", or "This request is too long for the model" when it no longer fits at all. "Send anyway" sends the request as it is; the answer may break off, or the provider may refuse it. "Cancel" stops the run, so you can attach fewer or smaller files, shorten your input, or select a model which takes longer texts. The notice needs the context window of the model, see "Override Model Limits" in [[Providers and Models|Providers-and-Models]]. A few assistants which send many requests of their own, such as [[Batch Processing|Assistant-Batch-Processing]], don't ask.
+
 Each run starts anew: the assistant doesn't remember earlier runs, and a new run replaces the previous result. To continue working on a result in a conversation, send it to a new chat; see below.
 
 ## Loading text from files and the web

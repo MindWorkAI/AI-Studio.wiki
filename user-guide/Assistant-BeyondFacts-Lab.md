@@ -121,7 +121,13 @@ Each step keeps its conversation, so you can continue it later. Deleting the pre
 
 **Language.** The lab answers in the language of AI Studio, or in the language you write in. In German, it addresses you as "Form of address" in the app settings sets, see [App Options](https://github.com/MindWorkAI/AI-Studio/wiki/Settings#app-options).
 
-**Length.** Below the conversation, the lab shows how many tokens of the context window of the model it takes. Once it takes most of the window, the lab warns you that you'll soon have to start over. Once the window is full, the lab stops sending: start the conversation over, or select a provider whose model reads more at once. When AI Studio doesn't know the context window of the model, the lab shows only the tokens of the conversation.
+**Length.** Below the conversation, the lab shows how many tokens of the context window of the model it takes. Once it takes most of the window, the lab tells you that it will offer to compress the conversation. When AI Studio doesn't know the context window of the model, the lab shows only the tokens of the conversation and never asks.
+
+**Requires AI Studio v26.11.2 or newer.** Once the conversation with your message would take 95 percent of the window or more, or leave no room for the answer, the lab asks before sending it:
+
+- "Compress chat" lets the AI summarize the conversation of the step, and the summary takes the place of the earlier messages. Your last message and the last answer of the lab stay as they are, and so does the message you were about to send: it stays in the field, and you send it afterward. In the dialog "Compress Conversation", you can give the summary a focus. The lab keeps no copy of the earlier messages. The dialog offers this only when compressing makes enough room for your message.
+- "Send anyway" sends your message as it is. The lab offers it only while the answer still has room: it sends no message after which the model would lose the beginning of the conversation and the guide of the lab first.
+- "Cancel" leaves your message in the field. You can also start the conversation over, or select a provider whose model reads more at once.
 
 ## The work state
 

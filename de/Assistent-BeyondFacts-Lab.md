@@ -121,7 +121,13 @@ Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen könn
 
 **Sprache.** Das Lab antwortet in der Sprache von AI Studio oder in der Sprache, in der Sie schreiben. Auf Deutsch spricht es Sie so an, wie es die „Anrede“ in den App-Einstellungen festlegt, siehe [App-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Einstellungen#app-einstellungen).
 
-**Länge.** Unter dem Gespräch zeigt das Lab, wie viele Token des Kontextfensters des Modells es belegt. Belegt es den größten Teil, warnt das Lab Sie, dass Sie es bald neu beginnen müssen. Ist das Fenster voll, sendet das Lab nicht mehr: Beginnen Sie das Gespräch neu, oder wählen Sie einen Anbieter, dessen Modell mehr auf einmal verarbeitet. Kennt AI Studio das Kontextfenster des Modells nicht, zeigt das Lab nur die Token des Gesprächs.
+**Länge.** Unter dem Gespräch zeigt das Lab, wie viele Token des Kontextfensters des Modells es belegt. Belegt es den größten Teil, kündigt das Lab an, dass es anbieten wird, das Gespräch zu komprimieren. Kennt AI Studio das Kontextfenster des Modells nicht, zeigt das Lab nur die Token des Gesprächs und fragt nie nach.
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Sobald das Gespräch mit Ihrer Nachricht 95 Prozent des Fensters oder mehr belegen oder der Antwort keinen Platz mehr lassen würde, fragt das Lab vor dem Senden nach:
+
+- Mit „Chat komprimieren“ fasst die KI das Gespräch des Schritts zusammen, und die Zusammenfassung ersetzt die bisherigen Nachrichten. Ihre letzte Nachricht und die letzte Antwort des Labs bleiben unverändert, ebenso die Nachricht, die Sie gerade senden wollten: Sie bleibt im Feld stehen, und Sie senden sie anschließend. Im Dialog „Gespräch komprimieren“ können Sie der Zusammenfassung einen Schwerpunkt geben. Das Lab bewahrt keine Kopie der bisherigen Nachrichten auf. Der Dialog bietet das nur an, wenn das Komprimieren genug Platz für Ihre Nachricht schafft.
+- „Trotzdem senden“ sendet Ihre Nachricht unverändert. Das Lab bietet es nur an, solange die Antwort noch Platz hat: Es sendet keine Nachricht, nach der das Modell zuerst den Anfang des Gesprächs und den Leitfaden des Labs verlieren würde.
+- „Abbrechen“ lässt Ihre Nachricht im Feld stehen. Sie können das Gespräch auch neu beginnen oder einen Anbieter wählen, dessen Modell mehr auf einmal verarbeitet.
 
 ## Der Arbeitsstand
 
