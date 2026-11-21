@@ -41,10 +41,11 @@ Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkze
 
 Ein Abzeichen in der Zeile des Plugins und auf seiner Kachel zeigt seinen Zustand. Ein Klick darauf zeigt die Einzelheiten oder startet die Prüfung erneut.
 
-Eingerichtet wird die Prüfung unter „Einstellungen“ → „Agent: Sicherheitsaudit für externe Assistenten“:
+Eingerichtet wird die Prüfung unter „Einstellungen“ → „Sicherheitsprüfung für externe Assistenten“, vor v26.11.2 „Agent: Sicherheitsaudit für externe Assistenten“:
 
 - „Vor dem Aktivieren externer Assistenten ein Sicherheitsaudit verlangen?“: standardmäßig eingeschaltet.
-- „Vorausgewählter Anbieter“: das Modell, das die Prüfungen ausführt.
+- „Wählen Sie ein minimales Vertrauensniveau aus“: Nur Anbieter dieser Stufe oder höher führen die Prüfungen aus. **Erfordert AI Studio v26.11.2 oder neuer.**
+- „Vorausgewählter Anbieter“: das Modell, das die Prüfungen ausführt. Mit „App-Standard verwenden, sonst das bei der Prüfung gewählte Modell“ nutzt AI Studio den Standardanbieter der App und sonst das Modell, das Sie in der „Assistentenprüfung“ wählen.
 - „Minimale erforderliche Audit-Stufe“: standardmäßig „Bedenklich“.
 - „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig eingeschaltet. Ist es aus, warnt AI Studio Sie, lässt Sie den Assistenten aber einschalten.
 - „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet.
