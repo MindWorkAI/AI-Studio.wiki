@@ -32,6 +32,8 @@ Die Antwort erscheint, während das Modell sie schreibt. Solange können Sie wed
 
 Nutzt das Modell Werkzeuge, zeigt ein Kasten „Verwendetes Werkzeug:“ und den Namen des Werkzeugs.
 
+Bevor die Antwort erscheint, sagt Ihnen AI Studio, was gerade geschieht: „Prompt wird verarbeitet …“, bis das Modell zu antworten beginnt, und „Das Modell denkt nach …“, solange es überlegt, bevor es die Antwort schreibt. **Erfordert AI Studio v26.11.2 oder neuer.**
+
 ## Der Token-Zähler
 
 Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zum Beispiel „ca. 12.000 von 128.000 Token“, einschließlich Ihrer aktuellen Nachricht und des Anteils der Werkzeuge. Er färbt sich orange, wenn der Chat 80 Prozent dessen verbraucht, was das Modell verarbeiten kann, und rot, wenn er alles verbraucht oder mehr Bilder enthält, als das Modell annimmt. Lange Chats werden dann langsam, teuer oder scheitern; beginnen Sie einen neuen Chat oder entfernen Sie Nachrichten, die Sie nicht mehr brauchen.

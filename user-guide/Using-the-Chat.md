@@ -32,6 +32,8 @@ The answer appears while the model writes it. Meanwhile, you can't change the in
 
 When the model uses tools, a box shows "Using tool:" and the name of the tool.
 
+Before the answer appears, AI Studio tells you what is happening: "Processing the prompt..." until the model starts to respond, and "The model is thinking..." while it reasons before it writes the answer. **Requires AI Studio v26.11.2 or newer.**
+
 ## The token counter
 
 The counter below the input field shows how many tokens the chat uses, for example, "approx. 12,000 of 128,000 tokens", including your current message and the share of tools. It turns orange when the chat uses 80 percent of what the model can handle, and red when it uses all of it or carries more images than the model accepts. Long chats then become slow, expensive, or fail; start a new chat, or remove messages you no longer need.
