@@ -43,7 +43,7 @@ The counter below the input field shows how many tokens the chat uses, for examp
 **Requires AI Studio v26.11.2 or newer.** Once the chat with your message would take 95 percent of the context window or more, AI Studio asks before sending it: "This chat nearly fills the context window of the model", or "This chat is too long for the model" when it no longer fits at all.
 
 - "Send anyway" sends your message as it is. The answer may break off, or the provider may refuse your message or leave out a part of the conversation.
-- "Compress chat" compresses the chat, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). Your message goes along into the input field of the new chat, so you can send it there. The dialog offers this only when compressing makes enough room for your message.
+- "Compress chat" compresses the chat, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). Your message goes along into the input field of the new chat, so you can send it there. The dialog offers this only when compressing makes enough room for your message. Otherwise, it says why compressing would not help, for example, because your message alone nearly fills the window, or because the new chat would keep a large file of your last message.
 - "Cancel" leaves your message in the input field.
 
 The notice needs the context window of the model. For a self-hosted model, enter it under "Override Model Limits" in the settings of the provider, see [[Providers and Models|Providers-and-Models]].

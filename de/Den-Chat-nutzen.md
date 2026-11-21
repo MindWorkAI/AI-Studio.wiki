@@ -43,7 +43,7 @@ Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zu
 **Erfordert AI Studio v26.11.2 oder neuer.** Sobald der Chat mit Ihrer Nachricht 95 Prozent des Kontextfensters oder mehr belegen würde, fragt AI Studio vor dem Senden nach: „Dieser Chat füllt das Kontextfenster des Modells fast aus“ oder, wenn er gar nicht mehr hineinpasst, „Dieser Chat ist zu lang für das Modell“.
 
 - „Trotzdem senden“ sendet Ihre Nachricht unverändert. Die Antwort kann abbrechen, oder der Anbieter lehnt Ihre Nachricht ab oder lässt einen Teil des Gesprächs weg.
-- „Chat komprimieren“ komprimiert den Chat, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Der neue Chat übernimmt Ihre Nachricht in sein Eingabefeld, sodass Sie sie dort senden können. Der Dialog bietet das nur an, wenn das Komprimieren genug Platz für Ihre Nachricht schafft.
+- „Chat komprimieren“ komprimiert den Chat, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Der neue Chat übernimmt Ihre Nachricht in sein Eingabefeld, sodass Sie sie dort senden können. Der Dialog bietet das nur an, wenn das Komprimieren genug Platz für Ihre Nachricht schafft. Andernfalls nennt er den Grund, etwa weil schon Ihre Nachricht allein das Fenster fast füllt oder weil der neue Chat eine große Datei Ihrer letzten Nachricht behalten würde.
 - „Abbrechen“ lässt Ihre Nachricht im Eingabefeld stehen.
 
 Der Hinweis braucht das Kontextfenster des Modells. Bei einem selbst betriebenen Modell tragen Sie es unter „Modellbeschränkungen überschreiben“ in den Einstellungen des Anbieters ein, siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].

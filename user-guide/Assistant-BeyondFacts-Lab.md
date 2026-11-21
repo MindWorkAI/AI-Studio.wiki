@@ -125,7 +125,7 @@ Each step keeps its conversation, so you can continue it later. Deleting the pre
 
 **Requires AI Studio v26.11.2 or newer.** Once the conversation with your message would take 95 percent of the window or more, or leave no room for the answer, the lab asks before sending it:
 
-- "Compress chat" lets the AI summarize the conversation of the step, and the summary takes the place of the earlier messages. Your last message and the last answer of the lab stay as they are, and so does the message you were about to send: it stays in the field, and you send it afterward. In the dialog "Compress Conversation", you can give the summary a focus. The lab keeps no copy of the earlier messages. The dialog offers this only when compressing makes enough room for your message.
+- "Compress chat" lets the AI summarize the conversation of the step, and the summary takes the place of the earlier messages. Your last message and the last answer of the lab stay as they are, and so does the message you were about to send: it stays in the field, and you send it afterward. In the dialog "Compress Conversation", you can give the summary a focus. The lab keeps no copy of the earlier messages. The dialog offers this only when compressing makes enough room for your message; otherwise, it says why compressing would not help.
 - "Send anyway" sends your message as it is. The lab offers it only while the answer still has room: it sends no message after which the model would lose the beginning of the conversation and the guide of the lab first.
 - "Cancel" leaves your message in the field. You can also start the conversation over, or select a provider whose model reads more at once.
 
