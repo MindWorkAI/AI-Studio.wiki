@@ -81,6 +81,8 @@ With classic RAG, AI Studio sends the matches of all chosen data sources along w
 
 "AI-based data validation" keeps only the matches that fit your question best. It asks the AI once for each match, though, so many matches mean many requests. It appears in the chat once you switch on "Validate the retrieval contexts?" under "AI Task: Retrieval Context Validation" in the settings; before v26.11.2, the option is "Enable the retrieval context validation agent?" under "Agent: Retrieval Context Validation Options".
 
+Matches that the AI judges as not fitting your question are left out, however sure the AI is. When none of them fits, the AI answers without your data sources, as when the search finds nothing. When the check fails for a match, for example, because the AI gives no usable answer, the match stays; when it fails for all matches, AI Studio tells you. **Requires AI Studio v26.11.2 or newer.** Older versions also kept matches that the AI had judged as not fitting.
+
 Semantic Search gets the matches page by page. A single search returns at most 100,000 characters; see [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#limits). Matches that don't fit start the next page, which the AI can ask for, so it reaches every match. AI Studio shortens a match longer than a whole page and tells the AI so. When the AI searches several data sources at once, they share one page; the AI gets the rest by searching a data source alone. **Requires AI Studio v26.11.1 or newer.** In older versions, matches that didn't fit were left out, and no later page brought them back.
 
 What helps:
