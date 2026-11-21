@@ -55,6 +55,7 @@ A minimum keeps providers below a level away from a task. AI Studio then offers 
 - **For single places, a higher one:**
   - Assistants have a minimum in their settings. You can manage it centrally for the Batch Processing Assistant, the Visual Briefing Assistant, the Assistant Builder, and for each document analysis policy, see [[Assistants and Templates|Assistants-and-Templates]]. For the other assistants, only users set it.
   - Tools have a minimum each, see [[Tools and Web Access|Tools-and-Web-Access]].
+  - Tasks which AI Studio hands to a model in the background have a minimum each, see [Background tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#background-tasks).
   - Each local data source and each mailbox has a required level, which users set. You can't set it centrally.
 - **The highest minimum wins** wherever several apply.
 - **A chat remembers.** Once content that requires a certain level reached a chat, for example, passages from a local data source, the chat keeps requiring that level.
@@ -62,6 +63,27 @@ A minimum keeps providers below a level away from a task. AI Studio then offers 
 ```lua
 CONFIG["SETTINGS"]["DataConfidence.EnforceGlobalMinimumConfidence"] = true
 CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
+```
+
+### Background tasks
+
+**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own: it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals). Each task has a provider and a minimum confidence of its own:
+
+| Task | Provider and minimum | Applies |
+|---|---|---|
+| Text content cleaner | `DataTextContentCleaner.PreselectedAgentProvider`, `DataTextContentCleaner.MinimumProviderConfidence` | Only while `DataTextContentCleaner.PreselectAgentOptions` is `true`; lock that as well |
+| Data source selection | `DataAgentDataSourceSelection.PreselectedAgentProvider`, `DataAgentDataSourceSelection.MinimumProviderConfidence` | Only while `DataAgentDataSourceSelection.PreselectAgentOptions` is `true`; lock that as well |
+| Retrieval context validation | `DataAgentRetrievalContextValidation.PreselectedAgentProvider`, `DataAgentRetrievalContextValidation.MinimumProviderConfidence` | Only while `DataAgentRetrievalContextValidation.PreselectAgentOptions` is `true`; lock that as well |
+| Security audit of assistant plugins | `DataAssistantPluginAudit.PreselectedAgentProvider`, `DataAssistantPluginAudit.MinimumProviderConfidence` | Always |
+
+- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection and the retrieval context validation the provider of the chat, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner and both tasks of classic RAG use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
+- **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them.
+- Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.11.2, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
+
+```lua
+CONFIG["SETTINGS"]["DataTextContentCleaner.PreselectAgentOptions"] = true
+CONFIG["SETTINGS"]["DataTextContentCleaner.MinimumProviderConfidence"] = "MEDIUM"
+CONFIG["SETTINGS"]["DataAssistantPluginAudit.MinimumProviderConfidence"] = "HIGH"
 ```
 
 ## Data security of data sources

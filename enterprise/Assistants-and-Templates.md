@@ -231,6 +231,7 @@ AI Studio enables only plugins that your organization actually rolled out: below
 |---|---|
 | `DataAssistantPluginAudit.RequireAuditBeforeActivation` | Whether a plugin needs an audit or an approval before it can be enabled |
 | `DataAssistantPluginAudit.PreselectedAgentProvider` | The provider that runs the audits |
+| `DataAssistantPluginAudit.MinimumProviderConfidence` | The confidence every provider that runs an audit must reach, see [Background tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#background-tasks). **Requires AI Studio v26.11.2 or newer.** |
 | `DataAssistantPluginAudit.MinimumLevel` | The audit result a plugin must reach |
 | `DataAssistantPluginAudit.BlockActivationBelowMinimum` | Whether a plugin below that level can't be enabled at all |
 | `DataAssistantPluginAudit.AutomaticallyAuditAssistants` | Whether AI Studio audits plugins on its own |
