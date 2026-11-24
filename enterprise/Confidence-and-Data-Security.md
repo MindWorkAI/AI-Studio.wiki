@@ -150,6 +150,7 @@ CONFIG["DATA_SOURCES"][#CONFIG["DATA_SOURCES"]+1] = {
 - `SecurityPolicy` is required: `ALLOW_ANY` or `SELF_HOSTED`.
 - `AuthMethod` is `NONE`, `TOKEN`, or `USERNAME_PASSWORD`. With `USERNAME_PASSWORD`, `UsernamePasswordMode` decides whether everybody uses a shared username (`SHARED_USERNAME_AND_PASSWORD`) or their own operating system username with a shared password (`OS_USERNAME_SHARED_PASSWORD`).
 - Encrypt tokens and passwords as described on [[Providers and API Keys|Providers-and-API-Keys]].
+- The username, the token, and the password travel to the ERI server in HTTP headers, which carry ASCII only. Spaces inside a username or password are fine; AI Studio removes spaces and line breaks around them. A data source whose username, token, or password contains any other character, such as an umlaut or an invisible character, is left out, and the log names the kind of character, but not the value. Requires AI Studio v26.11.2 or newer.
 - `DataApp.AllowUserToImportERIDataSource` decides whether users may import ERI data sources that others exported.
 
 ## Attached files that change later
