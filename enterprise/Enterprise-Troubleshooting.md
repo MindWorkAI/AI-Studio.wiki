@@ -55,6 +55,7 @@ The "Information" page shows the path of the log file `events.log`, which lies i
 - The device has no encryption secret, or a different one. The "Information" page shows whether one is configured.
 - The key is in the format `ENC:v2:`, and the device runs a version before v26.10.1. Use `ENC:v1:` until every device is updated, see [[Providers and API Keys|Providers-and-API-Keys]].
 - The secret changed, and the keys weren't exported again with the new secret.
+- The decrypted key contains a character which an API key cannot contain, such as an invisible character or a typographic quotation mark. AI Studio leaves such a key out and writes a warning to the log, which names the kind of character but not the key. Spaces and line breaks around a key are no problem: AI Studio removes them. **Requires AI Studio v26.11.2 or newer.**
 - On Linux, the Secret Service isn't running, or its default collection is locked.
 
 ## A provider isn't offered

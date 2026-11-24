@@ -9,6 +9,7 @@ AI Studio retries by itself when a provider is busy or has a temporary problem: 
 | The message says | What helps |
 |---|---|
 | "The API key might be invalid" or the key "is missing or was rejected" | Enter the key again: "Settings" → "Configure LLM Providers" → "Edit". |
+| The API key contains "a space or a line break", "an invisible character", or a character "which an API key cannot contain" | Copy the key once more from the page of your provider, or type it, and enter it again where you entered it, e.g., "Settings" → "Configure LLM Providers" → "Edit". AI Studio removes spaces and line breaks around a key by itself. If your organization provides the key, contact your IT department. Requires AI Studio v26.11.2 or newer. |
 | "You might not be able to use this provider from your location" or the provider "refused the request" | Your account may not be allowed to use the model, or the provider doesn't serve your region. Choose another model or provider. |
 | "too many requests were sent" | Wait a moment and try again. If it happens often, check the limits of your plan with the provider. |
 | You have no "API credits left" | Add credits to your account with the provider. |

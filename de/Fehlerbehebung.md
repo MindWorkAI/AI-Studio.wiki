@@ -9,6 +9,7 @@ AI Studio versucht es von selbst erneut, wenn ein Anbieter ausgelastet ist oder 
 | Die Meldung sagt | Was hilft |
 |---|---|
 | „Der API-Schlüssel ist möglicherweise ungültig“ oder der Schlüssel „fehlt oder wurde abgelehnt“ | Geben Sie den Schlüssel neu ein: „Einstellungen“ → „Anbieter für LLMs konfigurieren“ → „Bearbeiten“. |
+| Der API-Schlüssel enthält „ein Leerzeichen oder einen Zeilenumbruch“, „ein unsichtbares Zeichen“ oder ein Zeichen, „das in einem API-Schlüssel nicht vorkommen kann“ | Kopieren Sie den Schlüssel erneut von der Seite Ihres Anbieters oder tippen Sie ihn ab, und geben Sie ihn dort neu ein, wo Sie ihn eingegeben haben, z. B. „Einstellungen“ → „Anbieter für LLMs konfigurieren“ → „Bearbeiten“. Leerzeichen und Zeilenumbrüche am Rand entfernt AI Studio selbst. Stellt Ihre Organisation den Schlüssel bereit, wenden Sie sich an Ihre IT-Abteilung. Erfordert AI Studio v26.11.2 oder neuer. |
 | „Möglicherweise können Sie diesen Anbieter von Ihrem Standort aus nicht nutzen“ oder der Anbieter „hat die Anfrage abgelehnt“ | Ihr Konto darf das Modell vielleicht nicht nutzen, oder der Anbieter bedient Ihre Region nicht. Wählen Sie ein anderes Modell oder einen anderen Anbieter. |
 | „zu viele Anfragen gesendet“ | Warten Sie einen Moment und versuchen Sie es erneut. Kommt das oft vor, prüfen Sie die Grenzen Ihres Tarifs beim Anbieter. |
 | Sie haben „kein API-Guthaben mehr“ | Laden Sie beim Anbieter Guthaben auf Ihr Konto. |
