@@ -58,6 +58,14 @@ Ihre Organisation kann Postfächer nur auf ihren eigenen Mailservern erlauben. D
 
 AI Studio fügt ein Postfach erst nach einem erfolgreichen Test hinzu. Ändern Sie später die Servereinstellungen oder das Passwort, verlangt es einen neuen Test.
 
+### Zeichen jenseits von ASCII in Benutzername oder Passwort
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Enthält Ihr Benutzername oder Ihr Passwort Zeichen jenseits von ASCII, etwa `ä`, `é`, `ş`, `ж` oder `日`, muss der Mailserver sie in der Kodierung erhalten, die er erwartet. Die meisten Mailserver erwarten UTF-8, das AI Studio verwendet, solange Sie keine andere Kodierung wählen. Je nach Konfiguration kann ein Mailserver eine andere erwarten, etwa Microsoft Exchange die Codepage seines Windows-Systems: `windows-1252` in Westeuropa, `windows-1250` in Mitteleuropa, `windows-1251` für Kyrillisch, `windows-1254` in der Türkei oder `shift_jis` in Japan.
+
+- Wählen Sie die Kodierung in den Servereinstellungen unter „Kodierung von Benutzername und Passwort“. Gibt Ihre Organisation die Kodierung für ihren Mailserver vor, zeigt das Feld sie an und lässt sich nicht ändern.
+- Lehnt der Server einen solchen Benutzernamen oder ein solches Passwort ab, erklärt AI Studio das unter dem Test und bietet „Erneut testen mit …“ an, mit der Kodierung, die für die Sprache Ihres Betriebssystems üblich ist. AI Studio probiert nie von sich aus eine andere Kodierung: Jeder Test ist ein Anmeldeversuch, und zu viele Fehlversuche können Ihr Konto sperren. Fragen Sie im Zweifel Ihre IT-Abteilung, welche Kodierung der Server erwartet.
+- AI Studio sendet nichts, wenn der gewählten Kodierung ein Zeichen Ihres Benutzernamens oder Passworts fehlt oder wenn der Server keine andere Kodierung als UTF-8 annimmt. Das sagt Ihnen dann der Test.
+
 ### Ordner
 
 Nach dem Test zeigt der Dialog die Ordner Ihres Postfachs:
