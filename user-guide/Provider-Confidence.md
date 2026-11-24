@@ -44,6 +44,7 @@ A minimum keeps providers below a certain level away from your work. They then n
 - **For one assistant:** open the options of the assistant with the gear icon, switch on the preselection, for example, "Preselect translator options?", and choose "Select a minimum confidence level". The minimum only applies while the preselection is on. The [[Document Analysis|Assistant-Document-Analysis]] assistant takes its minimum from each policy instead.
 - **For a tool:** in "Settings" → "Tool Settings", column "Minimum provider confidence". A tool then only runs with providers at this level or higher.
 - **For a data source (beta):** "Required provider confidence level" in the settings of the data source. Only providers at this level or higher see its content.
+- **For a mailbox (prototype):** "Required provider confidence level" in the settings of the mailbox. You have to choose one, from "Very Low" to "High", and both the provider of the chat and the embedding provider must meet it; see [[Mailboxes]].
 
 When the global minimum and the one of an assistant differ, the higher one counts. When no provider meets the minimum, the provider selection says so, and you need to set up a provider with a higher level in the settings.
 

@@ -7,7 +7,7 @@ AI Studio backs up all your data into one file and restores it, for example, on 
 - Your settings.
 - Your chats, in their workspaces, and your temporary chats, together with what the chats received besides your messages, such as the content of attached files, tool results, and passages from data sources.
 - Your own plugins.
-- The indexes of your data sources and the transcripts of your recordings.
+- The indexes of your data sources and [[mailboxes|Mailboxes]], and the transcripts of your recordings.
 - Your visual briefings.
 - Your preparations in the BeyondFacts Lab, with their material and conversations. **Requires AI Studio v26.11.2 or newer.**
 - Your presets, results, and comparison series of the [[Model Comparison|Assistant-Model-Comparison]] assistant, with the chats of the series. **Requires AI Studio v26.11.2 or newer.**
@@ -18,7 +18,7 @@ A backup leaves out:
 - The plugins and settings that your organization manages.
 - The log files and Pandoc.
 
-The backup file isn't encrypted. It holds your chats and the text of your documents, so keep it as safe as your data.
+The backup file isn't encrypted. It holds your chats and the text of your documents and mails, so keep it as safe as your data.
 
 ## Backing up
 
@@ -36,7 +36,7 @@ Open the tab "Restore", click "Choose backup", and select the file. AI Studio sh
 - "Replace all data": replaces your settings, chats, plugins, and the indexes of your data sources with those of the backup. Whatever you changed since the backup was made is lost. AI Studio asks you to confirm and then restarts: click "Restart now", or "Discard the restore".
 - "Add chats only": adds the chats of the backup to yours, and nothing else changes. Under "When a chat already exists", choose "Keep the existing chat" or "Add it as an additional chat". Stay on the page until it is done.
 
-After a full restore, AI Studio reports what is left to do on this computer, for example, entering the API key of a provider again, or choosing a folder of a data source that doesn't exist here. The plugins and settings of your organization stay as they are.
+After a full restore, AI Studio reports what is left to do on this computer, for example, entering the API key of a provider or the password of a mailbox again, or choosing a folder of a data source that doesn't exist here. The plugins and settings of your organization stay as they are.
 
 A backup made with a newer version of AI Studio can't be restored; update AI Studio first.
 

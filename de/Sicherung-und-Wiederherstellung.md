@@ -7,7 +7,7 @@ AI Studio sichert alle Ihre Daten in eine Datei und stellt sie wieder her, zum B
 - Ihre Einstellungen.
 - Ihre Chats in ihren Arbeitsbereichen und Ihre temporären Chats, samt dem, was die Chats außer Ihren Nachrichten erhalten haben, etwa den Inhalt angehängter Dateien, Ergebnisse von Werkzeugen und Passagen aus Datenquellen.
 - Ihre eigenen Plugins.
-- Die Indexe Ihrer Datenquellen und die Transkripte Ihrer Aufnahmen.
+- Die Indexe Ihrer Datenquellen und [[Postfächer]] und die Transkripte Ihrer Aufnahmen.
 - Ihre visuellen Briefings.
 - Ihre Vorbereitungen im BeyondFacts Lab mit ihrem Material und ihren Gesprächen. **Erfordert AI Studio v26.11.2 oder neuer.**
 - Ihre Voreinstellungen, Ergebnisse und Vergleichsreihen im Assistenten [[Modellvergleich|Assistent-Modellvergleich]], mit den Chats der Vergleichsreihen. **Erfordert AI Studio v26.11.2 oder neuer.**
@@ -18,7 +18,7 @@ Eine Sicherung lässt aus:
 - Die Plugins und Einstellungen, die Ihre Organisation verwaltet.
 - Die Protokolldateien und Pandoc.
 
-Die Sicherungsdatei ist nicht verschlüsselt. Sie enthält Ihre Chats und den Text Ihrer Dokumente; bewahren Sie sie also so sorgfältig auf wie Ihre Daten.
+Die Sicherungsdatei ist nicht verschlüsselt. Sie enthält Ihre Chats und den Text Ihrer Dokumente und E-Mails; bewahren Sie sie also so sorgfältig auf wie Ihre Daten.
 
 ## Sichern
 
@@ -36,7 +36,7 @@ AI Studio sichert nicht von selbst. Sichern Sie regelmäßig oder nutzen Sie ein
 - „Alle Daten ersetzen“: ersetzt Ihre Einstellungen, Chats, Plugins und die Indexe Ihrer Datenquellen durch die der Sicherung. Was Sie seit der Sicherung geändert haben, geht verloren. AI Studio fragt nach und startet dann neu: Klicken Sie auf „Jetzt neu starten“ oder auf „Wiederherstellung verwerfen“.
 - „Nur Chats hinzufügen“: fügt die Chats der Sicherung zu Ihren hinzu; sonst ändert sich nichts. Wählen Sie unter „Wenn ein Chat bereits vorhanden ist“ zwischen „Vorhandenen Chat behalten“ und „Als zusätzlichen Chat hinzufügen“. Bleiben Sie auf der Seite, bis es fertig ist.
 
-Nach einer vollständigen Wiederherstellung zeigt AI Studio, was auf diesem Computer noch zu tun ist, etwa den API-Schlüssel eines Anbieters erneut einzugeben oder einen Ordner einer Datenquelle neu zu wählen, den es hier nicht gibt. Die Plugins und Einstellungen Ihrer Organisation bleiben, wie sie sind.
+Nach einer vollständigen Wiederherstellung zeigt AI Studio, was auf diesem Computer noch zu tun ist, etwa den API-Schlüssel eines Anbieters oder das Passwort eines Postfachs erneut einzugeben oder einen Ordner einer Datenquelle neu zu wählen, den es hier nicht gibt. Die Plugins und Einstellungen Ihrer Organisation bleiben, wie sie sind.
 
 Eine Sicherung aus einer neueren Version von AI Studio lässt sich nicht wiederherstellen; aktualisieren Sie AI Studio zuerst.
 

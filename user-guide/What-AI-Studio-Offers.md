@@ -51,7 +51,7 @@ AI models can use tools on their own: "Web Search", "Read Web Page", and "Search
 
 ## Your own data (beta)
 
-The AI can answer from your own documents. Add folders and files from your computer, or data of your organization, as **data sources**. The AI searches them when a question calls for it, and names the passages it used. For your own files, AI Studio keeps the search index on your computer. See [[Data Sources|Data-Sources]].
+The AI can answer from your own documents. Add folders and files from your computer, or data of your organization, as **data sources**. The AI searches them when a question calls for it, and names the passages it used. For your own files, AI Studio keeps the search index on your computer. See [[Data Sources|Data-Sources]]. As a prototype, the AI also searches and reads your e-mails; see [[Mailboxes]].
 
 ## Voice input
 

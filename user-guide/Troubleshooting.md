@@ -62,6 +62,9 @@ See [Secure storage for API keys](https://github.com/MindWorkAI/AI-Studio/wiki/I
 - "Your data sources cannot be used with the selected providers": the data sources demand a provider you trust more. Choose another provider.
 - "An ERI server reports 'Connection failed.'": check the address and port, and ask your IT department.
 - The text "was longer than the selected model accepts" in a chat with data sources: the matches don't fit into the model. See [Limits](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources#limits).
+- **A mailbox no longer signs in:** after the server rejected the password, AI Studio doesn't try again, so that your account isn't locked. On the "Data sources" page, click "Change the password" or "Try to sign in again"; see [When the sign-in fails](https://github.com/MindWorkAI/AI-Studio/wiki/Mailboxes#when-the-sign-in-fails).
+- "No encrypted connection to the server could be established" for a mailbox: your organization probably uses a certificate authority of its own. In "Settings" → "App Options", switch on "Use additional root certificates for external HTTPS requests?", choose the bundle under "Root certificate bundle path", and add the host of the mail server under "Allowed hosts for additional root certificates". Your IT department can also configure this for you.
+- **A mailbox waits for you to agree:** a synchronization would remove many mails from the index at once. See [When many mails would leave the index](https://github.com/MindWorkAI/AI-Studio/wiki/Mailboxes#when-many-mails-would-leave-the-index).
 
 ## Updates
 

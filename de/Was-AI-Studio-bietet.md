@@ -51,7 +51,7 @@ KI-Modelle können selbstständig Werkzeuge nutzen: „Websuche“, „Webseite 
 
 ## Ihre eigenen Daten (Beta)
 
-Die KI kann aus Ihren eigenen Dokumenten antworten. Fügen Sie Ordner und Dateien von Ihrem Computer oder Daten Ihrer Organisation als **Datenquellen** hinzu. Die KI durchsucht sie, wenn eine Frage es erfordert, und nennt die Stellen, die sie genutzt hat. Für Ihre eigenen Dateien legt AI Studio den Suchindex auf Ihrem Computer an. Siehe [[Datenquellen]].
+Die KI kann aus Ihren eigenen Dokumenten antworten. Fügen Sie Ordner und Dateien von Ihrem Computer oder Daten Ihrer Organisation als **Datenquellen** hinzu. Die KI durchsucht sie, wenn eine Frage es erfordert, und nennt die Stellen, die sie genutzt hat. Für Ihre eigenen Dateien legt AI Studio den Suchindex auf Ihrem Computer an. Siehe [[Datenquellen]]. Als Prototyp durchsucht und liest die KI auch Ihre E-Mails; siehe [[Postfächer]].
 
 ## Spracheingabe
 

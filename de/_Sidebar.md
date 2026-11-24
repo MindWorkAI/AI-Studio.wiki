@@ -18,6 +18,7 @@
 - [[Anhänge]]
 - [[Werkzeuge im Chat|Werkzeuge-im-Chat]]
 - [[Datenquellen]]
+- [[Postfächer (Prototyp)|Postfächer]]
 - [[Spracheingabe]]
 
 *Assistenten*

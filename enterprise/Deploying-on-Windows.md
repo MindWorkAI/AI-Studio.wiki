@@ -57,7 +57,7 @@ The values:
 
 Keep in mind:
 
-- **Only `HKEY_CURRENT_USER` counts.** AI Studio doesn't read `HKEY_LOCAL_MACHINE` or `Software\Policies`. That's why the values belong into the user part of a group policy.
+- **Only `HKEY_CURRENT_USER` counts.** AI Studio doesn't read `HKEY_LOCAL_MACHINE` or `Software\Policies`. That's why the values belong in the user part of a group policy.
 - **Only `REG_SZ` works.** AI Studio skips values of other types and logs a warning.
 - **Value names are case-sensitive.** Write them in lowercase, exactly as shown.
 - **IDs must be valid GUIDs.** AI Studio skips a pair with an invalid ID and logs a warning, so the pair doesn't hide policy files or environment variables. **Requires AI Studio v26.11.1 or newer.** In older versions, such a pair still counts as found in the registry. AI Studio then doesn't look at policy files or environment variables, but ignores the invalid ID, and the device runs without that configuration.
