@@ -67,6 +67,8 @@ Datenquellen, die der gewählte Anbieter nicht sehen darf, sind ausgegraut oder 
 
 Die Stellen, die die KI erhalten hat, stehen unter ihrer Antwort als „Von den Datenanbietern bereitgestellte Quellen“. Der Knopf mit dem Auge zeigt genau, was die KI aus einer Quelle erhalten hat. Bei Dokumenten mit Seiten öffnen die Seitenzahlen das Dokument an dieser Seite.
 
+Öffnet ein Dokument ohne die angeklickte Seite, sagt Ihnen AI Studio, auf welcher Seite die Stelle steht und warum es das Dokument dort nicht öffnen konnte: zum Beispiel, weil AI Studio als Flatpak läuft oder weil das Programm, das das Dokument zeigt, keine Wahl der Seite erlaubt. Im Flatpak sagt das schon der Tooltip einer Seitenzahl. **Erfordert AI Studio v26.11.2 oder neuer.**
+
 ## Grenzen
 
 Zwei Einstellungen einer Datenquelle bestimmen, wie viel Text die KI aus ihr erhält:

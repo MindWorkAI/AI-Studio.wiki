@@ -67,6 +67,8 @@ Data sources that the selected provider may not see are greyed out or missing. T
 
 The passages the AI received are listed below its answer, as "Sources provided by the data providers". The eye button shows exactly what the AI received from a source. For documents with pages, the page numbers open the document at that page.
 
+When a document opens without the page you clicked, AI Studio tells you on which page the passage is and why it couldn't open the document there: for example, because AI Studio runs as a Flatpak, or because the program that shows the document doesn't allow choosing a page. In the Flatpak, the tooltip of a page number says so already. **Requires AI Studio v26.11.2 or newer.**
+
 ## Limits
 
 Two settings of a data source decide how much text the AI receives from it:
