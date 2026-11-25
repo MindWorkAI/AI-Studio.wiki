@@ -65,7 +65,17 @@ Datenquellen, die der gewählte Anbieter nicht sehen darf, sind ausgegraut oder 
 
 ## Quellen in der Antwort
 
-Die Stellen, die die KI erhalten hat, stehen unter ihrer Antwort als „Von den Datenanbietern bereitgestellte Quellen“. Der Knopf mit dem Auge zeigt genau, was die KI aus einer Quelle erhalten hat. Bei Dokumenten mit Seiten öffnen die Seitenzahlen das Dokument an dieser Seite.
+Die Stellen, die die KI erhalten hat, stehen unter ihrer Antwort als „Von den Datenanbietern bereitgestellte Quellen“. Der Knopf mit dem Auge zeigt genau, was die KI aus einer Quelle erhalten hat.
+
+Bei Dokumenten mit Seiten sind die Seitenzahlen einer Quelle Links: Jede öffnet das Dokument an ihrer Seite, und ein Bereich von Seiten wie „33–57“ öffnet an seiner ersten Seite. Das gelingt nur bei PDFs und nur mit Programmen, denen AI Studio eine Seite sagen kann. Sonst öffnet das Dokument so, wie sein Programm es von sich aus öffnet, meist am Anfang, und die Seitenzahl in der Quelle sagt Ihnen, wo die Stelle steht. **Erfordert AI Studio v26.10.1 oder neuer.**
+
+Diesen Programmen kann AI Studio eine Seite sagen:
+
+- Windows: Adobe Acrobat und Acrobat Reader, Foxit PDF Reader und Foxit PDF Editor, PdfCraft sowie die Browser Microsoft Edge, Google Chrome, Firefox, Opera und Brave.
+- Linux: Evince, Atril, Xreader, Okular, Zathura, PdfCraft außer als AppImage sowie die Browser Google Chrome, Chromium, Microsoft Edge und Firefox. Papers, der neuere Dokumentenbetrachter von GNOME, gehört nicht dazu.
+- macOS: PdfCraft. Unter macOS kann AI Studio weder der Vorschau noch einem Browser eine Seite sagen.
+
+Läuft AI Studio als Flatpak, öffnet kein Dokument an seiner Seite. Das ist eine technische Grenze des Flatpaks und kein Fehler von AI Studio: Die Sandbox lässt AI Studio das Programm nicht selbst starten, und der Weg über das System, den AI Studio stattdessen nehmen muss, kennt keine Seiten.
 
 ## Grenzen
 

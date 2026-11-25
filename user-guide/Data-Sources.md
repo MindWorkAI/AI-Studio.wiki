@@ -65,7 +65,17 @@ Data sources that the selected provider may not see are greyed out or missing. T
 
 ## Sources in the answer
 
-The passages the AI received are listed below its answer, as "Sources provided by the data providers". The eye button shows exactly what the AI received from a source. For documents with pages, the page numbers open the document at that page.
+The passages the AI received are listed below its answer, as "Sources provided by the data providers". The eye button shows exactly what the AI received from a source.
+
+For documents with pages, the page numbers of a source are links: each opens the document at its page, and a range of pages, such as "33–57", opens at its first page. This works only for PDFs, and only with programs that AI Studio can tell a page. Otherwise, the document opens as its program opens it by itself, usually at the beginning, and the page number in the source tells you where the passage is. **Requires AI Studio v26.10.1 or newer.**
+
+AI Studio can tell these programs a page:
+
+- Windows: Adobe Acrobat and Acrobat Reader, Foxit PDF Reader and Foxit PDF Editor, PdfCraft, and the browsers Microsoft Edge, Google Chrome, Firefox, Opera, and Brave.
+- Linux: Evince, Atril, Xreader, Okular, Zathura, PdfCraft except as an AppImage, and the browsers Google Chrome, Chromium, Microsoft Edge, and Firefox. Papers, the newer document viewer of GNOME, isn't among them.
+- macOS: PdfCraft. On macOS, AI Studio can't tell Preview or a browser a page.
+
+When AI Studio runs as a Flatpak, no document opens at its page. This is a technical limit of the Flatpak, not a fault of AI Studio: the sandbox doesn't let AI Studio start the program itself, and the way through the system, which AI Studio has to take instead, knows no pages.
 
 ## Limits
 
