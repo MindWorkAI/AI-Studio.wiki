@@ -71,19 +71,42 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 
 | Task | Provider and minimum | Applies |
 |---|---|---|
-| Text content cleaner | `DataTextContentCleaner.PreselectedAgentProvider`, `DataTextContentCleaner.MinimumProviderConfidence` | Only while `DataTextContentCleaner.PreselectAgentOptions` is `true`; lock that as well |
-| Data source selection | `DataAgentDataSourceSelection.PreselectedAgentProvider`, `DataAgentDataSourceSelection.MinimumProviderConfidence` | Only while `DataAgentDataSourceSelection.PreselectAgentOptions` is `true`; lock that as well |
-| Retrieval context validation | `DataAgentRetrievalContextValidation.PreselectedAgentProvider`, `DataAgentRetrievalContextValidation.MinimumProviderConfidence` | Only while `DataAgentRetrievalContextValidation.PreselectAgentOptions` is `true`; lock that as well |
-| Security audit of assistant plugins | `DataAssistantPluginAudit.PreselectedAgentProvider`, `DataAssistantPluginAudit.MinimumProviderConfidence` | Always |
+| Text content cleaner | `DataTextContentCleaner.PreselectedProvider`, `DataTextContentCleaner.MinimumProviderConfidence` | Only while `DataTextContentCleaner.PreselectOptions` is `true`; lock that as well |
+| Data source selection | `DataDataSourceSelection.PreselectedProvider`, `DataDataSourceSelection.MinimumProviderConfidence` | Only while `DataDataSourceSelection.PreselectOptions` is `true`; lock that as well |
+| Retrieval context validation | `DataRetrievalContextValidation.PreselectedProvider`, `DataRetrievalContextValidation.MinimumProviderConfidence` | Only while `DataRetrievalContextValidation.PreselectOptions` is `true`; lock that as well |
+| Security audit of assistant plugins | `DataAssistantPluginAudit.PreselectedProvider`, `DataAssistantPluginAudit.MinimumProviderConfidence` | Always |
 
 - **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection and the retrieval context validation the provider of the chat, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner and both tasks of classic RAG use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
 - **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them.
 - Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.11.2, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
 
 ```lua
-CONFIG["SETTINGS"]["DataTextContentCleaner.PreselectAgentOptions"] = true
+CONFIG["SETTINGS"]["DataTextContentCleaner.PreselectOptions"] = true
 CONFIG["SETTINGS"]["DataTextContentCleaner.MinimumProviderConfidence"] = "MEDIUM"
 CONFIG["SETTINGS"]["DataAssistantPluginAudit.MinimumProviderConfidence"] = "HIGH"
+```
+
+#### Names before v26.11.2
+
+Up to v26.11.1, seven of these settings had "Agent" in their names. AI Studio v26.11.2 and newer still read the former names, with their `.AllowUserOverride` companions, at least until May 2027, and the log names the new name of each.
+
+| Name up to v26.11.1 | Name from v26.11.2 |
+|---|---|
+| `DataAgentDataSourceSelection.PreselectAgentOptions` | `DataDataSourceSelection.PreselectOptions` |
+| `DataAgentDataSourceSelection.PreselectedAgentProvider` | `DataDataSourceSelection.PreselectedProvider` |
+| `DataAgentRetrievalContextValidation.EnableRetrievalContextValidation` | `DataRetrievalContextValidation.EnableRetrievalContextValidation` |
+| `DataAgentRetrievalContextValidation.PreselectAgentOptions` | `DataRetrievalContextValidation.PreselectOptions` |
+| `DataAgentRetrievalContextValidation.PreselectedAgentProvider` | `DataRetrievalContextValidation.PreselectedProvider` |
+| `DataAgentRetrievalContextValidation.NumParallelValidations` | `DataRetrievalContextValidation.NumParallelValidations` |
+| `DataAssistantPluginAudit.PreselectedAgentProvider` | `DataAssistantPluginAudit.PreselectedProvider` |
+
+- **While your devices run different versions, set both names.** v26.11.1 knows only the former name. v26.11.2 and newer take the new name when a configuration sets both.
+- **Once every device runs v26.11.2 or newer,** remove the former names.
+
+```lua
+-- v26.11.1 reads the first line, v26.11.2 and newer the second:
+CONFIG["SETTINGS"]["DataAssistantPluginAudit.PreselectedAgentProvider"] = "4f6b3a8e-2d4c-4b1a-9e5f-7a8b9c0d1e2f"
+CONFIG["SETTINGS"]["DataAssistantPluginAudit.PreselectedProvider"] = "4f6b3a8e-2d4c-4b1a-9e5f-7a8b9c0d1e2f"
 ```
 
 ## Data security of data sources

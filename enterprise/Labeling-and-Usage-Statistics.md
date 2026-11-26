@@ -39,7 +39,7 @@ Set it to `false` without `AllowUserOverride` to keep everybody from switching i
 
 ## Feature usage statistics
 
-When your organization runs its own AI servers, for example, behind a LiteLLM gateway, you may want to know which features of AI Studio your colleagues use: the chat, the assistants, the agents. AI Studio can name the feature in the `User-Agent` header of each request it sends to these servers. Your servers log it like any other header; LiteLLM, for example, shows it as a tag of the request. This is off by default, and AI Studio then sends no `User-Agent` at all.
+When your organization runs its own AI servers, for example, behind a LiteLLM gateway, you may want to know which features of AI Studio your colleagues use: the chat, the assistants, the AI tasks. AI Studio can name the feature in the `User-Agent` header of each request it sends to these servers. Your servers log it like any other header; LiteLLM, for example, shows it as a tag of the request. This is off by default, and AI Studio then sends no `User-Agent` at all.
 
 ### What your servers receive
 
@@ -47,11 +47,12 @@ When your organization runs its own AI servers, for example, behind a LiteLLM ga
 |---|---|
 | The chat | `MindWorkAIStudio/26.10.1 (win-x64) Component/CHAT` |
 | The Translation Assistant | `MindWorkAIStudio/26.10.1 (win-x64) Component/TRANSLATION_ASSISTANT` |
-| The AI task that selects data sources | `MindWorkAIStudio/26.10.1 (win-x64) Component/AGENT_DATA_SOURCE_SELECTION` |
+| The AI task that selects data sources | `MindWorkAIStudio/26.11.2 (win-x64) Component/AI_TASK_DATA_SOURCE_SELECTION` |
 | An assistant plugin of your organization | `MindWorkAIStudio/26.10.1 (win-x64) Component/DYNAMIC_ASSISTANT Assistant/Cafe-Menu-Writer-Beta` |
 | Transcriptions, embeddings, and model lists | `MindWorkAIStudio/26.10.1 (win-x64)` |
 
 - The platform is one of `win-x64`, `win-arm64`, `linux-x64`, `linux-arm64`, `osx-x64`, and `osx-arm64`.
+- AI tasks are named `Component/AI_TASK_…`. **Requires AI Studio v26.11.2 or newer.** Before, they were named `Component/AGENT_…`, such as `Component/AGENT_DATA_SOURCE_SELECTION`; adjust the filters of your logs while your devices update.
 - The `User-Agent` names neither the user nor the device.
 - Assistant plugins are named only when they come with AI Studio, or when your organization deployed or approved them. Users may build assistants for themselves and name them after a person or a private project; such a name never leaves the device, and the request shows only `Component/DYNAMIC_ASSISTANT`. A name is reduced to ASCII letters, digits, dots, underscores, and dashes, and cut after 64 characters.
 
