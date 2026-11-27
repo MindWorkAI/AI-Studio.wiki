@@ -129,6 +129,8 @@ Each step keeps its conversation, so you can continue it later. Deleting the pre
 - "Send anyway" sends your message as it is. The lab offers it only while the answer still has room: it sends no message after which the model would lose the beginning of the conversation and the guide of the lab first.
 - "Cancel" leaves your message in the field. You can also start the conversation over, or select a provider whose model reads more at once.
 
+The [settings of chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#settings-of-chat-compression) apply to the lab as well, and the gear at the top of the notice opens them. With either way of compressing automatically, the lab compresses the conversation without asking and then sends your message. With "Send the message without asking", it sends your message as long as the answer still has room. The share of the window from which the lab asks, the model which writes the summary, and the focus come from these settings as well.
+
 ## The work state
 
 **Requires AI Studio v26.11.2 or newer.** Below the conversation, each step has a "Work state": what the step yielded, in sections that fit the step, such as "Established findings" and "Uncertainties and limits" in "Knowledge and uncertainty". The later steps build on the work states you confirmed.

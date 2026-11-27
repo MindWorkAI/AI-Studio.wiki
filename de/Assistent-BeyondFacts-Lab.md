@@ -129,6 +129,8 @@ Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen könn
 - „Trotzdem senden“ sendet Ihre Nachricht unverändert. Das Lab bietet es nur an, solange die Antwort noch Platz hat: Es sendet keine Nachricht, nach der das Modell zuerst den Anfang des Gesprächs und den Leitfaden des Labs verlieren würde.
 - „Abbrechen“ lässt Ihre Nachricht im Feld stehen. Sie können das Gespräch auch neu beginnen oder einen Anbieter wählen, dessen Modell mehr auf einmal verarbeitet.
 
+Die [Einstellungen zum Komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einstellungen-zum-komprimieren) gelten auch für das Lab, und das Zahnrad oben im Hinweis öffnet sie. Bei beiden Arten des automatischen Komprimierens komprimiert das Lab das Gespräch ohne Rückfrage und sendet danach Ihre Nachricht. Bei „Nachricht ohne Rückfrage senden“ sendet es Ihre Nachricht, solange die Antwort noch Platz hat. Auch der Anteil des Fensters, ab dem das Lab nachfragt, das Modell, das die Zusammenfassung schreibt, und der Schwerpunkt kommen aus diesen Einstellungen.
+
 ## Der Arbeitsstand
 
 **Erfordert AI Studio v26.11.2 oder neuer.** Unter dem Gespräch hat jeder Schritt einen „Arbeitsstand“: was in dem Schritt herausgekommen ist, in Abschnitten, die zum Schritt passen, etwa „Gesicherte Erkenntnisse“ und „Unsicherheiten und Grenzen“ in „Wissen und Unsicherheit“. Die späteren Schritte bauen auf den Arbeitsständen auf, die Sie bestätigt haben.

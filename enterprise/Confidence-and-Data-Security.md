@@ -67,7 +67,7 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 
 ### AI tasks
 
-**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals). Each task has a provider and a minimum confidence of its own:
+**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals), and summarizes a chat which grows too long, see [Chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#chat-compression). Each task has a provider and a minimum confidence of its own:
 
 | Task | Provider and minimum | Applies |
 |---|---|---|
@@ -75,9 +75,10 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 | Data source selection | `DataDataSourceSelection.PreselectedProvider`, `DataDataSourceSelection.MinimumProviderConfidence` | Only while `DataDataSourceSelection.PreselectOptions` is `true`; lock that as well |
 | Retrieval context validation | `DataRetrievalContextValidation.PreselectedProvider`, `DataRetrievalContextValidation.MinimumProviderConfidence` | Only while `DataRetrievalContextValidation.PreselectOptions` is `true`; lock that as well |
 | Security audit of assistant plugins | `DataAssistantPluginAudit.PreselectedProvider`, `DataAssistantPluginAudit.MinimumProviderConfidence` | Always |
+| Chat compression | `DataChatCompression.PreselectedProvider`, `DataChatCompression.MinimumProviderConfidence` | Always; the minimum only to the provider of the task |
 
-- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection and the retrieval context validation the provider of the chat, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner and both tasks of classic RAG use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
-- **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them.
+- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection, the retrieval context validation, and chat compression the provider of the chat, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner and both tasks of classic RAG use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
+- **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them. Chat compression is the exception: the provider of the chat saw the whole chat already, so the minimum of chat compression never keeps it from writing the summary.
 - Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.11.2, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
 
 ```lua
@@ -85,6 +86,28 @@ CONFIG["SETTINGS"]["DataTextContentCleaner.PreselectOptions"] = true
 CONFIG["SETTINGS"]["DataTextContentCleaner.MinimumProviderConfidence"] = "MEDIUM"
 CONFIG["SETTINGS"]["DataAssistantPluginAudit.MinimumProviderConfidence"] = "HIGH"
 ```
+
+#### Chat compression
+
+**Requires AI Studio v26.11.2 or newer.** When a chat grows too long for the context window of its model, AI Studio offers to compress it: a model summarizes the earlier messages, and the conversation continues with the summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). A model with a large context window summarizes long chats in fewer steps, which makes a dedicated provider worthwhile when your colleagues chat with small local models. The provider must be allowed in the chat, with its confidence and the data security of its data sources, and reach the minimum; otherwise, the provider of the chat writes the summary, and the dialog tells the user why. The chat always continues with its own provider.
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataChatCompression.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`; empty for the provider of the chat | Empty |
+| `DataChatCompression.MinimumProviderConfidence` | A confidence level, which applies only to this provider | `NONE` |
+| `DataChatCompression.ContextWindowFullBehavior` | `ASK`, `COMPRESS_INTO_NEW_CHAT`, `COMPRESS_AND_REPLACE`, or `SEND_WITHOUT_ASKING`: what AI Studio does before sending a message which fills the context window | `ASK` |
+| `DataChatCompression.ContextWindowThresholdPercent` | 50 to 95: the share of the context window from which AI Studio steps in | 95 |
+| `DataChatCompression.MaxSummaryTokens` | 1,024 to 32,768: the most tokens a summary takes, and never more than a quarter of the context window | 8,192 |
+| `DataChatCompression.PreselectedFocus` | What the summary should pay particular attention to, filled into the dialog of compressing | Empty |
+
+```lua
+CONFIG["SETTINGS"]["DataChatCompression.PreselectedProvider"] = "00000000-0000-0000-0000-000000000000"
+CONFIG["SETTINGS"]["DataChatCompression.MinimumProviderConfidence"] = "HIGH"
+CONFIG["SETTINGS"]["DataChatCompression.ContextWindowFullBehavior"] = "COMPRESS_INTO_NEW_CHAT"
+CONFIG["SETTINGS"]["DataChatCompression.ContextWindowFullBehavior.AllowUserOverride"] = true
+```
+
+Each setting is locked unless you add `.AllowUserOverride`; then it is only a default, which users may change. A number outside its range locks nothing and ends up as a warning in the log. Assistants cannot compress their request, so with either way of compressing, they ask the user; with `SEND_WITHOUT_ASKING`, they send without asking. The BeyondFacts Lab and chats without workspaces always replace the earlier messages, since they cannot continue in a new chat.
 
 #### Names before v26.11.2
 
