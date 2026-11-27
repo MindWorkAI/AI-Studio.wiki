@@ -29,7 +29,7 @@ Außerdem schreibt AI Studio immer `log.csv`, das jedes Dokument mit dem Zeitpun
 
 ## Während er läuft
 
-Eine Tabelle zeigt jede Datei als „In der Warteschlange“, „Fertig“, „Fehlgeschlagen“ oder „Abgebrochen“, und ein Fortschrittsbalken zählt die verarbeiteten Dateien. Zwischen zwei Dateien wartet AI Studio eine zufällige Zahl von Sekunden, standardmäßig 6 bis 10. Diese Pause legen Sie unter „Verarbeitungsgeschwindigkeit“ fest, von 6 Sekunden bis zu 5 Minuten. Auch Ihre Organisation kann die Pause festlegen; ein Schloss zeigt dann, welche Grenze Sie nicht ändern können. **Erfordert AI Studio v26.11.2 oder neuer.**
+Eine Tabelle zeigt jede Datei als „In der Warteschlange“, „Fertig“, „Fehlgeschlagen“ oder „Abgebrochen“, und ein Fortschrittsbalken zählt die verarbeiteten Dateien. Zwischen zwei Dateien wartet AI Studio eine zufällige Zahl von Sekunden, standardmäßig 6 bis 10. Diese Pause legen Sie unter „Verarbeitungsgeschwindigkeit“ mit den beiden Griffen eines Reglers fest, von 6 Sekunden bis zu 5 Minuten in Schritten von 5 Sekunden. Auch Ihre Organisation kann die Pause festlegen; der Regler zeigt dann ein Schloss, und den Griff, den Ihre Organisation festgelegt hat, können Sie nicht bewegen. **Erfordert AI Studio v26.11.2 oder neuer.**
 
 Scheitert eine Datei, macht der Lauf mit der nächsten weiter; der Fehler steht in der Tabelle und im Protokoll. „Stapellauf abbrechen“ beendet den Lauf; die übrigen Dateien bleiben in der Warteschlange, und Sie können den Lauf später fortsetzen.
 

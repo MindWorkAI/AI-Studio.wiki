@@ -29,7 +29,7 @@ In addition, AI Studio always writes `log.csv`, which lists every document with 
 
 ## While it runs
 
-A table shows each file as "Queued", "Done", "Failed", or "Canceled", and a progress bar counts the processed files. Between two files, AI Studio waits a random number of seconds, by default 6 to 10. You set this pause under "Processing pace", anywhere from 6 seconds to 5 minutes. Your organization may set the pause as well; a lock then shows which bound you can't change. **Requires AI Studio v26.11.2 or newer.**
+A table shows each file as "Queued", "Done", "Failed", or "Canceled", and a progress bar counts the processed files. Between two files, AI Studio waits a random number of seconds, by default 6 to 10. You set this pause under "Processing pace" with the two handles of one slider, anywhere from 6 seconds to 5 minutes, in steps of 5 seconds. Your organization may set the pause as well; the slider then shows a lock, and you can't move the handle your organization set. **Requires AI Studio v26.11.2 or newer.**
 
 If a file fails, the run continues with the next one; the error appears in the table and the log. "Cancel the batch run" stops the run; the remaining files stay queued, and you can continue the run later.
 
