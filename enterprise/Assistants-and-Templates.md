@@ -56,6 +56,20 @@ CONFIG["SETTINGS"]["DataAssistantsPage.HiddenCategoryAssistants"] = "TREAT_AS_AB
 
 Both are locked unless you add `.AllowUserOverride = true`, for example, `CONFIG["SETTINGS"]["DataAssistantsPage.HiddenCategoryAssistants.AllowUserOverride"] = true`.
 
+### Inputs of assistants which users leave
+
+**Requires AI Studio v26.11.2 or newer.** When users switch to the chat or to another assistant and come back, assistants still show their inputs, their options, and their last result, until users reset the assistant or quit AI Studio. AI Studio keeps them in memory only and never writes them to disk. You can preset whether assistants do so:
+
+```lua
+CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving"] = "DISCARD_INPUTS"
+```
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataAssistantsPage.InputsWhenLeaving` | `KEEP_INPUTS` or `DISCARD_INPUTS` | `KEEP_INPUTS` |
+
+With `DISCARD_INPUTS`, assistants behave as before v26.11.2: an assistant starts anew whenever users open it. An assistant which still works when users leave it keeps working and shows its result when they come back, either way. The setting is locked unless you add `CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving.AllowUserOverride"] = true`.
+
 ### Preview features
 
 Some assistants and functions are previews. `DataApp.PreviewVisibility` sets the level of previews users may choose from, and `DataApp.EnabledPreviewFeatures` switches previews on. The second one adds up across your configurations:

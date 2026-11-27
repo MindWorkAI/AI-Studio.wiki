@@ -25,6 +25,7 @@ Einige Assistenten sind Beta-Funktionen und erscheinen erst, wenn Sie die Vorsch
 Das Zahnrad neben der Überschrift der Seite, „Assistenten-Einstellungen öffnen“, öffnet die „Assistenten-Einstellungen“:
 
 - „Was soll mit den Assistenten aus Kategorien geschehen, die Sie eingeklappt haben?“ und „Was soll mit den Assistenten aus Kategorien geschehen, die Sie ausgeblendet haben?“ entscheiden, ob AI Studio diese Assistenten an anderer Stelle anbietet. Wählen Sie „Biete mir die Assistenten weiterhin an, z. B. im Menü „Senden an …““ oder „Behandle die Assistenten so, als wären sie nicht vorhanden, z. B. nicht im Menü „Senden an …““. Standardmäßig bietet AI Studio die Assistenten eingeklappter Kategorien weiter an und lässt die ausgeblendeter Kategorien weg. Ihre Organisation kann beide Optionen vorgeben oder sperren.
+- „Was soll mit Ihren Eingaben geschehen, wenn Sie einen Assistenten verlassen?“ entscheidet, ob Assistenten Ihre Eingaben behalten, während Sie anderswo in AI Studio sind; siehe [Einen Assistenten verlassen](#einen-assistenten-verlassen). Wählen Sie „Behalte meine Eingaben und das letzte Ergebnis, bis ich den Assistenten zurücksetze oder AI Studio beende“, die Voreinstellung, oder „Setze den Assistenten zurück, damit er beim nächsten Mal von vorn beginnt“. Ihre Organisation kann diese Option vorgeben oder sperren.
 - Unter „Kategorien“ blendet ein Schalter je Kategorie sie ein oder aus. Die Liste enthält die Kategorien, die die Seite zeigt, und die, die Sie ausgeblendet haben.
 
 Haben Sie alle Kategorien ausgeblendet, weist die Seite darauf hin und nennt das Zahnrad.
@@ -67,7 +68,16 @@ Ganz unten zeigt das Schild das Vertrauensniveau des Anbieters, und in den Assis
 
 ## Einen Assistenten verlassen
 
-Sie können einen Assistenten verlassen, während er arbeitet. Er läuft im Hintergrund weiter, und wenn Sie zurückkommen, finden Sie sein Ergebnis. AI Studio speichert die Ergebnisse von Assistenten aber nicht: Kopieren, exportieren oder senden Sie ein Ergebnis in einen Chat, um es zu behalten.
+Sie können einen Assistenten verlassen, während er arbeitet. Er läuft im Hintergrund weiter, und wenn Sie zurückkommen, finden Sie sein Ergebnis.
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Wenn Sie einen Assistenten verlassen, etwa für den Chat oder für einen anderen Assistenten, behält er Ihre Eingaben, Ihre Optionen und sein letztes Ergebnis. Wenn Sie zurückkommen, finden Sie alles so vor, wie Sie es verlassen haben, bis Sie auf „Zurücksetzen“ klicken oder AI Studio beenden. Ein Text, den Sie dem Assistenten mit „Senden an …“ schicken, ersetzt diese Inhalte. Ein Assistent, in dem Sie nichts geändert haben, behält nichts und beginnt beim nächsten Mal mit seinen vorausgewählten Werten. Sollen Assistenten jedes Mal neu beginnen, wählen Sie in den „Assistenten-Einstellungen“ „Setze den Assistenten zurück, damit er beim nächsten Mal von vorn beginnt“; siehe [Kategorien einklappen und ausblenden](#kategorien-einklappen-und-ausblenden).
+
+Einiges kommt immer so zurück, wie es jetzt ist:
+
+- Ein [Assistenten-Plugin](#assistenten-plugins) bringt Ihre Eingaben nur zurück, wenn sich das Plugin inzwischen nicht geändert hat und weiterhin starten darf.
+- Der Assistent [[Dokumentenanalyse|Assistent-Dokumentenanalyse]] zeigt das gewählte Regelwerk immer so, wie es jetzt ist, auch wenn Ihre Organisation es inzwischen geändert hat.
+
+AI Studio behält all das nur im Arbeitsspeicher. Die Ergebnisse von Assistenten speichert es nicht auf der Festplatte: Kopieren, exportieren oder senden Sie ein Ergebnis in einen Chat, um es zu behalten.
 
 ## Optionen
 
@@ -77,6 +87,8 @@ Das Zahnrad im Assistenten oder auf seiner Kachel öffnet seine Optionen. Änder
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Nur Anbieter dieser Stufe oder höher sind nutzbar; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
 - „Vorausgewählter Anbieter“: der Anbieter, mit dem der Assistent beginnt; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
 - „Werkzeugauswahl in diesem Assistenten anzeigen?“ und „Standardwerkzeuge für diesen Assistenten“: siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]].
+
+**Erfordert AI Studio v26.11.2 oder neuer.** Ein Assistent, der noch Ihre Eingaben von einem früheren Besuch hält, behält sie. Geänderte Optionen wirken dort deshalb erst nach „Zurücksetzen“; siehe [Einen Assistenten verlassen](#einen-assistenten-verlassen).
 
 ## Alle Assistenten
 
