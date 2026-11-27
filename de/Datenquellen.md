@@ -51,6 +51,8 @@ AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite „Datenquel
 
 AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indexieren abgeschlossen ist.
 
+Statt mit zwei Reglern legen Sie die Pause mit den beiden Griffen eines Reglers fest: „Pause zwischen den Etappen der Indexierung“, von 0 bis 300 Sekunden in Schritten von 5 Sekunden. Hat Ihre Organisation eine Grenze festgelegt, zeigt die Option ein Schloss, und den Griff dieser Grenze können Sie nicht bewegen. **Erfordert AI Studio v26.11.2 oder neuer.**
+
 ## Datenquellen im Chat nutzen
 
 1. Klicken Sie im Chat in der Werkzeugleiste auf „Wählen Sie hier die Daten aus, die Sie verwenden möchten.“

@@ -51,6 +51,8 @@ AI Studio prepares files and folders in the background. The "Data sources" page 
 
 AI Studio notices when files change, and updates the index by itself. You can switch this off with "Automatic local data source refresh" and update a data source with "Refresh" instead. A new folder can be searched once its first indexing is finished.
 
+Instead of two sliders, one slider with two handles sets the pause: "Pause between indexing steps", from 0 to 300 seconds, in steps of 5 seconds. If your organization fixed a bound, the option shows a lock, and you can't move the handle of that bound. **Requires AI Studio v26.11.2 or newer.**
+
 ## Using data sources in the chat
 
 1. In the chat, click "Select the data you want to use here." in the toolbar.
