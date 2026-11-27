@@ -1,4 +1,4 @@
-This page shows how you roll out LLM, embedding, and transcription providers, how you handle their API keys, and how you describe models of your own. How AI Studio decides which provider may see which data is on [[Confidence and Data Security|Confidence-and-Data-Security]].
+This page shows how you roll out LLM, embedding, and transcription providers, how you handle their API keys, how you spare a shared embedding server, and how you describe models of your own. How AI Studio decides which provider may see which data is on [[Confidence and Data Security|Confidence-and-Data-Security]].
 
 ## Rolling out providers
 
@@ -151,6 +151,31 @@ Replace `<PROVIDER_KEY>` with the keys of the providers you prohibit, as the exa
 - **A prohibited provider is always untrusted,** whatever the confidence scheme says.
 - **The list replaces, it doesn't add up.** A configuration with a higher priority must repeat the providers of the base configuration, see [[How Central Configuration Works|How-Central-Configuration-Works]].
 - **Requires AI Studio v26.10.1 or newer.** Older versions ignore the setting. Until all devices run v26.10.1, also use the `CUSTOM` confidence scheme, set the provider to `UNTRUSTED` there, and enforce a minimum confidence of at least `VERY_LOW`, see [[Confidence and Data Security|Confidence-and-Data-Security]].
+
+## Sparing a shared embedding server
+
+AI Studio indexes local data sources, that is, files, folders, and mailboxes, in steps of at most five minutes, and for a mailbox of at most 500 mails. Between two steps, it can wait for a random number of whole seconds between a lower and an upper bound, both included. A few people with large folders or mailboxes then no longer keep an embedding server that many people share busy for hours. **Requires AI Studio v26.10.1 or newer.** Older versions don't pause.
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataDataSourceIndexing.MinimumPauseBetweenStepsSeconds` | 0 to 300 seconds | 0 |
+| `DataDataSourceIndexing.MaximumPauseBetweenStepsSeconds` | 0 to 300 seconds | 0 |
+
+```lua
+CONFIG["SETTINGS"]["DataDataSourceIndexing.MinimumPauseBetweenStepsSeconds"] = 30
+CONFIG["SETTINGS"]["DataDataSourceIndexing.MaximumPauseBetweenStepsSeconds"] = 90
+```
+
+Both at 0, the default, means no pause. The pause follows every step that worked on documents, also when the same data source carries on, and time that passes anyway counts toward it. Users see the pause in the settings of their data sources and, while one is set, on the "Data sources" page; see [[Data Sources|Data-Sources]].
+
+You may set one bound or both. A locked bound wins, and AI Studio adjusts the other one to it. Should the upper bound be below the lower one while both are locked, or neither is, the lower bound wins; when one configuration sets both bounds, the log warns about it. A value outside 0 to 300 seconds locks nothing and ends up as a warning in the log. Users see a locked bound with a lock.
+
+With `.AllowUserOverride`, a bound is only a default, which users may change:
+
+```lua
+CONFIG["SETTINGS"]["DataDataSourceIndexing.MinimumPauseBetweenStepsSeconds.AllowUserOverride"] = true
+CONFIG["SETTINGS"]["DataDataSourceIndexing.MaximumPauseBetweenStepsSeconds.AllowUserOverride"] = true
+```
 
 ## Describing your own models
 

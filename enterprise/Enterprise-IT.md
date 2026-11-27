@@ -41,7 +41,7 @@ AI Studio checks these settings on every device and applies changes while it run
 - [[Managing Updates|Managing-Updates]]: automatic updates, your own distribution, and slow rollouts.
 
 **Topics**
-- [[Providers and API Keys|Providers-and-API-Keys]]: rolling out providers, encrypted keys, keys of the users, prohibited providers, and your own models.
+- [[Providers and API Keys|Providers-and-API-Keys]]: rolling out providers, encrypted keys, keys of the users, prohibited providers, a pause in the indexing that spares a shared embedding server, and your own models.
 - [[Confidence and Data Security|Confidence-and-Data-Security]]: confidence levels, trusted providers, where a chat may send data, ERI data sources, and mailboxes.
 - [[Assistants and Templates|Assistants-and-Templates]]: hidden assistants, previews, chat templates, profiles, policies, the start page, assistant plugins, and the Slide Assistant.
 - [[Tools and Web Access|Tools-and-Web-Access]]: web search, reading web pages, Confluence, and internal content.
