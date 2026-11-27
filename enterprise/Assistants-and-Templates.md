@@ -91,6 +91,24 @@ For every other assistant, use the global minimum, see [[Confidence and Data Sec
 
 The [[Model Comparison|Assistant-Model-Comparison]] assistant preselects two models: `DataModelComparison.PreselectedProvider`, which every new preset and comparison series starts with as its first model, and `DataModelComparison.PreselectedJudgeProvider` for the judge. Each takes the ID of a provider from `CONFIG["LLM_PROVIDERS"]`, an empty text for the provider preselected for the whole app, or `00000000-0000-0000-0000-000000000000` for no model, which is the default. A preselected judge also switches the judge on. Both apply only while `DataModelComparison.PreselectOptions` is `true`. **Requires AI Studio v26.11.2 or newer.**
 
+### The pause of the Batch Processing Assistant
+
+Before the next file starts, the [[Batch Processing|Assistant-Batch-Processing]] assistant waits for a random number of whole seconds between a lower and an upper bound, both included. The pause spares your AI servers while many colleagues process their folders.
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataBatchProcessing.MinimumDelaySeconds` | 6 to 300 seconds | 6 |
+| `DataBatchProcessing.MaximumDelaySeconds` | 6 to 300 seconds. **Requires AI Studio v26.11.2 or newer;** older versions ignore it | 10 |
+
+```lua
+CONFIG["SETTINGS"]["DataBatchProcessing.MinimumDelaySeconds"] = 12
+CONFIG["SETTINGS"]["DataBatchProcessing.MaximumDelaySeconds"] = 30
+```
+
+You may set one bound or both. A bound you lock wins, and AI Studio adjusts the other one to it; should you lock the upper bound below the lower one, the lower bound wins, and AI Studio notes this in its log. A value outside 6 to 300 seconds locks nothing and ends up as a warning in the log. A locked bound applies to every run, whether or not `DataBatchProcessing.PreselectOptions` is `true`, and users see it with a lock.
+
+With `.AllowUserOverride`, a bound is only a default, which users may change and which applies only while `DataBatchProcessing.PreselectOptions` is `true`. **Requires AI Studio v26.11.2 or newer;** older versions treat a lower bound with `.AllowUserOverride` as locked.
+
 ### The BeyondFacts Lab
 
 **Requires AI Studio v26.11.2 or newer.** The BeyondFacts Lab guides researchers step by step through the preparation of a challenging appearance, such as a panel discussion or an interview; see [[BeyondFacts Lab|Assistant-BeyondFacts-Lab]]. It is a prototype: users see it only when they may choose prototypes and switch on `PRE_BEYOND_FACTS_LAB_2026`. Its preparations usually hold unpublished research, so the lab never accepts a provider below the confidence `MEDIUM`. You can manage these settings:
