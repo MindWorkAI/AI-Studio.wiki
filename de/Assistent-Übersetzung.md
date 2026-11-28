@@ -45,7 +45,7 @@ Die Zusammenfassung zählt auch Abschnitte, die unverändert blieben: solche, in
 
 Der Assistent übersetzt die Wörter eines Dokuments und lässt alles andere unverändert:
 
-- **Word:** Diagramme, SmartArt, Kommentare, die Alternativtexte von Bildern und die Eigenschaften des Dokuments, wie z. B. dessen Titel. Neuer Text braucht oft mehr Platz; prüfen Sie daher Textfelder und Tabellenzellen mit fester Größe.
+- **Word:** Diagramme, SmartArt, Kommentare, die Alternativtexte von Bildern und die Eigenschaften des Dokuments, z. B. dessen Titel. Neuer Text braucht oft mehr Platz; prüfen Sie daher Textfelder und Tabellenzellen mit fester Größe.
 - **PowerPoint:** Diagramme, SmartArt, die Alternativtexte von Bildern, die Eigenschaften der Präsentation sowie die Folienmaster und Layouts. Prüfen Sie, ob die Textfelder auf Ihren Folien genug Platz bieten.
 - **LaTeX:** Formeln, Code, Zeichnungen, Kommentare, die Präambel mit Ausnahme des Titels und Text in Befehlen, die das Dokument selbst definiert. Die Spracheinstellungen, z. B. von babel oder polyglossia, bleiben unverändert, und eine Sprache mit einem anderen Schriftsystem kann weitere Pakete erfordern.
 - **Markdown:** Code, Formeln, Linkziele und eingebettetes HTML.
