@@ -6,7 +6,7 @@ The "Grammar & Spelling" assistant checks a text for mistakes in grammar and spe
 
 1. Open "Assistants" → "Grammar & Spelling".
 2. Paste the text into "Your input to check", or load it with "Load text from file".
-3. Choose the "Language". With "Do not specify the language", the assistant uses the language of the text. "Other" lets you enter any language under "Custom language".
+3. Choose the "Language". With "Do not specify the language", the assistant uses the language of the text. "Other" lets you enter any language under "Custom language". When you choose a language, the assistant also rewrites each part of the text that is written in another language in the chosen one; names, quotations, and code stay as they are. **Requires AI Studio v26.11.2 or newer.** Older versions leave such text unchanged.
 4. Choose a provider, and click "Proofread".
 
 ## The result

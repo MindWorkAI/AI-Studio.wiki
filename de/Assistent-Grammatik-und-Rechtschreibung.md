@@ -6,7 +6,7 @@ Der Assistent „Grammatik & Rechtschreibung“ prüft einen Text auf Fehler in 
 
 1. Öffnen Sie „Assistenten“ → „Grammatik & Rechtschreibung“.
 2. Fügen Sie den Text in „Ihre Eingabe zur Überprüfung“ ein oder laden Sie ihn mit „Text aus Datei laden“.
-3. Wählen Sie die „Sprache“. Mit „Sprache nicht angeben“ nutzt der Assistent die Sprache des Textes. Mit „Andere“ geben Sie unter „Benutzerdefinierte Sprache“ eine beliebige Sprache ein.
+3. Wählen Sie die „Sprache“. Mit „Sprache nicht angeben“ nutzt der Assistent die Sprache des Textes. Mit „Andere“ geben Sie unter „Benutzerdefinierte Sprache“ eine beliebige Sprache ein. Wählen Sie eine Sprache, schreibt der Assistent außerdem jeden Teil des Textes, der in einer anderen Sprache verfasst ist, in der gewählten Sprache neu; Namen, Zitate und Code bleiben unverändert. **Erfordert AI Studio v26.11.2 oder neuer.** Ältere Versionen lassen solchen Text unverändert.
 4. Wählen Sie einen Anbieter und klicken Sie auf „Korrekturlesen“.
 
 ## Das Ergebnis
