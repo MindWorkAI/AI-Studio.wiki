@@ -8,7 +8,9 @@ The "Translation" assistant translates a text or a whole document into another l
 
 When you open the assistant, it asks what you want to translate: "Translate document" or "Translate text". The button next to the gear icon switches between the two at any time; its tooltip says where it leads, "Switch to document translation" or "Switch to text translation". "Reset" keeps your choice.
 
-In the options, "How should the translator start?" decides whether the assistant asks you each time, "Ask every time", which is the default, or starts right away: "Always start with a document" or "Always start with a text".
+In the options, "How should the translator start?" decides whether the assistant asks you each time, "Ask every time", which is the default, starts right away, "Always start with a document" or "Always start with a text", or begins with what you chose last, "Start with the last choice". The assistant remembers your last choice, made with the cards or with the button next to the gear icon, until you quit AI Studio; after a restart, it asks again.
+
+When you come back to the assistant, e.g., from a chat, it starts as these options say, and your document or text is still there. If the assistant is still working, or finished while you were away, it shows that work right away.
 
 ## How to translate a text
 
@@ -54,6 +56,16 @@ The assistant translates the words of a document and leaves everything else alon
 In Word and PowerPoint, paragraphs keep their direction, so text in a language written from right to left, such as Arabic or Hebrew, may need adjustments.
 
 Markdown files, LaTeX documents, and web pages have to be saved in UTF-8. The assistant refuses a file in another encoding, or one that declares another encoding for itself, such as the charset of a web page or the inputenc option in LaTeX: new text would damage its special characters. Save the file in UTF-8 first, e.g., with a text editor.
+
+## Large documents
+
+How large a document may be depends on the memory of your computer: AI Studio uses up to a quarter of it for one document, and at most 512 MB of text. Only the text counts. For a Markdown file, a LaTeX document, or a web page, that is the whole file. For a Word document or a presentation, it is the unpacked size of its text parts, which is far smaller than the file when the file holds pictures or videos. If a document is too large, the assistant tells you when you start, and you can split it into smaller files.
+
+| Memory of the computer | Markdown | LaTeX | Web page | Text parts of Word or PowerPoint |
+|---|---|---|---|---|
+| 4 GB | 18 MB | 29 MB | 11 MB | 34 MB |
+| 16 GB | 74 MB | 117 MB | 45 MB | 136 MB |
+| 64 GB | 297 MB | 468 MB | 182 MB | 512 MB |
 
 ## Options
 

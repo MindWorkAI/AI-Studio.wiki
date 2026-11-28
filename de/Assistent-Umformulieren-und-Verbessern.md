@@ -8,7 +8,9 @@ Der Assistent „Umformulieren & Verbessern“ formuliert einen Text oder ein ga
 
 Wenn Sie den Assistenten öffnen, fragt er, was Sie verbessern möchten: „Dokument verbessern“ oder „Text verbessern“. Die Schaltfläche neben dem Zahnradsymbol wechselt jederzeit zwischen beiden; ihr Tooltip sagt, wohin sie führt, „Zur Dokumentenverbesserung wechseln“ oder „Zur Textverbesserung wechseln“. „Zurücksetzen“ behält Ihre Wahl bei.
 
-In den Optionen legt „Wie soll ‚Text umformulieren & verbessern‘ starten?“ fest, ob der Assistent Sie jedes Mal fragt, „Jedes Mal fragen“, die Voreinstellung, oder gleich beginnt: „Immer mit einem Dokument beginnen“ oder „Immer mit einem Text beginnen“.
+In den Optionen legt „Wie soll ‚Text umformulieren & verbessern‘ starten?“ fest, ob der Assistent Sie jedes Mal fragt, „Jedes Mal fragen“, die Voreinstellung, gleich beginnt, „Immer mit einem Dokument beginnen“ oder „Immer mit einem Text beginnen“, oder mit Ihrer letzten Wahl beginnt, „Mit der letzten Auswahl beginnen“. Der Assistent merkt sich Ihre letzte Wahl, getroffen mit den Karten oder mit der Schaltfläche neben dem Zahnradsymbol, bis Sie AI Studio beenden; nach einem Neustart fragt er wieder.
+
+Wenn Sie zum Assistenten zurückkehren, z. B. aus einem Chat, startet er so, wie diese Optionen es festlegen, und Ihr Dokument oder Ihr Text ist noch da. Arbeitet der Assistent noch oder ist er fertig geworden, während Sie weg waren, zeigt er diese Arbeit sofort.
 
 ## So verbessern Sie einen Text
 
@@ -36,7 +38,7 @@ Der Assistent verbessert das Dokument Absatz für Absatz: Jeder Satz bleibt in s
 
 Ein Dokument bekommt keinen Vergleich. Die Zusammenfassung zählt auch Abschnitte, die unverändert blieben: solche, in denen die [Prüfung auf Prompt Injection](https://github.com/MindWorkAI/AI-Studio/wiki/Datenschutz-und-Sicherheit#schutz-vor-prompt-injection) verdächtige Inhalte gefunden hat, und solche, für die das Modell keine verwertbare Antwort geliefert hat. Hat das Modell in einigen Abschnitten nicht die ganze Formatierung beibehalten, etwa einen Link oder Fettdruck, sagt Ihnen eine Warnung, in wie vielen; ihre Wörter sind trotzdem vollständig.
 
-Was in jeder Art von Datei unverändert bleibt und warum Markdown-Dateien, LaTeX-Dokumente und Webseiten in UTF-8 gespeichert sein müssen, beschreibt der [Assistent „Übersetzung“](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Übersetzung#was-unverändert-bleibt); es gilt hier genauso.
+Was in jeder Art von Datei unverändert bleibt, warum Markdown-Dateien, LaTeX-Dokumente und Webseiten in UTF-8 gespeichert sein müssen und wie groß ein Dokument sein darf, beschreibt der [Assistent „Übersetzung“](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Übersetzung#was-unverändert-bleibt); es gilt hier genauso.
 
 ## Optionen
 

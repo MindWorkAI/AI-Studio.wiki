@@ -8,7 +8,9 @@ The "Rewrite & Improve" assistant rewrites a text or a whole document in a style
 
 When you open the assistant, it asks what you want to improve: "Improve document" or "Improve text". The button next to the gear icon switches between the two at any time; its tooltip says where it leads, "Switch to improving a document" or "Switch to improving a text". "Reset" keeps your choice.
 
-In the options, "How should the rewrite & improve assistant start?" decides whether the assistant asks you each time, "Ask every time", which is the default, or starts right away: "Always start with a document" or "Always start with a text".
+In the options, "How should the rewrite & improve assistant start?" decides whether the assistant asks you each time, "Ask every time", which is the default, starts right away, "Always start with a document" or "Always start with a text", or begins with what you chose last, "Start with the last choice". The assistant remembers your last choice, made with the cards or with the button next to the gear icon, until you quit AI Studio; after a restart, it asks again.
+
+When you come back to the assistant, e.g., from a chat, it starts as these options say, and your document or text is still there. If the assistant is still working, or finished while you were away, it shows that work right away.
 
 ## How to improve a text
 
@@ -36,7 +38,7 @@ The assistant improves the document paragraph by paragraph: every sentence stays
 
 A document gets no comparison. The summary also counts sections that stayed unchanged: those in which the [check for prompt injection](https://github.com/MindWorkAI/AI-Studio/wiki/Privacy-and-Security#protection-against-prompt-injection) found suspicious content, and those for which the model gave no usable answer. If the model didn't keep all of the formatting of some sections, such as a link or bold type, a warning tells you how many; their words are complete all the same.
 
-What stays as it is in each kind of file, and why Markdown files, LaTeX documents, and web pages have to be saved in UTF-8, the [Translation assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation#what-stays-as-it-is) describes; it works the same way.
+What stays as it is in each kind of file, why Markdown files, LaTeX documents, and web pages have to be saved in UTF-8, and how large a document may be, the [Translation assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation#what-stays-as-it-is) describes; it works the same way.
 
 ## Options
 

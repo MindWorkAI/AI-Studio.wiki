@@ -8,7 +8,9 @@ Der Assistent „Übersetzung“ übersetzt einen Text oder ein ganzes Dokument 
 
 Wenn Sie den Assistenten öffnen, fragt er, was Sie übersetzen möchten: „Dokument übersetzen“ oder „Text übersetzen“. Die Schaltfläche neben dem Zahnradsymbol wechselt jederzeit zwischen beiden; ihr Tooltip sagt, wohin sie führt, „Zur Dokumentenübersetzung wechseln“ oder „Zur Textübersetzung wechseln“. „Zurücksetzen“ behält Ihre Wahl bei.
 
-In den Optionen legt „Wie soll der Übersetzer starten?“ fest, ob der Assistent Sie jedes Mal fragt, „Jedes Mal fragen“, die Voreinstellung, oder gleich beginnt: „Immer mit einem Dokument beginnen“ oder „Immer mit einem Text beginnen“.
+In den Optionen legt „Wie soll der Übersetzer starten?“ fest, ob der Assistent Sie jedes Mal fragt, „Jedes Mal fragen“, die Voreinstellung, gleich beginnt, „Immer mit einem Dokument beginnen“ oder „Immer mit einem Text beginnen“, oder mit Ihrer letzten Wahl beginnt, „Mit der letzten Auswahl beginnen“. Der Assistent merkt sich Ihre letzte Wahl, getroffen mit den Karten oder mit der Schaltfläche neben dem Zahnradsymbol, bis Sie AI Studio beenden; nach einem Neustart fragt er wieder.
+
+Wenn Sie zum Assistenten zurückkehren, z. B. aus einem Chat, startet er so, wie diese Optionen es festlegen, und Ihr Dokument oder Ihr Text ist noch da. Arbeitet der Assistent noch oder ist er fertig geworden, während Sie weg waren, zeigt er diese Arbeit sofort.
 
 ## So übersetzen Sie einen Text
 
@@ -54,6 +56,16 @@ Der Assistent übersetzt die Wörter eines Dokuments und lässt alles andere unv
 In Word und PowerPoint behalten Absätze ihre Textrichtung bei, sodass Text in einer von rechts nach links geschriebenen Sprache, wie Arabisch oder Hebräisch, möglicherweise Anpassungen erfordert.
 
 Markdown-Dateien, LaTeX-Dokumente und Webseiten müssen in UTF-8 gespeichert sein. Der Assistent lehnt eine Datei in einer anderen Kodierung ab, ebenso eine, die für sich eine andere Kodierung angibt, etwa mit dem Charset einer Webseite oder der Option von inputenc in LaTeX: Neuer Text würde ihre Sonderzeichen beschädigen. Speichern Sie die Datei zuerst in UTF-8, z. B. mit einem Texteditor.
+
+## Große Dokumente
+
+Wie groß ein Dokument sein darf, hängt vom Arbeitsspeicher Ihres Computers ab: AI Studio nutzt für ein Dokument bis zu einem Viertel davon und höchstens 512 MB Text. Es zählt nur der Text. Bei einer Markdown-Datei, einem LaTeX-Dokument oder einer Webseite ist das die ganze Datei. Bei einem Word-Dokument oder einer Präsentation ist es die entpackte Größe der Textteile, die weit kleiner ist als die Datei, wenn sie Bilder oder Videos enthält. Ist ein Dokument zu groß, sagt Ihnen der Assistent das beim Start, und Sie können es in kleinere Dateien aufteilen.
+
+| Arbeitsspeicher des Computers | Markdown | LaTeX | Webseite | Textteile von Word oder PowerPoint |
+|---|---|---|---|---|
+| 4 GB | 18 MB | 29 MB | 11 MB | 34 MB |
+| 16 GB | 74 MB | 117 MB | 45 MB | 136 MB |
+| 64 GB | 297 MB | 468 MB | 182 MB | 512 MB |
 
 ## Optionen
 
