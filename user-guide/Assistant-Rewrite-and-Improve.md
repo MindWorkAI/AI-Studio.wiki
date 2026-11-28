@@ -1,10 +1,18 @@
 Deutsch: [[Assistent Umformulieren und Verbessern|Assistent-Umformulieren-und-Verbessern]]
 
-The "Rewrite & Improve" assistant rewrites a text in a style you choose and improves it, including its spelling and grammar. It doesn't add information, and it returns only the improved text.
+The "Rewrite & Improve" assistant rewrites a text or a whole document in a style you choose and improves it, including its spelling and grammar. It doesn't add information, and it returns only the improved text. A document keeps its formatting as far as possible.
 
-## How to use it
+## A document or a text
 
-1. Open "Assistants" → "Rewrite & Improve".
+**Requires AI Studio v26.11.2 or newer.**
+
+When you open the assistant, it asks what you want to improve: "Improve document" or "Improve text". The button next to the gear icon switches between the two at any time; its tooltip says where it leads, "Switch to improving a document" or "Switch to improving a text". "Reset" keeps your choice.
+
+In the options, "How should the rewrite & improve assistant start?" decides whether the assistant asks you each time, "Ask every time", which is the default, or starts right away: "Always start with a document" or "Always start with a text".
+
+## How to improve a text
+
+1. Open "Assistants" → "Rewrite & Improve", and choose "Improve text".
 2. Paste the text into "Your input to improve", or load it with "Load text from file".
 3. Choose the options you need:
    - "Language": the language whose rules the assistant follows. This doesn't translate the text. With "Do not specify the language", the assistant uses the language of the text.
@@ -16,9 +24,26 @@ The "Rewrite & Improve" assistant rewrites a text in a style you choose and impr
 
 Like the [[Grammar & Spelling|Assistant-Grammar-and-Spelling]] assistant, it shows a comparison of your text with the new one, with inserted, deleted, and moved text marked in color, and the improved text below. If the text needs no changes, it comes back unchanged.
 
+## How to improve a document
+
+**Requires AI Studio v26.11.2 or newer.**
+
+1. Open "Assistants" → "Rewrite & Improve", and choose "Improve document".
+2. Under "Document", select the file, or drag it onto the field: a Word document (.docx), a PowerPoint presentation (.pptx), a LaTeX document (.tex), a Markdown file (.md), or a web page (.html, .htm).
+3. Choose the "Language", the "Writing style", and the "Sentence structure" as for a text. Choose a provider, and click "Improve document".
+
+The assistant improves the document paragraph by paragraph: every sentence stays in its paragraph, headings stay short, and the structure of the document is unchanged. It shows how many sections are done, and then the "Improved document": how many sections it improved, and what stays as it is in this kind of file. Click "Save improved document", and choose where to save the new file. The original stays unchanged, so AI Studio asks you to choose another file if you pick the original.
+
+A document gets no comparison. The summary also counts sections that stayed unchanged: those in which the [check for prompt injection](https://github.com/MindWorkAI/AI-Studio/wiki/Privacy-and-Security#protection-against-prompt-injection) found suspicious content, and those for which the model gave no usable answer. If the model didn't keep all of the formatting of some sections, such as a link or bold type, a warning tells you how many; their words are complete all the same.
+
+What stays as it is in each kind of file, and why Markdown files, LaTeX documents, and web pages have to be saved in UTF-8, the [Translation assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation#what-stays-as-it-is) describes; it works the same way.
+
 ## Options
 
-In "Assistant: Rewrite & Improve Text Options", "Preselect rewrite & improve text options?" lets you start with your preferred language, writing style, sentence structure, and provider.
+In "Assistant: Rewrite & Improve Text Options", you can:
+
+- choose how the assistant starts, see above;
+- "Preselect rewrite & improve text options?": start with your preferred language, writing style, sentence structure, and provider.
 
 ## Tips
 
