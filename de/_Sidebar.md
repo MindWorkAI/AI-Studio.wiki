@@ -10,6 +10,7 @@
 - [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]]
 - [[Profile]]
 - [[Chat-Vorlagen]]
+- [[Dokumentvorlagen]]
 - [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]
 
 *Chat*

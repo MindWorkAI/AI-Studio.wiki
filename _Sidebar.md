@@ -10,6 +10,7 @@
 - [[Provider Confidence|Provider-Confidence]]
 - [[Profiles]]
 - [[Chat Templates|Chat-Templates]]
+- [[Format Templates|Format-Templates]]
 - [[Pandoc and File Formats|Pandoc-and-File-Formats]]
 
 *Chat*
