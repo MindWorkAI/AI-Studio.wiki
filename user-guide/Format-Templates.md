@@ -35,7 +35,7 @@ An export into a template needs neither Pandoc nor Microsoft Word. Its text, wit
 
 ## PowerPoint templates
 
-The [[Slide Assistant|Slide-Assistant]] offers your PowerPoint templates under "PowerPoint template". A template you chose there with an older version keeps working: the list shows it under the name of its file.
+The [[Slide Assistant|Slide-Assistant]] offers your PowerPoint templates under "PowerPoint template". A template you chose there with an older version keeps working: AI Studio adds it to your format templates, named after its file.
 
 ## Editing, deleting, and importing
 

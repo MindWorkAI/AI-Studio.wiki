@@ -35,7 +35,7 @@ Ein Export in eine Vorlage braucht weder Pandoc noch Microsoft Word. Ihr Text oh
 
 ## PowerPoint-Vorlagen
 
-Der [[Folien-Assistent]] bietet Ihre PowerPoint-Vorlagen unter „PowerPoint-Vorlage“ an. Eine Vorlage, die Sie dort mit einer älteren Version gewählt haben, funktioniert weiter: Die Liste zeigt sie unter dem Namen ihrer Datei.
+Der [[Folien-Assistent]] bietet Ihre PowerPoint-Vorlagen unter „PowerPoint-Vorlage“ an. Eine Vorlage, die Sie dort mit einer älteren Version gewählt haben, funktioniert weiter: AI Studio nimmt sie unter dem Namen ihrer Datei in Ihre Dokumentvorlagen auf.
 
 ## Bearbeiten, löschen und importieren
 
