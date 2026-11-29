@@ -15,7 +15,7 @@ The "Slide Assistant" turns texts and documents into slides. With a PowerPoint t
    - "Target language".
    - "Occasion of the presentation", for example, "Lecture", "Workshop of one day", or "Report to management". The occasion shapes the structure: a lecture may close its chapters with a summary, and a report to management leads with the key messages.
    - The audience: "Audience profile", "Audience age group", "Audience organizational level", and "Audience expertise".
-6. Under "PowerPoint template", choose a template with "Choose File", or drop it on the field; see below.
+6. Under "PowerPoint template", choose one of your PowerPoint templates; see below.
 7. Click "Create Slides".
 
 Planning the slides can take a few minutes. A message shows what the model is doing, for example, writing a certain slide. "Stop generation" stops it, and you can leave the assistant meanwhile.
@@ -28,7 +28,7 @@ If the model couldn't make every slide fit its layout, for example, because a te
 
 ## Your PowerPoint template
 
-Choose a PowerPoint presentation or template (`.pptx` or `.potx`). OpenDocument presentations can't serve as a template yet. "Use no template" goes back to an outline.
+The list offers the PowerPoint presentations and templates (`.pptx`, `.potx`) among your format templates. You add them in the settings, or with "Manage your templates", the button next to the list; see [[Format Templates|Format-Templates]]. "No template" goes back to an outline. A template whose text, without its pictures and videos, doesn't fit into the memory of your computer can't be used; the assistant says so. **Requires AI Studio v26.11.2 or newer.** Older versions ask for the file with "Choose File", and "Use no template" goes back to an outline. OpenDocument presentations can't serve as a template yet.
 
 With a template, "Create PowerPoint file" saves the slides as a `.pptx` file. It is a copy of your template with its slide masters, layouts, and theme, and new slides that fill the placeholders of their layouts. Logo, background, and footer come with the layout, each chapter becomes a section in PowerPoint, and the new slides have no speaker notes. You don't need PowerPoint for this, and LibreOffice Impress opens the file as well.
 
@@ -55,7 +55,7 @@ The tool selection is always shown in this assistant: the model can use the sele
 
 ## Options
 
-In "Assistant: Slide Assistant Options", "Preselect Slide Assistant options?" is on from the start. It lets every presentation start with your important aspects, language, audience, occasion, template, footer, maximum of bullet points, empty picture placeholders, layouts for kinds of slides, slides of the template, picture library, minimum confidence, provider, and profile. The title, the content, and the number of slides can't be preselected. The button at the end of the field "Preselect a PowerPoint template" removes the template again, so the assistant plans an outline only. **Requires AI Studio v26.11.1 or newer.** "Default tools for this assistant" chooses the tools it starts with.
+In "Assistant: Slide Assistant Options", "Preselect Slide Assistant options?" is on from the start. It lets every presentation start with your important aspects, language, audience, occasion, template, footer, maximum of bullet points, empty picture placeholders, layouts for kinds of slides, slides of the template, picture library, minimum confidence, provider, and profile. The title, the content, and the number of slides can't be preselected. With "No template" in "Preselect a PowerPoint template", the assistant plans an outline only. **Requires AI Studio v26.11.2 or newer;** in v26.11.1, the button at the end of the field removes the template. "Default tools for this assistant" chooses the tools it starts with.
 
 Your organization may preselect its template and picture library for you. If they can't be reached, for example, because a network drive is offline, the assistant says so and plans without them. For IT departments, see [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-slide-assistant-in-your-corporate-design).
 

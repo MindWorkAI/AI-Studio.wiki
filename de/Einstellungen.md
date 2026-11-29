@@ -13,6 +13,7 @@ English: [[Settings]]
 | „App-Einstellungen“ | Sprache, Aussehen, Updates, Standardwerte und mehr; siehe unten | |
 | „Werkzeugeinstellungen“ | Welche Werkzeuge es gibt, ihre Einstellungen und ihr Mindestvertrauen | [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat) |
 | „Datenquellen konfigurieren“ (Beta) | Ihre Dateien, Ordner und ERI-Server als Datenquellen | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
+| „Dokumentvorlagen konfigurieren“ | Ihre Word- und PowerPoint-Vorlagen für Exporte und Folien | [Dokumentvorlagen](https://github.com/MindWorkAI/AI-Studio/wiki/Dokumentvorlagen) |
 | „KI-Aufgabe: Wahl der Datenquellen“ (Beta) und „KI-Aufgabe: Validierung der Abrufkontexte“ (Beta) | Die Modelle, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
 | „KI-Aufgabe: Komprimieren von Chats“ | Das Modell, das einen langen Chat zusammenfasst, und was passiert, wenn ein Chat das Kontextfenster füllt | [Den Chat nutzen](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einstellungen-zum-komprimieren) |
 | „KI-Aufgabe: Inhaltsbereinigung“ | Das Modell, das mit „Inhalte aus dem Internet lesen?“ geladene Webseiten bereinigt | [Assistenten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten) |

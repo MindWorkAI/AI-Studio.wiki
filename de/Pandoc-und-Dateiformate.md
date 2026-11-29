@@ -46,11 +46,13 @@ Jede Antwort der KI hat ein Export-Symbol, „KI-Antwort exportieren“; in Assi
 
 | Format | Braucht Pandoc |
 |---|---|
-| Microsoft Word (.docx) | ja |
+| Microsoft Word (.docx) | ja, außer beim Export in eine Dokumentvorlage |
 | OpenDocument-Text (.odt), z. B. LibreOffice | ja |
 | LaTeX (.tex) | ja |
 | Markdown (.md) | nein |
 | Webseite (.html) | ja |
+
+Microsoft Word hat ein eigenes Menü: Es führt Ihre Word-Vorlagen auf, und „Ohne Vorlage exportieren“ lässt Pandoc das Dokument schreiben. Ein Export in eine Vorlage braucht kein Pandoc; siehe [[Dokumentvorlagen]]. **Erfordert AI Studio v26.11.2 oder neuer.**
 
 Enthält die Antwort Code-Blöcke oder Tabellen, können Sie jeden davon auch einzeln speichern, Tabellen als CSV oder TSV. Dafür brauchen Sie kein Pandoc.
 
