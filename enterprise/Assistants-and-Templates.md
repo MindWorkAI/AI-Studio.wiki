@@ -1,4 +1,4 @@
-This page shows how you prepare AI Studio for the work of your colleagues: which assistants they see, which chat templates, profiles, and policies they get, what the start page tells them, which assistant plugins you approve, how the Slide Assistant uses your corporate design, and which prompt guide the Prompt Optimizer follows.
+This page shows how you prepare AI Studio for the work of your colleagues: which assistants they see, which chat templates, profiles, and policies they get, what the start page tells them, which assistant plugins you approve, which Word and PowerPoint templates they use, how the Slide Assistant uses your corporate design, and which prompt guide the Prompt Optimizer follows.
 
 ## Assistants
 
@@ -270,6 +270,46 @@ AI Studio enables only plugins that your organization actually rolled out: below
 | `DataApp.AllowUserToImportPlugins` | Whether users may import plugin archives |
 | `DataApp.AllowUserToSharePlugins` | Whether users may share their plugins as archives |
 
+## Format templates
+
+**Requires AI Studio v26.11.2 or newer.** Format templates are the Word and PowerPoint templates of your organization, from which users choose for the documents they create, see [[Format Templates|Format-Templates]]:
+
+- Word documents and templates (`.docx`, `.dotx`) appear in the export menus of chat answers and of the BeyondFacts Lab, and in the Batch Processing Assistant for its Word result files. The document keeps the styles, the page layout, the headers and footers, and the logos of the template, while the answer replaces the text of its body, such as a cover page or sample text.
+- PowerPoint presentations and templates (`.pptx`, `.potx`) appear in the Slide Assistant, see [The Slide Assistant in your corporate design](#the-slide-assistant-in-your-corporate-design).
+
+```lua
+CONFIG["FORMAT_TEMPLATES"] = {}
+
+CONFIG["FORMAT_TEMPLATES"][#CONFIG["FORMAT_TEMPLATES"]+1] = {
+    ["Id"] = "2c9d4e6f-8a1b-4c3d-9e5f-6a7b8c9d0e1f",
+    ["Name"] = "Report",
+    ["FilePath"] = "templates/Report.dotx",
+}
+```
+
+- Users find your templates in the settings, under "Configure Format Templates", with a building icon. They can use and view them, but can't change or delete them.
+- Ship the file with your plugin: put it next to your `plugin.lua`, or in a folder below it, and name it relative to the plugin. The path must stay inside the plugin folder, with no `..` and no link pointing out of it. A missing file or a rejected path ends up as a warning in the log, and AI Studio leaves the template out.
+- An absolute path, for example, on a network share, works as well, as long as every device can read it, in a Flatpak from inside its sandbox. AI Studio doesn't check such a file when it reads your configuration; users who can't reach it see a warning in the settings.
+- A path is absolute only on the systems that read it so. macOS and Linux read `S:\Templates\Letter.dotx` as a path inside your plugin, and Windows reads `/Volumes/Templates/Letter.dotx` as one outside of it; either way, AI Studio leaves the template out. When your devices run different systems, ship the template with your plugin, or give each system a configuration of its own.
+- The text of a template, without its pictures and videos, has to fit into the memory of the device. With 16 GB of memory, that is about 136 MB, far more than usual templates take.
+
+The answer takes the styles that Word knows by their built-in names, such as `heading 1`, `List Paragraph`, `Quote`, or `Hyperlink`, and its tables take the style your template sets for new tables. A style your template lacks gets a plain definition, so define these styles in your template.
+
+Two settings preselect a template by its path, the same text as the `FilePath` of its format template. A path that no format template names works as well: the list shows it under the name of its file.
+
+| Setting | Effect |
+|---|---|
+| `DataSlideBuilder.TemplatePath` | The PowerPoint template of the Slide Assistant, see [Template](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#template) |
+| `DataBatchProcessing.ResultFormatTemplatePath` | The Word template of the result files of the Batch Processing Assistant, when they are Word files. With it, AI Studio writes them without Pandoc. It applies while `DataBatchProcessing.PreselectOptions` is `true`. Locked, it fixes the default in the settings; users can still choose another template for a single run. |
+
+```lua
+CONFIG["SETTINGS"]["DataBatchProcessing.ResultFileFormat"] = "MICROSOFT_WORD"
+CONFIG["SETTINGS"]["DataBatchProcessing.ResultFormatTemplatePath"] = "templates/Report.dotx"
+CONFIG["SETTINGS"]["DataBatchProcessing.ResultFormatTemplatePath.AllowUserOverride"] = true
+```
+
+Users can also import format templates that colleagues exported, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]]. `DataApp.AllowUserToImportFormatTemplate = false` locks that.
+
 ## The Slide Assistant in your corporate design
 
 The Slide Assistant plans slides for the layouts of a PowerPoint template (`.pptx` or `.potx`) and creates PowerPoint files in its design. OpenDocument templates can't serve as a template yet.
@@ -284,10 +324,11 @@ CONFIG["SETTINGS"]["DataSlideBuilder.TemplatePath.AllowUserOverride"] = true
 CONFIG["SETTINGS"]["DataSlideBuilder.PreselectOptions"] = true
 ```
 
+- Users choose the template from their PowerPoint format templates. To offer yours in that list, add it to `CONFIG["FORMAT_TEMPLATES"]` as well, with the same path, see [Format templates](#format-templates). **Requires AI Studio v26.11.2 or newer;** older versions ask users for a file.
 - With `AllowUserOverride`, your template is preselected and users may choose another one; without it, it is locked.
 - The template is one of the preselections of the Slide Assistant, so it applies only while preselections are on. Lock `DataSlideBuilder.PreselectOptions` to `true` so that nobody works without it.
 - The path must stay inside the plugin folder. An absolute path, for example, on a network share, works as well, as long as every device can read it.
-- A missing template isn't fatal. When a locked template can't be read at the moment, the assistant says so and plans an outline only.
+- A missing template isn't fatal. When a locked template can't be read at the moment, the assistant says so and plans an outline only. The same holds for a template too large for the memory of the device. **Requires AI Studio v26.11.2 or newer.**
 - Every device downloads the whole configuration archive, template included, at every start and with every change of your configuration.
 
 Further preselections, each with `AllowUserOverride`:
