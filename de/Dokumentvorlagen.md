@@ -43,7 +43,7 @@ In „Ihre Dokumentvorlagen“ hat jede Vorlage „Bearbeiten“ und „Löschen
 
 ## Vorlagen Ihrer Organisation
 
-Ihre Organisation kann Ihnen Dokumentvorlagen bereitstellen. Sie zeigen ein Gebäude. Sie können sie nutzen und mit „Anzeigen“ ansehen, aber weder ändern noch löschen. Ihre Organisation kann auch eine Vorlage für den Folien-Assistenten und die Stapelverarbeitung vorauswählen oder das Importieren abschalten. Für IT-Abteilungen siehe [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates) (Englisch).
+Ihre Organisation kann Ihnen Dokumentvorlagen bereitstellen. Sie zeigen ein Gebäude. Sie können sie nutzen und mit „Anzeigen“ ansehen, aber weder ändern noch löschen. Ihre Organisation kann auch eine Vorlage für den Folien-Assistenten und die Stapelverarbeitung vorauswählen, die Sie trotzdem ändern können, oder das Importieren abschalten. Für IT-Abteilungen siehe [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates) (Englisch).
 
 ## Wie es weitergeht
 

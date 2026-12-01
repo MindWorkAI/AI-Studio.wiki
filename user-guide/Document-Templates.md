@@ -43,7 +43,7 @@ In "Your Document Templates", each template has "Edit" and "Delete". Deleting a 
 
 ## Templates of your organization
 
-Your organization may provide document templates. They show a building icon. You can use them and view them with "View", but you can't change or delete them. Your organization may also preselect a template for the Slide Assistant and the Batch Processing assistant, or switch off importing. For IT departments, see [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates).
+Your organization may provide document templates. They show a building icon. You can use them and view them with "View", but you can't change or delete them. Your organization may also preselect a template for the Slide Assistant and the Batch Processing assistant, which you can still change, or switch off importing. For IT departments, see [Assistants and Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates).
 
 ## Where to go next
 
