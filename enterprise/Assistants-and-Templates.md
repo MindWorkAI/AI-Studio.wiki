@@ -274,7 +274,7 @@ AI Studio enables only plugins that your organization actually rolled out: below
 
 **Requires AI Studio v26.11.2 or newer.** Document templates are the Word and PowerPoint templates of your organization, from which users choose for the documents they create, see [[Document Templates|Document-Templates]]:
 
-- Word documents and templates (`.docx`, `.dotx`) appear in the export menus of chat answers and of the BeyondFacts Lab, and in the Batch Processing Assistant for its Word result files. The document keeps the styles, the page layout, the headers and footers, and the logos of the template, while the answer replaces the text of its body, such as a cover page or sample text.
+- Word documents and templates (`.docx`, `.dotx`) appear in the export menus of chat answers and of the BeyondFacts Lab, and in the Batch Processing Assistant for its Word result files. The document keeps the styles, the page layout, the headers and footers, and the logos of the template. Two AI tasks fill its fields, such as the date and the subject of a letter, and put the answer where the template expects it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates); without them, the answer replaces the sample text of the template.
 - PowerPoint presentations and templates (`.pptx`, `.potx`) appear in the Slide Assistant, see [The Slide Assistant in your corporate design](#the-slide-assistant-in-your-corporate-design).
 
 ```lua

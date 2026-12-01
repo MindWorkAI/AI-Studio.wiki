@@ -67,7 +67,7 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 
 ### AI tasks
 
-**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals), and summarizes a chat which grows too long, see [Chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#chat-compression). Each task has a provider and a minimum confidence of its own:
+**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals), summarizes a chat which grows too long, see [Chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#chat-compression), and analyzes and fills a Word template when users export into it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates). Each task has a provider and a minimum confidence of its own:
 
 | Task | Provider and minimum | Applies |
 |---|---|---|
@@ -76,8 +76,10 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 | Retrieval context validation | `DataRetrievalContextValidation.PreselectedProvider`, `DataRetrievalContextValidation.MinimumProviderConfidence` | Only while `DataRetrievalContextValidation.PreselectOptions` is `true`; lock that as well |
 | Security audit of assistant plugins | `DataAssistantPluginAudit.PreselectedProvider`, `DataAssistantPluginAudit.MinimumProviderConfidence` | Always |
 | Chat compression | `DataChatCompression.PreselectedProvider`, `DataChatCompression.MinimumProviderConfidence` | Always; the minimum only to the provider of the task |
+| Analysis of document templates | `DataDocumentStructureAnalysis.PreselectedProvider`, `DataDocumentStructureAnalysis.MinimumProviderConfidence` | Always |
+| Filling of document templates | `DataDocumentTemplateFilling.PreselectedProvider`, `DataDocumentTemplateFilling.MinimumProviderConfidence` | Always |
 
-- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection, the retrieval context validation, and chat compression the provider of the chat, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner and both tasks of classic RAG use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
+- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection, the retrieval context validation, and chat compression the provider of the chat, both tasks of document templates the provider which wrote the content to export, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner, both tasks of classic RAG, and both tasks of document templates use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
 - **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them. Chat compression is the exception: the provider of the chat saw the whole chat already, so the minimum of chat compression never keeps it from writing the summary.
 - Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.11.2, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
 
@@ -108,6 +110,30 @@ CONFIG["SETTINGS"]["DataChatCompression.ContextWindowFullBehavior.AllowUserOverr
 ```
 
 Each setting is locked unless you add `.AllowUserOverride`; then it is only a default, which users may change. A number outside its range locks nothing and ends up as a warning in the log. Assistants cannot compress their request, so with either way of compressing, they ask the user; with `SEND_WITHOUT_ASKING`, they send without asking. The BeyondFacts Lab and chats without workspaces always replace the earlier messages, since they cannot continue in a new chat.
+
+#### Filling document templates
+
+**Requires AI Studio v26.11.2 or newer.** When users export content into a Word template, such as an answer of the chat or the result of an assistant, two AI tasks fill it, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template):
+
+- **The analysis** runs once per template file. It gets an outline of the template, such as its fields, their labels, and the beginnings of its paragraphs, but no content of the users, and finds out what the fields and parts mean. AI Studio keeps the result in the data folder until the file changes; a backup leaves it out.
+- **The filling** runs with each export. It gets the content to export and the result of the analysis, and tells AI Studio which values go into which fields and where the content goes. It keeps to the restrictions of the chat or assistant the content comes from, such as the confidence its data sources require: a provider which may not see the content never fills a template.
+- **Without a usable result,** for example, when no provider qualifies or a small model answers with broken JSON, the export writes the content in place of the sample text of the template and tells the user why.
+
+| Setting | Values | Default |
+|---|---|---|
+| `DataDocumentTemplateFilling.IsEnabled` | `true` fills Word templates; `false` only replaces the sample text of the template with the content | `true` |
+| `DataDocumentTemplateFilling.UnfilledFields` | `CLEAR`, `KEEP_SAMPLE`, or `HIGHLIGHT_SAMPLE`: whether a field which the AI didn't fill becomes empty, keeps its sample text, or keeps it marked in yellow | `HIGHLIGHT_SAMPLE` |
+| `DataDocumentStructureAnalysis.PreselectedProvider`, `DataDocumentTemplateFilling.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`; empty for the provider which wrote the content | Empty |
+| `DataDocumentStructureAnalysis.MinimumProviderConfidence`, `DataDocumentTemplateFilling.MinimumProviderConfidence` | A confidence level, which applies to every provider of the task | `NONE` |
+
+```lua
+CONFIG["SETTINGS"]["DataDocumentStructureAnalysis.MinimumProviderConfidence"] = "MEDIUM"
+CONFIG["SETTINGS"]["DataDocumentTemplateFilling.MinimumProviderConfidence"] = "MEDIUM"
+CONFIG["SETTINGS"]["DataDocumentTemplateFilling.UnfilledFields"] = "HIGHLIGHT_SAMPLE"
+CONFIG["SETTINGS"]["DataDocumentTemplateFilling.UnfilledFields.AllowUserOverride"] = true
+```
+
+Each setting is locked unless you add `.AllowUserOverride`; then it is only a default, which users may change. Templates may be confidential themselves, so set a minimum for the analysis as well when your templates mustn't reach every provider.
 
 #### Names before v26.11.2
 

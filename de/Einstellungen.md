@@ -18,11 +18,12 @@ English: [[Settings]]
 | „KI-Aufgabe: Komprimieren von Chats“ | Das Modell, das einen langen Chat zusammenfasst, und was passiert, wenn ein Chat das Kontextfenster füllt | [Den Chat nutzen](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einstellungen-zum-komprimieren) |
 | „KI-Aufgabe: Inhaltsbereinigung“ | Das Modell, das mit „Inhalte aus dem Internet lesen?“ geladene Webseiten bereinigt | [Assistenten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten) |
 | „KI-Aufgabe: Sicherheitsprüfung für externe Assistenten“ | Die Prüfung von Assistenten-Plugins, bevor Sie sie aktivieren | [Plugins verwalten](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins-verwalten) |
+| „KI-Aufgabe: Analyse der Dokumentstruktur“ und „KI-Aufgabe: Dokumentvorlagen ausfüllen“ | Die Modelle, die Ihre Word-Vorlagen analysieren und ausfüllen, wenn Sie in sie exportieren, und was mit Platzhaltern geschieht, die sie nicht ausfüllen | [Dokumentvorlagen](https://github.com/MindWorkAI/AI-Studio/wiki/Dokumentvorlagen) |
 | „Datensicherung & Wiederherstellung“ | Alle Ihre Daten sichern oder wiederherstellen | [Sicherung und Wiederherstellung](https://github.com/MindWorkAI/AI-Studio/wiki/Sicherung-und-Wiederherstellung) |
 
 Die als Beta gekennzeichneten Bereiche erscheinen, sobald Sie die Datenquellen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]].
 
-Die Bereiche, die mit „KI-Aufgabe:“ beginnen, legen jeweils das Modell einer Aufgabe fest, die AI Studio selbst an ein Modell gibt: die Wahl der Datenquellen, die Validierung der Abrufkontexte, die Zusammenfassung beim Komprimieren eines Chats, die Inhaltsbereinigung und die Sicherheitsprüfung. **Erfordert AI Studio v26.11.2 oder neuer:** Sie legen auch das Mindestvertrauen dieses Modells fest, und der leere Eintrag der Modellauswahl nennt das Modell, das AI Studio stattdessen verwendet, etwa „Modell des Chats verwenden“. Ältere Versionen nennen diese Bereiche „Agent: …“, etwa „Agent: Inhaltsbereinigung“.
+Die Bereiche, die mit „KI-Aufgabe:“ beginnen, legen jeweils das Modell einer Aufgabe fest, die AI Studio selbst an ein Modell gibt: die Wahl der Datenquellen, die Validierung der Abrufkontexte, die Zusammenfassung beim Komprimieren eines Chats, die Inhaltsbereinigung, die Sicherheitsprüfung sowie die Analyse und das Ausfüllen von Word-Vorlagen. **Erfordert AI Studio v26.11.2 oder neuer:** Sie legen auch das Mindestvertrauen dieses Modells fest, und der leere Eintrag der Modellauswahl nennt das Modell, das AI Studio stattdessen verwendet, etwa „Modell des Chats verwenden“. Ältere Versionen nennen diese Bereiche „Agent: …“, etwa „Agent: Inhaltsbereinigung“.
 
 Manche Einstellungen liegen woanders:
 

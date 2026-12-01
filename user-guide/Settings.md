@@ -18,11 +18,12 @@ Open "Settings" in the navigation bar. The page groups the settings into panels;
 | "AI Task: Chat Compression" | The model that summarizes a long chat, and what happens when a chat fills the context window | [Using the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#settings-of-chat-compression) |
 | "AI Task: Text Content Cleaner" | The model that cleans up web pages loaded with "Read content from web?" | [Assistants](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants) |
 | "AI Task: Security Audit for external Assistants" | The check of assistant plugins before you activate them | [Plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Plugins) |
+| "AI Task: Document Structure Analysis" and "AI Task: Filling Document Templates" | The models that analyze and fill your Word templates when you export into them, and what happens to fields they don't fill | [Document Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template) |
 | "Data Backup & Restore" | Back up all your data, or restore it | [Backup and Restore](https://github.com/MindWorkAI/AI-Studio/wiki/Backup-and-Restore) |
 
 The panels marked beta appear once you switch on the data sources; see [[What AI Studio Offers|What-AI-Studio-Offers]].
 
-The panels starting with "AI Task:" each set the model of a task which AI Studio hands to a model on its own: the data source selection, the retrieval context validation, the summary when compressing a chat, the text content cleaner, and the security audit. **Requires AI Studio v26.11.2 or newer:** they also set the minimum confidence of that model, and the empty entry of the model selection names the model AI Studio uses instead, such as "Use the model of the chat". Older versions call these panels "Agent: …", such as "Agent: Text Content Cleaner Options".
+The panels starting with "AI Task:" each set the model of a task which AI Studio hands to a model on its own: the data source selection, the retrieval context validation, the summary when compressing a chat, the text content cleaner, the security audit, and the analysis and filling of Word templates. **Requires AI Studio v26.11.2 or newer:** they also set the minimum confidence of that model, and the empty entry of the model selection names the model AI Studio uses instead, such as "Use the model of the chat". Older versions call these panels "Agent: …", such as "Agent: Text Content Cleaner Options".
 
 Some settings live elsewhere:
 

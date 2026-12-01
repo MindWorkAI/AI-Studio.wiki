@@ -15,16 +15,16 @@ Wherever you choose a template, "Manage your templates" opens this dialog as wel
 
 ## Exporting into a Word template
 
-Word templates serve the export of a chat answer, the export of a material of the [[BeyondFacts Lab (prototype)|Assistant-BeyondFacts-Lab]], and the result files of the [[Batch Processing|Assistant-Batch-Processing]] assistant.
+Word templates serve the export of a chat answer, of the result of an assistant, and of a material of the [[BeyondFacts Lab (prototype)|Assistant-BeyondFacts-Lab]], and the result files of the [[Batch Processing|Assistant-Batch-Processing]] assistant.
 
 1. Open the export menu of an answer, "Export AI response", and point at "Microsoft Word (.docx)".
 2. Choose one of your Word templates. "Export without template" writes the document with Pandoc instead; see [[Pandoc and File Formats|Pandoc-and-File-Formats]].
 3. Choose where to save the document.
+4. The AI fills the template, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template). A dialog shows how far it is, and "Cancel" stops the export.
 
-The document keeps the cover page of the template, together with what follows it up to the text, such as a table of document properties or a table of contents. The answer replaces the sample text of the template and takes its styles:
+The answer takes the styles of the template:
 
 - The headings take the heading styles of the template. The top heading level of the answer becomes the first level of the template, so that your chapters look and are numbered as in the template.
-- When the first page of the template has a title box, the heading the answer starts with goes into it.
 - Lists and tables take the list and table styles of the template.
 
 When you open the document, Word may ask whether to update its fields. Choose "Yes" to fill the table of contents.
@@ -32,6 +32,27 @@ When you open the document, Word may ask whether to update its fields. Choose "Y
 Some parts of an answer have no counterpart in a template: formulas stay in the notation of LaTeX, a picture is replaced by its description, and footnotes follow the text as a list. Without a template, Pandoc writes formulas as Word equations and footnotes at the foot of the page.
 
 An export into a template needs neither Pandoc nor Microsoft Word. Its text, without its pictures, has to fit into the memory of your computer: on a computer with 16 GB of memory, a template may take about 136 MB without its pictures, far more than usual templates do. Otherwise, AI Studio tells you before you choose where to save.
+
+## Filling a Word template
+
+The AI fills a Word template as you would fill it yourself:
+
+- It fills the fields of the template, such as the date, the recipient, and the subject of a letter: form fields, content controls, bookmarks, text boxes, or a table cell next to a label.
+- It puts the answer where the template expects text, such as the body of a letter or the chapters of a report. Everything around it stays as the template has it, such as the cover page, the sections, the headers and footers, and the logos.
+- It may leave out parts of the answer which don't belong into the document, such as a remark addressed to you, or a value it already wrote into a field.
+
+Before the first export into a template, the AI finds out what its fields and parts mean, which takes a moment longer. AI Studio keeps this analysis until the file of the template changes, so later exports go faster. If the AI misread a template, click "Analyze again" next to it in "Your Document Templates", and the next export analyzes it anew.
+
+Fields which the answer doesn't fill, such as the reference number of a letter, keep their sample text, marked in yellow, so that you find them quickly in Word. The marking also shows in print, until you edit these fields.
+
+When the AI can't fill the template, for example, because no model may see the answer, or the model gave no usable reply, AI Studio tells you why and writes the document without it: the answer replaces the sample text of the template, and when the first page has a title box, the heading the answer starts with goes into it. The [[Batch Processing|Assistant-Batch-Processing]] assistant fills each of its Word result files the same way; the table shows a note next to a file which the AI couldn't fill.
+
+In the [[Settings]], two panels set up this work:
+
+- "AI Task: Document Structure Analysis": the model which analyzes a template, and the minimum confidence it needs.
+- "AI Task: Filling Document Templates": with "Fill the places of Word templates?", you switch the filling off or on. You also choose the model which fills a template, the minimum confidence it needs, and with "Places the model did not fill" whether to "Mark the sample text in yellow", to "Keep the sample text", or to "Leave the field empty".
+
+Without a model of their own, both tasks use the model which wrote the answer, otherwise the default provider of the app. A model which may not see the answer, by its confidence or the rules of your chat or assistant, never fills the template.
 
 ## PowerPoint templates
 

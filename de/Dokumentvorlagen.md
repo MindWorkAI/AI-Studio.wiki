@@ -15,16 +15,16 @@ Wo immer Sie eine Vorlage auswählen, öffnet „Verwalten Sie Ihre Vorlagen“ 
 
 ## In eine Word-Vorlage exportieren
 
-Word-Vorlagen dienen dem Export einer Antwort im Chat, dem Export eines Materials im [[BeyondFacts Lab (Prototyp)|Assistent-BeyondFacts-Lab]] und den Ergebnisdateien des Assistenten [[Stapelverarbeitung|Assistent-Stapelverarbeitung]].
+Word-Vorlagen dienen dem Export einer Antwort im Chat, eines Ergebnisses eines Assistenten und eines Materials im [[BeyondFacts Lab (Prototyp)|Assistent-BeyondFacts-Lab]] sowie den Ergebnisdateien des Assistenten [[Stapelverarbeitung|Assistent-Stapelverarbeitung]].
 
 1. Öffnen Sie das Exportmenü einer Antwort, „KI-Antwort exportieren“, und zeigen Sie auf „Microsoft Word (.docx)“.
 2. Wählen Sie eine Ihrer Word-Vorlagen. „Ohne Vorlage exportieren“ lässt stattdessen Pandoc das Dokument schreiben; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]].
 3. Wählen Sie, wo Sie das Dokument speichern.
+4. Die KI füllt die Vorlage aus, wie unter „Eine Word-Vorlage ausfüllen“ beschrieben. Ein Dialog zeigt, wie weit sie ist, und „Abbrechen“ beendet den Export.
 
-Das Dokument behält das Deckblatt der Vorlage, zusammen mit allem, was ihm bis zum Text folgt, etwa einer Tabelle mit Dokumenteigenschaften oder einem Inhaltsverzeichnis. Die Antwort ersetzt den Beispieltext der Vorlage und übernimmt ihre Formatvorlagen:
+Die Antwort übernimmt die Formatvorlagen der Vorlage:
 
 - Die Überschriften übernehmen die Überschriften-Formatvorlagen der Vorlage. Die oberste Überschriftenebene der Antwort wird zur ersten Ebene der Vorlage, sodass Ihre Kapitel aussehen und nummeriert sind wie in der Vorlage.
-- Hat die erste Seite der Vorlage ein Titelfeld, kommt die Überschrift, mit der die Antwort beginnt, hinein.
 - Listen und Tabellen übernehmen die Listen- und Tabellenformatvorlagen der Vorlage.
 
 Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktualisieren soll. Wählen Sie „Ja“, damit es das Inhaltsverzeichnis füllt.
@@ -32,6 +32,27 @@ Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktuali
 Manche Teile einer Antwort haben in einer Vorlage keine Entsprechung: Formeln bleiben in der Schreibweise von LaTeX, ein Bild wird durch seine Beschreibung ersetzt, und Fußnoten folgen dem Text als Liste. Ohne Vorlage schreibt Pandoc Formeln als Word-Formeln und Fußnoten an den Fuß der Seite.
 
 Ein Export in eine Vorlage braucht weder Pandoc noch Microsoft Word. Ihr Text ohne ihre Bilder muss in den Arbeitsspeicher Ihres Computers passen: Auf einem Computer mit 16 GB Arbeitsspeicher darf eine Vorlage ohne ihre Bilder etwa 136 MB belegen, weit mehr, als übliche Vorlagen belegen. Andernfalls sagt AI Studio Ihnen das, bevor Sie wählen, wo Sie speichern.
+
+## Eine Word-Vorlage ausfüllen
+
+Die KI füllt eine Word-Vorlage so aus, wie Sie es selbst tun würden:
+
+- Sie füllt die Platzhalter der Vorlage, etwa Datum, Empfänger und Betreff eines Briefs: Formularfelder, Inhaltssteuerelemente, Textmarken, Textfelder oder eine Tabellenzelle neben einer Beschriftung.
+- Sie setzt die Antwort dort ein, wo die Vorlage Text erwartet, etwa in den Text eines Briefs oder die Kapitel eines Berichts. Alles darum herum bleibt, wie die Vorlage es vorgibt, etwa das Deckblatt, die Abschnitte, die Kopf- und Fußzeilen und die Logos.
+- Sie kann Teile der Antwort weglassen, die nicht ins Dokument gehören, etwa eine Bemerkung an Sie oder einen Wert, den sie schon in einen Platzhalter geschrieben hat.
+
+Vor dem ersten Export in eine Vorlage ermittelt die KI, wofür deren Platzhalter und Teile stehen; das dauert einen Moment länger. AI Studio behält diese Analyse, bis sich die Datei der Vorlage ändert, sodass spätere Exporte schneller gehen. Hat die KI eine Vorlage falsch verstanden, klicken Sie in „Ihre Dokumentvorlagen“ daneben auf „Erneut analysieren“, und der nächste Export analysiert sie neu.
+
+Platzhalter, für die die Antwort keinen Wert liefert, etwa das Aktenzeichen eines Briefs, behalten ihren Beispieltext, gelb markiert, sodass Sie sie in Word schnell finden. Die Markierung erscheint auch im Ausdruck, bis Sie diese Platzhalter bearbeiten.
+
+Kann die KI die Vorlage nicht ausfüllen, etwa weil kein Modell die Antwort sehen darf oder das Modell keine brauchbare Antwort gab, sagt AI Studio Ihnen, warum, und schreibt das Dokument ohne sie: Die Antwort ersetzt den Beispieltext der Vorlage, und hat die erste Seite ein Titelfeld, kommt die Überschrift, mit der die Antwort beginnt, hinein. Der Assistent [[Stapelverarbeitung|Assistent-Stapelverarbeitung]] füllt jede seiner Word-Ergebnisdateien genauso aus; die Tabelle zeigt einen Hinweis neben einer Datei, die die KI nicht ausfüllen konnte.
+
+In den [[Einstellungen]] richten zwei Bereiche diese Arbeit ein:
+
+- „KI-Aufgabe: Analyse der Dokumentstruktur“: das Modell, das eine Vorlage analysiert, und das Mindestvertrauen, das es braucht.
+- „KI-Aufgabe: Dokumentvorlagen ausfüllen“: Mit „Platzhalter in Word-Vorlagen ausfüllen?“ schalten Sie das Ausfüllen aus oder ein. Außerdem wählen Sie das Modell, das eine Vorlage ausfüllt, das Mindestvertrauen, das es braucht, und mit „Platzhalter, die das Modell nicht ausgefüllt hat“, ob Sie den „Beispieltext gelb markieren“, den „Beispieltext behalten“ oder den „Platzhalter leer lassen“ möchten.
+
+Ohne eigenes Modell verwenden beide Aufgaben das Modell, das die Antwort geschrieben hat, sonst den Standardanbieter der App. Ein Modell, das die Antwort nicht sehen darf, wegen seines Vertrauens oder der Regeln Ihres Chats oder Assistenten, füllt die Vorlage nie aus.
 
 ## PowerPoint-Vorlagen
 
