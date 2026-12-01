@@ -24,8 +24,9 @@ Word-Vorlagen dienen dem Export einer Antwort im Chat, eines Ergebnisses eines A
 
 Die Antwort übernimmt die Formatvorlagen der Vorlage:
 
-- Die Überschriften übernehmen die Überschriften-Formatvorlagen der Vorlage. Die oberste Überschriftenebene der Antwort wird zur ersten Ebene der Vorlage, sodass Ihre Kapitel aussehen und nummeriert sind wie in der Vorlage.
+- Die Überschriften übernehmen die Überschriften-Formatvorlagen der Vorlage. Die oberste Überschriftenebene der Antwort wird zur ersten Ebene der Vorlage, sodass Ihre Kapitel aussehen und nummeriert sind wie in der Vorlage. Nummeriert die Vorlage ihre Überschriften und die Antwort ebenfalls, etwa „1. Einleitung“, entfällt die Nummer der Antwort, sodass keine Überschrift zwei Nummern zeigt.
 - Listen und Tabellen übernehmen die Listen- und Tabellenformatvorlagen der Vorlage.
+- Linien, die die Antwort zwischen ihre Teile setzt, entfallen, da eine Vorlage ihren Text mit ihren Überschriften gliedert.
 
 Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktualisieren soll. Wählen Sie „Ja“, damit es das Inhaltsverzeichnis füllt.
 
@@ -40,6 +41,7 @@ Die KI füllt eine Word-Vorlage so aus, wie Sie es selbst tun würden:
 - Sie füllt die Platzhalter der Vorlage, etwa Datum, Empfänger und Betreff eines Briefs: Formularfelder, Inhaltssteuerelemente, Textmarken, Textfelder oder eine Tabellenzelle neben einer Beschriftung.
 - Sie setzt die Antwort dort ein, wo die Vorlage Text erwartet, etwa in den Text eines Briefs oder die Kapitel eines Berichts. Alles darum herum bleibt, wie die Vorlage es vorgibt, etwa das Deckblatt, die Abschnitte, die Kopf- und Fußzeilen und die Logos.
 - Sie kann Teile der Antwort weglassen, die nicht ins Dokument gehören, etwa eine Bemerkung an Sie oder einen Wert, den sie schon in einen Platzhalter geschrieben hat.
+- Sie darf Teile der Antwort in die Form bringen, die die Vorlage erwartet, etwa eine Tabelle auf die Platzhalter der Vorlage verteilen oder eine fette Zeile in eine Überschrift umwandeln. Sie ändert nur die Form und behält jede Aussage, jeden Namen, jede Zahl und jedes Datum bei. Alles andere übernimmt sie wörtlich.
 
 Vor dem ersten Export in eine Vorlage ermittelt die KI, wofür deren Platzhalter und Teile stehen; das dauert einen Moment länger. AI Studio behält diese Analyse, bis sich die Datei der Vorlage ändert, sodass spätere Exporte schneller gehen. Hat die KI eine Vorlage falsch verstanden, klicken Sie in „Ihre Dokumentvorlagen“ daneben auf „Erneut analysieren“, und der nächste Export analysiert sie neu.
 
@@ -50,7 +52,7 @@ Kann die KI die Vorlage nicht ausfüllen, etwa weil kein Modell die Antwort sehe
 In den [[Einstellungen]] richten zwei Bereiche diese Arbeit ein:
 
 - „KI-Aufgabe: Analyse der Dokumentstruktur“: das Modell, das eine Vorlage analysiert, und das Mindestvertrauen, das es braucht.
-- „KI-Aufgabe: Dokumentvorlagen ausfüllen“: Mit „Platzhalter in Word-Vorlagen ausfüllen?“ schalten Sie das Ausfüllen aus oder ein. Außerdem wählen Sie das Modell, das eine Vorlage ausfüllt, das Mindestvertrauen, das es braucht, und mit „Platzhalter, die das Modell nicht ausgefüllt hat“, ob Sie den „Beispieltext gelb markieren“, den „Beispieltext behalten“ oder den „Platzhalter leer lassen“ möchten.
+- „KI-Aufgabe: Dokumentvorlagen ausfüllen“: Mit „Platzhalter in Word-Vorlagen ausfüllen?“ schalten Sie das Ausfüllen aus oder ein. Mit „Inhalt an die Vorlage anpassen?“ legen Sie fest, ob das Modell Teile der Antwort in die Form der Vorlage bringen darf oder die Antwort wörtlich übernimmt. Außerdem wählen Sie das Modell, das eine Vorlage ausfüllt, das Mindestvertrauen, das es braucht, und mit „Platzhalter, die das Modell nicht ausgefüllt hat“, ob Sie den „Beispieltext gelb markieren“, den „Beispieltext behalten“ oder den „Platzhalter leer lassen“ möchten.
 
 Ohne eigenes Modell verwenden beide Aufgaben das Modell, das im Chat oder Assistenten ausgewählt ist, aus dem Sie exportieren, sonst den Standardanbieter der App. Soll also ein anderes Modell eine Vorlage ausfüllen, wählen Sie es vor dem Export im Chat aus. Ein Modell, das die Antwort nicht sehen darf, wegen seines Vertrauens oder der Regeln Ihres Chats oder Assistenten, füllt die Vorlage nie aus.
 

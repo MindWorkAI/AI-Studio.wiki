@@ -116,13 +116,14 @@ Each setting is locked unless you add `.AllowUserOverride`; then it is only a de
 **Requires AI Studio v26.11.2 or newer.** When users export content into a Word template, such as an answer of the chat or the result of an assistant, two AI tasks fill it, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template):
 
 - **The analysis** runs once per template file. It gets an outline of the template, such as its fields, their labels, and the beginnings of its paragraphs, but no content of the users, and finds out what the fields and parts mean. AI Studio keeps the result in the data folder until the file changes; a backup leaves it out.
-- **The filling** runs with each export. It gets the content to export and the result of the analysis, and tells AI Studio which values go into which fields and where the content goes. It keeps to the restrictions of the chat or assistant the content comes from, such as the confidence its data sources require: a provider which may not see the content never fills a template.
+- **The filling** runs with each export. It gets the content to export and the result of the analysis, and tells AI Studio which values go into which fields and where the content goes. It may write parts of the content anew where they don't fit the template as they are, unless `AdaptContent` forbids it. It keeps to the restrictions of the chat or assistant the content comes from, such as the confidence its data sources require: a provider which may not see the content never fills a template.
 - **Without a usable result,** for example, when no provider qualifies or a small model answers with broken JSON, the export writes the content in place of the sample text of the template and tells the user why.
 
 | Setting | Values | Default |
 |---|---|---|
 | `DataDocumentTemplateFilling.IsEnabled` | `true` fills Word templates; `false` only replaces the sample text of the template with the content | `true` |
 | `DataDocumentTemplateFilling.UnfilledFields` | `CLEAR`, `KEEP_SAMPLE`, or `HIGHLIGHT_SAMPLE`: whether a field which the AI didn't fill becomes empty, keeps its sample text, or keeps it marked in yellow | `HIGHLIGHT_SAMPLE` |
+| `DataDocumentTemplateFilling.AdaptContent` | `true` lets the AI bring parts of the content into the form of the template, such as split a table into the fields of the template, without changing what they say; `false` takes the content over word for word | `true` |
 | `DataDocumentStructureAnalysis.PreselectedProvider`, `DataDocumentTemplateFilling.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`; empty for the provider selected in the chat or assistant of the content | Empty |
 | `DataDocumentStructureAnalysis.MinimumProviderConfidence`, `DataDocumentTemplateFilling.MinimumProviderConfidence` | A confidence level, which applies to every provider of the task | `NONE` |
 

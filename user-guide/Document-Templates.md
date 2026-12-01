@@ -24,8 +24,9 @@ Word templates serve the export of a chat answer, of the result of an assistant,
 
 The answer takes the styles of the template:
 
-- The headings take the heading styles of the template. The top heading level of the answer becomes the first level of the template, so that your chapters look and are numbered as in the template.
+- The headings take the heading styles of the template. The top heading level of the answer becomes the first level of the template, so that your chapters look and are numbered as in the template. When the template numbers its headings and the answer numbers them as well, such as "1. Introduction", the number of the answer goes, so that no heading shows two numbers.
 - Lists and tables take the list and table styles of the template.
+- Lines which the answer draws between its parts go, since a template divides its text by its headings.
 
 When you open the document, Word may ask whether to update its fields. Choose "Yes" to fill the table of contents.
 
@@ -40,6 +41,7 @@ The AI fills a Word template as you would fill it yourself:
 - It fills the fields of the template, such as the date, the recipient, and the subject of a letter: form fields, content controls, bookmarks, text boxes, or a table cell next to a label.
 - It puts the answer where the template expects text, such as the body of a letter or the chapters of a report. Everything around it stays as the template has it, such as the cover page, the sections, the headers and footers, and the logos.
 - It may leave out parts of the answer which don't belong into the document, such as a remark addressed to you, or a value it already wrote into a field.
+- It may bring parts of the answer into the form the template expects, such as split a table into the fields of the template, or turn a bold line into a heading. It changes only the form and keeps every statement, name, number, and date. Everything else it takes over word for word.
 
 Before the first export into a template, the AI finds out what its fields and parts mean, which takes a moment longer. AI Studio keeps this analysis until the file of the template changes, so later exports go faster. If the AI misread a template, click "Analyze again" next to it in "Your Document Templates", and the next export analyzes it anew.
 
@@ -50,7 +52,7 @@ When the AI can't fill the template, for example, because no model may see the a
 In the [[Settings]], two panels set up this work:
 
 - "AI Task: Document Structure Analysis": the model which analyzes a template, and the minimum confidence it needs.
-- "AI Task: Filling Document Templates": with "Fill the places of Word templates?", you switch the filling off or on. You also choose the model which fills a template, the minimum confidence it needs, and with "Places the model did not fill" whether to "Mark the sample text in yellow", to "Keep the sample text", or to "Leave the field empty".
+- "AI Task: Filling Document Templates": with "Fill the places of Word templates?", you switch the filling off or on. With "Adapt the content to the template?", you decide whether the model may bring parts of the answer into the form of the template, or takes the answer over word for word. You also choose the model which fills a template, the minimum confidence it needs, and with "Places the model did not fill" whether to "Mark the sample text in yellow", to "Keep the sample text", or to "Leave the field empty".
 
 Without a model of their own, both tasks use the model selected in the chat or assistant you export from, otherwise the default provider of the app. So to have another model fill a template, select it in the chat before you export. A model which may not see the answer, by its confidence or the rules of your chat or assistant, never fills the template.
 
