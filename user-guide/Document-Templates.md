@@ -52,7 +52,7 @@ In the [[Settings]], two panels set up this work:
 - "AI Task: Document Structure Analysis": the model which analyzes a template, and the minimum confidence it needs.
 - "AI Task: Filling Document Templates": with "Fill the places of Word templates?", you switch the filling off or on. You also choose the model which fills a template, the minimum confidence it needs, and with "Places the model did not fill" whether to "Mark the sample text in yellow", to "Keep the sample text", or to "Leave the field empty".
 
-Without a model of their own, both tasks use the model which wrote the answer, otherwise the default provider of the app. A model which may not see the answer, by its confidence or the rules of your chat or assistant, never fills the template.
+Without a model of their own, both tasks use the model selected in the chat or assistant you export from, otherwise the default provider of the app. So to have another model fill a template, select it in the chat before you export. A model which may not see the answer, by its confidence or the rules of your chat or assistant, never fills the template.
 
 ## PowerPoint templates
 

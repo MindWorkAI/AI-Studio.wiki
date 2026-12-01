@@ -52,7 +52,7 @@ In den [[Einstellungen]] richten zwei Bereiche diese Arbeit ein:
 - „KI-Aufgabe: Analyse der Dokumentstruktur“: das Modell, das eine Vorlage analysiert, und das Mindestvertrauen, das es braucht.
 - „KI-Aufgabe: Dokumentvorlagen ausfüllen“: Mit „Platzhalter in Word-Vorlagen ausfüllen?“ schalten Sie das Ausfüllen aus oder ein. Außerdem wählen Sie das Modell, das eine Vorlage ausfüllt, das Mindestvertrauen, das es braucht, und mit „Platzhalter, die das Modell nicht ausgefüllt hat“, ob Sie den „Beispieltext gelb markieren“, den „Beispieltext behalten“ oder den „Platzhalter leer lassen“ möchten.
 
-Ohne eigenes Modell verwenden beide Aufgaben das Modell, das die Antwort geschrieben hat, sonst den Standardanbieter der App. Ein Modell, das die Antwort nicht sehen darf, wegen seines Vertrauens oder der Regeln Ihres Chats oder Assistenten, füllt die Vorlage nie aus.
+Ohne eigenes Modell verwenden beide Aufgaben das Modell, das im Chat oder Assistenten ausgewählt ist, aus dem Sie exportieren, sonst den Standardanbieter der App. Soll also ein anderes Modell eine Vorlage ausfüllen, wählen Sie es vor dem Export im Chat aus. Ein Modell, das die Antwort nicht sehen darf, wegen seines Vertrauens oder der Regeln Ihres Chats oder Assistenten, füllt die Vorlage nie aus.
 
 ## PowerPoint-Vorlagen
 

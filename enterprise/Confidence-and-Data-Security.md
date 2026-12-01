@@ -79,7 +79,7 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 | Analysis of document templates | `DataDocumentStructureAnalysis.PreselectedProvider`, `DataDocumentStructureAnalysis.MinimumProviderConfidence` | Always |
 | Filling of document templates | `DataDocumentTemplateFilling.PreselectedProvider`, `DataDocumentTemplateFilling.MinimumProviderConfidence` | Always |
 
-- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection, the retrieval context validation, and chat compression the provider of the chat, both tasks of document templates the provider which wrote the content to export, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner, both tasks of classic RAG, and both tasks of document templates use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
+- **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection, the retrieval context validation, and chat compression the provider of the chat, both tasks of document templates the provider selected in the chat or assistant of the content to export, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner, both tasks of classic RAG, and both tasks of document templates use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
 - **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them. Chat compression is the exception: the provider of the chat saw the whole chat already, so the minimum of chat compression never keeps it from writing the summary.
 - Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.11.2, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
 
@@ -123,7 +123,7 @@ Each setting is locked unless you add `.AllowUserOverride`; then it is only a de
 |---|---|---|
 | `DataDocumentTemplateFilling.IsEnabled` | `true` fills Word templates; `false` only replaces the sample text of the template with the content | `true` |
 | `DataDocumentTemplateFilling.UnfilledFields` | `CLEAR`, `KEEP_SAMPLE`, or `HIGHLIGHT_SAMPLE`: whether a field which the AI didn't fill becomes empty, keeps its sample text, or keeps it marked in yellow | `HIGHLIGHT_SAMPLE` |
-| `DataDocumentStructureAnalysis.PreselectedProvider`, `DataDocumentTemplateFilling.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`; empty for the provider which wrote the content | Empty |
+| `DataDocumentStructureAnalysis.PreselectedProvider`, `DataDocumentTemplateFilling.PreselectedProvider` | The ID of a provider from `CONFIG["LLM_PROVIDERS"]`; empty for the provider selected in the chat or assistant of the content | Empty |
 | `DataDocumentStructureAnalysis.MinimumProviderConfidence`, `DataDocumentTemplateFilling.MinimumProviderConfidence` | A confidence level, which applies to every provider of the task | `NONE` |
 
 ```lua
