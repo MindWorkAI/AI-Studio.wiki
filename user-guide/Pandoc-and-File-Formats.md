@@ -46,13 +46,13 @@ Each answer of the AI has an export icon, "Export AI response"; in assistants, i
 
 | Format | Needs Pandoc |
 |---|---|
-| Microsoft Word (.docx) | yes, except into a format template |
+| Microsoft Word (.docx) | yes, except into a document template |
 | OpenDocument Text (.odt), e.g. LibreOffice | yes |
 | LaTeX (.tex) | yes |
 | Markdown (.md) | no |
 | Webpage (.html) | yes |
 
-Microsoft Word has a menu of its own: it lists your Word templates, and "Export without template" writes the document with Pandoc. An export into a template needs no Pandoc; see [[Format Templates|Format-Templates]]. **Requires AI Studio v26.11.2 or newer.**
+Microsoft Word has a menu of its own: it lists your Word templates, and "Export without template" writes the document with Pandoc. An export into a template needs no Pandoc; see [[Document Templates|Document-Templates]]. **Requires AI Studio v26.11.2 or newer.**
 
 When the answer contains code blocks or tables, you can also save each of them on its own, tables as CSV or TSV. These need no Pandoc.
 

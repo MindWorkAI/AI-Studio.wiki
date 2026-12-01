@@ -13,7 +13,7 @@ Open "Settings" in the navigation bar. The page groups the settings into panels;
 | "App Options" | Language, look, updates, defaults, and more; see below | |
 | "Tool Settings" | Which tools exist, their settings, and their minimum confidence | [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat) |
 | "Configure Data Sources" (beta) | Your files, folders, and ERI servers as data sources | [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources) |
-| "Configure Format Templates" | Your Word and PowerPoint templates for exports and slides | [Format Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Format-Templates) |
+| "Configure Document Templates" | Your Word and PowerPoint templates for exports and slides | [Document Templates](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates) |
 | "AI Task: Data Source Selection" (beta) and "AI Task: Retrieval Context Validation" (beta) | The models that choose data sources and check what they found | [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources) |
 | "AI Task: Chat Compression" | The model that summarizes a long chat, and what happens when a chat fills the context window | [Using the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#settings-of-chat-compression) |
 | "AI Task: Text Content Cleaner" | The model that cleans up web pages loaded with "Read content from web?" | [Assistants](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants) |

@@ -20,7 +20,7 @@ With a free prompt or a file, "Tools for this batch run" lets the AI use tools f
 
 ## Output
 
-- "One file per document": each answer is stored as a file named after its document, for example, `report_result.md` for `report.pdf`. Choose the "File format": Markdown, or Word, OpenDocument, LaTeX, or HTML, which need Pandoc; see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. For Word, "Template" offers your Word templates; see [[Format Templates|Format-Templates]]. With a template, the result files take its design, and AI Studio writes them without Pandoc. **Requires AI Studio v26.11.2 or newer.**
+- "One file per document": each answer is stored as a file named after its document, for example, `report_result.md` for `report.pdf`. Choose the "File format": Markdown, or Word, OpenDocument, LaTeX, or HTML, which need Pandoc; see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. For Word, "Template" offers your Word templates; see [[Document Templates|Document-Templates]]. With a template, the result files take its design, and AI Studio writes them without Pandoc. **Requires AI Studio v26.11.2 or newer.**
 - "One CSV results table, where each answer becomes one row": one table with the file name and the answer of each document. You can name the table and the column, and choose the "Column separator". With this mode, ask the AI for short answers.
 
 By default, AI Studio writes the results into the subfolder `ai-results` of your input folder. Choose another one under "Output folder (optional)".
