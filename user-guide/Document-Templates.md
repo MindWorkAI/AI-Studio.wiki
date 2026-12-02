@@ -20,7 +20,7 @@ Word templates serve the export of a chat answer, of the result of an assistant,
 1. Open the export menu of an answer, "Export AI response", and point at "Microsoft Word (.docx)".
 2. Choose one of your Word templates. "Export without template" writes the document with Pandoc instead; see [[Pandoc and File Formats|Pandoc-and-File-Formats]].
 3. Choose where to save the document.
-4. The AI fills the template, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template). A dialog shows how far it is, and "Cancel" stops the export.
+4. The AI fills the template, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template). A notification at the bottom left shows how far it is. Meanwhile, you can go on in another chat or assistant, and "Cancel" in the notification stops the export.
 
 The answer takes the styles of the template:
 
@@ -40,6 +40,7 @@ The AI fills a Word template as you would fill it yourself:
 
 - It fills the fields of the template, such as the date, the recipient, and the subject of a letter: form fields, content controls, bookmarks, text boxes, or a table cell next to a label.
 - It puts the answer where the template expects text, such as the body of a letter or the chapters of a report. Everything around it stays as the template has it, such as the cover page, the sections, the headers and footers, and the logos.
+- It fills a table whose rows show samples, such as entries with notes beside them, row by row: the rows at its top which name the columns stay, and the sample rows go. When the page runs in columns and such a table is wider than the widest of them, its section runs in a single column, so that the table isn't cut off.
 - It may leave out parts of the answer which don't belong into the document, such as a remark addressed to you, or a value it already wrote into a field.
 - It may bring parts of the answer into the form the template expects, such as split a table into the fields of the template, or turn a bold line into a heading. It changes only the form and keeps every statement, name, number, and date. Everything else it takes over word for word.
 

@@ -20,7 +20,7 @@ Word-Vorlagen dienen dem Export einer Antwort im Chat, eines Ergebnisses eines A
 1. Öffnen Sie das Exportmenü einer Antwort, „KI-Antwort exportieren“, und zeigen Sie auf „Microsoft Word (.docx)“.
 2. Wählen Sie eine Ihrer Word-Vorlagen. „Ohne Vorlage exportieren“ lässt stattdessen Pandoc das Dokument schreiben; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]].
 3. Wählen Sie, wo Sie das Dokument speichern.
-4. Die KI füllt die Vorlage aus, wie unter „Eine Word-Vorlage ausfüllen“ beschrieben. Ein Dialog zeigt, wie weit sie ist, und „Abbrechen“ beendet den Export.
+4. Die KI füllt die Vorlage aus, wie unter „Eine Word-Vorlage ausfüllen“ beschrieben. Eine Meldung unten links zeigt, wie weit sie ist. Derweil können Sie in einem anderen Chat oder Assistenten weiterarbeiten, und „Abbrechen“ in der Meldung beendet den Export.
 
 Die Antwort übernimmt die Formatvorlagen der Vorlage:
 
@@ -40,6 +40,7 @@ Die KI füllt eine Word-Vorlage so aus, wie Sie es selbst tun würden:
 
 - Sie füllt die Platzhalter der Vorlage, etwa Datum, Empfänger und Betreff eines Briefs: Formularfelder, Inhaltssteuerelemente, Textmarken, Textfelder oder eine Tabellenzelle neben einer Beschriftung.
 - Sie setzt die Antwort dort ein, wo die Vorlage Text erwartet, etwa in den Text eines Briefs oder die Kapitel eines Berichts. Alles darum herum bleibt, wie die Vorlage es vorgibt, etwa das Deckblatt, die Abschnitte, die Kopf- und Fußzeilen und die Logos.
+- Eine Tabelle, deren Zeilen Beispiele zeigen, etwa Einträge mit Hinweisen daneben, füllt sie Zeile für Zeile: Die Zeilen oben, die die Spalten benennen, bleiben, die Beispielzeilen entfallen. Läuft die Seite in Spalten und ist eine solche Tabelle breiter als die breiteste davon, wird ihr Abschnitt einspaltig, damit die Tabelle nicht abgeschnitten wird.
 - Sie kann Teile der Antwort weglassen, die nicht ins Dokument gehören, etwa eine Bemerkung an Sie oder einen Wert, den sie schon in einen Platzhalter geschrieben hat.
 - Sie darf Teile der Antwort in die Form bringen, die die Vorlage erwartet, etwa eine Tabelle auf die Platzhalter der Vorlage verteilen oder eine fette Zeile in eine Überschrift umwandeln. Sie ändert nur die Form und behält jede Aussage, jeden Namen, jede Zahl und jedes Datum bei. Alles andere übernimmt sie wörtlich.
 
