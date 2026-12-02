@@ -28,7 +28,7 @@ Click "Add Provider" and fill in the dialog from top to bottom:
 
 Click "Add" to save the provider. To change it later, use "Edit"; the button then reads "Update".
 
-Hetzner moved its service to a new address on November 10, 2026. Since then, "Hetzner (Experimental)" works only with AI Studio v26.11.1 or newer. After the update, your Hetzner providers work again without any change.
+Hetzner ends its inference experiment on December 8, 2026. Until then, a key from the experiment still works, but only with the experimental models. For the models of Hetzner's Inference API, create an inference token in the [Hetzner Console](https://console.hetzner.com/): open a project and click "Inference" under "AI" on the left. Unlike the experiment, the Inference API costs money, which Hetzner bills by usage. Then edit your provider "Hetzner (Experimental)": enter the token as the "API Key", click "Load models", and choose one of the new models. **Requires AI Studio v26.11.1 or newer.**
 
 ## Expert settings
 

@@ -28,7 +28,7 @@ Klicken Sie auf „Anbieter hinzufügen“ und füllen Sie den Dialog von oben n
 
 Mit „Hinzufügen“ speichern Sie den Anbieter. Um ihn später zu ändern, nutzen Sie „Bearbeiten“; der Knopf heißt dann „Aktualisieren“.
 
-Hetzner hat seinen Dienst am 10. November 2026 unter eine neue Adresse verlegt. Seitdem funktioniert „Hetzner (Experimental)“ nur noch mit AI Studio v26.11.1 oder neuer. Nach dem Update funktionieren Ihre Hetzner-Anbieter wieder, ohne dass Sie etwas ändern müssen.
+Hetzner beendet sein Inferenz-Experiment am 8. Dezember 2026. Bis dahin funktioniert ein Schlüssel aus dem Experiment weiter, aber nur mit den experimentellen Modellen. Für die Modelle der Inference API von Hetzner legen Sie in der [Hetzner Console](https://console.hetzner.com/) ein Inference Token an: Öffnen Sie ein Projekt und klicken Sie links im Bereich „KI“ auf „Inference“. Anders als das Experiment kostet die Inference API Geld; Hetzner rechnet nach Nutzung ab. Bearbeiten Sie dann Ihren Anbieter „Hetzner (Experimental)“: Tragen Sie das Token als „API-Schlüssel“ ein, klicken Sie auf „Modelle laden“ und wählen Sie eines der neuen Modelle. **Erfordert AI Studio v26.11.1 oder neuer.**
 
 ## Experten-Einstellungen
 
