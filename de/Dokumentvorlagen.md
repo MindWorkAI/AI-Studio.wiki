@@ -28,7 +28,7 @@ Die Antwort übernimmt die Formatvorlagen der Vorlage:
 - Listen und Tabellen übernehmen die Listen- und Tabellenformatvorlagen der Vorlage.
 - Linien, die die Antwort zwischen ihre Teile setzt, entfallen, da eine Vorlage ihren Text mit ihren Überschriften gliedert.
 
-Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktualisieren soll. Wählen Sie „Ja“, damit es das Inhaltsverzeichnis füllt.
+Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktualisieren soll. Wählen Sie „Ja“, damit es das Inhaltsverzeichnis und die anderen Verzeichnisse des Dokuments füllt, etwa ein Abbildungsverzeichnis oder einen Index.
 
 Manche Teile einer Antwort haben in einer Vorlage keine Entsprechung: Formeln bleiben in der Schreibweise von LaTeX, ein Bild wird durch seine Beschreibung ersetzt, und Fußnoten folgen dem Text als Liste. Ohne Vorlage schreibt Pandoc Formeln als Word-Formeln und Fußnoten an den Fuß der Seite.
 
@@ -39,7 +39,7 @@ Ein Export in eine Vorlage braucht weder Pandoc noch Microsoft Word. Ihr Text oh
 Die KI füllt eine Word-Vorlage so aus, wie Sie es selbst tun würden:
 
 - Sie füllt die Platzhalter der Vorlage, etwa Datum, Empfänger und Betreff eines Briefs: Formularfelder, Inhaltssteuerelemente, Textmarken, Textfelder oder eine Tabellenzelle neben einer Beschriftung.
-- Sie setzt die Antwort dort ein, wo die Vorlage Text erwartet, etwa in den Text eines Briefs oder die Kapitel eines Berichts. Alles darum herum bleibt, wie die Vorlage es vorgibt, etwa das Deckblatt, die Abschnitte, die Kopf- und Fußzeilen und die Logos.
+- Sie setzt die Antwort dort ein, wo die Vorlage Text erwartet, etwa in den Text eines Briefs oder die Kapitel eines Berichts. Alles darum herum bleibt, wie die Vorlage es vorgibt, etwa das Deckblatt, die Abschnitte, die Kopf- und Fußzeilen und die Logos. Ebenso bleiben das Inhaltsverzeichnis und die anderen Verzeichnisse, die Word aus dem Dokument füllt, etwa ein Abbildungsverzeichnis oder ein Index: Sie behalten keine Einträge des Beispieltexts, und Word listet die der Antwort auf, sobald es die Felder aktualisiert.
 - Eine Tabelle, deren Zeilen Beispiele zeigen, etwa Einträge mit Hinweisen daneben, füllt sie Zeile für Zeile: Die Zeilen oben, die die Spalten benennen, bleiben, die Beispielzeilen entfallen. Die Beschriftungen über den Spalten und die Beispielzeilen zeigen der KI, was in welche Spalte gehört, etwa der Text eines Punkts in die eine und nur Hinweise oder Aufgaben in die andere; den Text übernimmt sie wörtlich. Geben Sie einer solchen Tabelle darum Beschriftungen oder Beispielzeilen, die zeigen, was jede Spalte aufnimmt. Läuft die Seite in Spalten und ist eine solche Tabelle breiter als die breiteste davon, wird ihr Abschnitt einspaltig, damit die Tabelle nicht abgeschnitten wird.
 - Sie kann Teile der Antwort weglassen, die nicht ins Dokument gehören, etwa eine Bemerkung an Sie oder einen Wert, den sie schon in einen Platzhalter geschrieben hat.
 - Sie darf Teile der Antwort in die Form bringen, die die Vorlage erwartet, etwa eine Tabelle auf die Platzhalter der Vorlage verteilen oder eine fette Zeile in eine Überschrift umwandeln. Sie ändert nur die Form und behält jede Aussage, jeden Namen, jede Zahl und jedes Datum bei. Alles andere übernimmt sie wörtlich.

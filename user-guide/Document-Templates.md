@@ -28,7 +28,7 @@ The answer takes the styles of the template:
 - Lists and tables take the list and table styles of the template.
 - Lines which the answer draws between its parts go, since a template divides its text by its headings.
 
-When you open the document, Word may ask whether to update its fields. Choose "Yes" to fill the table of contents.
+When you open the document, Word may ask whether to update its fields. Choose "Yes" to fill the table of contents and the other lists of the document, such as a list of figures or an index.
 
 Some parts of an answer have no counterpart in a template: formulas stay in the notation of LaTeX, a picture is replaced by its description, and footnotes follow the text as a list. Without a template, Pandoc writes formulas as Word equations and footnotes at the foot of the page.
 
@@ -39,7 +39,7 @@ An export into a template needs neither Pandoc nor Microsoft Word. Its text, wit
 The AI fills a Word template as you would fill it yourself:
 
 - It fills the fields of the template, such as the date, the recipient, and the subject of a letter: form fields, content controls, bookmarks, text boxes, or a table cell next to a label.
-- It puts the answer where the template expects text, such as the body of a letter or the chapters of a report. Everything around it stays as the template has it, such as the cover page, the sections, the headers and footers, and the logos.
+- It puts the answer where the template expects text, such as the body of a letter or the chapters of a report. Everything around it stays as the template has it, such as the cover page, the sections, the headers and footers, and the logos. So do the table of contents and the other lists which Word fills from the document, such as a list of figures or an index: they keep no entries of the sample text, and Word lists those of the answer once it updates the fields.
 - It fills a table whose rows show samples, such as entries with notes beside them, row by row: the rows at its top which name the columns stay, and the sample rows go. The labels above the columns and the sample rows tell the AI what goes into which column, e.g., the text of an item into one, and only notes or tasks into the other, and it takes the text over word for word. So give such a table labels or sample rows which show what each column takes. When the page runs in columns and such a table is wider than the widest of them, its section runs in a single column, so that the table isn't cut off.
 - It may leave out parts of the answer which don't belong into the document, such as a remark addressed to you, or a value it already wrote into a field.
 - It may bring parts of the answer into the form the template expects, such as split a table into the fields of the template, or turn a bold line into a heading. It changes only the form and keeps every statement, name, number, and date. Everything else it takes over word for word.
