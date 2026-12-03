@@ -46,6 +46,8 @@ Die KI füllt eine Word-Vorlage so aus, wie Sie es selbst tun würden:
 
 Vor dem ersten Export in eine Vorlage ermittelt die KI, wofür deren Platzhalter und Teile stehen; das dauert einen Moment länger. AI Studio behält diese Analyse, bis sich die Datei der Vorlage ändert, sodass spätere Exporte schneller gehen. Hat die KI eine Vorlage falsch verstanden, klicken Sie in „Ihre Dokumentvorlagen“ daneben auf „Erneut analysieren“, und der nächste Export analysiert sie neu.
 
+Eine Vorlage, die mit Platzhaltern von AI Studio wie `{{meeting.date}}` oder `{{content}}` vorbereitet ist, braucht keine Analyse: Ihre Platzhalter sagen der KI, was wohin gehört, und „Platzhalter prüfen“ daneben zeigt, welche AI Studio ausfüllt. Siehe [[Vorlagen-Platzhalter]].
+
 Platzhalter, für die die Antwort keinen Wert liefert, etwa das Aktenzeichen eines Briefs, behalten ihren Beispieltext, gelb markiert, sodass Sie sie in Word schnell finden. Die Markierung erscheint auch im Ausdruck, bis Sie diese Platzhalter bearbeiten.
 
 Kann die KI die Vorlage nicht ausfüllen, etwa weil kein Modell die Antwort sehen darf oder das Modell keine brauchbare Antwort gab, sagt AI Studio Ihnen, warum, und schreibt das Dokument ohne sie: Die Antwort ersetzt den Beispieltext der Vorlage, und hat die erste Seite ein Titelfeld, kommt die Überschrift, mit der die Antwort beginnt, hinein. Der Assistent [[Stapelverarbeitung|Assistent-Stapelverarbeitung]] füllt jede seiner Word-Ergebnisdateien genauso aus; die Tabelle zeigt einen Hinweis neben einer Datei, die die KI nicht ausfüllen konnte.
@@ -61,6 +63,8 @@ Ohne eigenes Modell verwenden beide Aufgaben das Modell, das im Chat oder Assist
 
 Der [[Folien-Assistent]] bietet Ihre PowerPoint-Vorlagen unter „PowerPoint-Vorlage“ an. Eine Vorlage, die Sie dort mit einer älteren Version gewählt haben, funktioniert weiter: AI Studio nimmt sie unter dem Namen ihrer Datei in Ihre Dokumentvorlagen auf.
 
+Platzhalter von AI Studio funktionieren auch in PowerPoint-Vorlagen, etwa `{{project.name}}` in einem Textfeld des Folienmasters; siehe [[Vorlagen-Platzhalter]].
+
 ## Bearbeiten, löschen und importieren
 
 In „Ihre Dokumentvorlagen“ hat jede Vorlage „Bearbeiten“ und „Löschen“. Löschen entfernt die Vorlage aus der Liste; die Datei bleibt, wo sie ist. Mit „Dokumentvorlage importieren“ fügen Sie eine Vorlage hinzu, die Ihnen jemand als Text weitergegeben hat. Ihre Datei muss von Ihrem Computer aus erreichbar sein, zum Beispiel auf einem Netzlaufwerk.
@@ -71,6 +75,7 @@ Ihre Organisation kann Ihnen Dokumentvorlagen bereitstellen. Sie zeigen ein Geb�
 
 ## Wie es weitergeht
 
+- [[Vorlagen-Platzhalter]]: Platzhalter wie `{{date}}`, die der KI sagen, was in Ihren Vorlagen wohin gehört.
 - [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]: alle Formate, in die Sie exportieren können.
 - [[Folien-Assistent]]: Folien im Design Ihrer PowerPoint-Vorlage.
 - [[Stapelverarbeitung|Assistent-Stapelverarbeitung]]: viele Word-Dateien auf einmal in Ihrer Vorlage.

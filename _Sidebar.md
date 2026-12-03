@@ -11,6 +11,7 @@
 - [[Profiles]]
 - [[Chat Templates|Chat-Templates]]
 - [[Document Templates|Document-Templates]]
+- [[Template Placeholders|Template-Placeholders]]
 - [[Pandoc and File Formats|Pandoc-and-File-Formats]]
 
 *Chat*

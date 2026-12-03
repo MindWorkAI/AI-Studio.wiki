@@ -34,6 +34,8 @@ Mit einer Vorlage speichert „PowerPoint-Datei erstellen“ die Folien als `.pp
 
 Das Modell sieht nicht, wie Ihre Layouts aussehen. Es kennt nur ihre Namen aus dem Folienmaster, die Lage ihrer Platzhalter und wie viel Text hineinpasst. Klare Namen wie „Kapitel“ oder „Inhalt mit Bild“ helfen ihm bei der Wahl; in PowerPoint benennen Sie ein Layout in der Folienmasteransicht um. Es nutzt nur Layouts mit Platz für einen Untertitel, Text, ein Bild oder eine Tabelle; Layouts wie „Nur Titel“ oder „Leer“ nutzt es also nicht. Platzhalter für Diagramme und Medien werden nicht unterstützt.
 
+Platzhalter von AI Studio in Ihrer Vorlage übernehmen ihre Werte aus Ihrem Text, etwa `{{project.name}}` in einem Textfeld des Folienmasters oder `{{date}}` in der Fußzeile. Ist der Hinweistext eines Platzhalters in einem Layout ein Platzhalter von AI Studio, etwa `{{minutes.decisions}}`, erfährt das Modell, wofür dieses Feld gedacht ist. Siehe [[Vorlagen-Platzhalter]]. **Erfordert AI Studio v26.11.2 oder neuer.**
+
 Sobald eine Vorlage geladen ist, bietet „Erweiterte Optionen“:
 
 - „Farbvariante“: wenn Ihre Vorlage ihre Layouts in mehreren Farben bietet, die Farbe der ganzen Präsentation.

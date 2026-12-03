@@ -46,6 +46,8 @@ The AI fills a Word template as you would fill it yourself:
 
 Before the first export into a template, the AI finds out what its fields and parts mean, which takes a moment longer. AI Studio keeps this analysis until the file of the template changes, so later exports go faster. If the AI misread a template, click "Analyze again" next to it in "Your Document Templates", and the next export analyzes it anew.
 
+A template prepared with placeholders of AI Studio, such as `{{meeting.date}}` or `{{content}}`, needs no analysis: its placeholders tell the AI what goes where, and "Check placeholders" next to it shows which ones AI Studio fills. See [[Template Placeholders|Template-Placeholders]].
+
 Fields which the answer doesn't fill, such as the reference number of a letter, keep their sample text, marked in yellow, so that you find them quickly in Word. The marking also shows in print, until you edit these fields.
 
 When the AI can't fill the template, for example, because no model may see the answer, or the model gave no usable reply, AI Studio tells you why and writes the document without it: the answer replaces the sample text of the template, and when the first page has a title box, the heading the answer starts with goes into it. The [[Batch Processing|Assistant-Batch-Processing]] assistant fills each of its Word result files the same way; the table shows a note next to a file which the AI couldn't fill.
@@ -61,6 +63,8 @@ Without a model of their own, both tasks use the model selected in the chat or a
 
 The [[Slide Assistant|Slide-Assistant]] offers your PowerPoint templates under "PowerPoint template". A template you chose there with an older version keeps working: AI Studio adds it to your document templates, named after its file.
 
+Placeholders of AI Studio work in PowerPoint templates as well, such as `{{project.name}}` in a text box of the slide master; see [[Template Placeholders|Template-Placeholders]].
+
 ## Editing, deleting, and importing
 
 In "Your Document Templates", each template has "Edit" and "Delete". Deleting a template removes it from the list; the file stays where it is. With "Import Document Template", you add a template that someone shared with you as text. Its file must be reachable from your computer, for example, on a network drive.
@@ -71,6 +75,7 @@ Your organization may provide document templates. They show a building icon. You
 
 ## Where to go next
 
+- [[Template Placeholders|Template-Placeholders]]: placeholders such as `{{date}}`, which tell the AI what goes where in your templates.
 - [[Pandoc and File Formats|Pandoc-and-File-Formats]]: all formats you can export to.
 - [[Slide Assistant|Slide-Assistant]]: slides in the design of your PowerPoint template.
 - [[Batch Processing|Assistant-Batch-Processing]]: many Word files in your template at once.

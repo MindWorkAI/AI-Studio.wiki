@@ -34,6 +34,8 @@ With a template, "Create PowerPoint file" saves the slides as a `.pptx` file. It
 
 The model doesn't see what your layouts look like. It knows only their names from the slide master, where their placeholders sit, and how much text fits into them. Clear names such as "Chapter" or "Content with picture" help it choose well; in PowerPoint, you rename a layout in the slide master view. It uses only layouts with room for a subtitle, text, a picture, or a table, so layouts such as "Title Only" or "Blank" aren't used. Chart and media placeholders aren't supported.
 
+Placeholders of AI Studio in your template take their values from your text, such as `{{project.name}}` in a text box of the slide master, or `{{date}}` in the footer. When the prompt text of a placeholder in a layout is a placeholder of AI Studio, such as `{{minutes.decisions}}`, the model learns what this field is meant for. See [[Template Placeholders|Template-Placeholders]]. **Requires AI Studio v26.11.2 or newer.**
+
 Once a template is loaded, "Advanced Options" offers:
 
 - "Color variant": when your template offers its layouts in several colors, the color of the whole presentation.

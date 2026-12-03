@@ -11,6 +11,7 @@
 - [[Profile]]
 - [[Chat-Vorlagen]]
 - [[Dokumentvorlagen]]
+- [[Vorlagen-Platzhalter]]
 - [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]
 
 *Chat*
