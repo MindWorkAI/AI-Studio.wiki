@@ -4,7 +4,7 @@ Deutsch: [[Vorlagen-Platzhalter]]
 
 ## Writing a placeholder
 
-A placeholder is a name between two pairs of braces: `{{date}}`, `{{recipient.address}}`, or `{{agendaItem.title}}`. You find all names at the end of this page and in the app: in "Settings", under "Configure Document Templates", the question mark next to the introduction shows the rules, the kinds of values, examples, and all placeholders, with a search field.
+A placeholder is a name between two pairs of braces: `{{date}}`, `{{recipient.address}}`, or `{{agendaItem.title}}`. You find all names at the end of this page and in the app: in "Settings", under "Configure Document Templates", the question mark next to the introduction shows the rules, the kinds of values, examples, and all placeholders, with a search field. A button next to each placeholder and each example copies it to the clipboard, so that you can paste it into your template.
 
 - Letter case doesn't matter, and spaces inside the braces are allowed: `{{ Meeting.Date }}` works as well.
 - The names are in English, also in a template in another language. They never change, so a prepared template keeps working with later versions.
@@ -24,14 +24,15 @@ Each placeholder has a kind, which says what kind of value it takes:
 | Content | Parts of the content, taken over word for word. The placeholder stands alone in its paragraph, its table cell, or its text box. |
 | Automatic | AI Studio makes it itself, without the AI, e.g., the table of contents of a Word document. |
 
-## What AI Studio does with a prepared template
+## Prepared and partly prepared templates
 
-A template with at least one placeholder which AI Studio can fill is prepared:
+The AI fills each placeholder with what your text says. A value goes into every place of its placeholder, such as the date of a meeting in the text and in a header. What happens to the rest of a Word template depends on whether its placeholders tell where your text goes:
 
-- AI Studio reads its placeholders and needs no analysis of the template, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template). So the first export goes as fast as every later one.
-- The AI fills each placeholder with what your text says. A value goes into every place of its placeholder, such as the date of a meeting in the text and in a header.
-- No text of a prepared Word template reaches a model, only the names of its placeholders and what they mean.
-- Everything without a placeholder stays as your template has it, form fields and content controls included.
+- **Prepared:** a placeholder of the kind Content, such as `{{content}}`, or the fields of a table row, such as `{{agendaItem.title}}`, tell where your text goes. AI Studio reads the placeholders and needs no analysis of the template, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template). So the first export goes as fast as every later one, and no text of the template reaches a model, only the names of its placeholders and what they mean. Everything without a placeholder stays as your template has it, form fields and content controls included.
+- **Partly prepared:** the placeholders take only details, such as the date, the author, or the version, while the main part of the template shows sample text, e.g., headings, lists, and tables. Then the AI analyzes the rest of the template once, as it does for a template without placeholders, and replaces its sample text with your text, while AI Studio fills the placeholders. Like the analysis of any template, it reads the text of the template.
+- **Not prepared:** a template without a placeholder which AI Studio can fill goes through the analysis as a whole.
+
+"Check placeholders" tells you whether a Word template is prepared or partly prepared, see [Checking a template](https://github.com/MindWorkAI/AI-Studio/wiki/Template-Placeholders#checking-a-template). A PowerPoint template is never analyzed: the Slide Assistant plans its slides for the layouts of the template.
 
 ## Placeholders in Word templates
 
@@ -39,10 +40,11 @@ Placeholders of the kinds Text, Lines, List, Date, Time, and Number work everywh
 
 - **Content:** a placeholder of the kind Content, such as `{{content}}` or `{{minutes.decisions}}`, stands alone in a paragraph of the text of the document, of a table cell there, or of a text box there, since the parts of your text take its place: paragraphs, lists, and tables. It can't stand in a header or a footer, and each one takes the content only once in a template. A text box keeps its size and hides what doesn't fit, so give it short parts, such as a summary, or have Word resize it to fit its text.
 - **Table of contents:** `{{toc}}`, alone in a paragraph of the text, but not in a text box, becomes a table of contents. When you open the document, Word may ask whether to update its fields; choose "Yes" to fill it.
+- **Chapter and section:** `{{chapter.title}}` and `{{section.title}}` show the heading of the current chapter and section, e.g., in the header of a novel or a report. They work wherever values work, but not in a table row which repeats. AI Studio inserts them as fields, and Word shows on every page the heading of the chapter in which the page lies. The chapters are the top headings which follow the heading your text starts with, e.g., the `##` headings of a text with `# Title` and `## Chapter 1`; without such a heading at its start, they are the top headings of your text. The sections are the headings one level below the chapters. When your text has no heading of that level, the place stays empty. In the text of the document, rather than in a header or a footer, Word may ask on opening whether to update the fields; choose "Yes".
 - **Table rows:** the fields of a table row, marked "(table row)" in the tables below, such as `{{agendaItem.title}}` or `{{lineItem.amount}}`, stand together in one row of a table in the text of the document, not in a table inside another one. AI Studio repeats this row for each entry, with its formatting and its fixed text, such as "Responsible: `{{actionItem.responsible}}`". All other rows of the table stay, such as a header row or a row of totals. A field which an entry doesn't fill stays empty, and without any entry, the row goes. Each kind of entry, such as agenda items or tasks, takes one row, and a row holds the fields of one kind only.
 - **Places without a value:** a placeholder for which your text gives no value follows the setting "Places the model did not fill" of "AI Task: Filling Document Templates" in the [[Settings]]: "Mark the sample text in yellow" leaves the placeholder in the document, marked in yellow; "Keep the sample text" leaves it unmarked; "Leave the field empty" removes it.
 
-When the AI doesn't fill the template, because you switched "Fill the places of Word templates?" off, no model may see your text, or the model gave no usable reply, AI Studio still uses the placeholders: `{{content}}`, or else the first placeholder of the kind Content in the text, preferably one outside a text box, takes your whole text, `{{date}}` takes today's date, and `{{toc}}` becomes the table of contents. All other placeholders stay without a value, as the setting above says. A template without a placeholder of the kind Content gets your text in place of its sample text, like a template without placeholders.
+When the AI doesn't fill the template, because you switched "Fill the places of Word templates?" off, no model may see your text, or the model gave no usable reply, AI Studio still uses the placeholders: `{{content}}`, or else the first placeholder of the kind Content in the text, preferably one outside a text box, takes your whole text, `{{date}}` takes today's date, `{{toc}}` becomes the table of contents, and `{{chapter.title}}` and `{{section.title}}` show the headings of your text. All other placeholders stay without a value, as the setting above says. A template without a placeholder of the kind Content gets your text in place of its sample text, like a template without placeholders, and its placeholders, e.g., the date in a header, are filled in the same way.
 
 ## Placeholders in PowerPoint templates
 
@@ -52,7 +54,7 @@ The [[Slide Assistant|Slide-Assistant]] fills placeholders in three places:
 - in any text on the slides of your template which the presentation keeps, see "Slides of the template" in the Slide Assistant;
 - in the "(Optional) Footer" which you write in the Slide Assistant.
 
-Each placeholder takes one value for the whole presentation. When the prompt text of a placeholder in a slide layout, which PowerPoint shows until somebody types, is exactly one placeholder of AI Studio, such as `{{minutes.decisions}}`, the AI learns what this field of the layout is meant for. Fields of table rows and `{{toc}}` work only in Word.
+Each placeholder takes one value for the whole presentation. When the prompt text of a placeholder in a slide layout, which PowerPoint shows until somebody types, is exactly one placeholder of AI Studio, such as `{{minutes.decisions}}`, the AI learns what this field of the layout is meant for. Fields of table rows, `{{toc}}`, `{{chapter.title}}`, and `{{section.title}}` work only in Word.
 
 Slides are shown rather than filled in later, so a slide shows no placeholder for which your text gives no value: AI Studio removes it, and the assistant names the placeholders it removed.
 
@@ -60,7 +62,7 @@ Slides are shown rather than filled in later, so a slide shows no placeholder fo
 
 In "Your Document Templates", "Check placeholders" next to a Word or PowerPoint template shows what AI Studio finds in it, also for the templates of your organization:
 
-- "Placeholders which AI Studio fills", each with its kind.
+- "Placeholders which AI Studio fills", each with its kind and a button which copies it. For a Word template, a note below says whether its placeholders tell where your text goes, so that AI Studio needs no analysis, or whether the AI analyzes the rest of the template once, see [Prepared and partly prepared templates](https://github.com/MindWorkAI/AI-Studio/wiki/Template-Placeholders#prepared-and-partly-prepared-templates).
 - "Placeholders which AI Studio cannot fill", each with its place, such as "Header or footer" or "Slide 3", and the reason, such as a typing error in the name, or a placeholder of the kind Content in a header. These placeholders stay in the template as they are. Correct them in Word or PowerPoint, then check the template again.
 
 A placeholder counts only as plain text: when a link, a line break, a tracked change, or a field runs through it, the check reports it. Then delete the placeholder and type it anew.
@@ -135,7 +137,9 @@ The kind of each placeholder says what it takes, see [Writing a placeholder](htt
 | `{{keywords}}` | List | Keywords |
 | `{{notes}}` | Content | Notes and remarks |
 | `{{toc}}` | Automatic | Table of contents, which AI Studio inserts as a field of Word |
+| `{{chapter.title}}`, `{{section.title}}` | Automatic | Headings of the current chapter and section, e.g., in a header: Word shows them on every page |
 | `{{authors}}`, `{{reviewers}}`, `{{approvers}}` | List | Authors, reviewers, and the people who approve the document |
+| `{{creator}}` | Text | Person who prepared the document and answers for it, besides the other authors |
 | `{{distributionList}}`, `{{attachments}}` | List | Further recipients and attachments |
 | `{{references}}` | Content | List of references or sources |
 | `{{version}}`, `{{status}}` | Text | Version and status, e.g., draft |

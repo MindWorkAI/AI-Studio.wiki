@@ -4,7 +4,7 @@ English: [[Template Placeholders|Template-Placeholders]]
 
 ## Einen Platzhalter schreiben
 
-Ein Platzhalter ist ein Name zwischen zwei Paaren geschweifter Klammern: `{{date}}`, `{{recipient.address}}` oder `{{agendaItem.title}}`. Alle Namen finden Sie am Ende dieser Seite und in der App: In „Einstellungen“ unter „Dokumentvorlagen konfigurieren“ zeigt das Fragezeichen neben der Einleitung die Regeln, die Arten von Werten, Beispiele und alle Platzhalter, mit einem Suchfeld.
+Ein Platzhalter ist ein Name zwischen zwei Paaren geschweifter Klammern: `{{date}}`, `{{recipient.address}}` oder `{{agendaItem.title}}`. Alle Namen finden Sie am Ende dieser Seite und in der App: In „Einstellungen“ unter „Dokumentvorlagen konfigurieren“ zeigt das Fragezeichen neben der Einleitung die Regeln, die Arten von Werten, Beispiele und alle Platzhalter, mit einem Suchfeld. Ein Knopf neben jedem Platzhalter und jedem Beispiel kopiert ihn in die Zwischenablage, sodass Sie ihn in Ihre Vorlage einfügen können.
 
 - Groß- und Kleinschreibung spielt keine Rolle, und Leerzeichen innerhalb der Klammern sind erlaubt: `{{ Meeting.Date }}` funktioniert ebenso.
 - Die Namen sind englisch, auch in einer deutschen Vorlage. Sie ändern sich nie, sodass eine vorbereitete Vorlage auch mit späteren Versionen funktioniert.
@@ -24,14 +24,15 @@ Jeder Platzhalter hat eine Art, die sagt, welche Art von Wert er aufnimmt:
 | Inhalt | Teile des Inhalts, wörtlich übernommen. Der Platzhalter steht allein in seinem Absatz, seiner Tabellenzelle oder seinem Textfeld. |
 | Automatisch | AI Studio erzeugt den Wert selbst, ohne KI, z. B. das Inhaltsverzeichnis eines Word-Dokuments. |
 
-## Was AI Studio mit einer vorbereiteten Vorlage macht
+## Vorbereitete und teilweise vorbereitete Vorlagen
 
-Eine Vorlage mit mindestens einem Platzhalter, den AI Studio ausfüllen kann, ist vorbereitet:
+Die KI füllt jeden Platzhalter mit dem, was Ihr Text dazu sagt. Ein Wert kommt an jede Stelle seines Platzhalters, etwa das Datum einer Sitzung in den Text und in eine Kopfzeile. Was mit dem Rest einer Word-Vorlage geschieht, hängt davon ab, ob ihre Platzhalter sagen, wohin Ihr Text kommt:
 
-- AI Studio liest ihre Platzhalter und braucht keine Analyse der Vorlage, siehe [Eine Word-Vorlage ausfüllen](https://github.com/MindWorkAI/AI-Studio/wiki/Dokumentvorlagen#eine-word-vorlage-ausfüllen). Schon der erste Export geht darum so schnell wie jeder spätere.
-- Die KI füllt jeden Platzhalter mit dem, was Ihr Text dazu sagt. Ein Wert kommt an jede Stelle seines Platzhalters, etwa das Datum einer Sitzung in den Text und in eine Kopfzeile.
-- Kein Text einer vorbereiteten Word-Vorlage erreicht ein Modell, nur die Namen ihrer Platzhalter und ihre Bedeutung.
-- Alles ohne Platzhalter bleibt, wie Ihre Vorlage es vorgibt, auch Formularfelder und Inhaltssteuerelemente.
+- **Vorbereitet:** Ein Platzhalter der Art „Inhalt“ wie `{{content}}` oder die Felder einer Tabellenzeile wie `{{agendaItem.title}}` sagen, wohin Ihr Text kommt. AI Studio liest die Platzhalter und braucht keine Analyse der Vorlage, siehe [Eine Word-Vorlage ausfüllen](https://github.com/MindWorkAI/AI-Studio/wiki/Dokumentvorlagen#eine-word-vorlage-ausfüllen). Schon der erste Export geht darum so schnell wie jeder spätere, und kein Text der Vorlage erreicht ein Modell, nur die Namen ihrer Platzhalter und ihre Bedeutung. Alles ohne Platzhalter bleibt, wie Ihre Vorlage es vorgibt, auch Formularfelder und Inhaltssteuerelemente.
+- **Teilweise vorbereitet:** Die Platzhalter nehmen nur Angaben auf, etwa das Datum, den Autor oder die Version, während der Hauptteil der Vorlage Beispieltext zeigt, z. B. Überschriften, Listen und Tabellen. Dann analysiert die KI den Rest der Vorlage einmal, wie bei einer Vorlage ohne Platzhalter, und ersetzt ihren Beispieltext durch Ihren Text, während AI Studio die Platzhalter füllt. Wie jede Analyse einer Vorlage liest sie dabei den Text der Vorlage.
+- **Nicht vorbereitet:** Eine Vorlage ohne Platzhalter, den AI Studio ausfüllen kann, durchläuft die Analyse als Ganzes.
+
+„Platzhalter prüfen“ zeigt Ihnen, ob eine Word-Vorlage vorbereitet oder teilweise vorbereitet ist, siehe [Eine Vorlage prüfen](https://github.com/MindWorkAI/AI-Studio/wiki/Vorlagen-Platzhalter#eine-vorlage-prüfen). Eine PowerPoint-Vorlage wird nie analysiert: Der Folien-Assistent plant seine Folien für die Layouts der Vorlage.
 
 ## Platzhalter in Word-Vorlagen
 
@@ -39,10 +40,11 @@ Platzhalter der Arten „Text“, „Zeilen“, „Liste“, „Datum“, „Uhr
 
 - **Inhalt:** Ein Platzhalter der Art „Inhalt“, etwa `{{content}}` oder `{{minutes.decisions}}`, steht allein in einem Absatz des Texts des Dokuments, einer Tabellenzelle oder eines Textfelds darin, denn die Teile Ihres Texts treten an seine Stelle: Absätze, Listen und Tabellen. In einer Kopf- oder Fußzeile kann er nicht stehen, und jeder darf nur einmal in einer Vorlage stehen. Ein Textfeld behält seine Größe und verbirgt, was nicht hineinpasst. Geben Sie ihm daher kurze Teile, etwa eine Zusammenfassung, oder lassen Sie Word seine Größe an den Text anpassen.
 - **Inhaltsverzeichnis:** `{{toc}}`, allein in einem Absatz des Texts, aber nicht in einem Textfeld, wird ein Inhaltsverzeichnis. Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktualisieren soll; wählen Sie „Ja“, damit es das Verzeichnis füllt.
+- **Kapitel und Abschnitt:** `{{chapter.title}}` und `{{section.title}}` zeigen die Überschrift des aktuellen Kapitels und Abschnitts, etwa in der Kopfzeile eines Romans oder eines Berichts. Sie funktionieren überall, wo Werte funktionieren, aber nicht in einer Tabellenzeile, die sich wiederholt. AI Studio fügt sie als Felder ein, und Word zeigt auf jeder Seite die Überschrift des Kapitels, in dem die Seite liegt. Die Kapitel sind die obersten Überschriften nach der Überschrift, mit der Ihr Text beginnt, etwa die `##`-Überschriften eines Texts mit `# Titel` und `## Kapitel 1`; beginnt Ihr Text nicht mit einer Überschrift, sind es seine obersten Überschriften. Die Abschnitte sind die Überschriften eine Ebene unter den Kapiteln. Hat Ihr Text keine Überschrift dieser Ebene, bleibt die Stelle leer. Im Text des Dokuments, statt in einer Kopf- oder Fußzeile, fragt Word beim Öffnen womöglich, ob es die Felder aktualisieren soll; wählen Sie „Ja“.
 - **Tabellenzeilen:** Die Felder einer Tabellenzeile, in den Tabellen unten mit „(Tabellenzeile)“ markiert, etwa `{{agendaItem.title}}` oder `{{lineItem.amount}}`, stehen gemeinsam in einer Zeile einer Tabelle im Text des Dokuments, nicht in einer Tabelle innerhalb einer anderen. AI Studio wiederholt diese Zeile für jeden Eintrag, mitsamt ihrer Formatierung und ihrem festen Text, etwa „Verantwortlich: `{{actionItem.responsible}}`“. Alle anderen Zeilen der Tabelle bleiben, etwa eine Kopf- oder eine Summenzeile. Ein Feld, das ein Eintrag nicht füllt, bleibt leer, und ohne jeden Eintrag entfällt die Zeile. Jede Art von Eintrag, etwa Tagesordnungspunkte oder Aufgaben, bekommt eine Zeile, und eine Zeile enthält nur die Felder einer Art.
 - **Stellen ohne Wert:** Ein Platzhalter, für den Ihr Text keinen Wert liefert, folgt der Einstellung „Platzhalter, die das Modell nicht ausgefüllt hat“ in „KI-Aufgabe: Dokumentvorlagen ausfüllen“ in den [[Einstellungen]]: „Beispieltext gelb markieren“ lässt den Platzhalter gelb markiert im Dokument stehen, „Beispieltext behalten“ lässt ihn unmarkiert stehen, „Platzhalter leer lassen“ entfernt ihn.
 
-Füllt die KI die Vorlage nicht aus, weil Sie „Platzhalter in Word-Vorlagen ausfüllen?“ ausgeschaltet haben, kein Modell Ihren Text sehen darf oder das Modell keine brauchbare Antwort gab, nutzt AI Studio die Platzhalter trotzdem: `{{content}}`, sonst der erste Platzhalter der Art „Inhalt“ im Text, möglichst einer außerhalb eines Textfelds, nimmt Ihren ganzen Text auf, `{{date}}` das heutige Datum, und `{{toc}}` wird das Inhaltsverzeichnis. Alle anderen Platzhalter bleiben ohne Wert, wie die Einstellung oben es sagt. Eine Vorlage ohne Platzhalter der Art „Inhalt“ bekommt Ihren Text anstelle ihres Beispieltexts, wie eine Vorlage ohne Platzhalter.
+Füllt die KI die Vorlage nicht aus, weil Sie „Platzhalter in Word-Vorlagen ausfüllen?“ ausgeschaltet haben, kein Modell Ihren Text sehen darf oder das Modell keine brauchbare Antwort gab, nutzt AI Studio die Platzhalter trotzdem: `{{content}}`, sonst der erste Platzhalter der Art „Inhalt“ im Text, möglichst einer außerhalb eines Textfelds, nimmt Ihren ganzen Text auf, `{{date}}` das heutige Datum, `{{toc}}` wird das Inhaltsverzeichnis, und `{{chapter.title}}` und `{{section.title}}` zeigen die Überschriften Ihres Texts. Alle anderen Platzhalter bleiben ohne Wert, wie die Einstellung oben es sagt. Eine Vorlage ohne Platzhalter der Art „Inhalt“ bekommt Ihren Text anstelle ihres Beispieltexts, wie eine Vorlage ohne Platzhalter, und ihre Platzhalter, etwa das Datum in einer Kopfzeile, werden auf dieselbe Weise gefüllt.
 
 ## Platzhalter in PowerPoint-Vorlagen
 
@@ -52,7 +54,7 @@ Der [[Folien-Assistent]] füllt Platzhalter an drei Stellen:
 - in jedem Text auf den Folien Ihrer Vorlage, die die Präsentation übernimmt, siehe „Folien der Vorlage“ im Folien-Assistenten;
 - in der „(Optional) Fußzeile“, die Sie im Folien-Assistenten eingeben.
 
-Jeder Platzhalter nimmt einen Wert für die ganze Präsentation auf. Besteht der Hinweistext eines Platzhalters in einem Folienlayout, den PowerPoint zeigt, bis jemand etwas eingibt, aus genau einem Platzhalter von AI Studio, etwa `{{minutes.decisions}}`, erfährt die KI, wofür dieses Feld des Layouts gedacht ist. Felder von Tabellenzeilen und `{{toc}}` funktionieren nur in Word.
+Jeder Platzhalter nimmt einen Wert für die ganze Präsentation auf. Besteht der Hinweistext eines Platzhalters in einem Folienlayout, den PowerPoint zeigt, bis jemand etwas eingibt, aus genau einem Platzhalter von AI Studio, etwa `{{minutes.decisions}}`, erfährt die KI, wofür dieses Feld des Layouts gedacht ist. Felder von Tabellenzeilen, `{{toc}}`, `{{chapter.title}}` und `{{section.title}}` funktionieren nur in Word.
 
 Folien werden gezeigt und nicht später ausgefüllt, darum zeigt eine Folie keinen Platzhalter, für den Ihr Text keinen Wert liefert: AI Studio entfernt ihn, und der Assistent nennt die Platzhalter, die er entfernt hat.
 
@@ -60,7 +62,7 @@ Folien werden gezeigt und nicht später ausgefüllt, darum zeigt eine Folie kein
 
 In „Ihre Dokumentvorlagen“ zeigt „Platzhalter prüfen“ neben einer Word- oder PowerPoint-Vorlage, was AI Studio in ihr findet, auch bei den Vorlagen Ihrer Organisation:
 
-- „Platzhalter, die AI Studio ausfüllt“, jeweils mit ihrer Art.
+- „Platzhalter, die AI Studio ausfüllt“, jeweils mit ihrer Art und einem Knopf, der sie kopiert. Bei einer Word-Vorlage sagt ein Hinweis darunter, ob ihre Platzhalter sagen, wohin Ihr Text kommt, sodass AI Studio keine Analyse braucht, oder ob die KI den Rest der Vorlage einmal analysiert, siehe [Vorbereitete und teilweise vorbereitete Vorlagen](https://github.com/MindWorkAI/AI-Studio/wiki/Vorlagen-Platzhalter#vorbereitete-und-teilweise-vorbereitete-vorlagen).
 - „Platzhalter, die AI Studio nicht ausfüllen kann“, jeweils mit ihrem Ort, etwa „Kopf- oder Fußzeile“ oder „Folie 3“, und dem Grund, etwa einem Tippfehler im Namen oder einem Platzhalter der Art „Inhalt“ in einer Kopfzeile. Diese Platzhalter bleiben unverändert in der Vorlage. Korrigieren Sie sie in Word oder PowerPoint und prüfen Sie die Vorlage dann erneut.
 
 Ein Platzhalter zählt nur als reiner Text: Läuft ein Link, ein Zeilenumbruch, eine nachverfolgte Änderung oder ein Feld durch ihn, meldet ihn die Prüfung. Löschen Sie den Platzhalter dann und geben Sie ihn neu ein.
@@ -135,7 +137,9 @@ Die Art jedes Platzhalters sagt, was er aufnimmt, siehe [Einen Platzhalter schre
 | `{{keywords}}` | Liste | Schlagwörter |
 | `{{notes}}` | Inhalt | Notizen und Anmerkungen |
 | `{{toc}}` | Automatisch | Inhaltsverzeichnis, das AI Studio als Word-Feld einfügt |
+| `{{chapter.title}}`, `{{section.title}}` | Automatisch | Überschriften des aktuellen Kapitels und Abschnitts, z. B. in einer Kopfzeile: Word zeigt sie auf jeder Seite an |
 | `{{authors}}`, `{{reviewers}}`, `{{approvers}}` | Liste | Autorinnen und Autoren, Prüferinnen und Prüfer sowie die Personen, die das Dokument genehmigen |
+| `{{creator}}` | Text | Person, die das Dokument erstellt hat und es neben den weiteren Autorinnen und Autoren verantwortet |
 | `{{distributionList}}`, `{{attachments}}` | Liste | Weitere Empfänger und Anlagen |
 | `{{references}}` | Inhalt | Literatur- oder Quellenverzeichnis |
 | `{{version}}`, `{{status}}` | Text | Version und Status, z. B. Entwurf |

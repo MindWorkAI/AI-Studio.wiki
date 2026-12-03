@@ -46,11 +46,11 @@ The AI fills a Word template as you would fill it yourself:
 
 Before the first export into a template, the AI finds out what its fields and parts mean, which takes a moment longer. AI Studio keeps this analysis until the file of the template changes, so later exports go faster. If the AI misread a template, click "Analyze again" next to it in "Your Document Templates", and the next export analyzes it anew.
 
-A template prepared with placeholders of AI Studio, such as `{{meeting.date}}` or `{{content}}`, needs no analysis: its placeholders tell the AI what goes where, and "Check placeholders" next to it shows which ones AI Studio fills. See [[Template Placeholders|Template-Placeholders]].
+A template prepared with placeholders of AI Studio needs no analysis when a placeholder such as `{{content}}`, or the fields of a table row, tell where the answer goes. When its placeholders take only details, such as `{{date}}` or `{{creator}}`, the AI analyzes the rest of the template once and replaces its sample text with the answer, while AI Studio fills the placeholders. "Check placeholders" next to a template shows which placeholders AI Studio fills and whether the template needs the analysis. See [[Template Placeholders|Template-Placeholders]].
 
 Fields which the answer doesn't fill, such as the reference number of a letter, keep their sample text, marked in yellow, so that you find them quickly in Word. The marking also shows in print, until you edit these fields.
 
-When the AI can't fill the template, for example, because no model may see the answer, or the model gave no usable reply, AI Studio tells you why and writes the document without it: the answer replaces the sample text of the template, and when the first page has a title box, the heading the answer starts with goes into it. The [[Batch Processing|Assistant-Batch-Processing]] assistant fills each of its Word result files the same way; the table shows a note next to a file which the AI couldn't fill.
+When the AI can't fill the template, for example, because no model may see the answer, or the model gave no usable reply, AI Studio tells you why and writes the document without it: the answer replaces the sample text of the template, and when the first page has a title box, the heading the answer starts with goes into it. Placeholders of AI Studio in such a template, e.g., the date in a header, are filled as well. The [[Batch Processing|Assistant-Batch-Processing]] assistant fills each of its Word result files the same way; the table shows a note next to a file which the AI couldn't fill.
 
 In the [[Settings]], two panels set up this work:
 
