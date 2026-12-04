@@ -274,8 +274,9 @@ AI Studio enables only plugins that your organization actually rolled out: below
 
 **Requires AI Studio v26.11.2 or newer.** Document templates are the Word and PowerPoint templates of your organization, from which users choose for the documents they create, see [[Document Templates|Document-Templates]]:
 
-- Word documents and templates (`.docx`, `.dotx`) appear in the export menus of chat answers and of the BeyondFacts Lab, and in the Batch Processing Assistant for its Word result files. The document keeps the styles, the page layout, the headers and footers, and the logos of the template. Two AI tasks fill its fields, such as the date and the subject of a letter, and put the answer where the template expects it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates); without them, the answer replaces the sample text of the template.
-- PowerPoint presentations and templates (`.pptx`, `.potx`) appear in the Slide Assistant, see [The Slide Assistant in your corporate design](#the-slide-assistant-in-your-corporate-design).
+- Word documents and templates (`.docx`, `.dotx`) appear in the export menus of chat answers and of the BeyondFacts Lab, and in the Batch Processing Assistant for its Word result files. The document keeps the styles, the page layout, the headers and footers, and the logos of the template. Two AI tasks fill its fields, such as the date and the subject of a letter, and put the answer where the template expects it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates); without them, the answer goes into the placeholder of the content of a prepared template, or else replaces the sample text of the template.
+- PowerPoint presentations and templates (`.pptx`, `.potx`) appear in the Slide Assistant, see [The Slide Assistant in your corporate design](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-slide-assistant-in-your-corporate-design).
+- Placeholders of AI Studio, such as `{{content}}` or `{{meeting.date}}`, tell the AI exactly what goes where in both kinds of templates. A Word template whose placeholders tell where the answer goes needs no analysis, so no text of it reaches a model. Have the authors of your templates prepare them so, see [[Template Placeholders|Template-Placeholders]].
 
 ```lua
 CONFIG["DOCUMENT_TEMPLATES"] = {}
@@ -317,7 +318,7 @@ The Slide Assistant plans slides for the layouts of a PowerPoint template (`.ppt
 
 ### Template
 
-Add the template to the document templates of your configuration, and preselect it by its `Id`, see [Document templates](#document-templates):
+Add the template to the document templates of your configuration, and preselect it by its `Id`, see [Document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates):
 
 ```lua
 CONFIG["DOCUMENT_TEMPLATES"][#CONFIG["DOCUMENT_TEMPLATES"]+1] = {
@@ -330,9 +331,9 @@ CONFIG["SETTINGS"]["DataSlideBuilder.PreselectedDocumentTemplate"] = "7b3e1d9a-4
 CONFIG["SETTINGS"]["DataSlideBuilder.PreselectOptions"] = true
 ```
 
-- **Requires AI Studio v26.11.2 or newer;** for older versions, see [Template path before v26.11.2](#template-path-before-v26112).
+- **Requires AI Studio v26.11.2 or newer;** for older versions, see [Template path before v26.11.2](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#template-path-before-v26112).
 - Users choose the template from their PowerPoint document templates, where yours shows a building icon.
-- Your template is always a default: users may choose another one, and you can't lock it, see [Document templates](#document-templates).
+- Your template is always a default: users may choose another one, and you can't lock it, see [Document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates).
 - The template is one of the preselections of the Slide Assistant, so it applies only while preselections are on. Lock `DataSlideBuilder.PreselectOptions` to `true` so that nobody works without it.
 - A missing template isn't fatal. When your template can't be read at the moment, or is too large for the memory of the device, the assistant says so, and users choose another template, or none to plan an outline only. An `Id` which names no PowerPoint template of your configuration counts as no template.
 - Every device downloads the whole configuration archive, template included, at every start and with every change of your configuration.

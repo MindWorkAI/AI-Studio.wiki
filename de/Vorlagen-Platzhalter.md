@@ -1,6 +1,6 @@
 English: [[Template Placeholders|Template-Placeholders]]
 
-**Platzhalter** von AI Studio wie `{{meeting.date}}` oder `{{minutes.content}}` sagen der KI genau, was in Ihren Word- und PowerPoint-Vorlagen wohin gehört. Sie schreiben sie als gewöhnlichen Text in eine Vorlage, die KI füllt jeden mit dem, was Ihr Text dazu sagt, und alles andere bleibt, wie Ihre Vorlage es vorgibt. **Erfordert AI Studio v26.11.2 oder neuer.**
+**Platzhalter** von AI Studio wie `{{meeting.date}}` oder `{{minutes.content}}` sagen der KI genau, was in Ihren Word- und PowerPoint-Vorlagen wohin gehört. Sie schreiben sie als gewöhnlichen Text in eine Vorlage, die KI füllt jeden mit dem, was Ihr Text dazu sagt, und in einer vorbereiteten Vorlage bleibt alles andere, wie Ihre Vorlage es vorgibt. **Erfordert AI Studio v26.11.2 oder neuer.**
 
 ## Einen Platzhalter schreiben
 
@@ -21,7 +21,7 @@ Jeder Platzhalter hat eine Art, die sagt, welche Art von Wert er aufnimmt:
 | Datum | Ein Datum, geschrieben in der Sprache des Dokuments. |
 | Uhrzeit | Eine Uhrzeit, geschrieben in der Sprache des Dokuments. |
 | Zahl | Eine Zahl oder ein Betrag, wie im Inhalt angegeben. |
-| Inhalt | Teile des Inhalts, wörtlich übernommen. Der Platzhalter steht allein in seinem Absatz, seiner Tabellenzelle oder seinem Textfeld. |
+| Inhalt | Teile des Inhalts, wörtlich übernommen. Der Platzhalter steht allein in einem Absatz, der auch in einer Tabellenzelle oder einem Textfeld liegen kann. |
 | Automatisch | AI Studio erzeugt den Wert selbst, ohne KI, z. B. das Inhaltsverzeichnis eines Word-Dokuments. |
 
 ## Vorbereitete und teilweise vorbereitete Vorlagen
@@ -42,6 +42,7 @@ Platzhalter der Arten „Text“, „Zeilen“, „Liste“, „Datum“, „Uhr
 - **Inhaltsverzeichnis:** `{{toc}}`, allein in einem Absatz des Texts, aber nicht in einem Textfeld, wird ein Inhaltsverzeichnis. Wenn Sie das Dokument öffnen, fragt Word womöglich, ob es seine Felder aktualisieren soll; wählen Sie „Ja“, damit es das Verzeichnis füllt.
 - **Kapitel und Abschnitt:** `{{chapter.title}}` und `{{section.title}}` zeigen die Überschrift des aktuellen Kapitels und Abschnitts, etwa in der Kopfzeile eines Romans oder eines Berichts. Sie funktionieren überall, wo Werte funktionieren, aber nicht in einer Tabellenzeile, die sich wiederholt. AI Studio fügt sie als Felder ein, und Word zeigt auf jeder Seite die Überschrift des Kapitels, in dem die Seite liegt. Die Kapitel sind die obersten Überschriften nach der Überschrift, mit der Ihr Text beginnt, etwa die `##`-Überschriften eines Texts mit `# Titel` und `## Kapitel 1`; beginnt Ihr Text nicht mit einer Überschrift, sind es seine obersten Überschriften. Die Abschnitte sind die Überschriften eine Ebene unter den Kapiteln. Hat Ihr Text keine Überschrift dieser Ebene, bleibt die Stelle leer. Im Text des Dokuments, statt in einer Kopf- oder Fußzeile, fragt Word beim Öffnen womöglich, ob es die Felder aktualisieren soll; wählen Sie „Ja“.
 - **Tabellenzeilen:** Die Felder einer Tabellenzeile, in den Tabellen unten mit „(Tabellenzeile)“ markiert, etwa `{{agendaItem.title}}` oder `{{lineItem.amount}}`, stehen gemeinsam in einer Zeile einer Tabelle im Text des Dokuments, nicht in einer Tabelle innerhalb einer anderen. AI Studio wiederholt diese Zeile für jeden Eintrag, mitsamt ihrer Formatierung und ihrem festen Text, etwa „Verantwortlich: `{{actionItem.responsible}}`“. Alle anderen Zeilen der Tabelle bleiben, etwa eine Kopf- oder eine Summenzeile. Ein Feld, das ein Eintrag nicht füllt, bleibt leer, und ohne jeden Eintrag entfällt die Zeile. Jede Art von Eintrag, etwa Tagesordnungspunkte oder Aufgaben, bekommt eine Zeile, und eine Zeile enthält nur die Felder einer Art.
+- **Inhaltssteuerelemente:** Platzhalter funktionieren auch in den Inhaltssteuerelementen von Word, außer ein Steuerelement ist an eine Eigenschaft des Dokuments gebunden; das Steuerelement zeigt dann den Wert statt seines Hinweistexts. Auch eine Tabelle, deren Zeilen sich wiederholen, darf in einem Inhaltssteuerelement liegen. Eine Tabellenzeile, die selbst ein Inhaltssteuerelement ist, etwa ein Eintrag eines wiederholten Abschnitts, nimmt keinen Platzhalter auf, ebenso wenig eine Fußnote oder eine Endnote: Die Prüfung meldet solche Platzhalter.
 - **Stellen ohne Wert:** Ein Platzhalter, für den Ihr Text keinen Wert liefert, folgt der Einstellung „Platzhalter, die das Modell nicht ausgefüllt hat“ in „KI-Aufgabe: Dokumentvorlagen ausfüllen“ in den [[Einstellungen]]: „Beispieltext gelb markieren“ lässt den Platzhalter gelb markiert im Dokument stehen, „Beispieltext behalten“ lässt ihn unmarkiert stehen, „Platzhalter leer lassen“ entfernt ihn.
 
 Füllt die KI die Vorlage nicht aus, weil Sie „Platzhalter in Word-Vorlagen ausfüllen?“ ausgeschaltet haben, kein Modell Ihren Text sehen darf oder das Modell keine brauchbare Antwort gab, nutzt AI Studio die Platzhalter trotzdem: `{{content}}`, sonst der erste Platzhalter der Art „Inhalt“ im Text, möglichst einer außerhalb eines Textfelds, nimmt Ihren ganzen Text auf, `{{date}}` das heutige Datum, `{{toc}}` wird das Inhaltsverzeichnis, und `{{chapter.title}}` und `{{section.title}}` zeigen die Überschriften Ihres Texts. Alle anderen Platzhalter bleiben ohne Wert, wie die Einstellung oben es sagt. Eine Vorlage ohne Platzhalter der Art „Inhalt“ bekommt Ihren Text anstelle ihres Beispieltexts, wie eine Vorlage ohne Platzhalter, und ihre Platzhalter, etwa das Datum in einer Kopfzeile, werden auf dieselbe Weise gefüllt.
@@ -66,6 +67,8 @@ In „Ihre Dokumentvorlagen“ zeigt „Platzhalter prüfen“ neben einer Word-
 - „Platzhalter, die AI Studio nicht ausfüllen kann“, jeweils mit ihrem Ort, etwa „Kopf- oder Fußzeile“ oder „Folie 3“, und dem Grund, etwa einem Tippfehler im Namen oder einem Platzhalter der Art „Inhalt“ in einer Kopfzeile. Diese Platzhalter bleiben unverändert in der Vorlage. Korrigieren Sie sie in Word oder PowerPoint und prüfen Sie die Vorlage dann erneut.
 
 Ein Platzhalter zählt nur als reiner Text: Läuft ein Link, ein Zeilenumbruch, eine nachverfolgte Änderung oder ein Feld durch ihn, meldet ihn die Prüfung. Löschen Sie den Platzhalter dann und geben Sie ihn neu ein.
+
+Die Prüfung meldet auch einen Ausdruck, der wie ein Platzhalter aussieht, aber keiner ist, etwa `{{meeting_date}}` mit einem Unterstrich oder `{{meeting date}}` mit einem Leerzeichen. AI Studio lässt einen solchen Ausdruck unverändert. Ein Name besteht aus den Buchstaben A bis Z und Ziffern, beginnt mit einem Buchstaben und trennt seine Teile mit Punkten, etwa `{{meeting.date}}`.
 
 ## Beispiele
 

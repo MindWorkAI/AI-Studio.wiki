@@ -7,7 +7,7 @@ Rules on transparency, such as the EU AI Act, may require that a text says when 
 ### What gets the notice
 
 - **Copied answers:** the copy button of an answer in the chat or in an assistant, and the "Copy result" button of the assistants.
-- **Exported answers:** every format of the export menu, that is, Word, OpenDocument, LaTeX, web page, and Markdown.
+- **Exported answers:** every format of the export menu, that is, Word, OpenDocument, LaTeX, web page, and Markdown. From v26.11.2 on, in a Word template, the notice follows the last part of the answer, before its footnotes; the AI task which fills the template never sees it, so it can neither move it nor leave it out.
 - **Files of the Batch Processing Assistant,** when it writes one file per document.
 
 Content that one more sentence would break, or that goes on to a program or another model rather than to a reader, stays unchanged:

@@ -19,7 +19,7 @@ Word templates serve the export of a chat answer, of the result of an assistant,
 
 1. Open the export menu of an answer, "Export AI response", and point at "Microsoft Word (.docx)".
 2. Choose one of your Word templates. "Export without template" writes the document with Pandoc instead; see [[Pandoc and File Formats|Pandoc-and-File-Formats]].
-3. Choose where to save the document.
+3. Choose where to save the document. The file of the template itself can't take the document: AI Studio then asks you to export again and choose another file.
 4. The AI fills the template, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template). A notification at the bottom left shows how far it is. Meanwhile, you can go on in another chat or assistant, and "Cancel" in the notification stops the export.
 
 The answer takes the styles of the template:
@@ -40,15 +40,18 @@ The AI fills a Word template as you would fill it yourself:
 
 - It fills the fields of the template, such as the date, the recipient, and the subject of a letter: form fields, content controls, bookmarks, text boxes, or a table cell next to a label.
 - It puts the answer where the template expects text, such as the body of a letter or the chapters of a report. Everything around it stays as the template has it, such as the cover page, the sections, the headers and footers, and the logos. So do the table of contents and the other lists which Word fills from the document, such as a list of figures or an index: they keep no entries of the sample text, and Word lists those of the answer once it updates the fields.
-- It fills a table whose rows show samples, such as entries with notes beside them, row by row: the rows at its top which name the columns stay, and the sample rows go. The labels above the columns and the sample rows tell the AI what goes into which column, e.g., the text of an item into one, and only notes or tasks into the other, and it takes the text over word for word. So give such a table labels or sample rows which show what each column takes. When the page runs in columns and such a table is wider than the widest of them, its section runs in a single column, so that the table isn't cut off.
-- It may leave out parts of the answer which don't belong into the document, such as a remark addressed to you, or a value it already wrote into a field.
+- It fills a table whose rows show samples, such as entries with notes beside them, row by row: the rows at its top which name the columns stay, and so do the rows at its end which close it, such as a row of totals; the sample rows go. The labels above the columns and the sample rows tell the AI what goes into which column, e.g., the text of an item into one, and only notes or tasks into the other, and it takes the text over word for word. So give such a table labels or sample rows which show what each column takes. When the page runs in columns and such a table is wider than the widest of them, its section runs in a single column, so that the table isn't cut off.
+- It may leave out parts of the answer which don't belong into the document, such as a remark addressed to you, or a value it already wrote into a field. After the export, a message tells you how many parts it left out and how up to three of them begin, so that you notice when something is missing.
 - It may bring parts of the answer into the form the template expects, such as split a table into the fields of the template, or turn a bold line into a heading. It changes only the form and keeps every statement, name, number, and date. Everything else it takes over word for word.
+- When you switched on "Add a notice to AI-generated content?" in the [[Settings]], the notice follows the last part of the answer, before its footnotes; in a form which takes only values, it ends the document. The AI never sees the notice, so it can neither move it nor leave it out.
 
-Before the first export into a template, the AI finds out what its fields and parts mean, which takes a moment longer. AI Studio keeps this analysis until the file of the template changes, so later exports go faster. If the AI misread a template, click "Analyze again" next to it in "Your Document Templates", and the next export analyzes it anew.
+Before the first export into a template which isn't prepared with placeholders, the AI finds out what its fields and parts mean, which takes a moment longer. AI Studio keeps this analysis until the file of the template changes, so later exports go faster. After 90 days without an export into the template, or once an update of AI Studio reads templates in a new way, the next export analyzes it again. If the AI misread a template, click "Analyze again" next to it in "Your Document Templates", and the next export analyzes it anew.
+
+A template with more than 400 paragraphs and tables is too long for the analysis: the answer then takes the place of its sample text, and AI Studio tells you so. A placeholder such as `{{content}}` tells AI Studio where the answer goes without an analysis.
 
 A template prepared with placeholders of AI Studio needs no analysis when a placeholder such as `{{content}}`, or the fields of a table row, tell where the answer goes. When its placeholders take only details, such as `{{date}}` or `{{creator}}`, the AI analyzes the rest of the template once and replaces its sample text with the answer, while AI Studio fills the placeholders. "Check placeholders" next to a template shows which placeholders AI Studio fills and whether the template needs the analysis. See [[Template Placeholders|Template-Placeholders]].
 
-Fields which the answer doesn't fill, such as the reference number of a letter, keep their sample text, marked in yellow, so that you find them quickly in Word. The marking also shows in print, until you edit these fields.
+Fields which the answer doesn't fill, such as the reference number of a letter, keep their sample text, marked in yellow, so that you find them quickly in Word. The marking also shows in print, until you edit these fields. The same holds for a field into which the AI put a value that AI Studio can't write there; a message names such fields after the export.
 
 When the AI can't fill the template, for example, because no model may see the answer, or the model gave no usable reply, AI Studio tells you why and writes the document without it: the answer replaces the sample text of the template, and when the first page has a title box, the heading the answer starts with goes into it. Placeholders of AI Studio in such a template, e.g., the date in a header, are filled as well. The [[Batch Processing|Assistant-Batch-Processing]] assistant fills each of its Word result files the same way; the table shows a note next to a file which the AI couldn't fill.
 
@@ -57,7 +60,7 @@ In the [[Settings]], two panels set up this work:
 - "AI Task: Document Structure Analysis": the model which analyzes a template, and the minimum confidence it needs.
 - "AI Task: Filling Document Templates": with "Fill the places of Word templates?", you switch the filling off or on. With "Adapt the content to the template?", you decide whether the model may bring parts of the answer into the form of the template, or takes the answer over word for word. You also choose the model which fills a template, the minimum confidence it needs, and with "Places the model did not fill" whether to "Mark the sample text in yellow", to "Keep the sample text", or to "Leave the field empty".
 
-Without a model of their own, both tasks use the model selected in the chat or assistant you export from, otherwise the default provider of the app. So to have another model fill a template, select it in the chat before you export. A model which may not see the answer, by its confidence or the rules of your chat or assistant, never fills the template.
+Without a model of their own, both tasks use the model selected in the chat or assistant you export from, otherwise the default provider of the app. So to have another model fill a template, select it in the chat before you export. The model which fills a template has to reach three minimum confidences: that of "AI Task: Filling Document Templates", that of "AI Task: Document Structure Analysis" when the AI analyzed the template, since the filling then sees text of the template, and that of the chat or assistant you export from. A model which falls short of one of them, or which the rules of your chat or assistant keep from the answer, never fills the template.
 
 ## PowerPoint templates
 
@@ -67,7 +70,7 @@ Placeholders of AI Studio work in PowerPoint templates as well, such as `{{proje
 
 ## Editing, deleting, and importing
 
-In "Your Document Templates", each template has "Edit" and "Delete". Deleting a template removes it from the list; the file stays where it is. With "Import Document Template", you add a template that someone shared with you as text. Its file must be reachable from your computer, for example, on a network drive.
+In "Your Document Templates", each template has "Edit" and "Delete". Deleting a template removes it from the list, together with its analysis, unless another template uses the same file; the file stays where it is. With "Import Document Template", you add a template that someone shared with you as text. Its file must be reachable from your computer, for example, on a network drive.
 
 ## Templates of your organization
 

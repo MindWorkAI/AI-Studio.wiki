@@ -115,9 +115,11 @@ Each setting is locked unless you add `.AllowUserOverride`; then it is only a de
 
 **Requires AI Studio v26.11.2 or newer.** When users export content into a Word template, such as an answer of the chat or the result of an assistant, two AI tasks fill it, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template):
 
-- **The analysis** runs once per template file. It gets an outline of the template, such as its fields, their labels, and the beginnings of its paragraphs, but no content of the users, and finds out what the fields and parts mean. AI Studio keeps the result in the data folder until the file changes; a backup leaves it out.
-- **The filling** runs with each export. It gets the content to export and the result of the analysis, and tells AI Studio which values go into which fields and where the content goes. It may write parts of the content anew where they don't fit the template as they are, unless `AdaptContent` forbids it. It keeps to the restrictions of the chat or assistant the content comes from, such as the confidence its data sources require: a provider which may not see the content never fills a template.
-- **Without a usable result,** for example, when no provider qualifies or a small model answers with broken JSON, the export writes the content in place of the sample text of the template and tells the user why.
+- **The analysis** runs once per template file, unless placeholders prepare the template, see below. It gets an outline of the template, such as its fields, their labels, and the beginnings of its paragraphs, but no content of the users, and finds out what the fields and parts mean. AI Studio keeps the result in the data folder until the file changes, until no export used it for 90 days, or until an update of AI Studio reads templates in a new way; a backup leaves it out. Deleting a template deletes its result as well. A template with more than 400 paragraphs and tables gets no analysis: the content takes the place of its sample text.
+- **Prepared templates** need no analysis: when placeholders of AI Studio, such as `{{content}}` or the fields of a table row, tell where the content goes, no text of the template reaches a model, only the names of its placeholders and what they mean. A template whose placeholders take only details, such as `{{date}}`, goes through the analysis for the rest. See [[Template Placeholders|Template-Placeholders]].
+- **The filling** runs with each export. It gets the content to export and the result of the analysis, and tells AI Studio which values go into which fields and where the content goes. It may write parts of the content anew where they don't fit the template as they are, unless `AdaptContent` forbids it. It keeps to the restrictions of the chat or assistant the content comes from, such as the confidence its data sources require: a provider which may not see the content never fills a template. After the export, AI Studio names the parts of the content which the AI left out, so that users notice when something is missing.
+- **Three minimum confidences** apply to the provider of the filling, for every source of content alike: `DataDocumentTemplateFilling.MinimumProviderConfidence`; `DataDocumentStructureAnalysis.MinimumProviderConfidence` whenever the template went through the analysis, since the filling then gets text of the template, such as labels and sample rows; and the minimum confidence of the chat or assistant the content comes from.
+- **Without a usable result,** for example, when no provider qualifies or a small model answers with broken JSON, the export writes the content into the placeholder of the content of a prepared template, or else in place of the sample text of the template, and tells the user why.
 
 | Setting | Values | Default |
 |---|---|---|
@@ -134,7 +136,7 @@ CONFIG["SETTINGS"]["DataDocumentTemplateFilling.UnfilledFields"] = "HIGHLIGHT_SA
 CONFIG["SETTINGS"]["DataDocumentTemplateFilling.UnfilledFields.AllowUserOverride"] = true
 ```
 
-Each setting is locked unless you add `.AllowUserOverride`; then it is only a default, which users may change. Templates may be confidential themselves, so set a minimum for the analysis as well when your templates mustn't reach every provider.
+Each setting is locked unless you add `.AllowUserOverride`; then it is only a default, which users may change. Templates may be confidential themselves, so set a minimum for the analysis as well when your templates mustn't reach every provider; it applies to the filling of an analyzed template, too.
 
 #### Names before v26.11.2
 
