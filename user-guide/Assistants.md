@@ -4,7 +4,7 @@ Deutsch: [[Assistenten]]
 
 ## The Assistants page
 
-Open "Assistants" in the navigation bar. The page groups the assistants into categories: "General", "Business", "Learning & Reflecting", and "Software Development" first, then further categories which assistant plugins bring, and "AI Studio Development" last. Assistants that you or your organization installed as plugins appear under their categories, next to the built-in assistants; see [Assistant plugins](#assistant-plugins). **Requires AI Studio v26.11.2 or newer;** older versions show all of them under "Installed Assistants".
+Open "Assistants" in the navigation bar. The page groups the assistants into categories: "General", "Business", "Learning & Reflecting", and "Software Development" first, then further categories which assistant plugins bring, and "AI Studio Development" last. Assistants that you or your organization installed as plugins appear under their categories, next to the built-in assistants; see [Assistant plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#assistant-plugins). **Requires AI Studio v26.11.2 or newer;** older versions show all of them under "Installed Assistants".
 
 Each tile has two buttons:
 
@@ -25,7 +25,7 @@ Some assistants are beta features and only appear once you switch on the preview
 The gear next to the heading of the page, "Open the assistant settings", opens the "Assistant Settings":
 
 - "What should happen to assistants of categories you collapsed?" and "What should happen to assistants of categories you hid?" decide whether AI Studio offers these assistants elsewhere. Choose "Keep offering me the assistants, e.g., in the "Send to ..." menu" or "Treat the assistants as if they did not exist, e.g., not in the "Send to ..." menu". By default, AI Studio keeps offering the assistants of collapsed categories and leaves out those of hidden ones. Your organization may preset or lock both options.
-- "What should happen to your inputs when you leave an assistant?" decides whether assistants keep your inputs while you are elsewhere in AI Studio; see [Leaving an assistant](#leaving-an-assistant). Choose "Keep my inputs and the last result until I reset the assistant or quit AI Studio", the default, or "Reset the assistant, so that it starts anew next time". Your organization may preset or lock this option.
+- "What should happen to your inputs when you leave an assistant?" decides whether assistants keep your inputs while you are elsewhere in AI Studio; see [Leaving an assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#leaving-an-assistant). Choose "Keep my inputs and the last result until I reset the assistant or quit AI Studio", the default, or "Reset the assistant, so that it starts anew next time". Your organization may preset or lock this option.
 - Below "Categories", a switch per category shows or hides it. The list holds the categories the page shows and the ones you hid.
 
 When you hid every category, the page says so and points you to the gear.
@@ -70,11 +70,11 @@ At the bottom, the shield shows the confidence level of the provider, and the pr
 
 You can leave an assistant while it works. It keeps running in the background, and when you come back, you find its result.
 
-**Requires AI Studio v26.11.2 or newer.** When you leave an assistant, for example, for the chat or for another assistant, it keeps your inputs, your options, and its last result. When you come back, you find them as you left them, until you click "Reset" or quit AI Studio. Loading a web page with "Read content from web?", its cleanup included, goes on in the background as well: when you come back, the text is in the input field. A text which you send to the assistant with "Send to ..." replaces them. An assistant in which you changed nothing keeps nothing, so that it starts with its preselected values next time. To have assistants start anew whenever you open them, choose "Reset the assistant, so that it starts anew next time" in the "Assistant Settings"; see [Collapsing and hiding categories](#collapsing-and-hiding-categories).
+**Requires AI Studio v26.11.2 or newer.** When you leave an assistant, for example, for the chat or for another assistant, it keeps your inputs, your options, and its last result. When you come back, you find them as you left them, until you click "Reset" or quit AI Studio. Loading a web page with "Read content from web?", its cleanup included, goes on in the background as well: when you come back, the text is in the input field. A text which you send to the assistant with "Send to ..." replaces them. An assistant in which you changed nothing keeps nothing, so that it starts with its preselected values next time. To have assistants start anew whenever you open them, choose "Reset the assistant, so that it starts anew next time" in the "Assistant Settings"; see [Collapsing and hiding categories](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#collapsing-and-hiding-categories).
 
 A few things always come back as they are now:
 
-- An [assistant plugin](#assistant-plugins) brings back your inputs only when the plugin did not change in the meantime and may still start.
+- An [assistant plugin](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#assistant-plugins) brings back your inputs only when the plugin did not change in the meantime and may still start.
 - The [[Document Analysis|Assistant-Document-Analysis]] assistant always shows the selected policy as it is now, also when your organization changed it in the meantime.
 
 AI Studio keeps all of this in memory only. It doesn't save assistant results on disk: copy, export, or send a result to a chat to keep it.
@@ -88,7 +88,7 @@ The gear icon in the assistant, or on its tile, opens its options. Changes apply
 - "Preselected provider": the provider the assistant starts with; see [[Providers and Models|Providers-and-Models]].
 - "Show tool selection in this assistant?" and "Default tools for this assistant": see [[Tools in the Chat|Tools-in-the-Chat]].
 
-**Requires AI Studio v26.11.2 or newer.** An assistant which still holds your inputs from an earlier visit keeps them, so that changed options take effect there only after "Reset"; see [Leaving an assistant](#leaving-an-assistant).
+**Requires AI Studio v26.11.2 or newer.** An assistant which still holds your inputs from an earlier visit keeps them, so that changed options take effect there only after "Reset"; see [Leaving an assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#leaving-an-assistant).
 
 ## All assistants
 
