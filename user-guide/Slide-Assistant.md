@@ -5,9 +5,9 @@ The "Slide Assistant" turns texts and documents into slides. With a PowerPoint t
 ## How to use it
 
 1. Open "Assistants" → "Slide Assistant".
-2. Choose a provider first if you want to add pictures; see [Pictures](#pictures).
+2. Choose a provider first if you want to add pictures; see [Pictures](https://github.com/MindWorkAI/AI-Studio/wiki/Slide-Assistant#pictures).
 3. Under "Content to derive slide from", give the content: a text under "Text content", documents under "Attach documents", or both. Attached documents are source material only: the model reads them but puts none of them on a slide. Audio and video files are transcribed first, which needs a transcription provider; see [[Voice Input|Voice-Input]].
-4. Optionally, add "Pictures for the slides" and a "Picture library"; see [Pictures](#pictures).
+4. Optionally, add "Pictures for the slides" and a "Picture library"; see [Pictures](https://github.com/MindWorkAI/AI-Studio/wiki/Slide-Assistant#pictures).
 5. Under "Details about the desired presentation":
    - "Presentation title": required.
    - "(Optional) Important Aspects": what the model should consider, for example, topics to stress, or whether to use emojis.

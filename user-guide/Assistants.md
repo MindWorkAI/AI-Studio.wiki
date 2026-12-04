@@ -1,6 +1,6 @@
 Deutsch: [[Assistenten]]
 
-**Assistants** handle common tasks without you writing a prompt: you fill in a form, and the assistant writes the instructions for the AI. This page explains what all assistants have in common. Each assistant has a page of its own; see [the list below](#all-assistants).
+**Assistants** handle common tasks without you writing a prompt: you fill in a form, and the assistant writes the instructions for the AI. This page explains what all assistants have in common. Each assistant has a page of its own; see [the list below](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#all-assistants).
 
 ## The Assistants page
 

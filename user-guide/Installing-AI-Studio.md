@@ -2,9 +2,9 @@ Deutsch: [[AI Studio installieren|AI-Studio-installieren]]
 
 AI Studio runs on 64-bit versions of Windows, macOS, and Linux. Choose your operating system:
 
-- [Windows](#windows)
-- [macOS](#macos)
-- [Linux](#linux)
+- [Windows](https://github.com/MindWorkAI/AI-Studio/wiki/Installing-AI-Studio#windows)
+- [macOS](https://github.com/MindWorkAI/AI-Studio/wiki/Installing-AI-Studio#macos)
+- [Linux](https://github.com/MindWorkAI/AI-Studio/wiki/Installing-AI-Studio#linux)
 
 Does your organization manage AI Studio for you? Then your IT department may install and update it, and some of the steps below don't apply to you.
 

@@ -5,9 +5,9 @@ Der „Folien-Assistent“ macht aus Texten und Dokumenten Folien. Mit einer Pow
 ## So nutzen Sie ihn
 
 1. Öffnen Sie „Assistenten“ → „Folien-Assistent“.
-2. Wählen Sie zuerst einen Anbieter, wenn Sie Bilder hinzufügen möchten; siehe [Bilder](#bilder).
+2. Wählen Sie zuerst einen Anbieter, wenn Sie Bilder hinzufügen möchten; siehe [Bilder](https://github.com/MindWorkAI/AI-Studio/wiki/Folien-Assistent#bilder).
 3. Geben Sie unter „Inhalt, aus dem die Folie erstellt werden soll“ den Inhalt an: einen Text unter „Textinhalt“, Dokumente unter „Dokumente anhängen“ oder beides. Angehängte Dokumente sind nur Ausgangsmaterial: Das Modell liest sie, bringt aber keines davon auf eine Folie. Audio- und Videodateien werden zuerst transkribiert, wofür Sie einen Anbieter für Transkriptionen brauchen; siehe [[Spracheingabe]].
-4. Fügen Sie bei Bedarf „Bilder für die Folien“ und eine „Bildbibliothek“ hinzu; siehe [Bilder](#bilder).
+4. Fügen Sie bei Bedarf „Bilder für die Folien“ und eine „Bildbibliothek“ hinzu; siehe [Bilder](https://github.com/MindWorkAI/AI-Studio/wiki/Folien-Assistent#bilder).
 5. Unter „Details zur gewünschten Präsentation“:
    - „Präsentationstitel“: Pflicht.
    - „(Optional) Wichtige Aspekte“: was das Modell beachten soll, zum Beispiel Themen, die es hervorheben soll, oder ob es Emojis verwenden soll.

@@ -1,6 +1,6 @@
 English: [[Assistants]]
 
-**Assistenten** erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben: Sie füllen ein Formular aus, und der Assistent formuliert die Anweisungen an die KI. Diese Seite erklärt, was alle Assistenten gemeinsam haben. Jeder Assistent hat eine eigene Seite; siehe [die Liste unten](#alle-assistenten).
+**Assistenten** erledigen häufige Aufgaben, ohne dass Sie einen Prompt schreiben: Sie füllen ein Formular aus, und der Assistent formuliert die Anweisungen an die KI. Diese Seite erklärt, was alle Assistenten gemeinsam haben. Jeder Assistent hat eine eigene Seite; siehe [die Liste unten](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten#alle-assistenten).
 
 ## Die Seite Assistenten
 

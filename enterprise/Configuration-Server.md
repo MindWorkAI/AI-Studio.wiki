@@ -40,7 +40,7 @@ https://intranet.example.org:30100/ai-studio/configuration/9072b77d-ca81-40da-be
 
 - **Keep the server in your intranet.** It must not be reachable from the internet.
 - **Switch off directory listings.** A configuration may contain API keys, even if encrypted, and the addresses of internal services. Each user should only know the IDs of their own configurations. Otherwise, somebody might use another ID to reach resources meant for others.
-- **Use HTTPS.** With a certificate from your own certificate authority, see [Your own certificate authorities](#your-own-certificate-authorities) below.
+- **Use HTTPS.** With a certificate from your own certificate authority, see [Your own certificate authorities](https://github.com/MindWorkAI/AI-Studio/wiki/Configuration-Server#your-own-certificate-authorities) below.
 
 ## Example with Caddy
 

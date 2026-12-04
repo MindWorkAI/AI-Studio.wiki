@@ -6,8 +6,8 @@ It shows the state of the device in one sentence:
 
 | What it says | Meaning |
 |---|---|
-| This is a private AI Studio installation. It runs without an enterprise configuration. | AI Studio found no complete pair of configuration ID and server address. See [The device finds no configuration](#the-device-finds-no-configuration). |
-| … with an enterprise configuration and configuration servers. The configuration plugins are not yet available. | AI Studio knows the configuration but couldn't load it yet. See [The configuration isn't loaded](#the-configuration-isnt-loaded). |
+| This is a private AI Studio installation. It runs without an enterprise configuration. | AI Studio found no complete pair of configuration ID and server address. See [The device finds no configuration](https://github.com/MindWorkAI/AI-Studio/wiki/Enterprise-Troubleshooting#the-device-finds-no-configuration). |
+| … with an enterprise configuration and configuration servers. The configuration plugins are not yet available. | AI Studio knows the configuration but couldn't load it yet. See [The configuration isn't loaded](https://github.com/MindWorkAI/AI-Studio/wiki/Enterprise-Troubleshooting#the-configuration-isnt-loaded). |
 | … The configuration plugins are active. | Everything arrived. |
 | ID mismatch: the plugin ID differs from the enterprise configuration ID. | The `ID` in your `plugin.lua` isn't the ID on the device. |
 | A test configuration is active. | Something is staged below `.config-tests`. It disappears with the next start. |
