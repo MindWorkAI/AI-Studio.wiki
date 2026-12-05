@@ -98,7 +98,7 @@ Beside the steps, the area "Material" holds files for your preparation: document
 - When the model of the preparation accepts images, they go along with the first message of every conversation, as many as the model takes at once, in the order you added them.
 - Otherwise, the list says under an image "The selected model cannot see images; it learns only the name of this one." or "The selected model takes no more images at once; it learns only the name of this one." The image stays in the material: with a provider whose model accepts it, it goes along again.
 
-Under "Notes on how to use your materials" in the step "Knowledge and uncertainty", you can tell the lab how to use your material, for example, that one paper is the basis for the content. When the lab draws on a material, it names it. When the material answers a missing detail, the lab proposes the answer, and you can enter it under "Your details".
+Under "Notes on how to use your materials" in the step "Knowledge and uncertainty", you can tell the lab how to use your material, for example, that one paper is the basis for the content. When the lab draws on a material, it names it. What the material says about empty fields of "Your details", the lab offers you as suggestions, see [Suggestions for your details](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#suggestions-for-your-details).
 
 **Which provider may see it.** Every message of a step sends your material to the provider of the preparation, and the lab uploads each recording to the transcription provider of AI Studio once, when you add it. So add only what you may process with these providers.
 
@@ -106,11 +106,23 @@ Under "Notes on how to use your materials" in the step "Knowledge and uncertaint
 
 When AI Studio can't read a material, for example because a newer version of AI Studio stored it, the list shows "Material which cannot be opened". AI Studio leaves its files unchanged, and you can remove it.
 
+## Suggestions for your details
+
+Below the form "Your details", the lab suggests values for empty fields, which you take over or dismiss. Until you take a suggestion over, your details stay as they are.
+
+- In "Event details", "Goals and roles", and "Knowledge and uncertainty", the lab looks through your material for such values as soon as you click "Start the conversation", while it writes its first answer. "Suggest from the material" below the form lets it look again, for example, after you added material. Meanwhile, the form says "The lab looks through the material for values of your details", and "Stop" ends the search. Without material, or once every field which takes a suggestion holds a value, the button is unavailable. When the material holds nothing for your empty fields, the lab says "The lab found nothing in the material for the empty fields of your details in the step '…'."
+- "Create work state" suggests values as well, from the conversation, your details, and your material, see [The work state](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-work-state).
+- The suggestions appear under "Suggestions for your details": "Take over" enters a value into its field, and "Dismiss" removes the suggestion. With two or more suggestions, "Take over all" takes over every one of them at once. A new suggestion for a field replaces an earlier one; those for the other fields stay.
+
+**What the lab suggests.** From your material, the lab is meant to suggest facts such as the date, the place, or the format only where the material states them, and to condense content such as the short description of your contribution, core theses, or uncertainties from it, naming the material it draws on. It is meant to suggest goals only from an assignment in the material, such as an invitation, marked as such, and nothing for your "Notes on how to use your materials". Check every suggestion all the same. For a field with a choice, such as "Is the event public?" or the "Suggestions" in "Goals and roles", the lab suggests options of the field. It never suggests anything for your "Personal involvement".
+
+The conversation of the step knows the suggestions which wait: instead of asking for such a detail again, it is meant to refer you to the suggestion.
+
 ## The conversation
 
 Below "Your details", each step has a "Conversation" with the lab. It asks about your preparation along the guide "(Geistes-)Wissenschaft im öffentlichen Diskurs" by Lara Wüster:
 
-- "Start the conversation" lets the lab begin: it takes up what your details already say and asks for what is missing. You can also write first, under "Your message", and send it as in the chat: with the arrow at the end of the field, or with the "Shortcut to send input" of the "Chat Options".
+- "Start the conversation" lets the lab begin: it takes up what your details already say and asks for what is missing. In "Event details", "Goals and roles", and "Knowledge and uncertainty", it also sums up what your material says about the step, and the lab looks through the material for values of your empty fields at the same time, see [Suggestions for your details](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#suggestions-for-your-details). You can also write first, under "Your message", and send it as in the chat: with the arrow at the end of the field, or with the "Shortcut to send input" of the "Chat Options".
 - "Stop" ends the answer the lab is writing.
 - "Start over" deletes the conversation of the step after asking you. Your details stay as they are.
 - You can copy each message, and export each answer of the lab ("Export message").
@@ -140,7 +152,7 @@ The [settings of chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/
 - A confirmed work state stays open to change: "Edit" turns it into a draft again, and "Withdraw" takes it back, so that the later steps no longer build on it; its text stays as a draft.
 - "Create anew" lets the lab write a new draft, which replaces an earlier draft. A confirmed work state stays until you confirm the new draft.
 
-**Suggestions for your details.** While writing the draft, the lab also suggests values for empty text fields of "Your details", where the conversation or your material gives them clearly. They appear under "Suggestions for your details": "Take over" enters a value into its field, and "Dismiss" removes the suggestion. Until you take a suggestion over, your details stay as they are. For a field with a single choice, such as "Is the event public?", the lab suggests one of its options. It suggests nothing for your "Personal involvement" and for fields where you can choose several options, such as the "Suggestions" in "Goals and roles".
+**Suggestions for your details.** While writing the draft, the lab also suggests values for empty fields of "Your details", where the conversation or your material gives them clearly. The work state then says "The lab suggests values for empty fields of your details. You find the suggestions below the form 'Your details', where you take them over.", see [Suggestions for your details](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#suggestions-for-your-details).
 
 **Outdated work states.** When you confirm the work state of an earlier step for the first time or anew, or withdraw it, each work state of a later step that you confirmed before counts as outdated: the step shows "Outdated", and the lab asks you to check its work state. "Confirm again" confirms it as it is. When you change "Your details" of a step after confirming its work state, the step shows the weaker notice "Details changed".
 
@@ -162,7 +174,7 @@ Beside the steps, below the material, "Work states confirmed by you" lists your 
 
 - The form says "The event is not public. Therefore, the lab does not research it on the web, and none of your details reach a search, not even those marked with a symbol."
 - Instead of the research, the step "Strategy" says "The event is not public. Therefore, the lab does not research it on the web, and none of your details reach a search. If the event is public after all, change this in the step 'Event details'." It shows no earlier research either, and its conversation no longer reads it. When you choose "Public" again, the earlier research returns.
-- When the work state of "Event details" suggests whether the event is public, the research doesn't start on its own until you decide: take the suggestion over and confirm the work state again, or dismiss it and start the research in "Strategy".
+- When the lab suggests whether the event is public, from your material or with the work state of "Event details", the research doesn't start on its own until you decide: take the suggestion over and then confirm the work state of "Event details", or dismiss it and start the research in "Strategy".
 
 While the field is empty, the lab researches as described below.
 

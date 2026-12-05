@@ -98,7 +98,7 @@ Neben den Schritten nimmt der Bereich „Material“ Dateien für Ihre Vorbereit
 - Nimmt das Modell der Vorbereitung Bilder an, gehen sie mit der ersten Nachricht jedes Gesprächs mit, so viele, wie das Modell auf einmal annimmt, in der Reihenfolge, in der Sie sie hinzugefügt haben.
 - Sonst steht unter einem Bild „Das ausgewählte Modell kann keine Bilder sehen; es erfährt nur den Namen dieses Bildes.“ oder „Das ausgewählte Modell nimmt nicht so viele Bilder auf einmal an; es erfährt nur den Namen dieses Bildes.“ Das Bild bleibt im Material: Mit einem Anbieter, dessen Modell es annimmt, geht es wieder mit.
 
-Unter „Hinweise zur Nutzung Ihrer Materialien“ im Schritt „Wissen und Unsicherheit“ können Sie dem Lab sagen, wie es Ihr Material nutzen soll, etwa, dass ein bestimmtes Paper die inhaltliche Grundlage ist. Stützt sich das Lab auf ein Material, nennt es dieses. Beantwortet das Material eine fehlende Angabe, schlägt das Lab die Antwort vor, und Sie können sie unter „Ihre Angaben“ eintragen.
+Unter „Hinweise zur Nutzung Ihrer Materialien“ im Schritt „Wissen und Unsicherheit“ können Sie dem Lab sagen, wie es Ihr Material nutzen soll, etwa, dass ein bestimmtes Paper die inhaltliche Grundlage ist. Stützt sich das Lab auf ein Material, nennt es dieses. Was das Material über leere Felder unter „Ihre Angaben“ sagt, bietet Ihnen das Lab als Vorschläge an, siehe [Vorschläge für Ihre Angaben](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#vorschläge-für-ihre-angaben).
 
 **Welcher Anbieter es sieht.** Jede Nachricht eines Schritts sendet Ihr Material an den Anbieter der Vorbereitung, und jede Aufnahme lädt das Lab einmal zum Transkriptionsanbieter von AI Studio hoch, wenn Sie sie hinzufügen. Fügen Sie darum nur hinzu, was Sie mit diesen Anbietern verarbeiten dürfen.
 
@@ -106,11 +106,23 @@ Unter „Hinweise zur Nutzung Ihrer Materialien“ im Schritt „Wissen und Unsi
 
 Kann AI Studio ein Material nicht lesen, etwa weil eine neuere Version von AI Studio es gespeichert hat, zeigt die Liste „Material, das nicht geöffnet werden kann“. AI Studio lässt seine Dateien unverändert, und Sie können es entfernen.
 
+## Vorschläge für Ihre Angaben
+
+Unter dem Formular „Ihre Angaben“ schlägt das Lab Werte für leere Felder vor, die Sie übernehmen oder verwerfen. Bis Sie einen Vorschlag übernehmen, bleiben Ihre Angaben unverändert.
+
+- In den „Rahmendaten“, in „Ziele und Rollen“ und in „Wissen und Unsicherheit“ durchsucht das Lab Ihr Material nach solchen Werten, sobald Sie auf „Gespräch beginnen“ klicken, während es seine erste Antwort schreibt. „Aus dem Material vorschlagen“ unter dem Formular lässt es erneut suchen, etwa nachdem Sie Material hinzugefügt haben. Währenddessen zeigt das Formular „Das Lab durchsucht das Material nach Werten für Ihre Angaben“, und „Stoppen“ beendet die Suche. Ohne Material, oder sobald jedes Feld, das einen Vorschlag annimmt, einen Wert hat, ist der Button nicht verfügbar. Gibt das Material für Ihre leeren Felder nichts her, sagt das Lab „Das Lab hat im Material nichts für die leeren Felder Ihrer Angaben im Schritt ‚…‘ gefunden.“
+- Auch „Arbeitsstand erstellen“ schlägt Werte vor, aus dem Gespräch, Ihren Angaben und Ihrem Material, siehe [Der Arbeitsstand](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#der-arbeitsstand).
+- Die Vorschläge erscheinen unter „Vorschläge für Ihre Angaben“: „Übernehmen“ trägt einen Wert in sein Feld ein, und „Verwerfen“ entfernt den Vorschlag. Ab zwei Vorschlägen übernimmt „Alle übernehmen“ alle auf einmal. Ein neuer Vorschlag für ein Feld ersetzt einen früheren; die Vorschläge für die übrigen Felder bleiben.
+
+**Was das Lab vorschlägt.** Aus Ihrem Material soll das Lab Sachangaben wie Termin, Ort oder Format nur vorschlagen, wo das Material sie nennt, und Inhalte wie die Kurzbeschreibung Ihres Beitrags, Kernthesen oder Unsicherheiten daraus verdichten und dabei das Material nennen, auf das es sich stützt. Ziele soll es nur aus einem Auftrag im Material vorschlagen, etwa einer Einladung, als solchen gekennzeichnet, und nichts für Ihre „Hinweise zur Nutzung Ihrer Materialien“. Prüfen Sie jeden Vorschlag trotzdem. Für ein Feld mit einer Auswahl, etwa „Ist die Veranstaltung öffentlich?“ oder die „Vorschläge“ in „Ziele und Rollen“, schlägt das Lab Optionen des Felds vor. Für Ihre „Persönliche Betroffenheit“ schlägt es nie etwas vor.
+
+Das Gespräch des Schritts kennt die Vorschläge, die warten: Statt erneut nach einer solchen Angabe zu fragen, soll es Sie auf den Vorschlag verweisen.
+
 ## Das Gespräch
 
 Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es fragt Sie entlang des Leitfadens „(Geistes-)Wissenschaft im öffentlichen Diskurs“ von Lara Wüster zu Ihrer Vorbereitung:
 
-- Mit „Gespräch beginnen“ eröffnet das Lab: Es greift auf, was Ihre Angaben schon sagen, und fragt nach dem, was fehlt. Sie können auch zuerst schreiben, unter „Ihre Nachricht“, und wie im Chat senden: mit dem Pfeil am Ende des Felds oder mit der „Tastenkombination zum Senden der Eingabe“ aus den „Chat-Optionen“.
+- Mit „Gespräch beginnen“ eröffnet das Lab: Es greift auf, was Ihre Angaben schon sagen, und fragt nach dem, was fehlt. In den „Rahmendaten“, in „Ziele und Rollen“ und in „Wissen und Unsicherheit“ fasst es außerdem zusammen, was Ihr Material zum Schritt sagt, und durchsucht das Material zugleich nach Werten für Ihre leeren Felder, siehe [Vorschläge für Ihre Angaben](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#vorschläge-für-ihre-angaben). Sie können auch zuerst schreiben, unter „Ihre Nachricht“, und wie im Chat senden: mit dem Pfeil am Ende des Felds oder mit der „Tastenkombination zum Senden der Eingabe“ aus den „Chat-Optionen“.
 - „Stoppen“ beendet die Antwort, die das Lab gerade schreibt.
 - „Neu beginnen“ löscht nach einer Rückfrage das Gespräch des Schritts. Ihre Angaben bleiben unverändert.
 - Sie können jede Nachricht kopieren und jede Antwort des Labs exportieren („Nachricht exportieren“).
@@ -140,7 +152,7 @@ Die [Einstellungen zum Komprimieren](https://github.com/MindWorkAI/AI-Studio/wik
 - Ein bestätigter Arbeitsstand bleibt änderbar: „Bearbeiten“ macht ihn wieder zum Entwurf, und „Zurückziehen“ nimmt ihn zurück, sodass die späteren Schritte nicht mehr darauf aufbauen; sein Text bleibt als Entwurf erhalten.
 - Mit „Neu erstellen“ schreibt das Lab einen neuen Entwurf, der einen früheren Entwurf ersetzt. Ein bestätigter Arbeitsstand bleibt, bis Sie den neuen Entwurf bestätigen.
 
-**Vorschläge für Ihre Angaben.** Beim Schreiben des Entwurfs schlägt das Lab außerdem Werte für leere Textfelder in „Ihre Angaben“ vor, wo das Gespräch oder Ihr Material sie eindeutig nennt. Sie erscheinen unter „Vorschläge für Ihre Angaben“: „Übernehmen“ trägt einen Wert in sein Feld ein, „Verwerfen“ entfernt den Vorschlag. Bis Sie einen Vorschlag übernehmen, bleiben Ihre Angaben unverändert. Für ein Feld mit einer einzigen Auswahl, etwa „Ist die Veranstaltung öffentlich?“, schlägt das Lab eine seiner Optionen vor. Für Ihre „Persönliche Betroffenheit“ und für Felder, in denen Sie mehrere Optionen wählen können, etwa die „Vorschläge“ in „Ziele und Rollen“, schlägt es nichts vor.
+**Vorschläge für Ihre Angaben.** Beim Schreiben des Entwurfs schlägt das Lab außerdem Werte für leere Felder in „Ihre Angaben“ vor, wo das Gespräch oder Ihr Material sie eindeutig nennt. Der Arbeitsstand sagt dann „Das Lab schlägt Werte für leere Felder Ihrer Angaben vor. Sie finden die Vorschläge unter dem Formular ‚Ihre Angaben‘, wo Sie sie übernehmen.“, siehe [Vorschläge für Ihre Angaben](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#vorschläge-für-ihre-angaben).
 
 **Veraltete Arbeitsstände.** Bestätigen Sie den Arbeitsstand eines früheren Schritts zum ersten Mal oder erneut, oder ziehen Sie ihn zurück, gilt jeder Arbeitsstand eines späteren Schritts, den Sie zuvor bestätigt haben, als veraltet: Der Schritt zeigt „Veraltet“, und das Lab bittet Sie, seinen Arbeitsstand zu prüfen. „Erneut bestätigen“ bestätigt ihn, wie er ist. Ändern Sie „Ihre Angaben“ eines Schritts, nachdem Sie seinen Arbeitsstand bestätigt haben, zeigt der Schritt den schwächeren Hinweis „Angaben geändert“.
 
@@ -162,7 +174,7 @@ Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeits
 
 - Das Formular sagt „Die Veranstaltung ist nicht öffentlich. Daher recherchiert das Lab nicht im Web zu ihr, und keine Ihrer Angaben erreicht eine Suche, auch nicht die mit einem Symbol gekennzeichneten.“
 - Statt der Recherche sagt der Schritt „Strategie“ „Die Veranstaltung ist nicht öffentlich. Daher recherchiert das Lab nicht im Web zu ihr, und keine Ihrer Angaben erreicht eine Suche. Ist die Veranstaltung doch öffentlich, ändern Sie das im Schritt ‚Rahmendaten‘.“ Er zeigt auch keine frühere Recherche, und sein Gespräch liest sie nicht mehr. Wählen Sie wieder „Öffentlich“, ist die frühere Recherche zurück.
-- Schlägt der Arbeitsstand der „Rahmendaten“ vor, ob die Veranstaltung öffentlich ist, startet die Recherche nicht von selbst, bevor Sie entschieden haben: Übernehmen Sie den Vorschlag und bestätigen Sie den Arbeitsstand erneut, oder verwerfen Sie ihn und starten Sie die Recherche in „Strategie“.
+- Schlägt das Lab vor, ob die Veranstaltung öffentlich ist, aus Ihrem Material oder mit dem Arbeitsstand der „Rahmendaten“, startet die Recherche nicht von selbst, bevor Sie entschieden haben: Übernehmen Sie den Vorschlag und bestätigen Sie danach den Arbeitsstand der „Rahmendaten“, oder verwerfen Sie ihn und starten Sie die Recherche in „Strategie“.
 
 Solange das Feld leer ist, recherchiert das Lab wie unten beschrieben.
 
