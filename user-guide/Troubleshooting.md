@@ -72,6 +72,7 @@ See [Secure storage for API keys](https://github.com/MindWorkAI/AI-Studio/wiki/I
 
 - "Failed to check for updates." AI Studio asks GitHub for new versions; AI Studio v26.11.2 and newer also ask our own update server and GitLab when GitHub doesn't answer. A firewall or proxy may block all of them; download the new version from the website instead.
 - **AI Studio can't update itself,** for example, as a Flatpak or when your organization manages it. "Information" → "How to update" explains what to do.
+- "AI Studio could not install the update. Please try again later." AI Studio couldn't download the update from any of its update servers, for example, because a firewall or proxy blocks the download. Your installed version is unchanged and keeps working: try again later, or download the new version from the website. Requires AI Studio v26.11.2 or newer.
 - **AI Studio no longer responds after a failed update,** for example, when the setup couldn't start. Close AI Studio and start it again: your installed version is unchanged, so you can simply try the update again. AI Studio v26.11.1 and newer restart by themselves in this case.
 - "Your settings were created by a newer AI Studio version." You started an older version after a newer one. Install the latest update; until then, AI Studio doesn't save your changes.
 
