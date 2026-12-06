@@ -70,7 +70,7 @@ Siehe [Sichere Ablage von API-Schlüsseln](https://github.com/MindWorkAI/AI-Stud
 
 ## Updates
 
-- „Die Suche nach Updates ist fehlgeschlagen.“ AI Studio fragt GitHub nach neuen Versionen. Eine Firewall oder ein Proxy kann das blockieren; laden Sie die neue Version dann von der Website.
+- „Die Suche nach Updates ist fehlgeschlagen.“ AI Studio fragt GitHub nach neuen Versionen; AI Studio v26.11.2 und neuer fragen außerdem unseren eigenen Update-Server und GitLab, wenn GitHub nicht antwortet. Eine Firewall oder ein Proxy kann alle drei blockieren; laden Sie die neue Version dann von der Website.
 - **AI Studio kann sich nicht selbst aktualisieren,** etwa als Flatpak oder wenn Ihre Organisation es verwaltet. „Information“ → „Update-Anleitung“ erklärt, was zu tun ist.
 - **AI Studio reagiert nach einem fehlgeschlagenen Update nicht mehr,** etwa wenn das Setup nicht starten konnte. Schließen Sie AI Studio und starten Sie es neu: Ihre installierte Version ist unverändert, Sie können das Update also einfach erneut versuchen. AI Studio v26.11.1 und neuer starten in diesem Fall von selbst neu.
 - „Ihre Einstellungen wurden mit einer neueren Version von AI Studio erstellt.“ Sie haben nach einer neueren eine ältere Version gestartet. Installieren Sie das neueste Update; bis dahin speichert AI Studio Ihre Änderungen nicht.
