@@ -136,6 +136,7 @@ Your organization may preset or lock these settings.
 
 The gear icon next to the title, "Show the chat options", opens the "Chat Options". Changes apply at once. Besides the send shortcut and the preselection of provider, profile, and chat template, you find:
 
+- "When returning to the chat page": what the chat page shows when you come back to it, for example, from an assistant or the settings. "Reopen the last chat until AI Studio closes", the default, shows the chat you left, together with the message you started in it; a chat which is not saved waits there as well. "Reopen the last chat, also after a restart" brings your last chat back after AI Studio starts again, too, if it is saved. "Start a new chat" shows a new chat every time, as older versions did. Whatever an assistant sends to the chat, and a direct chat launcher tile, takes precedence. **Requires AI Studio v26.12.1 or newer.**
 - "Show the latest message after loading?": whether an opened chat shows its newest or its oldest message.
 - "Read changed attachments again?": whether AI Studio sends the new content of an attached file that changed since you sent it. By default, the AI keeps receiving the content the file had when you first sent it.
 - "Provider selection when creating new chats": whether a new chat starts with the provider you used last or with your preselected one.

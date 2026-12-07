@@ -13,6 +13,7 @@
 | A welcome of your own | `CONFIG["INTRODUCTIONS"]`, the start page, and the built-in panels |
 | Labeled output | `DataApp.AddAIGeneratedContentDisclosure` |
 | One form of address for everybody | `DataApp.AddressForm`: `FORMAL`, the default, or `INFORMAL`, for languages with both forms, such as German; in English, it has no effect. **Requires AI Studio v26.12.1 or newer.** |
+| The chat page users come back to | `DataChat.ReturnBehavior`: `REOPEN_LAST_CHAT`, the default, shows the chat which was open when users left the chat page, until AI Studio closes; `REOPEN_LAST_CHAT_AFTER_RESTART` also brings back the saved chat which was open last after a restart; `START_NEW_CHAT` shows a new chat every time. Locked unless you add `DataChat.ReturnBehavior.AllowUserOverride = true`. **Requires AI Studio v26.12.1 or newer.** |
 
 ## The configuration
 

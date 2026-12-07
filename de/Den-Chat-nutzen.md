@@ -137,6 +137,7 @@ Ihre Organisation kann diese Einstellungen vorgeben oder sperren.
 
 Das Zahnrad neben dem Titel, „Chat-Optionen anzeigen“, öffnet die „Chat-Optionen“. Änderungen gelten sofort. Neben der Tastenkombination zum Senden und der Vorauswahl von Anbieter, Profil und Chat-Vorlage finden Sie dort:
 
+- „Beim Zurückkehren zur Chat-Seite“: was die Chat-Seite zeigt, wenn Sie zu ihr zurückkehren, zum Beispiel von einem Assistenten oder aus den Einstellungen. „Letzten Chat wieder öffnen, bis AI Studio geschlossen wird“, die Voreinstellung, zeigt den Chat, den Sie verlassen haben, mitsamt der Nachricht, die Sie darin begonnen haben; auch ein nicht gespeicherter Chat wartet dort auf Sie. „Letzten Chat auch nach einem Neustart wieder öffnen“ bringt Ihren letzten Chat auch nach einem Neustart von AI Studio zurück, sofern er gespeichert ist. „Neuen Chat starten“ zeigt jedes Mal einen neuen Chat, wie ältere Versionen. Vorrang haben Inhalte, die ein Assistent an den Chat sendet, und Kacheln für einen Chat-Schnellstart. **Erfordert AI Studio v26.12.1 oder neuer.**
 - „Die neueste Nachricht nach dem Laden anzeigen?“: ob ein geöffneter Chat seine neueste oder seine älteste Nachricht zeigt.
 - „Geänderte Anhänge erneut einlesen?“: ob AI Studio den neuen Inhalt einer angehängten Datei sendet, die sich seit dem Senden geändert hat. Standardmäßig erhält die KI weiter den Inhalt, den die Datei beim ersten Senden hatte.
 - „Anbieterauswahl beim Erstellen neuer Chats“: ob ein neuer Chat mit dem zuletzt genutzten oder mit Ihrem vorausgewählten Anbieter beginnt.
