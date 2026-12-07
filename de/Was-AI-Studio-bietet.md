@@ -59,7 +59,7 @@ Diktieren Sie Ihre Nachrichten, statt sie zu tippen, und lassen Sie Aufnahmen, A
 
 ## Viele Anbieter
 
-AI Studio arbeitet mit OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba Cloud, Perplexity, OpenRouter, Hetzner (experimentell), IONOS, LiteLLM, Requesty, Hugging Face, Groq und Fireworks.ai, mit den KI-Diensten Helmholtz Blablador und GWDG SAIA für die Forschung und mit Modellen, die Sie selbst betreiben, über ollama, LM Studio, llama.cpp, vLLM oder llmman. Sie sind an keinen davon gebunden. Siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+AI Studio arbeitet mit OpenAI, Anthropic, Google, Mistral, xAI, DeepSeek, Alibaba Cloud, Perplexity, OpenRouter, Hetzner, IONOS, LiteLLM, Requesty, Hugging Face, Groq und Fireworks.ai, mit den KI-Diensten Helmholtz Blablador und GWDG SAIA für die Forschung und mit Modellen, die Sie selbst betreiben, über ollama, LM Studio, llama.cpp, vLLM oder llmman. Sie sind an keinen davon gebunden. Siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
 
 ## Datenschutz und Kontrolle
 
