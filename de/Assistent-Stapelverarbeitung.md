@@ -20,7 +20,7 @@ Bei einem freien Prompt oder einer Datei lässt „Werkzeuge für diesen Durchla
 
 ## Ausgabe
 
-- „Eine Datei pro Dokument“: Jede Antwort landet in einer Datei, die nach ihrem Dokument benannt ist, zum Beispiel `bericht_result.md` für `bericht.pdf`. Wählen Sie das „Dateiformat“: Markdown oder Word, OpenDocument, LaTeX oder HTML, die Pandoc brauchen; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]. Für Word bietet „Vorlage“ Ihre Word-Vorlagen an; siehe [[Dokumentvorlagen]]. Mit einer Vorlage übernehmen die Ergebnisdateien ihre Gestaltung, und AI Studio schreibt sie ohne Pandoc. Die KI füllt die Vorlage für jede Datei aus, und die Tabelle zeigt einen Hinweis neben einer Datei, die sie nicht ausfüllen konnte. **Erfordert AI Studio v26.11.2 oder neuer.**
+- „Eine Datei pro Dokument“: Jede Antwort landet in einer Datei, die nach ihrem Dokument benannt ist, zum Beispiel `bericht_result.md` für `bericht.pdf`. Wählen Sie das „Dateiformat“: Markdown oder Word, OpenDocument, LaTeX oder HTML, die Pandoc brauchen; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]. Für Word bietet „Vorlage“ Ihre Word-Vorlagen an; siehe [[Dokumentvorlagen]]. Mit einer Vorlage übernehmen die Ergebnisdateien ihre Gestaltung, und AI Studio schreibt sie ohne Pandoc. Die KI füllt die Vorlage für jede Datei aus, und die Tabelle zeigt einen Hinweis neben einer Datei, die sie nicht ausfüllen konnte. **Erfordert AI Studio v26.12.1 oder neuer.**
 - „Eine Ergebnistabelle (.csv), in der jede Antwort zu einer Zeile wird“: eine Tabelle mit dem Dateinamen und der Antwort jedes Dokuments. Sie können Tabelle und Spalte benennen und das „Spaltentrennzeichen“ wählen. Bitten Sie die KI in diesem Modus um kurze Antworten.
 
 Standardmäßig schreibt AI Studio die Ergebnisse in den Unterordner `ai-results` Ihres Eingabeordners. Einen anderen wählen Sie unter „Ausgabeordner (optional)“.
@@ -29,7 +29,7 @@ Außerdem schreibt AI Studio immer `log.csv`, das jedes Dokument mit dem Zeitpun
 
 ## Während er läuft
 
-Eine Tabelle zeigt jede Datei als „In der Warteschlange“, „Fertig“, „Fehlgeschlagen“ oder „Abgebrochen“, und ein Fortschrittsbalken zählt die verarbeiteten Dateien. Zwischen zwei Dateien wartet AI Studio eine zufällige Zahl von Sekunden, standardmäßig 6 bis 10. Diese Pause legen Sie unter „Verarbeitungsgeschwindigkeit“ mit den beiden Griffen eines Reglers fest, von 6 Sekunden bis zu 5 Minuten in Schritten von 5 Sekunden. Auch Ihre Organisation kann die Pause festlegen; der Regler zeigt dann ein Schloss, und den Griff, den Ihre Organisation festgelegt hat, können Sie nicht bewegen. **Erfordert AI Studio v26.11.2 oder neuer.**
+Eine Tabelle zeigt jede Datei als „In der Warteschlange“, „Fertig“, „Fehlgeschlagen“ oder „Abgebrochen“, und ein Fortschrittsbalken zählt die verarbeiteten Dateien. Zwischen zwei Dateien wartet AI Studio eine zufällige Zahl von Sekunden, standardmäßig 6 bis 10. Diese Pause legen Sie unter „Verarbeitungsgeschwindigkeit“ mit den beiden Griffen eines Reglers fest, von 6 Sekunden bis zu 5 Minuten in Schritten von 5 Sekunden. Auch Ihre Organisation kann die Pause festlegen; der Regler zeigt dann ein Schloss, und den Griff, den Ihre Organisation festgelegt hat, können Sie nicht bewegen. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 Scheitert eine Datei, macht der Lauf mit der nächsten weiter; der Fehler steht in der Tabelle und im Protokoll. „Stapellauf abbrechen“ beendet den Lauf; die übrigen Dateien bleiben in der Warteschlange, und Sie können den Lauf später fortsetzen.
 

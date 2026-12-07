@@ -18,7 +18,7 @@ Under "What kind of assistant should this be?", you choose:
 3. Optional: in "Advanced Options", set the name, the category, typical inputs, the expected output, the kinds of fields, the output language, whether profiles are allowed, additional rules, and an example prompt. Anything you leave out, the model decides.
 4. Choose a provider, and click "Create assistant draft". Use a powerful model for this.
 
-The category decides under which heading the Assistants page shows your assistant. Under "Category (Optional)", choose one of the categories of AI Studio, or "Other" for a category of your own, which you name in "Custom assistant category". With "Let the model choose", the model picks the category that fits best. The draft names the category, so you can still change it there. Categories your organization disabled aren't offered. **Requires AI Studio v26.11.2 or newer;** older versions show every assistant of the builder under "Installed Assistants".
+The category decides under which heading the Assistants page shows your assistant. Under "Category (Optional)", choose one of the categories of AI Studio, or "Other" for a category of your own, which you name in "Custom assistant category". With "Let the model choose", the model picks the category that fits best. The draft names the category, so you can still change it there. Categories your organization disabled aren't offered. **Requires AI Studio v26.12.1 or newer;** older versions show every assistant of the builder under "Installed Assistants".
 
 ## Step 2: Review the draft
 
@@ -50,7 +50,7 @@ Every change to the plugin needs a new security audit.
 
 ## Security settings
 
-The settings of the security audit are in "Settings" → "AI Task: Security Audit for external Assistants", called "Agent: Security Audit for external Assistants" before v26.11.2:
+The settings of the security audit are in "Settings" → "AI Task: Security Audit for external Assistants", called "Agent: Security Audit for external Assistants" before v26.12.1:
 
 - "Require a security audit before activating external Assistants?": on by default.
 - "Preselected provider": the model that runs the audits. By default, the provider preselected for the whole app.

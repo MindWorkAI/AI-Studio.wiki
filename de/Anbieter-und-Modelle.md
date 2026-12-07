@@ -90,7 +90,7 @@ Transkribieren können Sie mit OpenAI, Mistral, Fireworks.ai, Groq, GWDG, Helmho
 
 Datenquellen brauchen einen Anbieter für Einbettungen, der Ihre Texte in Zahlen verwandelt, die AI Studio durchsuchen kann. Fügen Sie ihn unter „Anbieter für Einbettungen konfigurieren“ mit „Einbettung hinzufügen“ hinzu. Mit „Testen“ probieren Sie ihn an einem Text Ihrer Wahl aus.
 
-Einbettungen gibt es von OpenAI, Mistral, Google, Alibaba Cloud, IONOS, Hetzner, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face oder auf Ihrem eigenen Computer mit LM Studio, ollama, vLLM oder llmman. Einbettungen von Hetzner erfordern AI Studio v26.11.2 oder neuer.
+Einbettungen gibt es von OpenAI, Mistral, Google, Alibaba Cloud, IONOS, Hetzner, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face oder auf Ihrem eigenen Computer mit LM Studio, ollama, vLLM oder llmman. Einbettungen von Hetzner erfordern AI Studio v26.12.1 oder neuer.
 
 ## Wie es weitergeht
 

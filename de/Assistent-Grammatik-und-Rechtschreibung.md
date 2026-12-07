@@ -4,7 +4,7 @@ Der Assistent „Grammatik & Rechtschreibung“ prüft einen Text oder ein ganze
 
 ## Ein Dokument oder ein Text
 
-**Erfordert AI Studio v26.11.2 oder neuer.**
+**Erfordert AI Studio v26.12.1 oder neuer.**
 
 Wenn Sie den Assistenten öffnen, fragt er, was Sie prüfen möchten: „Dokument prüfen“ oder „Text prüfen“. Die Schaltfläche neben dem Zahnradsymbol wechselt jederzeit zwischen beiden; ihr Tooltip sagt, wohin sie führt, „Zur Dokumentenprüfung wechseln“ oder „Zur Textprüfung wechseln“. „Zurücksetzen“ behält Ihre Wahl bei.
 
@@ -16,7 +16,7 @@ Wenn Sie zum Assistenten zurückkehren, z. B. aus einem Chat, startet er so, wie
 
 1. Öffnen Sie „Assistenten“ → „Grammatik & Rechtschreibung“ und wählen Sie „Text prüfen“.
 2. Fügen Sie den Text in „Ihre Eingabe zur Überprüfung“ ein oder laden Sie ihn mit „Text aus Datei laden“.
-3. Wählen Sie die „Sprache“. Mit „Sprache nicht angeben“ nutzt der Assistent die Sprache des Textes. Mit „Andere“ geben Sie unter „Benutzerdefinierte Sprache“ eine beliebige Sprache ein. Wählen Sie eine Sprache, schreibt der Assistent außerdem jeden Teil des Textes, der in einer anderen Sprache verfasst ist, in der gewählten Sprache neu; Namen, Zitate und Code bleiben unverändert. **Erfordert AI Studio v26.11.2 oder neuer.** Ältere Versionen lassen solchen Text unverändert.
+3. Wählen Sie die „Sprache“. Mit „Sprache nicht angeben“ nutzt der Assistent die Sprache des Textes. Mit „Andere“ geben Sie unter „Benutzerdefinierte Sprache“ eine beliebige Sprache ein. Wählen Sie eine Sprache, schreibt der Assistent außerdem jeden Teil des Textes, der in einer anderen Sprache verfasst ist, in der gewählten Sprache neu; Namen, Zitate und Code bleiben unverändert. **Erfordert AI Studio v26.12.1 oder neuer.** Ältere Versionen lassen solchen Text unverändert.
 4. Wählen Sie einen Anbieter und klicken Sie auf „Korrekturlesen“.
 
 ## Das Ergebnis
@@ -30,7 +30,7 @@ Der Assistent zeigt zwei Dinge:
 
 ## So prüfen Sie ein Dokument
 
-**Erfordert AI Studio v26.11.2 oder neuer.**
+**Erfordert AI Studio v26.12.1 oder neuer.**
 
 1. Öffnen Sie „Assistenten“ → „Grammatik & Rechtschreibung“ und wählen Sie „Dokument prüfen“.
 2. Wählen Sie unter „Dokument“ die Datei aus oder ziehen Sie sie auf das Feld: ein Word-Dokument (.docx), eine PowerPoint-Präsentation (.pptx), ein LaTeX-Dokument (.tex), eine Markdown-Datei (.md) oder eine Webseite (.html, .htm).

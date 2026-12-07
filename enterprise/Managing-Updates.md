@@ -3,7 +3,7 @@ AI Studio can update itself, or you deliver approved versions through your softw
 ## How AI Studio updates itself
 
 - AI Studio asks GitHub whether a new version exists: it loads `https://github.com/MindWorkAI/AI-Studio/releases/latest/download/latest.json`. Devices that should update themselves therefore need access to `github.com` and to the download servers of GitHub.
-- Requires AI Studio v26.11.2 or newer: when GitHub doesn't answer, refuses the request, or answers with something other than an update, AI Studio asks our own update server `updates.mindworkai.org` and then GitLab, and downloads the update from the server which answered. When a download fails, it fetches the same version from the next of these servers. GitHub stays the first source; the others only step in when it fails. To let devices update while GitHub is unavailable, also allow `updates.mindworkai.org` as well as `gitlab.com` and the download servers of GitLab.
+- Requires AI Studio v26.12.1 or newer: when GitHub doesn't answer, refuses the request, or answers with something other than an update, AI Studio asks our own update server `updates.mindworkai.org` and then GitLab, and downloads the update from the server which answered. When a download fails, it fetches the same version from the next of these servers. GitHub stays the first source; the others only step in when it fails. To let devices update while GitHub is unavailable, also allow `updates.mindworkai.org` as well as `gitlab.com` and the download servers of GitLab.
 - By default, it checks every hour and asks the user before it installs an update.
 - The update replaces the installation in place. On Windows, it runs our regular setup, which always installs below `%LOCALAPPDATA%`.
 - A Flatpak never updates itself.

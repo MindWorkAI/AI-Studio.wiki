@@ -1,6 +1,6 @@
 English: [[Assistant Model Comparison|Assistant-Model-Comparison]]
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Der Assistent „Modellvergleich“ vergleicht zwei Modelle blind: Sie beurteilen, was sie schreiben, ohne zu wissen, welches Modell es geschrieben hat. Öffnen Sie „Assistenten“ → „Modellvergleich“ und wählen Sie, was Sie herausfinden möchten:
+**Erfordert AI Studio v26.12.1 oder neuer.** Der Assistent „Modellvergleich“ vergleicht zwei Modelle blind: Sie beurteilen, was sie schreiben, ohne zu wissen, welches Modell es geschrieben hat. Öffnen Sie „Assistenten“ → „Modellvergleich“ und wählen Sie, was Sie herausfinden möchten:
 
 - „Antwortvarianz“: Beide Modelle beantworten dieselbe Anfrage, einmal oder viele Male hintereinander. Sie erfahren, welches Modell besser antwortet und wie stark seine Antworten schwanken.
 - „Alltagsaufgaben“: Sie bearbeiten eine eigene Aufgabe mit einem Modell und danach mit dem anderen. Sie erfahren, welches Modell Ihnen bei Ihrer täglichen Arbeit mehr hilft.

@@ -56,7 +56,7 @@ After the header, the table `CONFIG` holds the content. Each part is optional:
 | `CONFIG["CHAT_TEMPLATES"]` | Chat templates |
 | `CONFIG["PROFILES"]` | Profiles |
 | `CONFIG["DOCUMENT_ANALYSIS_POLICIES"]` | Policies for the Document Analysis Assistant |
-| `CONFIG["DOCUMENT_TEMPLATES"]` | Word and PowerPoint templates for exports and the Slide Assistant. **Requires AI Studio v26.11.2 or newer.** |
+| `CONFIG["DOCUMENT_TEMPLATES"]` | Word and PowerPoint templates for exports and the Slide Assistant. **Requires AI Studio v26.12.1 or newer.** |
 | `CONFIG["INTRODUCTIONS"]` | Your own introductions on the start page |
 | `CONFIG["MANDATORY_INFOS"]` | Notices users must read and accept |
 | `CONFIG["SETTINGS"]` | Settings that you lock or preset |

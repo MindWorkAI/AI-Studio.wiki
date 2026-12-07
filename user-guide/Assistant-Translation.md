@@ -4,7 +4,7 @@ The "Translation" assistant translates a text or a whole document into another l
 
 ## A document or a text
 
-**Requires AI Studio v26.11.2 or newer.**
+**Requires AI Studio v26.12.1 or newer.**
 
 When you open the assistant, it asks what you want to translate: "Translate document" or "Translate text". The button next to the gear icon switches between the two at any time; its tooltip says where it leads, "Switch to document translation" or "Switch to text translation". "Reset" keeps your choice.
 
@@ -31,7 +31,7 @@ The result contains only the translation. Parts of the text that are already in 
 
 ## How to translate a document
 
-**Requires AI Studio v26.11.2 or newer.**
+**Requires AI Studio v26.12.1 or newer.**
 
 1. Open "Assistants" → "Translation", and choose "Translate document".
 2. Under "Document", select the file, or drag it onto the field: a Word document (.docx), a PowerPoint presentation (.pptx), a LaTeX document (.tex), a Markdown file (.md), or a web page (.html, .htm).

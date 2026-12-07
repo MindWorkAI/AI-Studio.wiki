@@ -1,6 +1,6 @@
 Deutsch: [[Assistent Modellvergleich|Assistent-Modellvergleich]]
 
-**Requires AI Studio v26.11.2 or newer.** The "Model Comparison" assistant compares two models blindly: you judge what they write without knowing which model wrote it. Open "Assistants" → "Model Comparison" and choose what you want to find out:
+**Requires AI Studio v26.12.1 or newer.** The "Model Comparison" assistant compares two models blindly: you judge what they write without knowing which model wrote it. Open "Assistants" → "Model Comparison" and choose what you want to find out:
 
 - "Answer Variance": both models answer the same request, once or many times in a row. You learn which model answers better, and how much its answers vary.
 - "Everyday Tasks": you work on a task of your own with one model, and then with the other. You learn which model helps you more with your daily work.

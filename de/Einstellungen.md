@@ -23,7 +23,7 @@ English: [[Settings]]
 
 Die als Beta gekennzeichneten Bereiche erscheinen, sobald Sie die Datenquellen einschalten; siehe [[Was AI Studio bietet|Was-AI-Studio-bietet]].
 
-Die Bereiche, die mit „KI-Aufgabe:“ beginnen, legen jeweils das Modell einer Aufgabe fest, die AI Studio selbst an ein Modell gibt: die Wahl der Datenquellen, die Validierung der Abrufkontexte, die Zusammenfassung beim Komprimieren eines Chats, die Inhaltsbereinigung, die Sicherheitsprüfung sowie die Analyse und das Ausfüllen von Word-Vorlagen. **Erfordert AI Studio v26.11.2 oder neuer:** Sie legen auch das Mindestvertrauen dieses Modells fest, und der leere Eintrag der Modellauswahl nennt das Modell, das AI Studio stattdessen verwendet, etwa „Modell des Chats verwenden“. Ältere Versionen nennen diese Bereiche „Agent: …“, etwa „Agent: Inhaltsbereinigung“.
+Die Bereiche, die mit „KI-Aufgabe:“ beginnen, legen jeweils das Modell einer Aufgabe fest, die AI Studio selbst an ein Modell gibt: die Wahl der Datenquellen, die Validierung der Abrufkontexte, die Zusammenfassung beim Komprimieren eines Chats, die Inhaltsbereinigung, die Sicherheitsprüfung sowie die Analyse und das Ausfüllen von Word-Vorlagen. **Erfordert AI Studio v26.12.1 oder neuer:** Sie legen auch das Mindestvertrauen dieses Modells fest, und der leere Eintrag der Modellauswahl nennt das Modell, das AI Studio stattdessen verwendet, etwa „Modell des Chats verwenden“. Ältere Versionen nennen diese Bereiche „Agent: …“, etwa „Agent: Inhaltsbereinigung“.
 
 Manche Einstellungen liegen woanders:
 
@@ -36,7 +36,7 @@ Manche Einstellungen liegen woanders:
 „Sprache und Aussehen“
 
 - „Sprachverhalten“: der Sprache Ihres Systems folgen oder selbst eine „Sprache“ wählen.
-- „Anrede“: ob AI Studio Sie siezt oder duzt, mit „Formelle Anrede (Sie)“ oder „Informelle Anrede (du)“. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Nach einem Wechsel ändern sich alle Texte sofort, ebenso die Gespräche des BeyondFacts Lab. **Erfordert AI Studio v26.11.2 oder neuer.**
+- „Anrede“: ob AI Studio Sie siezt oder duzt, mit „Formelle Anrede (Sie)“ oder „Informelle Anrede (du)“. Die Option erscheint nur, wenn AI Studio eine Sprache mit beiden Anreden spricht, etwa Deutsch. Nach einem Wechsel ändern sich alle Texte sofort, ebenso die Gespräche des BeyondFacts Lab. **Erfordert AI Studio v26.12.1 oder neuer.**
 - „Farbschema“: Ihrem System folgen oder immer hell oder dunkel.
 - „Größe der Benutzeroberfläche auf diesem Bildschirm“: wie groß AI Studio auf dem Bildschirm erscheint, auf dem sein Fenster gerade ist. „Systemskalierung“ richtet sich nach Ihrem Betriebssystem; mit „Benutzerdefiniert“ wählen Sie einen Prozentwert per Schieberegler. Auf dem Bildschirm eines Laptops zeigt „App-Standard“, dort die Voreinstellung, AI Studio auf jedem Laptop in derselben Größe. AI Studio merkt sich die Größe für jeden Bildschirm und wechselt zu ihr, wenn Sie sein Fenster auf einen anderen Bildschirm verschieben. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen folgen immer der Skalierung Ihres Betriebssystems.
 - „Verhalten der Navigationsleiste“: ob sich die Navigationsleiste ausklappt und ob sie Tooltips zeigt.

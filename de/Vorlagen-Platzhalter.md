@@ -1,6 +1,6 @@
 English: [[Template Placeholders|Template-Placeholders]]
 
-**Platzhalter** von AI Studio wie `{{meeting.date}}` oder `{{minutes.content}}` sagen der KI genau, was in Ihren Word- und PowerPoint-Vorlagen wohin gehört. Sie schreiben sie als gewöhnlichen Text in eine Vorlage, die KI füllt jeden mit dem, was Ihr Text dazu sagt, und in einer vorbereiteten Vorlage bleibt alles andere, wie Ihre Vorlage es vorgibt. **Erfordert AI Studio v26.11.2 oder neuer.**
+**Platzhalter** von AI Studio wie `{{meeting.date}}` oder `{{minutes.content}}` sagen der KI genau, was in Ihren Word- und PowerPoint-Vorlagen wohin gehört. Sie schreiben sie als gewöhnlichen Text in eine Vorlage, die KI füllt jeden mit dem, was Ihr Text dazu sagt, und in einer vorbereiteten Vorlage bleibt alles andere, wie Ihre Vorlage es vorgibt. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 ## Einen Platzhalter schreiben
 

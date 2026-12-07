@@ -7,7 +7,7 @@ Rules on transparency, such as the EU AI Act, may require that a text says when 
 ### What gets the notice
 
 - **Copied answers:** the copy button of an answer in the chat or in an assistant, and the "Copy result" button of the assistants.
-- **Exported answers:** every format of the export menu, that is, Word, OpenDocument, LaTeX, web page, and Markdown. From v26.11.2 on, in a Word template, the notice follows the last part of the answer, before its footnotes; the AI task which fills the template never sees it, so it can neither move it nor leave it out.
+- **Exported answers:** every format of the export menu, that is, Word, OpenDocument, LaTeX, web page, and Markdown. From v26.12.1 on, in a Word template, the notice follows the last part of the answer, before its footnotes; the AI task which fills the template never sees it, so it can neither move it nor leave it out.
 - **Files of the Batch Processing Assistant,** when it writes one file per document.
 
 Content that one more sentence would break, or that goes on to a program or another model rather than to a reader, stays unchanged:
@@ -47,12 +47,12 @@ When your organization runs its own AI servers, for example, behind a LiteLLM ga
 |---|---|
 | The chat | `MindWorkAIStudio/26.10.1 (win-x64) Component/CHAT` |
 | The Translation Assistant | `MindWorkAIStudio/26.10.1 (win-x64) Component/TRANSLATION_ASSISTANT` |
-| The AI task that selects data sources | `MindWorkAIStudio/26.11.2 (win-x64) Component/AI_TASK_DATA_SOURCE_SELECTION` |
+| The AI task that selects data sources | `MindWorkAIStudio/26.12.1 (win-x64) Component/AI_TASK_DATA_SOURCE_SELECTION` |
 | An assistant plugin of your organization | `MindWorkAIStudio/26.10.1 (win-x64) Component/DYNAMIC_ASSISTANT Assistant/Cafe-Menu-Writer-Beta` |
 | Transcriptions, embeddings, and model lists | `MindWorkAIStudio/26.10.1 (win-x64)` |
 
 - The platform is one of `win-x64`, `win-arm64`, `linux-x64`, `linux-arm64`, `osx-x64`, and `osx-arm64`.
-- AI tasks are named `Component/AI_TASK_…`, such as `Component/AI_TASK_CHAT_COMPRESSION` for the summary of a chat which a user compresses. **Requires AI Studio v26.11.2 or newer.** Before, they were named `Component/AGENT_…`, such as `Component/AGENT_DATA_SOURCE_SELECTION`; adjust the filters of your logs while your devices update.
+- AI tasks are named `Component/AI_TASK_…`, such as `Component/AI_TASK_CHAT_COMPRESSION` for the summary of a chat which a user compresses. **Requires AI Studio v26.12.1 or newer.** Before, they were named `Component/AGENT_…`, such as `Component/AGENT_DATA_SOURCE_SELECTION`; adjust the filters of your logs while your devices update.
 - The `User-Agent` names neither the user nor the device.
 - Assistant plugins are named only when they come with AI Studio, or when your organization deployed or approved them. Users may build assistants for themselves and name them after a person or a private project; such a name never leaves the device, and the request shows only `Component/DYNAMIC_ASSISTANT`. A name is reduced to ASCII letters, digits, dots, underscores, and dashes, and cut after 64 characters.
 

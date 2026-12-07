@@ -1,6 +1,6 @@
 Deutsch: [[Vorlagen-Platzhalter]]
 
-**Placeholders** of AI Studio, such as `{{meeting.date}}` or `{{minutes.content}}`, tell the AI exactly what goes where in your Word and PowerPoint templates. You write them into a template as ordinary text, the AI fills each one with what your text says, and in a prepared template, everything else stays as your template has it. **Requires AI Studio v26.11.2 or newer.**
+**Placeholders** of AI Studio, such as `{{meeting.date}}` or `{{minutes.content}}`, tell the AI exactly what goes where in your Word and PowerPoint templates. You write them into a template as ordinary text, the AI fills each one with what your text says, and in a prepared template, everything else stays as your template has it. **Requires AI Studio v26.12.1 or newer.**
 
 ## Writing a placeholder
 

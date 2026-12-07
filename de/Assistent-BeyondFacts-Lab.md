@@ -1,6 +1,6 @@
 English: [[Assistant BeyondFacts Lab|Assistant-BeyondFacts-Lab]]
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Das „BeyondFacts Lab“ (Prototyp) hilft Forschenden, sich Schritt für Schritt auf einen herausfordernden Auftritt vorzubereiten, etwa eine Podiumsdiskussion, ein Interview oder eine Anhörung. Jede Veranstaltung bekommt eine eigene Vorbereitung, die Sie durch sieben Schritte führt und Ihnen zeigt, welche wichtigen Angaben noch fehlen. In jedem Schritt führt Sie das Lab in einem Gespräch mit Fragen. Konzept und Inhalte des Labs stammen von Lara Wüster von der Technischen Universität München (TUM).
+**Erfordert AI Studio v26.12.1 oder neuer.** Das „BeyondFacts Lab“ (Prototyp) hilft Forschenden, sich Schritt für Schritt auf einen herausfordernden Auftritt vorzubereiten, etwa eine Podiumsdiskussion, ein Interview oder eine Anhörung. Jede Veranstaltung bekommt eine eigene Vorbereitung, die Sie durch sieben Schritte führt und Ihnen zeigt, welche wichtigen Angaben noch fehlen. In jedem Schritt führt Sie das Lab in einem Gespräch mit Fragen. Konzept und Inhalte des Labs stammen von Lara Wüster von der Technischen Universität München (TUM).
 
 ## Einschalten
 
@@ -9,7 +9,7 @@ Das Lab ist ein Prototyp; schalten Sie es darum zuerst ein. Unter „Einstellung
 1. Wählen Sie unter „Sichtbarkeit der Vorschaufunktionen“ die Option „Auch Prototyp-Funktionen anzeigen: Diese befinden sich noch in der Entwicklung; Fehler und fehlende Funktionen sind zu erwarten“.
 2. Wählen Sie unter „Vorschaufunktionen auswählen“ die Funktion „BeyondFacts Lab: Sich Schritt für Schritt auf herausfordernde Gespräche über die eigene Forschung vorbereiten“.
 
-Seine Kachel erscheint dann unter „Lernen & Reflektieren“; vor v26.11.2 hieß die Kategorie „Lernen“. Siehe auch [[Was AI Studio bietet|Was-AI-Studio-bietet]].
+Seine Kachel erscheint dann unter „Lernen & Reflektieren“; vor v26.12.1 hieß die Kategorie „Lernen“. Siehe auch [[Was AI Studio bietet|Was-AI-Studio-bietet]].
 
 ## Die Hinweise
 
@@ -28,7 +28,7 @@ Dieses Gespräch funktioniert wie das Gespräch eines Schritts, siehe [Das Gespr
 - Es kommt ohne den Leitfaden des Labs aus, darum genügt jedes Modell; die Untergrenze von 32.000 Token gilt nur für die Schritte.
 - Das Lab bewahrt ein solches Gespräch auf, ebenfalls im Ordner `beyondFactsLab`. „Neu beginnen“ löscht es.
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Hat Ihre Organisation Vorgaben für öffentliche Auftritte festgelegt, zeigt ein dritter Bereich sie an, siehe [Vorgaben Ihrer Organisation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#vorgaben-ihrer-organisation).
+**Erfordert AI Studio v26.12.1 oder neuer.** Hat Ihre Organisation Vorgaben für öffentliche Auftritte festgelegt, zeigt ein dritter Bereich sie an, siehe [Vorgaben Ihrer Organisation](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#vorgaben-ihrer-organisation).
 
 ## Vorbereitungen
 
@@ -58,11 +58,11 @@ Eine Vorbereitung hat sieben Schritte, die Sie in beliebiger Reihenfolge öffnen
 
 Unter „Ihre Angaben“ fragt jeder Schritt, was er braucht, meist in Textfeldern; manche Schritte bieten Vorschläge oder eine Auswahl, etwa die „Art der Fragen“ in der Testsituation. Sie können jedes Feld leer lassen. Mit * markierte Felder sind wichtige Angaben: Solange eines davon leer ist, zeigt der Schritt „Angaben fehlen“.
 
-Sobald Sie den Arbeitsstand eines Schritts bestätigen, markieren die Schritte oben ihn als erledigt; „Veraltet“ oder „Angaben geändert“ bittet Sie, ihn erneut zu prüfen, siehe [Der Arbeitsstand](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#der-arbeitsstand). **Erfordert AI Studio v26.11.2 oder neuer.**
+Sobald Sie den Arbeitsstand eines Schritts bestätigen, markieren die Schritte oben ihn als erledigt; „Veraltet“ oder „Angaben geändert“ bittet Sie, ihn erneut zu prüfen, siehe [Der Arbeitsstand](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#der-arbeitsstand). **Erfordert AI Studio v26.12.1 oder neuer.**
 
 ## Die Werte-Sortierung
 
-**Erfordert AI Studio v26.11.2 oder neuer.** In „Werte und Perspektiven“ gliedern sich „Ihre Angaben“ in drei Abschnitte: „Was mir wichtig ist“, „Was mich berührt“ und „Was andere bewegt“. Der erste bietet eine Werte-Sortierung mit zwölf Werten an, die auf dem Personal Values Card Sort von Miller et al. (2001) beruht. Sie ist freiwillig, und Sie können den Schritt auch ohne sie abschließen:
+**Erfordert AI Studio v26.12.1 oder neuer.** In „Werte und Perspektiven“ gliedern sich „Ihre Angaben“ in drei Abschnitte: „Was mir wichtig ist“, „Was mich berührt“ und „Was andere bewegt“. Der erste bietet eine Werte-Sortierung mit zwölf Werten an, die auf dem Personal Values Card Sort von Miller et al. (2001) beruht. Sie ist freiwillig, und Sie können den Schritt auch ohne sie abschließen:
 
 - „Runde 1“ bis „Runde 3“ zeigen je vier Werte mit ihrer Bedeutung. Ordnen Sie jeden Wert mit einer Schaltfläche ein: „Besonders wichtig“, „Auch wichtig“, „Weniger wichtig für diesen Anlass“ oder „Unklar“. Ein erneuter Klick auf die gewählte Schaltfläche lässt den Wert wieder offen; ein offener Wert gilt nicht als weniger wichtig. Eine Runde, deren Werte Sie alle eingeordnet haben, zeigt ein Häkchen.
 - „Eigene Werte“ nimmt bis zu zehn Werte auf, die in der Sortierung fehlen, jeden mit dem, was er für Sie bedeutet. „Hinzufügen“ ergänzt einen Wert, der Papierkorb entfernt ihn.
@@ -72,7 +72,7 @@ Die Werte-Sortierung ist kein validierter Werte- oder Persönlichkeitstest. AI S
 
 ## Eine andere Lebenswirklichkeit
 
-**Erfordert AI Studio v26.11.2 oder neuer.** In „Werte und Perspektiven“ endet der Abschnitt „Was andere bewegt“ von „Ihre Angaben“ mit dem Fenster „Eine andere Lebenswirklichkeit“. Dort lesen Sie eine kurze Geschichte aus der Perspektive von Menschen, die Sie bisher kaum bedacht haben, und denken darüber nach, was ihnen wichtig ist und wo Werte in Konflikt geraten. Das Fenster ist zunächst zugeklappt, und sein Kopf zählt die Geschichten, die Sie gelesen haben. Wie der ganze Schritt ist es freiwillig:
+**Erfordert AI Studio v26.12.1 oder neuer.** In „Werte und Perspektiven“ endet der Abschnitt „Was andere bewegt“ von „Ihre Angaben“ mit dem Fenster „Eine andere Lebenswirklichkeit“. Dort lesen Sie eine kurze Geschichte aus der Perspektive von Menschen, die Sie bisher kaum bedacht haben, und denken darüber nach, was ihnen wichtig ist und wo Werte in Konflikt geraten. Das Fenster ist zunächst zugeklappt, und sein Kopf zählt die Geschichten, die Sie gelesen haben. Wie der ganze Schritt ist es freiwillig:
 
 - Unter „Perspektive“ tragen Sie ein, wessen Alltag Sie besser verstehen möchten, etwa Angehörige, die auf dem Land einen Elternteil pflegen, mit höchstens 200 Zeichen. „Andere Perspektive“ lässt das Lab eine vorschlagen, die Ihre Geschichten noch nicht abdecken, und klappt die Geschichten zu, damit Sie die neue Perspektive sehen; dafür sucht es nichts. Öffnen Sie das Fenster, während das Feld leer ist, schlägt das Lab sofort eine vor.
 - „Geschichte lesen“ lässt das Lab einen veröffentlichten Text aus dieser Perspektive suchen, etwa einen Bericht oder einen Essay, und ihn zusammenfassen. Findet es keinen, dessen Quelle es prüfen kann, oder kann es nicht im Web suchen, schreibt es stattdessen eine fiktive Szene. Währenddessen zeigt das Fenster, was das Lab tut, und „Stoppen“ beendet es.
@@ -154,13 +154,13 @@ Unter „Ihre Angaben“ hat jeder Schritt ein „Gespräch“ mit dem Lab. Es f
 
 Jeder Schritt bewahrt sein Gespräch auf, sodass Sie es später fortsetzen können. Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Gespräche.
 
-**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts, ab AI Studio v26.11.2 ebenso Ihre Werte-Sortierung und Ihre Geschichten aus anderen Perspektiven, siehe [Die Werte-Sortierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#die-werte-sortierung) und [Eine andere Lebenswirklichkeit](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#eine-andere-lebenswirklichkeit). Ab AI Studio v26.11.2 liest das Lab außerdem die Arbeitsstände, die Sie bestätigt haben, nie einen Entwurf; auch der Abschnitt „Persönliche Betroffenheit“ eines Arbeitsstands erreicht nur das Gespräch von „Werte und Perspektiven“. Die Gespräche suchen selbst nie im Web, lesen nie Ihre Datenquellen und verwenden kein Profil. Ab AI Studio v26.11.2 können sie Webseiten lesen, deren Adressen im Gespräch stehen, etwa Ihren „Link zur Veranstaltung“ oder einen Link, den Sie schreiben, sofern das Modell Werkzeuge verwenden kann und das Werkzeug „Webseite lesen“ verfügbar ist; die Websuche bleibt der Recherche des Labs und dem Fenster „Eine andere Lebenswirklichkeit“ vorbehalten, siehe [Recherche im Web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#recherche-im-web). Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
+**Was das Lab weiß.** Mit jeder Nachricht liest das Lab Ihre Angaben aus allen Schritten und Ihr Material; eine Änderung unter „Ihre Angaben“ oder an Ihrem Material zählt also ab Ihrer nächsten Nachricht. Ihre „Persönliche Betroffenheit“ in „Werte und Perspektiven“ erreicht nur das Gespräch dieses Schritts, ab AI Studio v26.12.1 ebenso Ihre Werte-Sortierung und Ihre Geschichten aus anderen Perspektiven, siehe [Die Werte-Sortierung](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#die-werte-sortierung) und [Eine andere Lebenswirklichkeit](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#eine-andere-lebenswirklichkeit). Ab AI Studio v26.12.1 liest das Lab außerdem die Arbeitsstände, die Sie bestätigt haben, nie einen Entwurf; auch der Abschnitt „Persönliche Betroffenheit“ eines Arbeitsstands erreicht nur das Gespräch von „Werte und Perspektiven“. Die Gespräche suchen selbst nie im Web, lesen nie Ihre Datenquellen und verwenden kein Profil. Ab AI Studio v26.12.1 können sie Webseiten lesen, deren Adressen im Gespräch stehen, etwa Ihren „Link zur Veranstaltung“ oder einen Link, den Sie schreiben, sofern das Modell Werkzeuge verwenden kann und das Werkzeug „Webseite lesen“ verfügbar ist; die Websuche bleibt der Recherche des Labs und dem Fenster „Eine andere Lebenswirklichkeit“ vorbehalten, siehe [Recherche im Web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#recherche-im-web). Was es nicht wissen kann, etwa die aktuellen Positionen anderer Teilnehmender, hält es als offenen Punkt fest, den Sie recherchieren können.
 
 **Sprache.** Das Lab antwortet in der Sprache von AI Studio oder in der Sprache, in der Sie schreiben. Auf Deutsch spricht es Sie so an, wie es die „Anrede“ in den App-Einstellungen festlegt, siehe [App-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Einstellungen#app-einstellungen).
 
 **Länge.** Unter dem Gespräch zeigt das Lab, wie viele Token des Kontextfensters des Modells es belegt. Belegt es den größten Teil, kündigt das Lab an, dass es anbieten wird, das Gespräch zu komprimieren. Kennt AI Studio das Kontextfenster des Modells nicht, zeigt das Lab nur die Token des Gesprächs und fragt nie nach.
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Sobald das Gespräch mit Ihrer Nachricht 95 Prozent des Fensters oder mehr belegen oder der Antwort keinen Platz mehr lassen würde, fragt das Lab vor dem Senden nach:
+**Erfordert AI Studio v26.12.1 oder neuer.** Sobald das Gespräch mit Ihrer Nachricht 95 Prozent des Fensters oder mehr belegen oder der Antwort keinen Platz mehr lassen würde, fragt das Lab vor dem Senden nach:
 
 - Mit „Chat komprimieren“ fasst die KI das Gespräch des Schritts zusammen, und die Zusammenfassung ersetzt die bisherigen Nachrichten. Ihre letzte Nachricht und die letzte Antwort des Labs bleiben unverändert, ebenso die Nachricht, die Sie gerade senden wollten: Sie bleibt im Feld stehen, und Sie senden sie anschließend. Im Dialog „Gespräch komprimieren“ können Sie der Zusammenfassung einen Schwerpunkt geben. Das Lab bewahrt keine Kopie der bisherigen Nachrichten auf. Der Dialog bietet das nur an, wenn das Komprimieren genug Platz für Ihre Nachricht schafft; andernfalls nennt er den Grund.
 - „Trotzdem senden“ sendet Ihre Nachricht unverändert. Das Lab bietet es nur an, solange die Antwort noch Platz hat: Es sendet keine Nachricht, nach der das Modell zuerst den Anfang des Gesprächs und den Leitfaden des Labs verlieren würde.
@@ -170,7 +170,7 @@ Die [Einstellungen zum Komprimieren](https://github.com/MindWorkAI/AI-Studio/wik
 
 ## Der Arbeitsstand
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Unter dem Gespräch hat jeder Schritt einen „Arbeitsstand“: was in dem Schritt herausgekommen ist, in Abschnitten, die zum Schritt passen, etwa „Gesicherte Erkenntnisse“ und „Unsicherheiten und Grenzen“ in „Wissen und Unsicherheit“. Die späteren Schritte bauen auf den Arbeitsständen auf, die Sie bestätigt haben.
+**Erfordert AI Studio v26.12.1 oder neuer.** Unter dem Gespräch hat jeder Schritt einen „Arbeitsstand“: was in dem Schritt herausgekommen ist, in Abschnitten, die zum Schritt passen, etwa „Gesicherte Erkenntnisse“ und „Unsicherheiten und Grenzen“ in „Wissen und Unsicherheit“. Die späteren Schritte bauen auf den Arbeitsständen auf, die Sie bestätigt haben.
 
 - Mit „Arbeitsstand erstellen“ schreibt das Lab einen Entwurf aus dem Gespräch, Ihren Angaben und Ihrem Material; „Stoppen“ beendet das Schreiben. Das Lab soll nur festhalten, was Sie gesagt, angegeben oder bestätigt haben, und einen Abschnitt leer lassen, solange das Gespräch ihn nicht geklärt hat; prüfen Sie den Entwurf trotzdem.
 - Sie prüfen und bearbeiten jeden Abschnitt des Entwurfs. „Bestätigen“ macht ihn zu dem Arbeitsstand, auf dem die späteren Schritte aufbauen; „Entwurf verwerfen“ entfernt den Entwurf.
@@ -185,7 +185,7 @@ Neben den Schritten, unter dem Material, listet „Von Ihnen bestätigte Arbeits
 
 ## Recherche im Web
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Im Schritt „Strategie“ recherchieren Agenten des Labs unter „Recherche“ im Web zu Ihrer Veranstaltung. Jedes Thema hat einen eigenen Agenten, weil eine Antwort eines Modells Werkzeuge nur begrenzt oft aufrufen kann:
+**Erfordert AI Studio v26.12.1 oder neuer.** Im Schritt „Strategie“ recherchieren Agenten des Labs unter „Recherche“ im Web zu Ihrer Veranstaltung. Jedes Thema hat einen eigenen Agenten, weil eine Antwort eines Modells Werkzeuge nur begrenzt oft aufrufen kann:
 
 | Thema | Wonach der Agent sucht |
 |---|---|
@@ -230,7 +230,7 @@ Die Agenten einer Person erhalten nur den Namen und den Listeneintrag der Person
 
 ## Simulierte Teilnehmende
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Im Schritt „Testsituation“ spielt das Lab mit Ihnen kritische Nachfragen und Gegenpositionen durch. Unter „Ihre Angaben“ wählen Sie im Abschnitt „Simulation“ mit „Wen das Lab simuliert“, ob das Lab generische Gegenüber simuliert oder Teilnehmende Ihrer Veranstaltung, die es genauer recherchiert hat:
+**Erfordert AI Studio v26.12.1 oder neuer.** Im Schritt „Testsituation“ spielt das Lab mit Ihnen kritische Nachfragen und Gegenpositionen durch. Unter „Ihre Angaben“ wählen Sie im Abschnitt „Simulation“ mit „Wen das Lab simuliert“, ob das Lab generische Gegenüber simuliert oder Teilnehmende Ihrer Veranstaltung, die es genauer recherchiert hat:
 
 | Auswahl | Was das Lab tut |
 |---|---|
@@ -251,7 +251,7 @@ Die Agenten einer Person erhalten nur den Namen und den Listeneintrag der Person
 
 ## Ihre Materialien
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Der letzte Schritt, „Ergebnisse und Materialien“, bietet unter seinem Arbeitsstand fünf Materialien an, unter „Was möchten Sie mitnehmen?“. Jedes Material hat ein eigenes Panel, und es ist immer nur eines offen. Der Kopf eines Panels zeigt, wo das Material steht, etwa „Entwurf“, „Bestätigt“ oder „Veraltet“, und das Info-Symbol neben seinem Namen sagt, was es enthält:
+**Erfordert AI Studio v26.12.1 oder neuer.** Der letzte Schritt, „Ergebnisse und Materialien“, bietet unter seinem Arbeitsstand fünf Materialien an, unter „Was möchten Sie mitnehmen?“. Jedes Material hat ein eigenes Panel, und es ist immer nur eines offen. Der Kopf eines Panels zeigt, wo das Material steht, etwa „Entwurf“, „Bestätigt“ oder „Veraltet“, und das Info-Symbol neben seinem Namen sagt, was es enthält:
 
 | Material | Was es enthält |
 |---|---|
@@ -275,7 +275,7 @@ Wenn Sie die Vorbereitung löschen, löschen Sie auch ihre Materialien.
 
 ## Teilen mit dem Forschungsteam
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Sie können eine Vorbereitung mit dem Forschungsteam des Labs um Lara Wüster (TUM) teilen, damit es das Lab weiterentwickeln kann. Das Teilen ist freiwillig. „Mit dem Forschungsteam teilen“ über der Vorbereitung öffnet den Dialog jederzeit. Das Lab öffnet ihn auch von selbst, sobald Sie den Arbeitsstand von „Ergebnisse und Materialien“ zum ersten Mal bestätigen, und bedankt sich dann zuerst.
+**Erfordert AI Studio v26.12.1 oder neuer.** Sie können eine Vorbereitung mit dem Forschungsteam des Labs um Lara Wüster (TUM) teilen, damit es das Lab weiterentwickeln kann. Das Teilen ist freiwillig. „Mit dem Forschungsteam teilen“ über der Vorbereitung öffnet den Dialog jederzeit. Das Lab öffnet ihn auch von selbst, sobald Sie den Arbeitsstand von „Ergebnisse und Materialien“ zum ersten Mal bestätigen, und bedankt sich dann zuerst.
 
 **Was die Datei enthält.** Ihre Angaben, Ihre bestätigten Arbeitsstände und die Gespräche aller Schritte, wie Sie sie gesehen haben, außerdem die vier Materialien, die das Modell geschrieben und Sie bestätigt haben. Einige Zeilen beschreiben die Sitzung: die Version von AI Studio, das Datum, wie viele Dokumente, Aufnahmen und Bilder Sie hinzugefügt haben, zu welchen Themen das Lab recherchiert hat, wie viele Personen es genauer recherchiert hat und welche Simulation die Testsituation verwendet hat, mit der Zahl der simulierten Personen, aber ohne ihre Namen. Der Schritt „Werte und Perspektiven“ zählt die Geschichten jeder Art, die Sie im Fenster „Eine andere Lebenswirklichkeit“ gelesen haben. Die Datei enthält nie den Namen der Vorbereitung, Ihr Material oder seine Dateinamen, die Recherche im Web, Entwürfe, die Reflexionsmappe, Termin, Ort und Webseite der Veranstaltung, die Links Ihrer Geschichten und was ihre Suche erhalten oder geöffnet hat, oder die Vorgaben Ihrer Organisation. Ihre „Persönliche Betroffenheit“, Ihre Geschichten und das Gespräch von „Werte und Perspektiven“ bleiben draußen, es sei denn, Sie schalten „Persönliche Angaben aufnehmen?“ ein; dann enthält die Datei jede Geschichte mit ihrer Art, ihrer Perspektive und bei einer Zusammenfassung mit Autor*in und Werk.
 
@@ -290,7 +290,7 @@ Die Regeln können etwas übersehen, etwa einen Namen, den Sie nicht eingetragen
 
 ## Vorgaben Ihrer Organisation
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Ihre Organisation kann Vorgaben für öffentliche Auftritte festlegen, etwa vor jeder öffentlichen Veranstaltung die Pressestelle zu kontaktieren. Nur Ihre IT-Abteilung legt sie fest, über eine Konfiguration von AI Studio; die Optionen des Labs haben dafür kein Feld. Ohne solche Vorgaben erscheint nichts aus diesem Abschnitt.
+**Erfordert AI Studio v26.12.1 oder neuer.** Ihre Organisation kann Vorgaben für öffentliche Auftritte festlegen, etwa vor jeder öffentlichen Veranstaltung die Pressestelle zu kontaktieren. Nur Ihre IT-Abteilung legt sie fest, über eine Konfiguration von AI Studio; die Optionen des Labs haben dafür kein Feld. Ohne solche Vorgaben erscheint nichts aus diesem Abschnitt.
 
 - „Vorgaben Ihrer Organisation“ über „Ihre Vorbereitungen“ zeigt sie wortgleich. Der Bereich ist bei jedem Öffnen des Labs aufgeklappt, und Sie können ihn zuklappen.
 - Die Gespräche der Schritte kennen sie zur Information: Mit der ersten Nachricht jedes Gesprächs gibt das Lab sie dem Modell, gekennzeichnet als Vorgaben Ihrer Organisation, und das Gespräch weist auf sie hin, wo sie wichtig sind, etwa bei der Strategie. Sie ergänzen die Regeln des Labs: Widersprechen sie ihnen, gelten die Regeln des Labs, und das Gespräch weist auf den Widerspruch hin. Das Gespräch „Passt das Lab zu meiner Aufgabe?“ und die Recherche im Web erhalten sie nicht.
@@ -305,13 +305,13 @@ Das Zahnrad auf der Kachel oder auf der Seite öffnet „Assistent: Optionen fü
 
 - „Wählen Sie ein minimales Vertrauensniveau aus“: Ihre Vorbereitungen enthalten meist unveröffentlichte Forschung, darum akzeptiert das Lab nur Anbieter mit mindestens dem Vertrauensniveau „Mittel“, gleich, was Sie hier wählen. Sie können die Untergrenze anheben, etwa um nur selbst gehostete Modelle zu verwenden; siehe [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]].
 - „Vorausgewählter Anbieter“: der Anbieter, mit dem neue Vorbereitungen und das Gespräch „Passt das Lab zu meiner Aufgabe?“ beginnen. Eine Vorbereitung behält den Anbieter, den Sie für sie auswählen, solange sein Vertrauensniveau ausreicht.
-- „Experten-Einstellungen anzeigen“: Einstellungen für alle, die das Lab weiterentwickeln, siehe [Geänderte Prompts testen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#geänderte-prompts-testen). Zur Vorbereitung eines Auftritts brauchen Sie sie nicht. **Erfordert AI Studio v26.11.2 oder neuer.**
+- „Experten-Einstellungen anzeigen“: Einstellungen für alle, die das Lab weiterentwickeln, siehe [Geänderte Prompts testen](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-BeyondFacts-Lab#geänderte-prompts-testen). Zur Vorbereitung eines Auftritts brauchen Sie sie nicht. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 Ihre Organisation kann diese Optionen für Sie festlegen.
 
 ## Geänderte Prompts testen
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Das Lab folgt Anweisungen an das Modell, seinen Prompts, die mit AI Studio kommen. Wer das Lab weiterentwickelt, etwa das Forschungsteam dahinter, kann geänderte Prompts ohne neue Version von AI Studio ausprobieren:
+**Erfordert AI Studio v26.12.1 oder neuer.** Das Lab folgt Anweisungen an das Modell, seinen Prompts, die mit AI Studio kommen. Wer das Lab weiterentwickelt, etwa das Forschungsteam dahinter, kann geänderte Prompts ohne neue Version von AI Studio ausprobieren:
 
 1. Öffnen Sie die Optionen des Labs und klicken Sie auf „Experten-Einstellungen anzeigen“.
 2. Klicken Sie auf „Mitgelieferte Prompts in den Testordner kopieren“. AI Studio kopiert die Prompts Ihrer Version in den Ordner `beyondFactsLab/promptOverrides` seines Datenordners; eine Datei, die schon dort liegt, bleibt unverändert. „Testordner öffnen“ zeigt den Ordner.

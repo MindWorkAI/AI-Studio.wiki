@@ -1,6 +1,6 @@
 Deutsch: [[Dokumentvorlagen]]
 
-A **document template** is a Word or PowerPoint file whose design your documents take: its styles, page layout, headers and footers, and logos. You add the templates of your organization once and choose one whenever you export an answer to Word or create slides. **Requires AI Studio v26.11.2 or newer.**
+A **document template** is a Word or PowerPoint file whose design your documents take: its styles, page layout, headers and footers, and logos. You add the templates of your organization once and choose one whenever you export an answer to Word or create slides. **Requires AI Studio v26.12.1 or newer.**
 
 ## Adding a template
 

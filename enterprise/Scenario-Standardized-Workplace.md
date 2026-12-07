@@ -6,13 +6,13 @@
 
 | What | How |
 |---|---|
-| Only the assistants you need | `DataApp.HiddenAssistants`, and for whole categories, such as entertainment plugins from the internet, `DataApp.DisabledAssistantCategories` (requires AI Studio v26.11.2 or newer) |
+| Only the assistants you need | `DataApp.HiddenAssistants`, and for whole categories, such as entertainment plugins from the internet, `DataApp.DisabledAssistantCategories` (requires AI Studio v26.12.1 or newer) |
 | Templates and profiles for common tasks | `CONFIG["CHAT_TEMPLATES"]`, `CONFIG["PROFILES"]`, preselected in the chat |
 | Your own assistants, ready to use | Assistant plugins in the archive, approved with `Activate` |
 | Your rules, accepted by everybody | `CONFIG["MANDATORY_INFOS"]` |
 | A welcome of your own | `CONFIG["INTRODUCTIONS"]`, the start page, and the built-in panels |
 | Labeled output | `DataApp.AddAIGeneratedContentDisclosure` |
-| One form of address for everybody | `DataApp.AddressForm`: `FORMAL`, the default, or `INFORMAL`, for languages with both forms, such as German; in English, it has no effect. **Requires AI Studio v26.11.2 or newer.** |
+| One form of address for everybody | `DataApp.AddressForm`: `FORMAL`, the default, or `INFORMAL`, for languages with both forms, such as German; in English, it has no effect. **Requires AI Studio v26.12.1 or newer.** |
 
 ## The configuration
 

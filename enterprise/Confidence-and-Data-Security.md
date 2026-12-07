@@ -67,7 +67,7 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 
 ### AI tasks
 
-**Requires AI Studio v26.11.2 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals), summarizes a chat which grows too long, see [Chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#chat-compression), and analyzes and fills a Word template when users export into it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates). Each task has a provider and a minimum confidence of its own:
+**Requires AI Studio v26.12.1 or newer.** AI Studio hands some tasks to a model on its own, the AI tasks, whose settings panels start with "AI Task:": it cleans web pages which an assistant reads, and in classic RAG, which searches the data sources with every message, it selects the data sources and validates the passages it found. It also audits assistant plugins, see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals), summarizes a chat which grows too long, see [Chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#chat-compression), and analyzes and fills a Word template when users export into it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates). Each task has a provider and a minimum confidence of its own:
 
 | Task | Provider and minimum | Applies |
 |---|---|---|
@@ -81,7 +81,7 @@ CONFIG["SETTINGS"]["DataConfidence.GlobalMinimumConfidence"] = "MEDIUM"
 
 - **Without a provider of its own,** a task uses another one: the text content cleaner the provider of the assistant, the data source selection, the retrieval context validation, and chat compression the provider of the chat, both tasks of document templates the provider selected in the chat or assistant of the content to export, and the security audit the provider preselected for the whole app. When that one doesn't qualify, the text content cleaner, both tasks of classic RAG, and both tasks of document templates use the provider preselected for the whole app, and the security audit the provider which the user chooses for the audit.
 - **The minimum applies to every provider a task uses,** also to the one it falls back on, together with the global minimum. A provider which may not see the data sources of a chat never selects or validates them. Chat compression is the exception: the provider of the chat saw the whole chat already, so the minimum of chat compression never keeps it from writing the summary.
-- Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.11.2, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
+- Name the provider with its ID from `CONFIG["LLM_PROVIDERS"]`. Before v26.12.1, the tasks had no minimum of their own, and your organization couldn't manage the text content cleaner.
 
 ```lua
 CONFIG["SETTINGS"]["DataTextContentCleaner.PreselectOptions"] = true
@@ -91,7 +91,7 @@ CONFIG["SETTINGS"]["DataAssistantPluginAudit.MinimumProviderConfidence"] = "HIGH
 
 #### Chat compression
 
-**Requires AI Studio v26.11.2 or newer.** When a chat grows too long for the context window of its model, AI Studio offers to compress it: a model summarizes the earlier messages, and the conversation continues with the summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). A model with a large context window summarizes long chats in fewer steps, which makes a dedicated provider worthwhile when your colleagues chat with small local models. The provider must be allowed in the chat, with its confidence and the data security of its data sources, and reach the minimum; otherwise, the provider of the chat writes the summary, and the dialog tells the user why. The chat always continues with its own provider.
+**Requires AI Studio v26.12.1 or newer.** When a chat grows too long for the context window of its model, AI Studio offers to compress it: a model summarizes the earlier messages, and the conversation continues with the summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). A model with a large context window summarizes long chats in fewer steps, which makes a dedicated provider worthwhile when your colleagues chat with small local models. The provider must be allowed in the chat, with its confidence and the data security of its data sources, and reach the minimum; otherwise, the provider of the chat writes the summary, and the dialog tells the user why. The chat always continues with its own provider.
 
 | Setting | Values | Default |
 |---|---|---|
@@ -113,7 +113,7 @@ Each setting is locked unless you add `.AllowUserOverride`; then it is only a de
 
 #### Filling document templates
 
-**Requires AI Studio v26.11.2 or newer.** When users export content into a Word template, such as an answer of the chat or the result of an assistant, two AI tasks fill it, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template):
+**Requires AI Studio v26.12.1 or newer.** When users export content into a Word template, such as an answer of the chat or the result of an assistant, two AI tasks fill it, see [Filling a Word template](https://github.com/MindWorkAI/AI-Studio/wiki/Document-Templates#filling-a-word-template):
 
 - **The analysis** runs once per template file, unless placeholders prepare the template, see below. It gets an outline of the template, such as its fields, their labels, and the beginnings of its paragraphs, but no content of the users, and finds out what the fields and parts mean. AI Studio keeps the result in the data folder until the file changes, until no export used it for 90 days, or until an update of AI Studio reads templates in a new way; a backup leaves it out. Deleting a template deletes its result as well. A template with more than 400 paragraphs and tables gets no analysis: the content takes the place of its sample text.
 - **Prepared templates** need no analysis: when placeholders of AI Studio, such as `{{content}}` or the fields of a table row, tell where the content goes, no text of the template reaches a model, only the names of its placeholders and what they mean. A template whose placeholders take only details, such as `{{date}}`, goes through the analysis for the rest. See [[Template Placeholders|Template-Placeholders]].
@@ -138,11 +138,11 @@ CONFIG["SETTINGS"]["DataDocumentTemplateFilling.UnfilledFields.AllowUserOverride
 
 Each setting is locked unless you add `.AllowUserOverride`; then it is only a default, which users may change. Templates may be confidential themselves, so set a minimum for the analysis as well when your templates mustn't reach every provider; it applies to the filling of an analyzed template, too.
 
-#### Names before v26.11.2
+#### Names before v26.12.1
 
-Up to v26.11.1, seven of these settings had "Agent" in their names. AI Studio v26.11.2 and newer still read the former names, with their `.AllowUserOverride` companions, at least until May 2027, and the log names the new name of each.
+Up to v26.11.1, seven of these settings had "Agent" in their names. AI Studio v26.12.1 and newer still read the former names, with their `.AllowUserOverride` companions, at least until May 2027, and the log names the new name of each.
 
-| Name up to v26.11.1 | Name from v26.11.2 |
+| Name up to v26.11.1 | Name from v26.12.1 |
 |---|---|
 | `DataAgentDataSourceSelection.PreselectAgentOptions` | `DataDataSourceSelection.PreselectOptions` |
 | `DataAgentDataSourceSelection.PreselectedAgentProvider` | `DataDataSourceSelection.PreselectedProvider` |
@@ -152,11 +152,11 @@ Up to v26.11.1, seven of these settings had "Agent" in their names. AI Studio v2
 | `DataAgentRetrievalContextValidation.NumParallelValidations` | `DataRetrievalContextValidation.NumParallelValidations` |
 | `DataAssistantPluginAudit.PreselectedAgentProvider` | `DataAssistantPluginAudit.PreselectedProvider` |
 
-- **While your devices run different versions, set both names.** v26.11.1 knows only the former name. v26.11.2 and newer take the new name when a configuration sets both.
-- **Once every device runs v26.11.2 or newer,** remove the former names.
+- **While your devices run different versions, set both names.** v26.11.1 knows only the former name. v26.12.1 and newer take the new name when a configuration sets both.
+- **Once every device runs v26.12.1 or newer,** remove the former names.
 
 ```lua
--- v26.11.1 reads the first line, v26.11.2 and newer the second:
+-- v26.11.1 reads the first line, v26.12.1 and newer the second:
 CONFIG["SETTINGS"]["DataAssistantPluginAudit.PreselectedAgentProvider"] = "4f6b3a8e-2d4c-4b1a-9e5f-7a8b9c0d1e2f"
 CONFIG["SETTINGS"]["DataAssistantPluginAudit.PreselectedProvider"] = "4f6b3a8e-2d4c-4b1a-9e5f-7a8b9c0d1e2f"
 ```
@@ -225,7 +225,7 @@ CONFIG["DATA_SOURCES"][#CONFIG["DATA_SOURCES"]+1] = {
 - `SecurityPolicy` is required: `ALLOW_ANY` or `SELF_HOSTED`.
 - `AuthMethod` is `NONE`, `TOKEN`, or `USERNAME_PASSWORD`. With `USERNAME_PASSWORD`, `UsernamePasswordMode` decides whether everybody uses a shared username (`SHARED_USERNAME_AND_PASSWORD`) or their own operating system username with a shared password (`OS_USERNAME_SHARED_PASSWORD`).
 - Encrypt tokens and passwords as described on [[Providers and API Keys|Providers-and-API-Keys]].
-- The username, the token, and the password travel to the ERI server in HTTP headers, which carry ASCII only. Spaces inside a username or password are fine; AI Studio removes spaces and line breaks around them. A data source whose username, token, or password contains any other character, such as an umlaut or an invisible character, is left out, and the log names the kind of character, but not the value. Requires AI Studio v26.11.2 or newer.
+- The username, the token, and the password travel to the ERI server in HTTP headers, which carry ASCII only. Spaces inside a username or password are fine; AI Studio removes spaces and line breaks around them. A data source whose username, token, or password contains any other character, such as an umlaut or an invisible character, is left out, and the log names the kind of character, but not the value. Requires AI Studio v26.12.1 or newer.
 - `DataApp.AllowUserToImportERIDataSource` decides whether users may import ERI data sources that others exported.
 
 ## Attached files that change later
@@ -241,7 +241,7 @@ Mailboxes are a prototype: enable `PRE_MAILBOXES_2026` together with `PRE_RAG_20
 | `DataApp.AllowUserToAddMailbox` | `false` keeps users from adding mailboxes. Mailboxes they added before stay. |
 | `DataMailboxes.MinimumOutboundDataRestriction` | The least strict outbound level a mailbox may have. New mailboxes start with `ONLY_CONFIGURED_SERVICES`, because mails come from strangers. |
 | `DataMailboxes.AllowOnlyOrganizationMailServers` | `true` allows mailboxes only on the mail servers your configurations offer. Users then choose one of them, and can't change its host, port, or encryption. A mailbox on another server stops synchronizing at once, and the AI no longer reads it; its index stays. |
-| `CONFIG["MAILBOX_PROVIDERS"]` | Your mail servers, offered in the mailbox dialog ahead of the well-known providers: `Id` (a GUID), `Name`, and `Host`, and optionally `TransportSecurity` (`SSL_ON_CONNECT`, the default, or `STARTTLS`), `Port` (by default 993 or 143, matching the encryption), `UsernameHint`, and `HelpUrl`. Requires AI Studio v26.11.2 or newer: optionally `PasswordEncoding`, the name of the encoding your mail server expects for usernames and passwords with characters beyond ASCII, such as `windows-1252`, `windows-1254`, or `shift_jis`; any encoding .NET knows which keeps ASCII as it is, but not `utf-16`. Every mailbox on that server signs in with it, also one added before, and users can't change it. Without the field, users choose the encoding themselves, `utf-8` by default. AI Studio leaves out an entry with an invalid field as a whole. |
+| `CONFIG["MAILBOX_PROVIDERS"]` | Your mail servers, offered in the mailbox dialog ahead of the well-known providers: `Id` (a GUID), `Name`, and `Host`, and optionally `TransportSecurity` (`SSL_ON_CONNECT`, the default, or `STARTTLS`), `Port` (by default 993 or 143, matching the encryption), `UsernameHint`, and `HelpUrl`. Requires AI Studio v26.12.1 or newer: optionally `PasswordEncoding`, the name of the encoding your mail server expects for usernames and passwords with characters beyond ASCII, such as `windows-1252`, `windows-1254`, or `shift_jis`; any encoding .NET knows which keeps ASCII as it is, but not `utf-16`. Every mailbox on that server signs in with it, also one added before, and users can't change it. Without the field, users choose the encoding themselves, `utf-8` by default. AI Studio leaves out an entry with an invalid field as a whole. |
 | `DataTools.DisabledToolIds` with `mailboxes` | Keeps the AI from reading any mailbox. |
 
 Every mailbox also requires a confidence level of its own, which both the chat provider and the embedding provider must meet.

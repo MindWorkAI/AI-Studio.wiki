@@ -15,7 +15,7 @@ Switch on "Settings" → "App Options" → "Show administration settings?" once.
 | Chat templates | The chat template dialog in the settings | Templates you created yourself |
 | ERI data sources | The data source list in the settings | ERI data sources that don't use Kerberos |
 | Document analysis policies | The Document Analysis Assistant | The selected policy |
-| Document templates | The document template list in the settings. **Requires AI Studio v26.11.2 or newer.** | Templates you added yourself |
+| Document templates | The document template list in the settings. **Requires AI Studio v26.12.1 or newer.** | Templates you added yourself |
 | Tools | "Tool Settings" in the settings | Every tool, see [Tools and Web Access](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access) |
 
 Objects that your organization already manages have no export button: they came from a plugin to begin with. Local files and folders as data sources have none either, because they exist on one computer only.
@@ -55,7 +55,7 @@ Each of these settings is `true` by default:
 | `DataApp.AllowUserToImportChatTemplate` | Chat templates |
 | `DataApp.AllowUserToImportERIDataSource` | ERI data sources |
 | `DataApp.AllowUserToImportDocumentAnalysisPolicy` | Document analysis policies |
-| `DataApp.AllowUserToImportDocumentTemplate` | Document templates. **Requires AI Studio v26.11.2 or newer.** |
+| `DataApp.AllowUserToImportDocumentTemplate` | Document templates. **Requires AI Studio v26.12.1 or newer.** |
 
 An import needs the first setting and the one of its type. A provider also needs what adding one by hand needs: `DataApp.AllowUserToAddProvider` and the setting of its kind, such as `DataApp.AllowUserToAddLLMProvider`. Importing plugin archives has settings of its own: `DataApp.AllowUserToImportPlugins` and, for configuration plugins, `DataApp.AllowUserToImportConfigurationPlugins`.
 

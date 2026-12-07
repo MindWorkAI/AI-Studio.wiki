@@ -4,7 +4,7 @@ The "Grammar & Spelling" assistant checks a text or a whole document for mistake
 
 ## A document or a text
 
-**Requires AI Studio v26.11.2 or newer.**
+**Requires AI Studio v26.12.1 or newer.**
 
 When you open the assistant, it asks what you want to check: "Check document" or "Check text". The button next to the gear icon switches between the two at any time; its tooltip says where it leads, "Switch to checking a document" or "Switch to checking a text". "Reset" keeps your choice.
 
@@ -16,7 +16,7 @@ When you come back to the assistant, e.g., from a chat, it starts as these optio
 
 1. Open "Assistants" → "Grammar & Spelling", and choose "Check text".
 2. Paste the text into "Your input to check", or load it with "Load text from file".
-3. Choose the "Language". With "Do not specify the language", the assistant uses the language of the text. "Other" lets you enter any language under "Custom language". When you choose a language, the assistant also rewrites each part of the text that is written in another language in the chosen one; names, quotations, and code stay as they are. **Requires AI Studio v26.11.2 or newer.** Older versions leave such text unchanged.
+3. Choose the "Language". With "Do not specify the language", the assistant uses the language of the text. "Other" lets you enter any language under "Custom language". When you choose a language, the assistant also rewrites each part of the text that is written in another language in the chosen one; names, quotations, and code stay as they are. **Requires AI Studio v26.12.1 or newer.** Older versions leave such text unchanged.
 4. Choose a provider, and click "Proofread".
 
 ## The result
@@ -30,7 +30,7 @@ The assistant shows two things:
 
 ## How to check a document
 
-**Requires AI Studio v26.11.2 or newer.**
+**Requires AI Studio v26.12.1 or newer.**
 
 1. Open "Assistants" → "Grammar & Spelling", and choose "Check document".
 2. Under "Document", select the file, or drag it onto the field: a Word document (.docx), a PowerPoint presentation (.pptx), a LaTeX document (.tex), a Markdown file (.md), or a web page (.html, .htm).

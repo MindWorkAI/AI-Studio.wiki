@@ -4,7 +4,7 @@ Der Assistent „Übersetzung“ übersetzt einen Text oder ein ganzes Dokument 
 
 ## Ein Dokument oder ein Text
 
-**Erfordert AI Studio v26.11.2 oder neuer.**
+**Erfordert AI Studio v26.12.1 oder neuer.**
 
 Wenn Sie den Assistenten öffnen, fragt er, was Sie übersetzen möchten: „Dokument übersetzen“ oder „Text übersetzen“. Die Schaltfläche neben dem Zahnradsymbol wechselt jederzeit zwischen beiden; ihr Tooltip sagt, wohin sie führt, „Zur Dokumentenübersetzung wechseln“ oder „Zur Textübersetzung wechseln“. „Zurücksetzen“ behält Ihre Wahl bei.
 
@@ -31,7 +31,7 @@ Das Ergebnis enthält nur die Übersetzung. Teile des Textes, die schon in der Z
 
 ## So übersetzen Sie ein Dokument
 
-**Erfordert AI Studio v26.11.2 oder neuer.**
+**Erfordert AI Studio v26.12.1 oder neuer.**
 
 1. Öffnen Sie „Assistenten“ → „Übersetzung“ und wählen Sie „Dokument übersetzen“.
 2. Wählen Sie unter „Dokument“ die Datei aus oder ziehen Sie sie auf das Feld: ein Word-Dokument (.docx), eine PowerPoint-Präsentation (.pptx), ein LaTeX-Dokument (.tex), eine Markdown-Datei (.md) oder eine Webseite (.html, .htm).

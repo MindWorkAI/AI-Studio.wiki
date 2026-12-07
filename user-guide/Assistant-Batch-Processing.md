@@ -20,7 +20,7 @@ With a free prompt or a file, "Tools for this batch run" lets the AI use tools f
 
 ## Output
 
-- "One file per document": each answer is stored as a file named after its document, for example, `report_result.md` for `report.pdf`. Choose the "File format": Markdown, or Word, OpenDocument, LaTeX, or HTML, which need Pandoc; see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. For Word, "Template" offers your Word templates; see [[Document Templates|Document-Templates]]. With a template, the result files take its design, and AI Studio writes them without Pandoc. The AI fills the template for each file, and the table shows a note next to a file which it couldn't fill. **Requires AI Studio v26.11.2 or newer.**
+- "One file per document": each answer is stored as a file named after its document, for example, `report_result.md` for `report.pdf`. Choose the "File format": Markdown, or Word, OpenDocument, LaTeX, or HTML, which need Pandoc; see [[Pandoc and File Formats|Pandoc-and-File-Formats]]. For Word, "Template" offers your Word templates; see [[Document Templates|Document-Templates]]. With a template, the result files take its design, and AI Studio writes them without Pandoc. The AI fills the template for each file, and the table shows a note next to a file which it couldn't fill. **Requires AI Studio v26.12.1 or newer.**
 - "One CSV results table, where each answer becomes one row": one table with the file name and the answer of each document. You can name the table and the column, and choose the "Column separator". With this mode, ask the AI for short answers.
 
 By default, AI Studio writes the results into the subfolder `ai-results` of your input folder. Choose another one under "Output folder (optional)".
@@ -29,7 +29,7 @@ In addition, AI Studio always writes `log.csv`, which lists every document with 
 
 ## While it runs
 
-A table shows each file as "Queued", "Done", "Failed", or "Canceled", and a progress bar counts the processed files. Between two files, AI Studio waits a random number of seconds, by default 6 to 10. You set this pause under "Processing pace" with the two handles of one slider, anywhere from 6 seconds to 5 minutes, in steps of 5 seconds. Your organization may set the pause as well; the slider then shows a lock, and you can't move the handle your organization set. **Requires AI Studio v26.11.2 or newer.**
+A table shows each file as "Queued", "Done", "Failed", or "Canceled", and a progress bar counts the processed files. Between two files, AI Studio waits a random number of seconds, by default 6 to 10. You set this pause under "Processing pace" with the two handles of one slider, anywhere from 6 seconds to 5 minutes, in steps of 5 seconds. Your organization may set the pause as well; the slider then shows a lock, and you can't move the handle your organization set. **Requires AI Studio v26.12.1 or newer.**
 
 If a file fails, the run continues with the next one; the error appears in the table and the log. "Cancel the batch run" stops the run; the remaining files stay queued, and you can continue the run later.
 

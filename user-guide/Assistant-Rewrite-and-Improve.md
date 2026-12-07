@@ -4,7 +4,7 @@ The "Rewrite & Improve" assistant rewrites a text or a whole document in a style
 
 ## A document or a text
 
-**Requires AI Studio v26.11.2 or newer.**
+**Requires AI Studio v26.12.1 or newer.**
 
 When you open the assistant, it asks what you want to improve: "Improve document" or "Improve text". The button next to the gear icon switches between the two at any time; its tooltip says where it leads, "Switch to improving a document" or "Switch to improving a text". "Reset" keeps your choice.
 
@@ -28,7 +28,7 @@ Like the [[Grammar & Spelling|Assistant-Grammar-and-Spelling]] assistant, it sho
 
 ## How to improve a document
 
-**Requires AI Studio v26.11.2 or newer.**
+**Requires AI Studio v26.12.1 or newer.**
 
 1. Open "Assistants" → "Rewrite & Improve", and choose "Improve document".
 2. Under "Document", select the file, or drag it onto the field: a Word document (.docx), a PowerPoint presentation (.pptx), a LaTeX document (.tex), a Markdown file (.md), or a web page (.html, .htm).

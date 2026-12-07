@@ -1,6 +1,6 @@
 English: [[Document Templates|Document-Templates]]
 
-Eine **Dokumentvorlage** ist eine Word- oder PowerPoint-Datei, deren Gestaltung Ihre Dokumente übernehmen: ihre Formatvorlagen, ihr Seitenlayout, ihre Kopf- und Fußzeilen und ihre Logos. Sie fügen die Vorlagen Ihrer Organisation einmal hinzu und wählen eine aus, wann immer Sie eine Antwort nach Word exportieren oder Folien erstellen. **Erfordert AI Studio v26.11.2 oder neuer.**
+Eine **Dokumentvorlage** ist eine Word- oder PowerPoint-Datei, deren Gestaltung Ihre Dokumente übernehmen: ihre Formatvorlagen, ihr Seitenlayout, ihre Kopf- und Fußzeilen und ihre Logos. Sie fügen die Vorlagen Ihrer Organisation einmal hinzu und wählen eine aus, wann immer Sie eine Antwort nach Word exportieren oder Folien erstellen. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 ## Eine Vorlage hinzufügen
 

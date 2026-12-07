@@ -1,6 +1,6 @@
 Deutsch: [[Assistent BeyondFacts Lab|Assistent-BeyondFacts-Lab]]
 
-**Requires AI Studio v26.11.2 or newer.** The "BeyondFacts Lab" (prototype) helps researchers prepare step by step for a challenging appearance, such as a panel discussion, an interview, or a hearing. Each event gets a preparation of its own, which leads you through seven steps and shows you which key details are still missing. In each step, the lab guides you with questions in a conversation. Lara Wüster of the Technical University of Munich (TUM) designed the concept and the content of the lab.
+**Requires AI Studio v26.12.1 or newer.** The "BeyondFacts Lab" (prototype) helps researchers prepare step by step for a challenging appearance, such as a panel discussion, an interview, or a hearing. Each event gets a preparation of its own, which leads you through seven steps and shows you which key details are still missing. In each step, the lab guides you with questions in a conversation. Lara Wüster of the Technical University of Munich (TUM) designed the concept and the content of the lab.
 
 ## Switching it on
 
@@ -9,7 +9,7 @@ The lab is a prototype, so switch it on first. In "Settings" → "App Options":
 1. Under "Preview feature visibility", choose "Show also prototype features: these are works in progress; expect bugs and missing features".
 2. Under "Select preview features", choose "BeyondFacts Lab: Prepare for challenging conversations about your research, step by step".
 
-Its tile then appears under "Learning & Reflecting"; before v26.11.2, the category was called "Learning". See also [[What AI Studio Offers|What-AI-Studio-Offers]].
+Its tile then appears under "Learning & Reflecting"; before v26.12.1, the category was called "Learning". See also [[What AI Studio Offers|What-AI-Studio-Offers]].
 
 ## The notes
 
@@ -28,7 +28,7 @@ This conversation works like the conversation of a step, see [The conversation](
 - It leaves out the guide of the lab, so any model will do; the minimum of 32,000 tokens applies to the steps only.
 - The lab keeps one such conversation, also in the folder `beyondFactsLab`. "Start over" deletes it.
 
-**Requires AI Studio v26.11.2 or newer.** When your organization has set guidelines for public appearances, a third area shows them, see [Guidelines from your organization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#guidelines-from-your-organization).
+**Requires AI Studio v26.12.1 or newer.** When your organization has set guidelines for public appearances, a third area shows them, see [Guidelines from your organization](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#guidelines-from-your-organization).
 
 ## Preparations
 
@@ -58,11 +58,11 @@ A preparation has seven steps, which you can open in any order:
 
 Under "Your details", each step asks for what it needs, mostly in text fields; some steps offer suggestions or a choice, such as the "Type of questions" in the test situation. You can leave any field empty. Fields marked with * are key details: while one of them is empty, the step shows "Details missing".
 
-Once you confirm the work state of a step, the steps at the top mark it as done; "Outdated" or "Details changed" asks you to check it again, see [The work state](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-work-state). **Requires AI Studio v26.11.2 or newer.**
+Once you confirm the work state of a step, the steps at the top mark it as done; "Outdated" or "Details changed" asks you to check it again, see [The work state](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-work-state). **Requires AI Studio v26.12.1 or newer.**
 
 ## The value card sort
 
-**Requires AI Studio v26.11.2 or newer.** In "Values and perspectives", "Your details" fall into three sections: "What matters to me", "What touches me", and "What moves others". The first one offers a card sort of twelve values, based on the Personal Values Card Sort by Miller et al. (2001). It is voluntary, and you can finish the step without it:
+**Requires AI Studio v26.12.1 or newer.** In "Values and perspectives", "Your details" fall into three sections: "What matters to me", "What touches me", and "What moves others". The first one offers a card sort of twelve values, based on the Personal Values Card Sort by Miller et al. (2001). It is voluntary, and you can finish the step without it:
 
 - "Round 1" to "Round 3" show four values each, with what they mean. Sort each value with a button: "Especially important", "Also important", "Less important for this occasion", or "Unclear". Clicking the chosen button again leaves the value open; an open value doesn't count as less important. A round whose values you sorted all shows a check mark.
 - "Own values" takes up to ten values the deck misses, each with what it means to you. "Add" adds a value, and the trash can removes it.
@@ -72,7 +72,7 @@ The card sort is no validated test of values or personality. AI Studio saves it 
 
 ## Another reality
 
-**Requires AI Studio v26.11.2 or newer.** In "Values and perspectives", the section "What moves others" of "Your details" ends with the window "Another reality". There, you read a short story from the perspective of people whom you have considered little so far, and think about what matters to them and where values collide. The window is closed at first, and its header counts the stories you read. Like the whole step, it is voluntary:
+**Requires AI Studio v26.12.1 or newer.** In "Values and perspectives", the section "What moves others" of "Your details" ends with the window "Another reality". There, you read a short story from the perspective of people whom you have considered little so far, and think about what matters to them and where values collide. The window is closed at first, and its header counts the stories you read. Like the whole step, it is voluntary:
 
 - Under "Perspective", enter whose everyday life you would like to understand better, such as relatives who care for a parent in the countryside, in at most 200 characters. "Another perspective" lets the lab suggest one which your stories don't cover yet, and closes the stories, so that you see the new perspective; it searches nothing for that. When you open the window while the field is empty, the lab suggests one right away.
 - "Read a story" lets the lab look for a published text from this perspective, such as a report or an essay, and summarize it. If it finds none whose source it can check, or if it can't search the web, it writes a fictional scene instead. Meanwhile, the window shows what the lab does, and "Stop" ends it.
@@ -154,13 +154,13 @@ Below "Your details", each step has a "Conversation" with the lab. It asks about
 
 Each step keeps its conversation, so you can continue it later. Deleting the preparation deletes its conversations as well.
 
-**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step, and so do your card sort and your stories from other perspectives from AI Studio v26.11.2 on, see [The value card sort](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-value-card-sort) and [Another reality](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#another-reality). From AI Studio v26.11.2 on, the lab also reads the work states you confirmed, never a draft; the section "Personal involvement" of a work state, too, reaches only the conversation of "Values and perspectives". The conversations never search the web themselves, never read your data sources, and use no profile. From AI Studio v26.11.2 on, they can read web pages whose addresses stand in the conversation, such as your "Link to the event" or a link you write, when the model can use tools and the tool "Read Web Page" is available; the web search is left to the research of the lab and to the window "Another reality", see [Research on the web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#research-on-the-web). What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
+**What the lab knows.** With every message, the lab reads your details of all steps and your material, so a change under "Your details" or to your material counts from your next message on. Your "Personal involvement" in "Values and perspectives" reaches only the conversation of that step, and so do your card sort and your stories from other perspectives from AI Studio v26.12.1 on, see [The value card sort](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#the-value-card-sort) and [Another reality](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#another-reality). From AI Studio v26.12.1 on, the lab also reads the work states you confirmed, never a draft; the section "Personal involvement" of a work state, too, reaches only the conversation of "Values and perspectives". The conversations never search the web themselves, never read your data sources, and use no profile. From AI Studio v26.12.1 on, they can read web pages whose addresses stand in the conversation, such as your "Link to the event" or a link you write, when the model can use tools and the tool "Read Web Page" is available; the web search is left to the research of the lab and to the window "Another reality", see [Research on the web](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#research-on-the-web). What it can't know, such as the current positions of other participants, it notes as an open point for you to research.
 
 **Language.** The lab answers in the language of AI Studio, or in the language you write in. In German, it addresses you as "Form of address" in the app settings sets, see [App Options](https://github.com/MindWorkAI/AI-Studio/wiki/Settings#app-options).
 
 **Length.** Below the conversation, the lab shows how many tokens of the context window of the model it takes. Once it takes most of the window, the lab tells you that it will offer to compress the conversation. When AI Studio doesn't know the context window of the model, the lab shows only the tokens of the conversation and never asks.
 
-**Requires AI Studio v26.11.2 or newer.** Once the conversation with your message would take 95 percent of the window or more, or leave no room for the answer, the lab asks before sending it:
+**Requires AI Studio v26.12.1 or newer.** Once the conversation with your message would take 95 percent of the window or more, or leave no room for the answer, the lab asks before sending it:
 
 - "Compress chat" lets the AI summarize the conversation of the step, and the summary takes the place of the earlier messages. Your last message and the last answer of the lab stay as they are, and so does the message you were about to send: it stays in the field, and you send it afterward. In the dialog "Compress Conversation", you can give the summary a focus. The lab keeps no copy of the earlier messages. The dialog offers this only when compressing makes enough room for your message; otherwise, it says why compressing would not help.
 - "Send anyway" sends your message as it is. The lab offers it only while the answer still has room: it sends no message after which the model would lose the beginning of the conversation and the guide of the lab first.
@@ -170,7 +170,7 @@ The [settings of chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/
 
 ## The work state
 
-**Requires AI Studio v26.11.2 or newer.** Below the conversation, each step has a "Work state": what the step yielded, in sections that fit the step, such as "Established findings" and "Uncertainties and limits" in "Knowledge and uncertainty". The later steps build on the work states you confirmed.
+**Requires AI Studio v26.12.1 or newer.** Below the conversation, each step has a "Work state": what the step yielded, in sections that fit the step, such as "Established findings" and "Uncertainties and limits" in "Knowledge and uncertainty". The later steps build on the work states you confirmed.
 
 - "Create work state" lets the lab write a draft from the conversation, your details, and your material; "Stop" ends the writing. The lab is meant to record only what you said, entered, or agreed to, and to leave a section empty while the conversation hasn't clarified it; check the draft all the same.
 - You check and edit each section of the draft. "Confirm" makes it the work state the later steps build on; "Discard draft" removes the draft.
@@ -185,7 +185,7 @@ Beside the steps, below the material, "Work states confirmed by you" lists your 
 
 ## Research on the web
 
-**Requires AI Studio v26.11.2 or newer.** In the step "Strategy", research agents of the lab look into your event on the web, under "Research". Each topic has an agent of its own, because one answer of a model may call tools only a limited number of times:
+**Requires AI Studio v26.12.1 or newer.** In the step "Strategy", research agents of the lab look into your event on the web, under "Research". Each topic has an agent of its own, because one answer of a model may call tools only a limited number of times:
 
 | Topic | What the agent looks for |
 |---|---|
@@ -230,7 +230,7 @@ The agents of a person receive only the name and the list entry of the person, t
 
 ## Simulated participants
 
-**Requires AI Studio v26.11.2 or newer.** In the step "Test situation", the lab plays through critical questions and opposing positions with you. Under "Your details", the section "Simulation" lets you choose with "Whom the lab simulates" whether the lab simulates generic counterparts or participants of your event whom it researched in depth:
+**Requires AI Studio v26.12.1 or newer.** In the step "Test situation", the lab plays through critical questions and opposing positions with you. Under "Your details", the section "Simulation" lets you choose with "Whom the lab simulates" whether the lab simulates generic counterparts or participants of your event whom it researched in depth:
 
 | Choice | What the lab does |
 |---|---|
@@ -251,7 +251,7 @@ The agents of a person receive only the name and the list entry of the person, t
 
 ## Your materials
 
-**Requires AI Studio v26.11.2 or newer.** The last step, "Results and materials", offers five materials below its work state, under "What would you like to take away?". Each material has a panel of its own, and only one is open at a time. The header of a panel shows where the material stands, such as "Draft", "Confirmed", or "Outdated", and the info symbol beside its name says what it contains:
+**Requires AI Studio v26.12.1 or newer.** The last step, "Results and materials", offers five materials below its work state, under "What would you like to take away?". Each material has a panel of its own, and only one is open at a time. The header of a panel shows where the material stands, such as "Draft", "Confirmed", or "Outdated", and the info symbol beside its name says what it contains:
 
 | Material | What it contains |
 |---|---|
@@ -275,7 +275,7 @@ Deleting the preparation deletes its materials as well.
 
 ## Sharing with the research team
 
-**Requires AI Studio v26.11.2 or newer.** You can share a preparation with the research team of the lab around Lara Wüster (TUM), so that it can develop the lab further. Sharing is voluntary. "Share with the research team" above the preparation opens the dialog at any time. The lab also opens it once you confirm the work state of "Results and materials" for the first time, and then thanks you first.
+**Requires AI Studio v26.12.1 or newer.** You can share a preparation with the research team of the lab around Lara Wüster (TUM), so that it can develop the lab further. Sharing is voluntary. "Share with the research team" above the preparation opens the dialog at any time. The lab also opens it once you confirm the work state of "Results and materials" for the first time, and then thanks you first.
 
 **What the file holds.** Your details, your confirmed work states, and the conversations of all steps as you saw them, as well as the four materials which the model wrote and you confirmed. A few lines describe the session: the version of AI Studio, the date, how many documents, recordings, and images you added, on which topics the lab researched, how many people it researched in depth, and which simulation the test situation used, with the number of simulated people but without their names. The step "Values and perspectives" counts the stories of each kind you read in the window "Another reality". The file never holds the name of the preparation, your material or its file names, the research on the web, drafts, the reflection folder, the date, the place, and the web page of the event, the links of your stories and what their search received or opened, or the guidelines of your organization. Your "Personal involvement", your stories, and the conversation of "Values and perspectives" stay out unless you switch on "Include personal disclosures?"; with it, the file holds each story with its kind, its perspective, and for a summary its author and work.
 
@@ -290,7 +290,7 @@ The rules can miss something, such as a name you didn't enter, a description whi
 
 ## Guidelines from your organization
 
-**Requires AI Studio v26.11.2 or newer.** Your organization can set guidelines for public appearances, such as to contact the press office before every public event. Only your IT department sets them, through a configuration of AI Studio; the options of the lab offer no field for them. Without such guidelines, nothing of this section shows.
+**Requires AI Studio v26.12.1 or newer.** Your organization can set guidelines for public appearances, such as to contact the press office before every public event. Only your IT department sets them, through a configuration of AI Studio; the options of the lab offer no field for them. Without such guidelines, nothing of this section shows.
 
 - "Guidelines from your organization" above "Your preparations" shows them word for word. The area opens whenever you open the lab, and you can close it.
 - The conversations of the steps know them as information: along with the first message of each conversation, the lab hands them to the model, marked as guidelines of your organization, and the conversation points them out where they matter, for example in the strategy. They add to the rules of the lab: where they contradict them, the rules of the lab apply, and the conversation points out the contradiction. The conversation "Is the lab right for my task?" and the research on the web don't get them.
@@ -305,13 +305,13 @@ The gear on the tile or on the page opens "Assistant: BeyondFacts Lab Options":
 
 - "Select a minimum confidence level": your preparations usually contain unpublished research, so the lab accepts only providers with at least the confidence "Medium", whatever you choose here. You can raise the minimum, for example, to use only self-hosted models; see [[Provider Confidence|Provider-Confidence]].
 - "Preselected provider": the provider that new preparations and the conversation "Is the lab right for my task?" start with. A preparation keeps the provider you select for it, as long as its confidence suffices.
-- "Show Expert Settings": settings for whoever develops the lab further, see [Testing changed prompts](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#testing-changed-prompts). You don't need them to prepare an appearance. **Requires AI Studio v26.11.2 or newer.**
+- "Show Expert Settings": settings for whoever develops the lab further, see [Testing changed prompts](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-BeyondFacts-Lab#testing-changed-prompts). You don't need them to prepare an appearance. **Requires AI Studio v26.12.1 or newer.**
 
 Your organization may set these options for you.
 
 ## Testing changed prompts
 
-**Requires AI Studio v26.11.2 or newer.** The lab follows instructions for the model, its prompts, which come with AI Studio. Whoever develops the lab further, such as the research team behind it, can try changed prompts without a new version of AI Studio:
+**Requires AI Studio v26.12.1 or newer.** The lab follows instructions for the model, its prompts, which come with AI Studio. Whoever develops the lab further, such as the research team behind it, can try changed prompts without a new version of AI Studio:
 
 1. Open the options of the lab and click "Show Expert Settings".
 2. Click "Copy the built-in prompts into the test folder". AI Studio copies the prompts of your version into the folder `beyondFactsLab/promptOverrides` of its data folder; a file that is already there stays as it is. "Open test folder" shows the folder.

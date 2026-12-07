@@ -32,7 +32,7 @@ The answer appears while the model writes it. Meanwhile, you can't change the in
 
 When the model uses tools, a box shows "Using tool:" and the name of the tool.
 
-Before the answer appears, AI Studio tells you what is happening: "Processing the prompt..." until the model starts to respond, and "The model is thinking..." while it reasons before it writes the answer. **Requires AI Studio v26.11.2 or newer.**
+Before the answer appears, AI Studio tells you what is happening: "Processing the prompt..." until the model starts to respond, and "The model is thinking..." while it reasons before it writes the answer. **Requires AI Studio v26.12.1 or newer.**
 
 ## The token counter
 
@@ -40,7 +40,7 @@ The counter below the input field shows how many tokens the chat uses, for examp
 
 "approx." means that AI Studio estimates the number. It counts with a tokenizer of its own, which differs from that of the model by a few percent on prose and by more on code. Once the provider reports how many tokens the chat used, usually with the first answer, the number is exact and "approx." goes away. It comes back when you delete a message or switch to another model, and it stays with providers that report nothing. The share of the message you are writing ("plus approx. … for your message") and, while tools work, their share ("of which approx. … from tools") are always estimates. When the preview feature for data sources is on, a tokenizer file for the model in the [expert settings](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-Models#expert-settings) of the provider makes the number exact from the start.
 
-**Requires AI Studio v26.11.2 or newer.** Once the chat with your message would take 95 percent of the context window or more, AI Studio asks before sending it, unless you chose otherwise in the [settings of chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#settings-of-chat-compression): "This chat nearly fills the context window of the model", or "This chat is too long for the model" when it no longer fits at all.
+**Requires AI Studio v26.12.1 or newer.** Once the chat with your message would take 95 percent of the context window or more, AI Studio asks before sending it, unless you chose otherwise in the [settings of chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#settings-of-chat-compression): "This chat nearly fills the context window of the model", or "This chat is too long for the model" when it no longer fits at all.
 
 - "Send anyway" sends your message as it is. The answer may break off, or the provider may refuse your message or leave out a part of the conversation.
 - "Compress chat" compresses the chat, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). Your message goes along into the input field of the new chat, so you can send it there. The dialog offers this only when compressing makes enough room for your message. Otherwise, it says why compressing would not help, for example, because your message alone nearly fills the window, or because the new chat would keep a large file of your last message.
@@ -99,14 +99,14 @@ When an answer relies on sources, such as web pages or your data sources, they'r
 | "Delete this chat & start a new one." | Deletes the open chat after asking you, and starts a new one. |
 | "Move the chat to a workspace, or to another if it is already in one." | Moves the chat into a workspace you choose. |
 | "Copy this chat & continue in the copy." | Copies the chat under a new name and opens the copy. |
-| "Compress this chat & switch to a new chat with its summary." | Continues the chat in a new chat with a summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). Without workspaces, it says "Compress this chat: its summary takes the place of the earlier messages." instead. Requires AI Studio v26.11.2 or newer. |
+| "Compress this chat & switch to a new chat with its summary." | Continues the chat in a new chat with a summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). Without workspaces, it says "Compress this chat: its summary takes the place of the earlier messages." instead. Requires AI Studio v26.12.1 or newer. |
 | "Save chat" | Saves the chat, if you chose to store chats manually. |
 
 A new chat takes its name from the first ten words of your first message. You rename it in the workspace list; see [[Workspaces and Chat Search|Workspaces-and-Chat-Search]].
 
 ## Compressing a chat
 
-**Requires AI Studio v26.11.2 or newer.** A long chat gets slow and expensive, and at some point it no longer fits into the context window of the model. "Compress this chat & switch to a new chat with its summary." in the toolbar lets the AI summarize the chat, and the conversation continues in a new chat:
+**Requires AI Studio v26.12.1 or newer.** A long chat gets slow and expensive, and at some point it no longer fits into the context window of the model. "Compress this chat & switch to a new chat with its summary." in the toolbar lets the AI summarize the chat, and the conversation continues in a new chat:
 
 - The new chat holds the summary, your last message with its files, and the last answer of the AI. The summary stands ahead of your last message, which stays as you wrote it, and so does the answer.
 - It keeps the profile, chat template, provider, tools, and data sources of your chat, and it is named after it, for example, "Project plan (continued)".

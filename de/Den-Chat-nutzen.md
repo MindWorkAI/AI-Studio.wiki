@@ -32,7 +32,7 @@ Die Antwort erscheint, während das Modell sie schreibt. Solange können Sie wed
 
 Nutzt das Modell Werkzeuge, zeigt ein Kasten „Verwendetes Werkzeug:“ und den Namen des Werkzeugs.
 
-Bevor die Antwort erscheint, sagt Ihnen AI Studio, was gerade geschieht: „Prompt wird verarbeitet …“, bis das Modell zu antworten beginnt, und „Das Modell denkt nach …“, solange es überlegt, bevor es die Antwort schreibt. **Erfordert AI Studio v26.11.2 oder neuer.**
+Bevor die Antwort erscheint, sagt Ihnen AI Studio, was gerade geschieht: „Prompt wird verarbeitet …“, bis das Modell zu antworten beginnt, und „Das Modell denkt nach …“, solange es überlegt, bevor es die Antwort schreibt. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 ## Der Token-Zähler
 
@@ -40,7 +40,7 @@ Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zu
 
 „ca.“ bedeutet, dass AI Studio die Zahl schätzt. Es zählt mit einem eigenen Tokenizer, der bei Fließtext um einige Prozent von dem des Modells abweicht, bei Code auch stärker. Sobald der Anbieter meldet, wie viele Token der Chat verbraucht hat, meist mit der ersten Antwort, ist die Zahl exakt, und „ca.“ verschwindet. Es erscheint wieder, wenn Sie eine Nachricht löschen oder zu einem anderen Modell wechseln, und bleibt bei Anbietern stehen, die nichts melden. Der Anteil der Nachricht, die Sie gerade schreiben („plus ca. … für Ihre Nachricht“), und, solange Werkzeuge arbeiten, deren Anteil („davon ca. … aus Werkzeugen“) bleiben immer Schätzungen. Ist die Vorschaufunktion für Datenquellen eingeschaltet, macht eine Tokenizer-Datei für das Modell in den [Experten-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Anbieter-und-Modelle#experten-einstellungen) des Anbieters die Zahl von Anfang an exakt.
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Sobald der Chat mit Ihrer Nachricht 95 Prozent des Kontextfensters oder mehr belegen würde, fragt AI Studio vor dem Senden nach, außer Sie haben in den [Einstellungen zum Komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einstellungen-zum-komprimieren) etwas anderes gewählt: „Dieser Chat füllt das Kontextfenster des Modells fast aus“ oder, wenn er gar nicht mehr hineinpasst, „Dieser Chat ist zu lang für das Modell“.
+**Erfordert AI Studio v26.12.1 oder neuer.** Sobald der Chat mit Ihrer Nachricht 95 Prozent des Kontextfensters oder mehr belegen würde, fragt AI Studio vor dem Senden nach, außer Sie haben in den [Einstellungen zum Komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einstellungen-zum-komprimieren) etwas anderes gewählt: „Dieser Chat füllt das Kontextfenster des Modells fast aus“ oder, wenn er gar nicht mehr hineinpasst, „Dieser Chat ist zu lang für das Modell“.
 
 - „Trotzdem senden“ sendet Ihre Nachricht unverändert. Die Antwort kann abbrechen, oder der Anbieter lehnt Ihre Nachricht ab oder lässt einen Teil des Gesprächs weg.
 - „Chat komprimieren“ komprimiert den Chat, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Der neue Chat übernimmt Ihre Nachricht in sein Eingabefeld, sodass Sie sie dort senden können. Der Dialog bietet das nur an, wenn das Komprimieren genug Platz für Ihre Nachricht schafft. Andernfalls nennt er den Grund, etwa weil schon Ihre Nachricht allein das Fenster fast füllt oder weil der neue Chat eine große Datei Ihrer letzten Nachricht behalten würde.
@@ -99,14 +99,14 @@ Stützt sich eine Antwort auf Quellen, etwa Webseiten oder Ihre Datenquellen, st
 | „Diesen Chat löschen & einen neuen beginnen.“ | Löscht den geöffneten Chat nach einer Rückfrage und beginnt einen neuen. |
 | „Verschieben Sie den Chat in einen Arbeitsbereich oder in einen anderen, falls er sich bereits in einem befindet“ | Verschiebt den Chat in einen Arbeitsbereich Ihrer Wahl. |
 | „Diesen Chat kopieren & in der Kopie fortfahren.“ | Kopiert den Chat unter einem neuen Namen und öffnet die Kopie. |
-| „Diesen Chat komprimieren & mit seiner Zusammenfassung in einen neuen Chat wechseln.“ | Setzt den Chat mit einer Zusammenfassung in einem neuen Chat fort, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Ohne Arbeitsbereiche heißt er stattdessen „Diesen Chat komprimieren: Seine Zusammenfassung ersetzt die bisherigen Nachrichten.“ Erfordert AI Studio v26.11.2 oder neuer. |
+| „Diesen Chat komprimieren & mit seiner Zusammenfassung in einen neuen Chat wechseln.“ | Setzt den Chat mit einer Zusammenfassung in einem neuen Chat fort, siehe [Einen Chat komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einen-chat-komprimieren). Ohne Arbeitsbereiche heißt er stattdessen „Diesen Chat komprimieren: Seine Zusammenfassung ersetzt die bisherigen Nachrichten.“ Erfordert AI Studio v26.12.1 oder neuer. |
 | „Chat speichern“ | Speichert den Chat, wenn Sie Chats manuell speichern. |
 
 Ein neuer Chat erhält seinen Namen aus den ersten zehn Wörtern Ihrer ersten Nachricht. Umbenennen können Sie ihn in der Liste der Arbeitsbereiche; siehe [[Arbeitsbereiche und Chat-Suche|Arbeitsbereiche-und-Chat-Suche]].
 
 ## Einen Chat komprimieren
 
-**Erfordert AI Studio v26.11.2 oder neuer.** Ein langer Chat wird langsam und teuer, und irgendwann passt er nicht mehr in das Kontextfenster des Modells. Mit „Diesen Chat komprimieren & mit seiner Zusammenfassung in einen neuen Chat wechseln.“ in der Werkzeugleiste fasst die KI den Chat zusammen, und das Gespräch geht in einem neuen Chat weiter:
+**Erfordert AI Studio v26.12.1 oder neuer.** Ein langer Chat wird langsam und teuer, und irgendwann passt er nicht mehr in das Kontextfenster des Modells. Mit „Diesen Chat komprimieren & mit seiner Zusammenfassung in einen neuen Chat wechseln.“ in der Werkzeugleiste fasst die KI den Chat zusammen, und das Gespräch geht in einem neuen Chat weiter:
 
 - Der neue Chat enthält die Zusammenfassung, Ihre letzte Nachricht mit ihren Dateien und die letzte Antwort der KI. Die Zusammenfassung steht vor Ihrer letzten Nachricht, die so bleibt, wie Sie sie geschrieben haben, ebenso wie die Antwort.
 - Er behält das Profil, die Chat-Vorlage, den Anbieter, die Werkzeuge und die Datenquellen Ihres Chats und wird nach ihm benannt, zum Beispiel „Projektplan (Fortsetzung)“.

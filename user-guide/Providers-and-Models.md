@@ -90,7 +90,7 @@ You can transcribe with OpenAI, Mistral, Fireworks.ai, Groq, GWDG, Helmholtz, Li
 
 Data sources need an embedding provider, which turns your texts into numbers that AI Studio can search. Add one under "Configure Embedding Providers" with "Add Embedding". "Test" lets you try it with a text of your choice.
 
-Embeddings are available from OpenAI, Mistral, Google, Alibaba Cloud, IONOS, Hetzner, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face, or on your own computer with LM Studio, ollama, vLLM, or llmman. Embeddings from Hetzner require AI Studio v26.11.2 or newer.
+Embeddings are available from OpenAI, Mistral, Google, Alibaba Cloud, IONOS, Hetzner, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face, or on your own computer with LM Studio, ollama, vLLM, or llmman. Embeddings from Hetzner require AI Studio v26.12.1 or newer.
 
 ## Where to go next
 

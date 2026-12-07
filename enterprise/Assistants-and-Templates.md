@@ -10,11 +10,11 @@ Hide the built-in assistants your organization doesn't need:
 CONFIG["SETTINGS"]["DataApp.HiddenAssistants"] = { "BIAS_DAY_ASSISTANT", "JOB_POSTING_ASSISTANT" }
 ```
 
-The values are `GRAMMAR_SPELLING_ASSISTANT`, `ICON_FINDER_ASSISTANT`, `REWRITE_ASSISTANT`, `PROMPT_OPTIMIZER_ASSISTANT`, `TRANSLATION_ASSISTANT`, `AGENDA_ASSISTANT`, `CODING_ASSISTANT`, `TEXT_SUMMARIZER_ASSISTANT`, `SWOT_ANALYSIS_ASSISTANT`, `EMAIL_ASSISTANT`, `LEGAL_CHECK_ASSISTANT`, `SYNONYMS_ASSISTANT`, `MY_TASKS_ASSISTANT`, `JOB_POSTING_ASSISTANT`, `BIAS_DAY_ASSISTANT`, `ERI_ASSISTANT`, `DOCUMENT_ANALYSIS_ASSISTANT`, `SLIDE_BUILDER_ASSISTANT`, `LOG_VIEWER_ASSISTANT`, `VISUAL_BRIEFING_ASSISTANT`, `BATCH_PROCESSING_ASSISTANT`, `BEYOND_FACTS_LAB_ASSISTANT` (requires AI Studio v26.11.2 or newer), `MODEL_COMPARISON_ASSISTANT` (requires AI Studio v26.11.2 or newer), and `I18N_ASSISTANT`. The list is always locked, and a configuration with a higher priority replaces it as a whole.
+The values are `GRAMMAR_SPELLING_ASSISTANT`, `ICON_FINDER_ASSISTANT`, `REWRITE_ASSISTANT`, `PROMPT_OPTIMIZER_ASSISTANT`, `TRANSLATION_ASSISTANT`, `AGENDA_ASSISTANT`, `CODING_ASSISTANT`, `TEXT_SUMMARIZER_ASSISTANT`, `SWOT_ANALYSIS_ASSISTANT`, `EMAIL_ASSISTANT`, `LEGAL_CHECK_ASSISTANT`, `SYNONYMS_ASSISTANT`, `MY_TASKS_ASSISTANT`, `JOB_POSTING_ASSISTANT`, `BIAS_DAY_ASSISTANT`, `ERI_ASSISTANT`, `DOCUMENT_ANALYSIS_ASSISTANT`, `SLIDE_BUILDER_ASSISTANT`, `LOG_VIEWER_ASSISTANT`, `VISUAL_BRIEFING_ASSISTANT`, `BATCH_PROCESSING_ASSISTANT`, `BEYOND_FACTS_LAB_ASSISTANT` (requires AI Studio v26.12.1 or newer), `MODEL_COMPARISON_ASSISTANT` (requires AI Studio v26.12.1 or newer), and `I18N_ASSISTANT`. The list is always locked, and a configuration with a higher priority replaces it as a whole.
 
 ### Disabling categories of assistants
 
-**Requires AI Studio v26.11.2 or newer.** `DataApp.HiddenAssistants` covers only the built-in assistants. To keep whole categories off the devices of your colleagues, for example, entertainment plugins from the internet, disable the categories:
+**Requires AI Studio v26.12.1 or newer.** `DataApp.HiddenAssistants` covers only the built-in assistants. To keep whole categories off the devices of your colleagues, for example, entertainment plugins from the internet, disable the categories:
 
 ```lua
 CONFIG["SETTINGS"]["DataApp.DisabledAssistantCategories"] = { "ENTERTAINMENT", "GAMING" }
@@ -26,7 +26,7 @@ CONFIG["SETTINGS"]["DataApp.DisabledCustomAssistantCategories"] = { "Fun & Games
 - `DataApp.DisabledCustomAssistantCategories` takes the names of single custom categories, compared without regard to case.
 - An assistant plugin with several categories stays available while one of them is not disabled.
 - Assistant plugins your organization deployed itself are never disabled by their categories: those below `.config` or `.config-tests`, and those marked with `DEPLOYED_USING_CONFIG_SERVER = true` whose code you approved in `DataAssistantPluginAudit.EnterpriseApprovedPlugins`; see [Security audits and approvals](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#security-audits-and-approvals). The marker alone doesn't count, since any plugin from the internet can set it.
-- Both lists are always locked, and a configuration with a higher priority replaces them as a whole. Older versions of AI Studio ignore them, so every device needs v26.11.2 or newer.
+- Both lists are always locked, and a configuration with a higher priority replaces them as a whole. Older versions of AI Studio ignore them, so every device needs v26.12.1 or newer.
 
 The built-in assistants have one category each, the one they appear under on the "Assistants" page:
 
@@ -42,7 +42,7 @@ So disabling `COMMON` also removes the "Assistant Builder". To remove single bui
 
 ### Collapsed and hidden categories
 
-**Requires AI Studio v26.11.2 or newer.** Users can collapse and hide categories on the "Assistants" page; that choice stays theirs. You can preset, though, whether AI Studio keeps offering the assistants of such categories elsewhere, for example, in the "Send to ..." menu:
+**Requires AI Studio v26.12.1 or newer.** Users can collapse and hide categories on the "Assistants" page; that choice stays theirs. You can preset, though, whether AI Studio keeps offering the assistants of such categories elsewhere, for example, in the "Send to ..." menu:
 
 ```lua
 CONFIG["SETTINGS"]["DataAssistantsPage.CollapsedCategoryAssistants"] = "KEEP_OFFERING"
@@ -58,7 +58,7 @@ Both are locked unless you add `.AllowUserOverride = true`, for example, `CONFIG
 
 ### Inputs of assistants which users leave
 
-**Requires AI Studio v26.11.2 or newer.** When users switch to the chat or to another assistant and come back, assistants still show their inputs, their options, and their last result, until users reset the assistant or quit AI Studio. AI Studio keeps them in memory only and never writes them to disk. You can preset whether assistants do so:
+**Requires AI Studio v26.12.1 or newer.** When users switch to the chat or to another assistant and come back, assistants still show their inputs, their options, and their last result, until users reset the assistant or quit AI Studio. AI Studio keeps them in memory only and never writes them to disk. You can preset whether assistants do so:
 
 ```lua
 CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving"] = "DISCARD_INPUTS"
@@ -68,7 +68,7 @@ CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving"] = "DISCARD_INPUTS"
 |---|---|---|
 | `DataAssistantsPage.InputsWhenLeaving` | `KEEP_INPUTS` or `DISCARD_INPUTS` | `KEEP_INPUTS` |
 
-With `DISCARD_INPUTS`, assistants behave as before v26.11.2: an assistant starts anew whenever users open it. An assistant which still works when users leave it keeps working and shows its result when they come back, either way. The setting is locked unless you add `CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving.AllowUserOverride"] = true`.
+With `DISCARD_INPUTS`, assistants behave as before v26.12.1: an assistant starts anew whenever users open it. An assistant which still works when users leave it keeps working and shows its result when they come back, either way. The setting is locked unless you add `CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving.AllowUserOverride"] = true`.
 
 ### Preview features
 
@@ -85,7 +85,7 @@ CONFIG["SETTINGS"]["DataApp.EnabledPreviewFeatures"] = { "PRE_RAG_2024", "PRE_VI
 | `PRE_VISUAL_BRIEFING_ASSISTANT_2026` | The Visual Briefing Assistant (beta) |
 | `PRE_MAILBOXES_2026` | Mailboxes as data sources (prototype); needs `PRE_RAG_2024` as well |
 | `PRE_MATHEMATICS_2026` | The tool collection `mathematics` (prototype), see [Tools and Web Access](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access). **Requires AI Studio v26.11.1 or newer.** |
-| `PRE_BEYOND_FACTS_LAB_2026` | The BeyondFacts Lab (prototype), see [The BeyondFacts Lab](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-beyondfacts-lab). **Requires AI Studio v26.11.2 or newer.** |
+| `PRE_BEYOND_FACTS_LAB_2026` | The BeyondFacts Lab (prototype), see [The BeyondFacts Lab](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-beyondfacts-lab). **Requires AI Studio v26.12.1 or newer.** |
 
 ### Minimum confidence of assistants
 
@@ -96,14 +96,14 @@ Every assistant has settings of its own, behind the gear on its tile, including 
 | Batch Processing | `DataBatchProcessing.MinimumProviderConfidence` | Only while `DataBatchProcessing.PreselectOptions` is `true`; lock that as well |
 | Assistant Builder | `DataAssistantBuilder.MinimumProviderConfidence` | Only while `DataAssistantBuilder.PreselectOptions` is `true`; lock that as well |
 | Prompt Optimizer | `DataPromptOptimizer.MinimumProviderConfidence` | Only while `DataPromptOptimizer.PreselectOptions` is `true`; lock that as well. **Requires AI Studio v26.11.1 or newer.** |
-| Model Comparison | `DataModelComparison.MinimumProviderConfidence` | Only while `DataModelComparison.PreselectOptions` is `true`; lock that as well. It applies to both compared models and to the judge. **Requires AI Studio v26.11.2 or newer.** |
+| Model Comparison | `DataModelComparison.MinimumProviderConfidence` | Only while `DataModelComparison.PreselectOptions` is `true`; lock that as well. It applies to both compared models and to the judge. **Requires AI Studio v26.12.1 or newer.** |
 | Visual Briefing | `DataVisualBriefing.MinimumProviderConfidence` | Always |
 | Document Analysis | `MinimumProviderConfidence` in each policy, see below | Always for that policy |
-| BeyondFacts Lab | `DataBeyondFactsLab.MinimumProviderConfidence` | Always, but never below `MEDIUM`, see below. **Requires AI Studio v26.11.2 or newer.** |
+| BeyondFacts Lab | `DataBeyondFactsLab.MinimumProviderConfidence` | Always, but never below `MEDIUM`, see below. **Requires AI Studio v26.12.1 or newer.** |
 
 For every other assistant, use the global minimum, see [[Confidence and Data Security|Confidence-and-Data-Security]]. The example plugin lists further preselections of these assistants, such as their default provider or the output language.
 
-The [[Model Comparison|Assistant-Model-Comparison]] assistant preselects two models: `DataModelComparison.PreselectedProvider`, which every new preset and comparison series starts with as its first model, and `DataModelComparison.PreselectedJudgeProvider` for the judge. Each takes the ID of a provider from `CONFIG["LLM_PROVIDERS"]`, an empty text for the provider preselected for the whole app, or `00000000-0000-0000-0000-000000000000` for no model, which is the default. A preselected judge also switches the judge on. Both apply only while `DataModelComparison.PreselectOptions` is `true`. **Requires AI Studio v26.11.2 or newer.**
+The [[Model Comparison|Assistant-Model-Comparison]] assistant preselects two models: `DataModelComparison.PreselectedProvider`, which every new preset and comparison series starts with as its first model, and `DataModelComparison.PreselectedJudgeProvider` for the judge. Each takes the ID of a provider from `CONFIG["LLM_PROVIDERS"]`, an empty text for the provider preselected for the whole app, or `00000000-0000-0000-0000-000000000000` for no model, which is the default. A preselected judge also switches the judge on. Both apply only while `DataModelComparison.PreselectOptions` is `true`. **Requires AI Studio v26.12.1 or newer.**
 
 ### The pause of the Batch Processing Assistant
 
@@ -112,7 +112,7 @@ Before the next file starts, the [[Batch Processing|Assistant-Batch-Processing]]
 | Setting | Values | Default |
 |---|---|---|
 | `DataBatchProcessing.MinimumDelaySeconds` | 6 to 300 seconds | 6 |
-| `DataBatchProcessing.MaximumDelaySeconds` | 6 to 300 seconds. **Requires AI Studio v26.11.2 or newer;** older versions ignore it | 10 |
+| `DataBatchProcessing.MaximumDelaySeconds` | 6 to 300 seconds. **Requires AI Studio v26.12.1 or newer;** older versions ignore it | 10 |
 
 ```lua
 CONFIG["SETTINGS"]["DataBatchProcessing.MinimumDelaySeconds"] = 12
@@ -121,11 +121,11 @@ CONFIG["SETTINGS"]["DataBatchProcessing.MaximumDelaySeconds"] = 30
 
 You may set one bound or both. A bound you lock wins, and AI Studio adjusts the other one to it; should you lock the upper bound below the lower one, the lower bound wins, and AI Studio notes this in its log. A value outside 6 to 300 seconds locks nothing and ends up as a warning in the log. A locked bound applies to every run, whether or not `DataBatchProcessing.PreselectOptions` is `true`, and users see it with a lock.
 
-With `.AllowUserOverride`, a bound is only a default, which users may change and which applies only while `DataBatchProcessing.PreselectOptions` is `true`. **Requires AI Studio v26.11.2 or newer;** older versions treat a lower bound with `.AllowUserOverride` as locked.
+With `.AllowUserOverride`, a bound is only a default, which users may change and which applies only while `DataBatchProcessing.PreselectOptions` is `true`. **Requires AI Studio v26.12.1 or newer;** older versions treat a lower bound with `.AllowUserOverride` as locked.
 
 ### The BeyondFacts Lab
 
-**Requires AI Studio v26.11.2 or newer.** The BeyondFacts Lab guides researchers step by step through the preparation of a challenging appearance, such as a panel discussion or an interview; see [[BeyondFacts Lab|Assistant-BeyondFacts-Lab]]. It is a prototype: users see it only when they may choose prototypes and switch on `PRE_BEYOND_FACTS_LAB_2026`. Its preparations usually hold unpublished research, so the lab never accepts a provider below the confidence `MEDIUM`. You can manage these settings:
+**Requires AI Studio v26.12.1 or newer.** The BeyondFacts Lab guides researchers step by step through the preparation of a challenging appearance, such as a panel discussion or an interview; see [[BeyondFacts Lab|Assistant-BeyondFacts-Lab]]. It is a prototype: users see it only when they may choose prototypes and switch on `PRE_BEYOND_FACTS_LAB_2026`. Its preparations usually hold unpublished research, so the lab never accepts a provider below the confidence `MEDIUM`. You can manage these settings:
 
 | Setting | Values | Default |
 |---|---|---|
@@ -262,8 +262,8 @@ AI Studio enables only plugins that your organization actually rolled out: below
 | Setting | Effect |
 |---|---|
 | `DataAssistantPluginAudit.RequireAuditBeforeActivation` | Whether a plugin needs an audit or an approval before it can be enabled |
-| `DataAssistantPluginAudit.PreselectedProvider` | The provider that runs the audits. Up to v26.11.1, it was called `DataAssistantPluginAudit.PreselectedAgentProvider`, see [Names before v26.11.2](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#names-before-v26112). |
-| `DataAssistantPluginAudit.MinimumProviderConfidence` | The confidence every provider that runs an audit must reach, see [AI tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#ai-tasks). **Requires AI Studio v26.11.2 or newer.** |
+| `DataAssistantPluginAudit.PreselectedProvider` | The provider that runs the audits. Up to v26.11.1, it was called `DataAssistantPluginAudit.PreselectedAgentProvider`, see [Names before v26.12.1](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#names-before-v26121). |
+| `DataAssistantPluginAudit.MinimumProviderConfidence` | The confidence every provider that runs an audit must reach, see [AI tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#ai-tasks). **Requires AI Studio v26.12.1 or newer.** |
 | `DataAssistantPluginAudit.MinimumLevel` | The audit result a plugin must reach |
 | `DataAssistantPluginAudit.BlockActivationBelowMinimum` | Whether a plugin below that level can't be enabled at all |
 | `DataAssistantPluginAudit.AutomaticallyAuditAssistants` | Whether AI Studio audits plugins on its own |
@@ -272,7 +272,7 @@ AI Studio enables only plugins that your organization actually rolled out: below
 
 ## Document templates
 
-**Requires AI Studio v26.11.2 or newer.** Document templates are the Word and PowerPoint templates of your organization, from which users choose for the documents they create, see [[Document Templates|Document-Templates]]:
+**Requires AI Studio v26.12.1 or newer.** Document templates are the Word and PowerPoint templates of your organization, from which users choose for the documents they create, see [[Document Templates|Document-Templates]]:
 
 - Word documents and templates (`.docx`, `.dotx`) appear in the export menus of chat answers and of the BeyondFacts Lab, and in the Batch Processing Assistant for its Word result files. The document keeps the styles, the page layout, the headers and footers, and the logos of the template. Two AI tasks fill its fields, such as the date and the subject of a letter, and put the answer where the template expects it, see [Filling document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#filling-document-templates); without them, the answer goes into the placeholder of the content of a prepared template, or else replaces the sample text of the template.
 - PowerPoint presentations and templates (`.pptx`, `.potx`) appear in the Slide Assistant, see [The Slide Assistant in your corporate design](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#the-slide-assistant-in-your-corporate-design).
@@ -331,7 +331,7 @@ CONFIG["SETTINGS"]["DataSlideBuilder.PreselectedDocumentTemplate"] = "7b3e1d9a-4
 CONFIG["SETTINGS"]["DataSlideBuilder.PreselectOptions"] = true
 ```
 
-- **Requires AI Studio v26.11.2 or newer;** for older versions, see [Template path before v26.11.2](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#template-path-before-v26112).
+- **Requires AI Studio v26.12.1 or newer;** for older versions, see [Template path before v26.12.1](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#template-path-before-v26121).
 - Users choose the template from their PowerPoint document templates, where yours shows a building icon.
 - Your template is always a default: users may choose another one, and you can't lock it, see [Document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates).
 - The template is one of the preselections of the Slide Assistant, so it applies only while preselections are on. Lock `DataSlideBuilder.PreselectOptions` to `true` so that nobody works without it.
@@ -348,16 +348,16 @@ Further preselections, each with `AllowUserOverride`:
 | `DataSlideBuilder.PreselectedLayouts` | Which layout of your template to use for which kind of slide, such as `TITLE`, `CHAPTER`, or `CONTENT`, each by the layout's name in the slide master. The example plugin lists all kinds of slides. |
 | `DataSlideBuilder.PreselectedTemplateSlideUses` | What to do with the slides of your template, by their number: `OMIT` (the default), `KEEP`, or `EDIT` |
 
-#### Template path before v26.11.2
+#### Template path before v26.12.1
 
-Up to v26.11.1, the Slide Assistant took the path of the file in `DataSlideBuilder.TemplatePath`, relative to your plugin or absolute, and asked users for a file. AI Studio v26.11.2 and newer still read that setting at least until May 2027, as a default which users can change, like the new one, and the log names the new setting:
+Up to v26.11.1, the Slide Assistant took the path of the file in `DataSlideBuilder.TemplatePath`, relative to your plugin or absolute, and asked users for a file. AI Studio v26.12.1 and newer still read that setting at least until May 2027, as a default which users can change, like the new one, and the log names the new setting:
 
 - They take the document template of your configuration with the same file, or add one named after the file.
-- **While your devices run different versions, set both settings.** v26.11.1 knows only the path. v26.11.2 and newer take the `Id` when a configuration sets both.
-- **Once every device runs v26.11.2 or newer,** remove the path.
+- **While your devices run different versions, set both settings.** v26.11.1 knows only the path. v26.12.1 and newer take the `Id` when a configuration sets both.
+- **Once every device runs v26.12.1 or newer,** remove the path.
 
 ```lua
--- v26.11.1 reads the first two lines, v26.11.2 and newer the last one:
+-- v26.11.1 reads the first two lines, v26.12.1 and newer the last one:
 CONFIG["SETTINGS"]["DataSlideBuilder.TemplatePath"] = "Corporate.potx"
 CONFIG["SETTINGS"]["DataSlideBuilder.TemplatePath.AllowUserOverride"] = true
 CONFIG["SETTINGS"]["DataSlideBuilder.PreselectedDocumentTemplate"] = "7b3e1d9a-4c2f-4e8b-a6d5-1f0c9e8b7a62"

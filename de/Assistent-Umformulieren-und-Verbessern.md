@@ -4,7 +4,7 @@ Der Assistent „Umformulieren & Verbessern“ formuliert einen Text oder ein ga
 
 ## Ein Dokument oder ein Text
 
-**Erfordert AI Studio v26.11.2 oder neuer.**
+**Erfordert AI Studio v26.12.1 oder neuer.**
 
 Wenn Sie den Assistenten öffnen, fragt er, was Sie verbessern möchten: „Dokument verbessern“ oder „Text verbessern“. Die Schaltfläche neben dem Zahnradsymbol wechselt jederzeit zwischen beiden; ihr Tooltip sagt, wohin sie führt, „Zur Dokumentenverbesserung wechseln“ oder „Zur Textverbesserung wechseln“. „Zurücksetzen“ behält Ihre Wahl bei.
 
@@ -28,7 +28,7 @@ Wie der Assistent [[Grammatik & Rechtschreibung|Assistent-Grammatik-und-Rechtsch
 
 ## So verbessern Sie ein Dokument
 
-**Erfordert AI Studio v26.11.2 oder neuer.**
+**Erfordert AI Studio v26.12.1 oder neuer.**
 
 1. Öffnen Sie „Assistenten“ → „Umformulieren & Verbessern“ und wählen Sie „Dokument verbessern“.
 2. Wählen Sie unter „Dokument“ die Datei aus oder ziehen Sie sie auf das Feld: ein Word-Dokument (.docx), eine PowerPoint-Präsentation (.pptx), ein LaTeX-Dokument (.tex), eine Markdown-Datei (.md) oder eine Webseite (.html, .htm).

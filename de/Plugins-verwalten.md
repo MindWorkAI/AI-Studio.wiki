@@ -5,14 +5,14 @@ Plugins erweitern AI Studio. Öffnen Sie „Plugins“ in der Navigationsleiste,
 ## Arten von Plugins
 
 - **Sprach-Plugins** übersetzen die Oberfläche. AI Studio bringt Englisch (US) und Deutsch mit; beide sind immer eingeschaltet.
-- **Assistenten-Plugins** bringen weitere Assistenten, die auf der Seite „Assistenten“ unter ihren Kategorien erscheinen, etwa „Business“; siehe [Assistenten-Plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten#assistenten-plugins). Versionen vor v26.11.2 zeigen sie unter „Installierte Assistenten“. Sie erstellen sie mit dem [[Assistenten-Builder]] (Beta), erhalten sie von Kolleginnen und Kollegen, oder Ihre Organisation stellt sie bereit. Manche öffnen statt eines Formulars direkt einen Chat.
+- **Assistenten-Plugins** bringen weitere Assistenten, die auf der Seite „Assistenten“ unter ihren Kategorien erscheinen, etwa „Business“; siehe [Assistenten-Plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Assistenten#assistenten-plugins). Versionen vor v26.12.1 zeigen sie unter „Installierte Assistenten“. Sie erstellen sie mit dem [[Assistenten-Builder]] (Beta), erhalten sie von Kolleginnen und Kollegen, oder Ihre Organisation stellt sie bereit. Manche öffnen statt eines Formulars direkt einen Chat.
 - **Konfigurations-Plugins** richten Anbieter, Datenquellen, Chat-Vorlagen, Profile und Einstellungen ein und können Einstellungen sperren. Meist stellt Ihre IT-Abteilung sie bereit; siehe [[Enterprise IT|Enterprise-IT]] (Englisch). Sie sind immer eingeschaltet.
 
 ## Die Seite Plugins
 
 Die Seite führt die Plugins unter „Aktivierte Plugins“, „Deaktivierte Plugins“ und „Interne Plugins“ auf, jeweils mit Symbol, Name, Version und Beschreibung. Je nach Plugin bietet seine Zeile:
 
-- Einen Schalter zum Ein- und Ausschalten, für Assistenten- und Sprach-Plugins. Hat Ihre Organisation jede Kategorie eines Assistenten-Plugins deaktiviert, bleibt sein Schalter aus und gesperrt, und sein Tooltip nennt die Kategorie, etwa „Ihre Organisation hat die Kategorie „Unterhaltung“ dieses Assistenten deaktiviert.“ Löschen können Sie ein solches Plugin weiterhin. **Erfordert AI Studio v26.11.2 oder neuer.**
+- Einen Schalter zum Ein- und Ausschalten, für Assistenten- und Sprach-Plugins. Hat Ihre Organisation jede Kategorie eines Assistenten-Plugins deaktiviert, bleibt sein Schalter aus und gesperrt, und sein Tooltip nennt die Kategorie, etwa „Ihre Organisation hat die Kategorie „Unterhaltung“ dieses Assistenten deaktiviert.“ Löschen können Sie ein solches Plugin weiterhin. **Erfordert AI Studio v26.12.1 oder neuer.**
 - „Plugin-Informationen“: die Angaben seiner Autorinnen und Autoren, etwa Art, Version, Autoren, Support-Kontakt und Plugin-ID.
 - Einen Knopf, der die Website des Plugins öffnet oder eine Mail an seine Autoren schreibt.
 - „Assistenten-Plugin bearbeiten“ und „Assistenten-Plugin mit KI überarbeiten“, für Assistenten-Plugins auf Ihrem Gerät.
@@ -41,14 +41,14 @@ Ein Assistenten-Plugin bringt eigene Anweisungen für die KI mit und darf Werkze
 
 Ein Abzeichen in der Zeile des Plugins und auf seiner Kachel zeigt seinen Zustand. Ein Klick darauf zeigt die Einzelheiten oder startet die Prüfung erneut.
 
-Eingerichtet wird die Prüfung unter „Einstellungen“ → „KI-Aufgabe: Sicherheitsprüfung für externe Assistenten“, vor v26.11.2 „Agent: Sicherheitsaudit für externe Assistenten“:
+Eingerichtet wird die Prüfung unter „Einstellungen“ → „KI-Aufgabe: Sicherheitsprüfung für externe Assistenten“, vor v26.12.1 „Agent: Sicherheitsaudit für externe Assistenten“:
 
 - „Vor dem Aktivieren externer Assistenten ein Sicherheitsaudit verlangen?“: standardmäßig eingeschaltet.
-- „Wählen Sie ein minimales Vertrauensniveau aus“: Nur Anbieter dieser Stufe oder höher führen die Prüfungen aus. **Erfordert AI Studio v26.11.2 oder neuer.**
+- „Wählen Sie ein minimales Vertrauensniveau aus“: Nur Anbieter dieser Stufe oder höher führen die Prüfungen aus. **Erfordert AI Studio v26.12.1 oder neuer.**
 - „Vorausgewählter Anbieter“: das Modell, das die Prüfungen ausführt. Mit „App-Standard verwenden, sonst das bei der Prüfung gewählte Modell“ nutzt AI Studio den Standardanbieter der App und sonst das Modell, das Sie in der „Assistentenprüfung“ wählen.
 - „Minimale erforderliche Audit-Stufe“: standardmäßig „Bedenklich“.
 - „Aktivierung unterhalb der Mindest-Audit-Stufe blockieren?“: standardmäßig eingeschaltet. Ist es aus, warnt AI Studio Sie, lässt Sie den Assistenten aber einschalten.
-- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet. Die Prüfungen im Hintergrund brauchen ein Modell: den vorausgewählten Anbieter und sonst den Standardanbieter der App. **Erfordert AI Studio v26.11.2 oder neuer:** Darf keiner von beiden sie ausführen, prüft AI Studio im Hintergrund nichts und sagt Ihnen das einmal, und die Einstellungen zeigen eine Warnung.
+- „Neue oder aktualisierte Plugins automatisch im Hintergrund prüfen?“: standardmäßig ausgeschaltet. Die Prüfungen im Hintergrund brauchen ein Modell: den vorausgewählten Anbieter und sonst den Standardanbieter der App. **Erfordert AI Studio v26.12.1 oder neuer:** Darf keiner von beiden sie ausführen, prüft AI Studio im Hintergrund nichts und sagt Ihnen das einmal, und die Einstellungen zeigen eine Warnung.
 
 Assistenten, die Ihre Organisation freigegeben hat, brauchen keine Prüfung; sie zeigen „Von Ihrer Organisation freigegeben“. Ihre Organisation kann auch verlangen, dass ein Assistent eingeschaltet bleibt.
 

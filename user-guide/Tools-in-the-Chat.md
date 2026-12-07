@@ -32,7 +32,7 @@ To start every new chat with certain tools, open "Chat Options" with the gear ic
 
 While the AI uses a tool, a box shows "Using tool:" and its name. After the answer, a wrench button lists each tool call with its arguments and its result; see [[Using the Chat|Using-the-Chat]].
 
-**Requires AI Studio v26.11.2 or newer.** In later messages, the AI knows which tools it called for its earlier answers, with which arguments, and which web pages it used as sources. It doesn't keep what the tools returned, though: when it needs that content again, it calls the tool again. A web page which a tool found and an answer used, for example a result of "Web Search", stays readable for "Read Web Page" in the same chat, also after you restart AI Studio and while "Free Address Choice" is off.
+**Requires AI Studio v26.12.1 or newer.** In later messages, the AI knows which tools it called for its earlier answers, with which arguments, and which web pages it used as sources. It doesn't keep what the tools returned, though: when it needs that content again, it calls the tool again. A web page which a tool found and an answer used, for example a result of "Web Search", stays readable for "Read Web Page" in the same chat, also after you restart AI Studio and while "Free Address Choice" is off.
 
 ## Mathematics (prototype)
 

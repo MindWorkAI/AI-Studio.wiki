@@ -32,7 +32,7 @@ Um jeden neuen Chat mit bestimmten Werkzeugen zu beginnen, öffnen Sie mit dem Z
 
 Während die KI ein Werkzeug nutzt, zeigt ein Kasten „Verwendetes Werkzeug:“ und seinen Namen. Nach der Antwort listet ein Knopf mit einem Schraubenschlüssel jeden Werkzeugaufruf mit seinen Argumenten und seinem Ergebnis; siehe [[Den Chat nutzen|Den-Chat-nutzen]].
 
-**Erfordert AI Studio v26.11.2 oder neuer.** In späteren Nachrichten weiß die KI, welche Werkzeuge sie für ihre früheren Antworten mit welchen Argumenten aufgerufen und welche Webseiten sie als Quellen genutzt hat. Was die Werkzeuge geliefert haben, behält sie jedoch nicht: Braucht sie diesen Inhalt erneut, ruft sie das Werkzeug noch einmal auf. Eine Webseite, die ein Werkzeug gefunden und eine Antwort genutzt hat, etwa ein Ergebnis der „Websuche“, kann „Webseite lesen“ im selben Chat erneut lesen, auch nach einem Neustart von AI Studio und während die „Freie Adresswahl“ aus ist.
+**Erfordert AI Studio v26.12.1 oder neuer.** In späteren Nachrichten weiß die KI, welche Werkzeuge sie für ihre früheren Antworten mit welchen Argumenten aufgerufen und welche Webseiten sie als Quellen genutzt hat. Was die Werkzeuge geliefert haben, behält sie jedoch nicht: Braucht sie diesen Inhalt erneut, ruft sie das Werkzeug noch einmal auf. Eine Webseite, die ein Werkzeug gefunden und eine Antwort genutzt hat, etwa ein Ergebnis der „Websuche“, kann „Webseite lesen“ im selben Chat erneut lesen, auch nach einem Neustart von AI Studio und während die „Freie Adresswahl“ aus ist.
 
 ## Mathematik (Prototyp)
 
