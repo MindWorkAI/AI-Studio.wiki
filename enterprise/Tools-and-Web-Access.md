@@ -1,4 +1,4 @@
-AI models in AI Studio can use tools on their own: they search the web, read web pages, search your Confluence wiki, search the data sources of a chat, or calculate. This page shows how you switch tools on and off, how you configure them, and how you keep internal content from leaving through them.
+AI models in AI Studio can use tools on their own: they search the web, read web pages, search your Confluence wiki, search the data sources of a chat, or calculate. This page shows how you switch tools on and off, how you configure them, which calls users confirm, and how you keep internal content from leaving through them.
 
 ## The tools
 
@@ -42,6 +42,27 @@ CONFIG["SETTINGS"]["DataTools.MinimumProviderConfidenceByToolId"] = {
 ```
 
 A provider below the minimum of a tool can't use it. `search_confluence` always requires `HIGH`, whatever you set. `semantic_search` needs no minimum of its own: it offers a provider only the data sources whose level the provider meets. The table is locked as a whole unless you add `DataTools.MinimumProviderConfidenceByToolId.AllowUserOverride = true`.
+
+## Confirming tool calls
+
+**Requires AI Studio v26.12.1 or newer.** Before a critical tool call runs, AI Studio shows it to the user, who runs it, allows the tool for the rest of the chat, or declines it; see [Confirming tool calls](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#confirming-tool-calls). Older versions don't ask at all and ignore both settings below.
+
+```lua
+CONFIG["SETTINGS"]["DataTools.ToolApprovalMode"] = "ASK_FOR_EVERY_TOOL"
+CONFIG["SETTINGS"]["DataTools.AllowApprovingToolsForWholeChat"] = false
+```
+
+| `ToolApprovalMode` | What users confirm |
+|---|---|
+| `ASK_FOR_CRITICAL_TOOLS` (default) | Calls which send what the AI wrote to third parties: every query of `web_search`, and every address which `read_web_page` opens and the AI chose itself. Tools which stay with AI Studio or with a service you configured, such as `search_confluence`, `semantic_search`, or `mailboxes`, don't ask. |
+| `ASK_FOR_EVERY_TOOL` | Every call of every tool. |
+| `NEVER_ASK` | No call. The restrictions of [Internal content and outbound data](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access#internal-content-and-outbound-data) still apply. |
+
+`AllowApprovingToolsForWholeChat`, `true` by default, lets users allow a tool for the rest of a chat. It also lets assistants which work in the background, such as the Batch Processing assistant, the SWOT analysis, and the research of the BeyondFacts Lab, ask once before they start whether their tools may run. With `false`, users confirm every single call, and these assistants run without the tools which need a confirmation; the BeyondFacts Lab then can't research at all.
+
+Both settings are locked unless you add `.AllowUserOverride = true`, for example, `DataTools.ToolApprovalMode.AllowUserOverride = true`. Your value then becomes a default which users can change in "Tool Settings".
+
+If your organization wants every single call confirmed, set `ToolApprovalMode` to `ASK_FOR_EVERY_TOOL` and `AllowApprovingToolsForWholeChat` to `false`, and tell your users that assistants which work in the background then do without tools.
 
 ## Configuring tools
 

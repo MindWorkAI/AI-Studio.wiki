@@ -15,7 +15,7 @@ Die Analyse stützt sich nur auf Ihre Eingabe, Ihre angehängten Dokumente und d
 5. Optional: Wählen Sie eine „Zielsprache“. Standardmäßig behält die Analyse die Sprache Ihres Materials.
 6. Wählen Sie einen Anbieter und klicken Sie auf „SWOT-Analyse erstellen“.
 
-Wählen Sie Werkzeuge, etwa die Websuche, recherchiert der Assistent zuerst damit und analysiert dann.
+Wählen Sie Werkzeuge, etwa die Websuche, recherchiert der Assistent zuerst damit und analysiert dann. **Erfordert AI Studio v26.12.1 oder neuer:** Bevor die Analyse startet, fragt der Assistent Sie womöglich einmal, ob er diese Werkzeuge nutzen darf; siehe [Assistenten, die im Hintergrund arbeiten](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#assistenten-die-im-hintergrund-arbeiten).
 
 ## Während er arbeitet
 

@@ -16,7 +16,7 @@ Der Assistent „Stapelverarbeitung“ wendet dieselben Anweisungen auf jedes Do
 4. Wählen Sie unter „Ausgabe“ den „Ausgabemodus“; siehe unten.
 5. Wählen Sie einen Anbieter und klicken Sie auf „Stapelverarbeitung starten“.
 
-Bei einem freien Prompt oder einer Datei lässt „Werkzeuge für diesen Durchlauf“ die KI für jedes Dokument Werkzeuge nutzen.
+Bei einem freien Prompt oder einer Datei lässt „Werkzeuge für diesen Durchlauf“ die KI für jedes Dokument Werkzeuge nutzen. **Erfordert AI Studio v26.12.1 oder neuer:** Bevor der Durchlauf startet, fragt der Assistent Sie womöglich einmal, ob er diese Werkzeuge für alle Dokumente nutzen darf; siehe [Assistenten, die im Hintergrund arbeiten](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#assistenten-die-im-hintergrund-arbeiten).
 
 ## Ausgabe
 

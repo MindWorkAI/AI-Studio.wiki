@@ -11,7 +11,7 @@ English: [[Settings]]
 | „Anbieter für Einbettungen konfigurieren“ (Beta) | Die Modelle, die Ihre Dokumente für Datenquellen aufbereiten | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
 | „Anbieter für Transkriptionen konfigurieren“ | Die Modelle, die Sprache in Text verwandeln | [Spracheingabe](https://github.com/MindWorkAI/AI-Studio/wiki/Spracheingabe) |
 | „App-Einstellungen“ | Sprache, Aussehen, Updates, Standardwerte und mehr; siehe unten | |
-| „Werkzeugeinstellungen“ | Welche Werkzeuge es gibt, ihre Einstellungen und ihr Mindestvertrauen | [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat) |
+| „Werkzeugeinstellungen“ | Welche Werkzeuge es gibt, ihre Einstellungen, ihr Mindestvertrauen und welche Werkzeugaufrufe Sie bestätigen | [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat) |
 | „Datenquellen konfigurieren“ (Beta) | Ihre Dateien, Ordner und ERI-Server als Datenquellen | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |
 | „Dokumentvorlagen konfigurieren“ | Ihre Word- und PowerPoint-Vorlagen für Exporte und Folien | [Dokumentvorlagen](https://github.com/MindWorkAI/AI-Studio/wiki/Dokumentvorlagen) |
 | „KI-Aufgabe: Wahl der Datenquellen“ (Beta) und „KI-Aufgabe: Validierung der Abrufkontexte“ (Beta) | Die Modelle, die Datenquellen auswählen und prüfen, was sie gefunden haben | [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen) |

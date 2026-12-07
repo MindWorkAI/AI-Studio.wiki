@@ -34,6 +34,38 @@ Während die KI ein Werkzeug nutzt, zeigt ein Kasten „Verwendetes Werkzeug:“
 
 **Erfordert AI Studio v26.12.1 oder neuer.** In späteren Nachrichten weiß die KI, welche Werkzeuge sie für ihre früheren Antworten mit welchen Argumenten aufgerufen und welche Webseiten sie als Quellen genutzt hat. Was die Werkzeuge geliefert haben, behält sie jedoch nicht: Braucht sie diesen Inhalt erneut, ruft sie das Werkzeug noch einmal auf. Eine Webseite, die ein Werkzeug gefunden und eine Antwort genutzt hat, etwa ein Ergebnis der „Websuche“, kann „Webseite lesen“ im selben Chat erneut lesen, auch nach einem Neustart von AI Studio und während die „Freie Adresswahl“ aus ist.
 
+## Werkzeugaufrufe bestätigen
+
+**Erfordert AI Studio v26.12.1 oder neuer.** Manche Werkzeugaufrufe senden, was die KI geschrieben hat, an Dritte: Die „Websuche“ sendet ihre Suchanfrage an einen Suchdienst, und „Webseite lesen“ sendet eine Adresse, die die KI selbst gewählt hat, an den Server dieser Seite. Bevor ein solcher Aufruf läuft, zeigt die Antwort das Werkzeug und was die KI senden möchte, und Sie wählen:
+
+- „Ausführen“: Der Aufruf läuft.
+- „In diesem Chat immer erlauben“: Der Aufruf läuft, und das Werkzeug läuft für den restlichen Chat ohne Nachfrage.
+- „Ablehnen“: Der Aufruf läuft nicht. Die KI macht mit dem Rest Ihrer Anfrage weiter und sagt Ihnen, was deshalb fehlt.
+
+„Webseite lesen“ fragt nicht bei einer Adresse, die im Chat steht, etwa in Ihrer Nachricht oder in einem Ergebnis der „Websuche“. Werkzeuge, die auf Ihrem Rechner oder bei einem in AI Studio konfigurierten Dienst bleiben, etwa „Semantische Suche“, „Confluence durchsuchen“, „Mathematik“ und „Postfächer“, fragen ebenfalls nicht.
+
+Nach der Antwort sagt ein Hinweis je Werkzeug, was geschehen ist: blau, wenn Sie jeden Aufruf erlaubt haben, rot, wenn kein Aufruf lief, und orange, wenn einige Aufrufe liefen und andere nicht.
+
+Ein Chat, der auf Ihre Bestätigung wartet, wartet weiter, während Sie woanders sind. Ein Warndreieck markiert ihn dann in den Arbeitsbereichen und in der Navigation, und AI Studio benachrichtigt Sie. Ein wartender Assistent zeigt das Dreieck auf seiner Kachel. Brechen Sie die Antwort ab, endet auch das Warten.
+
+Unter „Einstellungen“ → „Werkzeugeinstellungen“ legt „Werkzeugaufrufe bestätigen“ fest, wann AI Studio nachfragt:
+
+- „Nur bei kritischen Werkzeugaufrufen nachfragen, z. B. bei einer Websuche“: bei den oben beschriebenen Aufrufen. Das ist die Voreinstellung.
+- „Vor jedem Werkzeugaufruf nachfragen“.
+- „Nie nachfragen: jeden Werkzeugaufruf erlauben, den der Datenschutz zulässt“. [Wohin ein Chat Daten senden darf](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#wohin-ein-chat-daten-senden-darf) gilt weiterhin.
+
+„Ein Werkzeug für den restlichen Chat erlauben?“ legt fest, ob „In diesem Chat immer erlauben“ angeboten wird. Ihre Organisation kann beide Optionen vorgeben oder sperren.
+
+### Assistenten, die im Hintergrund arbeiten
+
+Manche Assistenten senden ihre Anfragen an die KI, ohne sie Ihnen zu zeigen, etwa die [[Stapelverarbeitung|Assistent-Stapelverarbeitung]], die [[SWOT-Analyse|Assistent-SWOT-Analyse]] und das [[BeyondFacts Lab|Assistent-BeyondFacts-Lab]]. Ein solcher Assistent ruft ein Werkzeug womöglich sehr oft auf, und jeden Aufruf zu bestätigen, würde Sie ständig unterbrechen. Darum fragt er Sie einmal, bevor er startet, im Dialog „Werkzeuge für die Arbeit im Hintergrund erlauben“, der die Werkzeuge nennt und erklärt, was sie erhalten:
+
+- „Diese Werkzeuge erlauben“: Der Assistent darf die Werkzeuge für diese Arbeit nutzen.
+- „Ohne diese Werkzeuge ausführen“: Der Assistent arbeitet ohne sie, soweit er kann.
+- „Abbrechen“: Nichts startet.
+
+Nicht jeder Assistent bietet alle drei an: Das BeyondFacts Lab zum Beispiel braucht seine Websuche und startet nicht ohne sie. Der Dialog erscheint nur, wenn Ihre Einstellungen Sie einen Aufruf dieser Werkzeuge bestätigen ließen. Ist „Ein Werkzeug für den restlichen Chat erlauben?“ aus, kann niemand die Werkzeuge vorab erlauben: Der Assistent läuft dann ohne sie oder sagt Ihnen, dass er nicht starten kann.
+
 ## Mathematik (Prototyp)
 
 **Erfordert AI Studio v26.11.1 oder neuer.** Sprachmodelle raten oft Ziffern und nennen Ergebnisse, die sie nie geprüft haben. Mit „Mathematik“ rechnet die KI stattdessen. Die Mathematik ist ein Prototyp; schalten Sie sie darum zuerst ein:

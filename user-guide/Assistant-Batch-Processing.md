@@ -16,7 +16,7 @@ The "Batch Processing" assistant applies the same instructions to every document
 4. Under "Output", choose the "Output mode"; see below.
 5. Choose a provider, and click "Start batch processing".
 
-With a free prompt or a file, "Tools for this batch run" lets the AI use tools for each document.
+With a free prompt or a file, "Tools for this batch run" lets the AI use tools for each document. **Requires AI Studio v26.12.1 or newer:** before the run starts, the assistant may ask you once whether it may use these tools for all documents; see [Assistants which work in the background](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#assistants-which-work-in-the-background).
 
 ## Output
 

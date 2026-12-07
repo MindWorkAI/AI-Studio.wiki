@@ -15,7 +15,7 @@ The analysis uses only your input, your attached documents, and the results of t
 5. Optional: choose a "Target language". By default, the analysis keeps the language of your material.
 6. Choose a provider, and click "Create SWOT analysis".
 
-If you select tools, such as Web Search, the assistant first researches with them, then analyzes.
+If you select tools, such as Web Search, the assistant first researches with them, then analyzes. **Requires AI Studio v26.12.1 or newer:** before the analysis starts, the assistant may ask you once whether it may use these tools; see [Assistants which work in the background](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#assistants-which-work-in-the-background).
 
 ## While it works
 
