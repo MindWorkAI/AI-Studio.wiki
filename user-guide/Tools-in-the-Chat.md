@@ -36,35 +36,41 @@ While the AI uses a tool, a box shows "Using tool:" and its name. After the answ
 
 ## Confirming tool calls
 
-**Requires AI Studio v26.12.1 or newer.** Some tool calls send what the AI wrote to third parties: "Web Search" sends its query to a search service, and "Read Web Page" sends an address which the AI chose itself to the server of that page. Before such a call runs, the answer shows the tool and what the AI wants to send, and you choose:
+**Requires AI Studio v26.12.1 or newer.** Some tools require confirmation. Before one of their calls runs, the answer shows the tool and what the AI wants to send, and you choose:
 
 - "Run": the call runs.
-- "Always allow in this chat": the call runs, and the tool runs without asking for the rest of the chat.
+- "Always allow in this chat": the call runs, and the tool runs without asking for the rest of the chat. AI Studio stores this with the chat, so it still holds when you come back to the chat, also after a restart. A new chat starts without it, also one which continues the result of an assistant.
 - "Decline": the call doesn't run. The AI goes on with the rest of your request and tells you what is missing.
-
-"Read Web Page" doesn't ask for an address which stands in the chat, such as one in your message or a result of "Web Search". Tools which stay on your computer or with a service configured in AI Studio, such as "Semantic Search", "Search Confluence", "Mathematics", and "Mailboxes", don't ask either.
 
 After the answer, a notice for each tool tells what happened: blue when you allowed every call, red when no call ran, and orange when some calls ran and others didn't.
 
-A chat which waits for your confirmation keeps waiting while you look elsewhere. A warning triangle then marks it in the workspaces and in the navigation, and AI Studio notifies you. An assistant which waits shows the triangle on its card. Stopping the answer also ends the wait.
+A chat which waits for your confirmation keeps waiting while you look elsewhere. AI Studio notifies you, a warning triangle marks the chat in the workspaces, and the icon of "Chat" in the navigation turns orange. An assistant which waits shows the triangle on its card, and the icon of "Assistants" in the navigation turns orange. Stopping the answer also ends the wait.
 
-In "Settings" → "Tool Settings", "Confirm tool calls" decides what AI Studio asks:
+### Which tools require confirmation
 
-- "Ask only for critical tool calls, such as a web search": the calls described above. This is the default.
+By default, the tools which send what the AI wrote to third parties require confirmation: "Web Search" sends its query to a search service, and "Read Web Page" sends an address which the AI chose itself to the server of that page. "Read Web Page" doesn't ask for an address which stands in the chat, such as one in your message or a result of "Web Search". Tools which stay on your computer or with a service configured in AI Studio, such as "Semantic Search", "Search Confluence", "Mathematics", and "Mailboxes", don't require confirmation by default.
+
+Whether a tool needs confirmation depends on where its data goes: a search of your mailboxes, for example, sends queries to a provider in the cloud when your mails are stored there, but stays on your own servers when you run them yourself. So you decide it for each tool. Open "Settings" → "Tool Settings", click the gear icon of the tool, switch "Calls of this tool require your confirmation" on or off, and click "Save". The dialog names the default of the tool. When your organization decides this for a tool, the switch is locked.
+
+In the same panel, "Confirm tool calls" decides what AI Studio asks:
+
+- "Ask only for tools which require confirmation". This is the default.
 - "Ask before every tool call".
 - "Never ask: allow every tool call which data protection permits". [Where a chat may send data](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#where-a-chat-may-send-data) still applies.
 
-"Allow a tool for the rest of the chat?" decides whether "Always allow in this chat" is offered. Your organization may preset or lock both options.
+The switch in the settings of a tool applies only with the first choice. In the table of the panel, a hand in the "Status" column marks the tools whose calls you confirm with the current choice.
+
+"Allow a tool for the rest of the chat or for the assistant?" decides whether "Always allow in this chat" is offered, and whether assistants which work in the background may ask you beforehand, see below. When you switch it off, the dialog "Confirm Every Tool Call Individually" first lists the assistants which then work without the tools which require confirmation, or can't start at all, and names the tools which require confirmation right now. While the option is off, an allowance which you gave a chat before doesn't count. Your organization may preset or lock both options.
 
 ### Assistants which work in the background
 
-Some assistants send their requests to the AI without showing them to you, such as the [[Batch Processing|Assistant-Batch-Processing]] assistant, the [[SWOT Analysis|Assistant-SWOT-Analysis]], and the [[BeyondFacts Lab|Assistant-BeyondFacts-Lab]]. Such an assistant may call a tool many times, and confirming each call would interrupt you constantly. So it asks you once before it starts, in the dialog "Allow tools for work in the background", which lists the tools and explains what they receive:
+Some assistants send their requests to the AI without showing them to you, such as the [[Batch Processing|Assistant-Batch-Processing]] assistant, the [[SWOT Analysis|Assistant-SWOT-Analysis]], the [[Slide Assistant|Slide-Assistant]], and the [[BeyondFacts Lab|Assistant-BeyondFacts-Lab]]. Such an assistant may call a tool many times, and confirming each call would interrupt you constantly. So it asks you once before it starts, in the dialog "Allow tools for work in the background", which lists the tools and explains what they receive:
 
 - "Allow these tools": the assistant may use the tools for this work.
 - "Run without these tools": the assistant works without them, where it can.
 - "Cancel": nothing starts.
 
-Not every assistant offers all three: the BeyondFacts Lab, for example, needs its web search and doesn't start without it. The dialog appears only when your settings would have you confirm a call of these tools. When "Allow a tool for the rest of the chat?" is off, nobody can allow the tools beforehand: the assistant then runs without them, or tells you that it can't start.
+Not every assistant offers all three: the BeyondFacts Lab, for example, needs its web search and doesn't start without it. The dialog appears only when your settings would have you confirm a call of these tools. When "Allow a tool for the rest of the chat or for the assistant?" is off, nobody can allow the tools beforehand: the assistant then runs without them, or tells you that it can't start. The notice names your organization only when it locked the option; otherwise, it points you to the tool settings.
 
 ## Mathematics (prototype)
 
@@ -120,7 +126,7 @@ Everything is computed on your computer, and nothing is sent anywhere, so the to
 
 ## Setting up tools
 
-Open "Settings" → "Tool Settings". The table lists every tool with its "Status": a green check means it's ready, a warning icon means it still needs settings. The gear icon in the "Settings" column opens the settings of a tool.
+Open "Settings" → "Tool Settings". The table lists every tool with its "Status": a green check means it's ready, a warning icon means it still needs settings. **Requires AI Studio v26.12.1 or newer:** a hand marks the tools whose calls you confirm, see [Which tools require confirmation](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#which-tools-require-confirmation). The gear icon in the "Settings" column opens the settings of a tool.
 
 ### Web Search
 

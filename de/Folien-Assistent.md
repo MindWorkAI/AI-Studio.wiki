@@ -53,7 +53,7 @@ Farbvariante, Fußzeile und leere Bildplatzhalter wirken beim Speichern, ohne ne
 
 ## Werkzeuge und Profile
 
-Die Werkzeugauswahl ist in diesem Assistenten immer zu sehen: Das Modell kann die gewählten Werkzeuge beim Planen nutzen, zum Beispiel die Websuche; siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]]. Ein Profil kann Ihre Organisation nennen, die das Modell dann für das Impressum nutzen kann.
+Die Werkzeugauswahl ist in diesem Assistenten immer zu sehen: Das Modell kann die gewählten Werkzeuge beim Planen nutzen, zum Beispiel die Websuche; siehe [[Werkzeuge im Chat|Werkzeuge-im-Chat]]. **Erfordert AI Studio v26.12.1 oder neuer:** Der Assistent zeigt Ihnen seine Anfragen an das Modell nicht, darum fragt er Sie vor dem Planen womöglich einmal, ob er bestätigungspflichtige Werkzeuge nutzen darf; siehe [Assistenten, die im Hintergrund arbeiten](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#assistenten-die-im-hintergrund-arbeiten). Ein Profil kann Ihre Organisation nennen, die das Modell dann für das Impressum nutzen kann.
 
 ## Optionen
 

@@ -53,7 +53,7 @@ The color variant, the footer, and the empty picture placeholders apply when you
 
 ## Tools and profiles
 
-The tool selection is always shown in this assistant: the model can use the selected tools while it plans, for example, the web search; see [[Tools in the Chat|Tools-in-the-Chat]]. A profile can name your organization, which the model may use for the imprint.
+The tool selection is always shown in this assistant: the model can use the selected tools while it plans, for example, the web search; see [[Tools in the Chat|Tools-in-the-Chat]]. **Requires AI Studio v26.12.1 or newer:** the assistant doesn't show you its requests to the model, so before it plans, it may ask you once whether it may use tools which require confirmation; see [Assistants which work in the background](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#assistants-which-work-in-the-background). A profile can name your organization, which the model may use for the imprint.
 
 ## Options
 

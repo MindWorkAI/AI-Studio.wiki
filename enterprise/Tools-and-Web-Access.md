@@ -45,7 +45,7 @@ A provider below the minimum of a tool can't use it. `search_confluence` always 
 
 ## Confirming tool calls
 
-**Requires AI Studio v26.12.1 or newer.** Before a critical tool call runs, AI Studio shows it to the user, who runs it, allows the tool for the rest of the chat, or declines it; see [Confirming tool calls](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#confirming-tool-calls). Older versions don't ask at all and ignore both settings below.
+**Requires AI Studio v26.12.1 or newer.** Before a call of a tool which requires confirmation runs, AI Studio shows it to the user, who runs it, allows the tool for the rest of the chat, or declines it; see [Confirming tool calls](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#confirming-tool-calls). Older versions don't ask at all and ignore the settings below.
 
 ```lua
 CONFIG["SETTINGS"]["DataTools.ToolApprovalMode"] = "ASK_FOR_EVERY_TOOL"
@@ -54,15 +54,36 @@ CONFIG["SETTINGS"]["DataTools.AllowApprovingToolsForWholeChat"] = false
 
 | `ToolApprovalMode` | What users confirm |
 |---|---|
-| `ASK_FOR_CRITICAL_TOOLS` (default) | Calls which send what the AI wrote to third parties: every query of `web_search`, and every address which `read_web_page` opens and the AI chose itself. Tools which stay with AI Studio or with a service you configured, such as `search_confluence`, `semantic_search`, or `mailboxes`, don't ask. |
+| `ASK_FOR_TOOLS_REQUIRING_APPROVAL` (default) | Every call of the tools which require confirmation, see [Which tools require confirmation](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access#which-tools-require-confirmation). |
 | `ASK_FOR_EVERY_TOOL` | Every call of every tool. |
 | `NEVER_ASK` | No call. The restrictions of [Internal content and outbound data](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access#internal-content-and-outbound-data) still apply. |
 
-`AllowApprovingToolsForWholeChat`, `true` by default, lets users allow a tool for the rest of a chat. It also lets assistants which work in the background, such as the Batch Processing assistant, the SWOT analysis, and the research of the BeyondFacts Lab, ask once before they start whether their tools may run. With `false`, users confirm every single call, and these assistants run without the tools which need a confirmation; the BeyondFacts Lab then can't research at all.
+`AllowApprovingToolsForWholeChat`, `true` by default, lets users allow a tool for the rest of a chat. It also lets assistants which work in the background, such as the Batch Processing assistant, the SWOT analysis, the Slide Assistant, and the research of the BeyondFacts Lab, ask once before they start whether their tools may run. With `false`, users confirm every single call, an allowance they gave a chat before stops counting, and these assistants run without the tools which require confirmation; the BeyondFacts Lab then can't research at all.
 
 Both settings are locked unless you add `.AllowUserOverride = true`, for example, `DataTools.ToolApprovalMode.AllowUserOverride = true`. Your value then becomes a default which users can change in "Tool Settings".
 
 If your organization wants every single call confirmed, set `ToolApprovalMode` to `ASK_FOR_EVERY_TOOL` and `AllowApprovingToolsForWholeChat` to `false`, and tell your users that assistants which work in the background then do without tools.
+
+### Which tools require confirmation
+
+Whether a tool needs confirmation depends on where its data goes: a web search is a matter of course for many organizations, while a search of the mailboxes sends queries to a provider in the cloud when your mails live there, but stays on your own servers when you run them yourself. So users and you decide it for each tool or tool collection. Without a decision, these defaults apply:
+
+- `web_search` and `read_web_page` require confirmation, since they send what the AI wrote to third parties. `read_web_page` never asks for an address which stands in the chat, such as one the user wrote or one a search returned.
+- Every other tool doesn't, such as `search_confluence`, `semantic_search`, `mailboxes`, and `mathematics`.
+
+To decide single tools for your users:
+
+```lua
+CONFIG["SETTINGS"]["DataTools.ToolApprovalByToolId"] = {
+    ["mailboxes"] = "REQUIRED",
+    ["web_search"] = "NOT_REQUIRED",
+}
+```
+
+- The values are `REQUIRED` and `NOT_REQUIRED`. AI Studio refuses a plugin whose table holds any other value, and the log says why.
+- You decide only the tools you name. Users decide the others themselves, with the switch "Calls of this tool require your confirmation" in the settings of each tool.
+- The tools you name are locked unless you add `DataTools.ToolApprovalByToolId.AllowUserOverride = true`. Your values then become defaults which users can change.
+- The table applies only while `ToolApprovalMode` is `ASK_FOR_TOOLS_REQUIRING_APPROVAL`.
 
 ## Configuring tools
 
@@ -132,7 +153,8 @@ You can set a tool up in "Tool Settings" and export it, see [[Testing and Export
 2. Choose "Locked settings" or "Editable defaults".
 3. Optionally include encrypted API keys. They always go into `LockedToolSettings`.
 4. Decide whether to include the minimum confidence of the tool.
-5. Paste the fragment after `CONFIG["SETTINGS"] = {}` in your plugin.
+5. **Requires AI Studio v26.12.1 or newer:** decide whether to include whether the tool requires confirmation. It goes into `DataTools.ToolApprovalByToolId`, see [Which tools require confirmation](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access#which-tools-require-confirmation).
+6. Paste the fragment after `CONFIG["SETTINGS"] = {}` in your plugin.
 
 The fragments extend the tables instead of replacing them, so you can combine several. A later line like `CONFIG["SETTINGS"]["DataTools.LockedToolSettings"] = { … }` would replace what came before, so put the fragments after it.
 

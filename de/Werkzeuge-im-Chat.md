@@ -36,35 +36,41 @@ Während die KI ein Werkzeug nutzt, zeigt ein Kasten „Verwendetes Werkzeug:“
 
 ## Werkzeugaufrufe bestätigen
 
-**Erfordert AI Studio v26.12.1 oder neuer.** Manche Werkzeugaufrufe senden, was die KI geschrieben hat, an Dritte: Die „Websuche“ sendet ihre Suchanfrage an einen Suchdienst, und „Webseite lesen“ sendet eine Adresse, die die KI selbst gewählt hat, an den Server dieser Seite. Bevor ein solcher Aufruf läuft, zeigt die Antwort das Werkzeug und was die KI senden möchte, und Sie wählen:
+**Erfordert AI Studio v26.12.1 oder neuer.** Manche Werkzeuge sind bestätigungspflichtig. Bevor einer ihrer Aufrufe läuft, zeigt die Antwort das Werkzeug und was die KI senden möchte, und Sie wählen:
 
 - „Ausführen“: Der Aufruf läuft.
-- „In diesem Chat immer erlauben“: Der Aufruf läuft, und das Werkzeug läuft für den restlichen Chat ohne Nachfrage.
+- „In diesem Chat immer erlauben“: Der Aufruf läuft, und das Werkzeug läuft für den restlichen Chat ohne Nachfrage. AI Studio speichert das mit dem Chat, es gilt also weiter, wenn Sie zu dem Chat zurückkehren, auch nach einem Neustart. Ein neuer Chat beginnt ohne diese Erlaubnis, auch einer, der das Ergebnis eines Assistenten fortsetzt.
 - „Ablehnen“: Der Aufruf läuft nicht. Die KI macht mit dem Rest Ihrer Anfrage weiter und sagt Ihnen, was deshalb fehlt.
-
-„Webseite lesen“ fragt nicht bei einer Adresse, die im Chat steht, etwa in Ihrer Nachricht oder in einem Ergebnis der „Websuche“. Werkzeuge, die auf Ihrem Rechner oder bei einem in AI Studio konfigurierten Dienst bleiben, etwa „Semantische Suche“, „Confluence durchsuchen“, „Mathematik“ und „Postfächer“, fragen ebenfalls nicht.
 
 Nach der Antwort sagt ein Hinweis je Werkzeug, was geschehen ist: blau, wenn Sie jeden Aufruf erlaubt haben, rot, wenn kein Aufruf lief, und orange, wenn einige Aufrufe liefen und andere nicht.
 
-Ein Chat, der auf Ihre Bestätigung wartet, wartet weiter, während Sie woanders sind. Ein Warndreieck markiert ihn dann in den Arbeitsbereichen und in der Navigation, und AI Studio benachrichtigt Sie. Ein wartender Assistent zeigt das Dreieck auf seiner Kachel. Brechen Sie die Antwort ab, endet auch das Warten.
+Ein Chat, der auf Ihre Bestätigung wartet, wartet weiter, während Sie woanders sind. AI Studio benachrichtigt Sie, ein Warndreieck markiert den Chat in den Arbeitsbereichen, und das Symbol von „Chat“ in der Navigation wird orange. Ein wartender Assistent zeigt das Dreieck auf seiner Kachel, und das Symbol von „Assistenten“ in der Navigation wird orange. Brechen Sie die Antwort ab, endet auch das Warten.
 
-Unter „Einstellungen“ → „Werkzeugeinstellungen“ legt „Werkzeugaufrufe bestätigen“ fest, wann AI Studio nachfragt:
+### Welche Werkzeuge bestätigungspflichtig sind
 
-- „Nur bei kritischen Werkzeugaufrufen nachfragen, z. B. bei einer Websuche“: bei den oben beschriebenen Aufrufen. Das ist die Voreinstellung.
+Standardmäßig sind die Werkzeuge bestätigungspflichtig, die von der KI Geschriebenes an Dritte senden: Die „Websuche“ sendet ihre Suchanfrage an einen Suchdienst, und „Webseite lesen“ sendet eine Adresse, die die KI selbst gewählt hat, an den Server dieser Seite. „Webseite lesen“ fragt nicht bei einer Adresse, die im Chat steht, etwa in Ihrer Nachricht oder in einem Ergebnis der „Websuche“. Werkzeuge, die auf Ihrem Rechner oder bei einem in AI Studio konfigurierten Dienst bleiben, etwa „Semantische Suche“, „Confluence durchsuchen“, „Mathematik“ und „Postfächer“, sind standardmäßig nicht bestätigungspflichtig.
+
+Ob ein Werkzeug eine Bestätigung braucht, hängt davon ab, wohin seine Daten gehen: Eine Suche in Ihren Postfächern zum Beispiel sendet Suchanfragen an einen Anbieter in der Cloud, wenn Ihre E-Mails dort liegen, bleibt aber auf Ihren eigenen Servern, wenn Sie diese selbst betreiben. Darum legen Sie es für jedes Werkzeug fest. Öffnen Sie „Einstellungen“ → „Werkzeugeinstellungen“, klicken Sie auf das Zahnrad des Werkzeugs, schalten Sie „Aufrufe dieses Werkzeugs sind bestätigungspflichtig“ ein oder aus, und klicken Sie auf „Speichern“. Der Dialog nennt die Voreinstellung des Werkzeugs. Legt Ihre Organisation das für ein Werkzeug fest, ist der Schalter gesperrt.
+
+Im selben Bereich legt „Werkzeugaufrufe bestätigen“ fest, wann AI Studio nachfragt:
+
+- „Nur bei bestätigungspflichtigen Werkzeugen nachfragen“. Das ist die Voreinstellung.
 - „Vor jedem Werkzeugaufruf nachfragen“.
 - „Nie nachfragen: jeden Werkzeugaufruf erlauben, den der Datenschutz zulässt“. [Wohin ein Chat Daten senden darf](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#wohin-ein-chat-daten-senden-darf) gilt weiterhin.
 
-„Ein Werkzeug für den restlichen Chat erlauben?“ legt fest, ob „In diesem Chat immer erlauben“ angeboten wird. Ihre Organisation kann beide Optionen vorgeben oder sperren.
+Der Schalter in den Einstellungen eines Werkzeugs gilt nur bei der ersten Wahl. In der Tabelle des Bereichs markiert eine Hand in der Spalte „Status“ die Werkzeuge, deren Aufrufe Sie bei der aktuellen Wahl bestätigen.
+
+„Ein Werkzeug für den restlichen Chat bzw. den Assistenten erlauben?“ legt fest, ob „In diesem Chat immer erlauben“ angeboten wird und ob Assistenten, die im Hintergrund arbeiten, Sie vorab fragen dürfen, siehe unten. Schalten Sie die Option aus, nennt der Dialog „Jeden Werkzeugaufruf einzeln bestätigen“ zuerst die Assistenten, die dann ohne die bestätigungspflichtigen Werkzeuge arbeiten oder gar nicht starten können, und die Werkzeuge, die derzeit bestätigungspflichtig sind. Solange die Option aus ist, gilt keine Erlaubnis, die Sie einem Chat zuvor gegeben haben. Ihre Organisation kann beide Optionen vorgeben oder sperren.
 
 ### Assistenten, die im Hintergrund arbeiten
 
-Manche Assistenten senden ihre Anfragen an die KI, ohne sie Ihnen zu zeigen, etwa die [[Stapelverarbeitung|Assistent-Stapelverarbeitung]], die [[SWOT-Analyse|Assistent-SWOT-Analyse]] und das [[BeyondFacts Lab|Assistent-BeyondFacts-Lab]]. Ein solcher Assistent ruft ein Werkzeug womöglich sehr oft auf, und jeden Aufruf zu bestätigen, würde Sie ständig unterbrechen. Darum fragt er Sie einmal, bevor er startet, im Dialog „Werkzeuge für die Arbeit im Hintergrund erlauben“, der die Werkzeuge nennt und erklärt, was sie erhalten:
+Manche Assistenten senden ihre Anfragen an die KI, ohne sie Ihnen zu zeigen, etwa die [[Stapelverarbeitung|Assistent-Stapelverarbeitung]], die [[SWOT-Analyse|Assistent-SWOT-Analyse]], der [[Folien-Assistent]] und das [[BeyondFacts Lab|Assistent-BeyondFacts-Lab]]. Ein solcher Assistent ruft ein Werkzeug womöglich sehr oft auf, und jeden Aufruf zu bestätigen, würde Sie ständig unterbrechen. Darum fragt er Sie einmal, bevor er startet, im Dialog „Werkzeuge für die Arbeit im Hintergrund erlauben“, der die Werkzeuge nennt und erklärt, was sie erhalten:
 
 - „Diese Werkzeuge erlauben“: Der Assistent darf die Werkzeuge für diese Arbeit nutzen.
 - „Ohne diese Werkzeuge ausführen“: Der Assistent arbeitet ohne sie, soweit er kann.
 - „Abbrechen“: Nichts startet.
 
-Nicht jeder Assistent bietet alle drei an: Das BeyondFacts Lab zum Beispiel braucht seine Websuche und startet nicht ohne sie. Der Dialog erscheint nur, wenn Ihre Einstellungen Sie einen Aufruf dieser Werkzeuge bestätigen ließen. Ist „Ein Werkzeug für den restlichen Chat erlauben?“ aus, kann niemand die Werkzeuge vorab erlauben: Der Assistent läuft dann ohne sie oder sagt Ihnen, dass er nicht starten kann.
+Nicht jeder Assistent bietet alle drei an: Das BeyondFacts Lab zum Beispiel braucht seine Websuche und startet nicht ohne sie. Der Dialog erscheint nur, wenn Ihre Einstellungen Sie einen Aufruf dieser Werkzeuge bestätigen ließen. Ist „Ein Werkzeug für den restlichen Chat bzw. den Assistenten erlauben?“ aus, kann niemand die Werkzeuge vorab erlauben: Der Assistent läuft dann ohne sie oder sagt Ihnen, dass er nicht starten kann. Der Hinweis nennt Ihre Organisation nur, wenn sie die Option gesperrt hat; sonst verweist er Sie auf die Werkzeugeinstellungen.
 
 ## Mathematik (Prototyp)
 
@@ -120,7 +126,7 @@ Alles wird auf Ihrem Rechner berechnet, und nichts wird irgendwohin gesendet. Di
 
 ## Werkzeuge einrichten
 
-Öffnen Sie „Einstellungen“ → „Werkzeugeinstellungen“. Die Tabelle listet jedes Werkzeug mit seinem „Status“: Ein grüner Haken bedeutet, dass es bereit ist; ein Warnsymbol bedeutet, dass noch Einstellungen fehlen. Das Zahnrad in der Spalte „Einstellungen“ öffnet die Einstellungen eines Werkzeugs.
+Öffnen Sie „Einstellungen“ → „Werkzeugeinstellungen“. Die Tabelle listet jedes Werkzeug mit seinem „Status“: Ein grüner Haken bedeutet, dass es bereit ist; ein Warnsymbol bedeutet, dass noch Einstellungen fehlen. **Erfordert AI Studio v26.12.1 oder neuer:** Eine Hand markiert die Werkzeuge, deren Aufrufe Sie bestätigen; siehe [Welche Werkzeuge bestätigungspflichtig sind](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#welche-werkzeuge-bestätigungspflichtig-sind). Das Zahnrad in der Spalte „Einstellungen“ öffnet die Einstellungen eines Werkzeugs.
 
 ### Websuche
 
