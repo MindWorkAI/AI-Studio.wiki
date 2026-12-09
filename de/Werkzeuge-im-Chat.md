@@ -153,7 +153,7 @@ Die „Standardsprache“ ist Pflicht, denn viele Suchdienste liefern ohne Sprac
   - „Nur in AI Studio konfigurierte Dienste“: Dokumente Ihres Confluence-Wikis und der Hosts unter „Zulässige private Hosts“. Das ist die Standardeinstellung.
   - „Konfigurierte Dienste und Adressen aus dem Chat“: zusätzlich Dokumente, deren Adresse im Chat steht, von Ihnen geschrieben oder von einem Werkzeug zurückgegeben.
   - „Keine Einschränkung“: Dokumente von jeder Adresse, die die KI lesen darf.
-- „Maximale Dokumentgröße (MB)“: **Erfordert AI Studio v26.12.1 oder neuer.** Das größte Dokument, das die KI herunterladen darf: standardmäßig 50 MB, höchstens 200 MB.
+- „Maximale Dokumentgröße (MB)“: **Erfordert AI Studio v26.12.1 oder neuer.** Das größte Dokument, das die KI herunterladen darf: standardmäßig 50 MB, höchstens 200 MB. Ein großes Dokument von einem langsamen Server kann Minuten dauern: AI Studio lädt weiter, solange Daten ankommen, und bricht erst ab, wenn so lange keine ankommen, wie „Zeitlimit in Sekunden“ festlegt, standardmäßig 60 Sekunden.
 - „Dokumente an den Chat anhängen“: **Erfordert AI Studio v26.12.1 oder neuer.** Ob AI Studio die Dokumente, die die KI gelesen hat, an Ihre Nachricht anhängt, siehe unten:
   - „Aus: Die KI liest Dokumente nur für die aktuelle Antwort“.
   - „Nur Dokumente von öffentlichen Adressen“: Dokumente Ihres Wikis und der zulässigen privaten Hosts liest die KI nur für die aktuelle Antwort.

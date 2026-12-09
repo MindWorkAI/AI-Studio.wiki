@@ -153,7 +153,7 @@ Read Web Page works without setting up. Its settings cover special cases:
   - "Only services configured in AI Studio": documents of your Confluence wiki and of the "Allowed Private Hosts". This is the default.
   - "Configured services and addresses from the chat": also documents whose address stands in the chat, written by you or returned by a tool.
   - "No restriction": documents from every address the AI may read.
-- "Maximum Document Size (MB)": **Requires AI Studio v26.12.1 or newer.** The largest document the AI may download: 50 MB by default, up to 200 MB.
+- "Maximum Document Size (MB)": **Requires AI Studio v26.12.1 or newer.** The largest document the AI may download: 50 MB by default, up to 200 MB. A large document from a slow server may take minutes: AI Studio keeps downloading as long as data arrives, and stops only when none arrives for as long as "Timeout Seconds" sets, 60 seconds by default.
 - "Attach Documents to the Chat": **Requires AI Studio v26.12.1 or newer.** Whether AI Studio attaches the documents the AI read to your message, see below:
   - "Off: the AI reads documents for the current answer only".
   - "Only documents from public addresses": the AI reads documents of your wiki and of the allowed private hosts for the current answer only.
