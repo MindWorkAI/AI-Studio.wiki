@@ -32,7 +32,7 @@ Um jeden neuen Chat mit bestimmten Werkzeugen zu beginnen, öffnen Sie mit dem Z
 
 Während die KI ein Werkzeug nutzt, zeigt ein Kasten „Verwendetes Werkzeug:“ und seinen Namen. Nach der Antwort listet ein Knopf mit einem Schraubenschlüssel jeden Werkzeugaufruf mit seinen Argumenten und seinem Ergebnis; siehe [[Den Chat nutzen|Den-Chat-nutzen]].
 
-**Erfordert AI Studio v26.12.1 oder neuer.** In späteren Nachrichten weiß die KI, welche Werkzeuge sie für ihre früheren Antworten mit welchen Argumenten aufgerufen und welche Webseiten sie als Quellen genutzt hat. Was die Werkzeuge geliefert haben, behält sie jedoch nicht: Braucht sie diesen Inhalt erneut, ruft sie das Werkzeug noch einmal auf. Eine Webseite, die ein Werkzeug gefunden und eine Antwort genutzt hat, etwa ein Ergebnis der „Websuche“, kann „Webseite lesen“ im selben Chat erneut lesen, auch nach einem Neustart von AI Studio und während die „Freie Adresswahl“ aus ist.
+**Erfordert AI Studio v26.12.1 oder neuer.** In späteren Nachrichten weiß die KI, welche Werkzeuge sie für ihre früheren Antworten mit welchen Argumenten aufgerufen und welche Webseiten sie als Quellen genutzt hat. Was die Werkzeuge geliefert haben, behält sie jedoch nicht: Braucht sie diesen Inhalt erneut, ruft sie das Werkzeug noch einmal auf. Eine Ausnahme sind Dokumente, die „Webseite lesen“ an Ihre Nachricht angehängt hat, siehe [Webseite lesen](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#webseite-lesen). Eine Webseite, die ein Werkzeug gefunden und eine Antwort genutzt hat, etwa ein Ergebnis der „Websuche“, kann „Webseite lesen“ im selben Chat erneut lesen, auch nach einem Neustart von AI Studio und während die „Freie Adresswahl“ aus ist.
 
 ## Werkzeugaufrufe bestätigen
 
@@ -154,10 +154,18 @@ Die „Standardsprache“ ist Pflicht, denn viele Suchdienste liefern ohne Sprac
   - „Konfigurierte Dienste und Adressen aus dem Chat“: zusätzlich Dokumente, deren Adresse im Chat steht, von Ihnen geschrieben oder von einem Werkzeug zurückgegeben.
   - „Keine Einschränkung“: Dokumente von jeder Adresse, die die KI lesen darf.
 - „Maximale Dokumentgröße (MB)“: **Erfordert AI Studio v26.12.1 oder neuer.** Das größte Dokument, das die KI herunterladen darf: standardmäßig 50 MB, höchstens 200 MB.
+- „Dokumente an den Chat anhängen“: **Erfordert AI Studio v26.12.1 oder neuer.** Ob AI Studio die Dokumente, die die KI gelesen hat, an Ihre Nachricht anhängt, siehe unten:
+  - „Aus: Die KI liest Dokumente nur für die aktuelle Antwort“.
+  - „Nur Dokumente von öffentlichen Adressen“: Dokumente Ihres Wikis und der zulässigen privaten Hosts liest die KI nur für die aktuelle Antwort.
+  - „Alle Dokumente, auch interne“. Das ist die Standardeinstellung.
 
 Dokumente Ihres Wikis und der zulässigen privaten Hosts sind interne Inhalte. Um eines zu lesen, braucht es einen Anbieter mit dem Vertrauensniveau „Hoch“, auch wenn Ihr Wiki eine öffentliche Adresse hat, und AI Studio sagt Ihnen, wenn es ein Dokument deshalb abgelehnt hat. „Websuche“ und „Confluence durchsuchen“ folgen beiden Einstellungen für die Dokumente unter ihren Ergebnissen; solange „Webseite lesen“ abgeschaltet ist, lesen sie keine.
 
-AI Studio behält ein Dokument nur, solange es seinen Text liest, und löscht es gleich danach. Es öffnet oder startet nie eine heruntergeladene Datei: Programme, Installationsprogramme und App-Pakete lehnt es ab, auch wenn ihr Name ein Dokument vorgibt. Zeigt eine Seite ein Dokument in sich an, etwa in einem PDF-Viewer auf einer Intranetseite, erhält die KI die Adresse dieses Dokuments. Ein langes Dokument wird wie eine Seite nach der Zahl unter „Maximale Anzahl an Inhaltszeichen“ abgeschnitten.
+AI Studio behält ein Dokument nur, solange es seinen Text liest, und löscht es gleich danach, es sei denn, es hängt das Dokument an Ihre Nachricht an. Es öffnet oder startet nie eine heruntergeladene Datei: Programme, Installationsprogramme und App-Pakete lehnt es ab, auch wenn ihr Name ein Dokument vorgibt. Zeigt eine Seite ein Dokument in sich an, etwa in einem PDF-Viewer auf einer Intranetseite, erhält die KI die Adresse dieses Dokuments. Ein langes Dokument wird wie eine Seite nach der Zahl unter „Maximale Anzahl an Inhaltszeichen“ abgeschnitten, es sei denn, AI Studio hängt es vollständig an.
+
+**Erfordert AI Studio v26.12.1 oder neuer.** Passt der ganze Text eines Dokuments in das Kontextfenster Ihres Modells, hängt AI Studio das Dokument an Ihre Nachricht an, als hätten Sie die Datei selbst angehängt. Der Text passt, wenn der Chat mit ihm unter dem Anteil bleibt, ab dem AI Studio vor dem Senden nachfragt, standardmäßig 95 Prozent, siehe [Einstellungen zum Komprimieren](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#einstellungen-zum-komprimieren). Die KI erhält dann sofort das ganze Dokument, und AI Studio hängt es an, sobald die Antwort endet, auch wenn Sie die Antwort stoppen. Sie können Folgefragen zum ganzen Dokument stellen, und braucht die KI es erneut, etwa nach „Neu generieren“, nutzt sie den Anhang, statt das Dokument neu zu laden. Ein Dokument, das nicht passt, erhält die KI nach „Maximale Anzahl an Inhaltszeichen“ abgeschnitten und nur für die aktuelle Antwort, und sie erfährt, dass das Kontextfenster des Modells für den Rest zu klein ist. AI Studio hängt Dokumente nur in Chats an, nicht in Assistenten.
+
+Ein angehängtes Dokument erscheint unter den Dateien Ihrer Nachricht unter „Anzahl der Anhänge“, mit einem Globus-Symbol und dem Tooltip „Die KI hat diese Datei von … geladen.“ Sie können es dort entfernen wie eine Datei, die Sie selbst angehängt haben. Der Chat bewahrt eine Kopie in seinem Ordner auf, sodass das Dokument mitkommt, wenn Sie den Chat verschieben oder Ihre Daten sichern. Eine Chat-Vorlage, die aus dem Chat entsteht, lässt diese Dokumente weg.
 
 ### Confluence durchsuchen
 
@@ -217,6 +225,8 @@ Außerdem begrenzt jedes Werkzeug, wie viel Text ein einzelner Aufruf liefert. L
 | „Semantische Suche“ | 100.000 Zeichen an Passagen | Keine |
 | „E-Mails durchsuchen“ | 100.000 Zeichen an E-Mails | Keine |
 | „E-Mails lesen“ | 30.000 Zeichen einer E-Mail oder eines Anhangs | Keine |
+
+**Erfordert AI Studio v26.12.1 oder neuer.** Ein Dokument, das „Webseite lesen“ vollständig anhängt, wird nicht auf den Text je Aufruf oben gekürzt und zählt nicht zu den 300.000 Zeichen, weil schon das Kontextfenster des Modells seine Größe begrenzt. Der Aufruf selbst zählt weiter zu den 15 Werkzeugaufrufen.
 
 Mit den Standardeinstellungen können schon drei Websuchen die 300.000 Zeichen aufbrauchen. Reicht das für eine Frage nicht, fragen Sie nach ihren Teilen in einzelnen Nachrichten. Oder senken Sie die Einstellungen oben: Jeder Aufruf liefert dann weniger Text, sodass mehr Aufrufe hineinpassen.
 

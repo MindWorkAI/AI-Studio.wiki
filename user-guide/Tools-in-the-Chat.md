@@ -32,7 +32,7 @@ To start every new chat with certain tools, open "Chat Options" with the gear ic
 
 While the AI uses a tool, a box shows "Using tool:" and its name. After the answer, a wrench button lists each tool call with its arguments and its result; see [[Using the Chat|Using-the-Chat]].
 
-**Requires AI Studio v26.12.1 or newer.** In later messages, the AI knows which tools it called for its earlier answers, with which arguments, and which web pages it used as sources. It doesn't keep what the tools returned, though: when it needs that content again, it calls the tool again. A web page which a tool found and an answer used, for example a result of "Web Search", stays readable for "Read Web Page" in the same chat, also after you restart AI Studio and while "Free Address Choice" is off.
+**Requires AI Studio v26.12.1 or newer.** In later messages, the AI knows which tools it called for its earlier answers, with which arguments, and which web pages it used as sources. It doesn't keep what the tools returned, though: when it needs that content again, it calls the tool again. A document which "Read Web Page" attached to your message is the exception, see [Read Web Page](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#read-web-page). A web page which a tool found and an answer used, for example a result of "Web Search", stays readable for "Read Web Page" in the same chat, also after you restart AI Studio and while "Free Address Choice" is off.
 
 ## Confirming tool calls
 
@@ -154,10 +154,18 @@ Read Web Page works without setting up. Its settings cover special cases:
   - "Configured services and addresses from the chat": also documents whose address stands in the chat, written by you or returned by a tool.
   - "No restriction": documents from every address the AI may read.
 - "Maximum Document Size (MB)": **Requires AI Studio v26.12.1 or newer.** The largest document the AI may download: 50 MB by default, up to 200 MB.
+- "Attach Documents to the Chat": **Requires AI Studio v26.12.1 or newer.** Whether AI Studio attaches the documents the AI read to your message, see below:
+  - "Off: the AI reads documents for the current answer only".
+  - "Only documents from public addresses": the AI reads documents of your wiki and of the allowed private hosts for the current answer only.
+  - "All documents, including internal ones". This is the default.
 
 Documents of your wiki and of the allowed private hosts are internal content. Reading one needs a provider with the confidence level "High", even when your wiki has a public address, and AI Studio tells you when it refused a document for this reason. "Web Search" and "Search Confluence" follow both settings for the documents among their results; while Read Web Page is switched off, they read none.
 
-AI Studio keeps a document only while it reads its text and deletes it right after. It never opens or runs a downloaded file: programs, installers, and app packages are refused, even when their name claims a document. A page which shows a document inside itself, such as a PDF viewer on an intranet page, hands the AI the address of that document. A long document is cut at "Maximum Content Characters", like a page.
+AI Studio keeps a document only while it reads its text and deletes it right after, unless it attaches the document to your message. It never opens or runs a downloaded file: programs, installers, and app packages are refused, even when their name claims a document. A page which shows a document inside itself, such as a PDF viewer on an intranet page, hands the AI the address of that document. A long document is cut at "Maximum Content Characters", like a page, unless AI Studio attaches it in full.
+
+**Requires AI Studio v26.12.1 or newer.** When the whole text of a document fits into the context window of your model, AI Studio attaches the document to your message, as if you had attached the file yourself. The text fits when the chat with it stays below the share at which AI Studio asks before sending, 95 percent by default, see [Settings of chat compression](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#settings-of-chat-compression). The AI then gets the whole document right away, and AI Studio attaches it once the answer ends, also when you stop the answer. You can ask follow-up questions about the whole document, and when the AI needs it again, for example after "Regenerate", it uses the attachment instead of loading the document anew. A document that doesn't fit reaches the AI cut at "Maximum Content Characters", for the current answer only, and the AI learns that the context window of the model is too small for the rest. AI Studio attaches documents only in chats, not in assistants.
+
+An attached document appears among the files of your message under "Number of attachments", with a globe icon and the tooltip "Loaded by the AI from …." You can remove it there, like a file you attached yourself. The chat keeps a copy in its folder, so the document goes along when you move the chat or back up your data. A chat template made from the chat leaves these documents out.
 
 ### Search Confluence
 
@@ -217,6 +225,8 @@ Each tool also limits how much text a single call returns. AI Studio shortens lo
 | "Semantic Search" | 100,000 characters of passages | None |
 | "Search Mails" | 100,000 characters of mails | None |
 | "Read Mail" | 30,000 characters of a mail or an attachment | None |
+
+**Requires AI Studio v26.12.1 or newer.** A document which "Read Web Page" attaches in full isn't shortened to the text per call above, and it doesn't count toward the 300,000 characters, because the context window of the model limits its size already. The call itself still counts toward the 15 tool calls.
 
 With the default settings, three web searches can already use up the 300,000 characters. If that isn't enough for a question, ask about its parts in separate messages. Or lower the settings above: each call then returns less text, so more calls fit.
 
