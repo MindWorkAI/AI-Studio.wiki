@@ -7,8 +7,8 @@ KI-Modelle können selbstständig **Werkzeuge** nutzen: Fragen Sie etwas, das ei
 | Werkzeug | Was es tut |
 |---|---|
 | „Websuche“ | Durchsucht das Web mit einem Ihrer Suchdienste und liest die passendsten Seiten. Muss erst eingerichtet werden. |
-| „Webseite lesen“ | Lädt eine Webseite und liest ihren Inhalt. |
-| „Confluence durchsuchen“ | Findet Seiten im Confluence-Wiki Ihrer Organisation. Muss erst eingerichtet werden. |
+| „Webseite lesen“ | Lädt eine Webseite und liest ihren Inhalt. Dokumente, etwa PDF- oder Word-Dateien, erfordern AI Studio v26.12.1 oder neuer. |
+| „Confluence durchsuchen“ | Findet Seiten im Confluence-Wiki Ihrer Organisation und liest ab AI Studio v26.12.1 die besten Ergebnisse sofort. Muss erst eingerichtet werden. |
 | „Semantische Suche“ | Lässt die KI die Datenquellen Ihres Chats selbst durchsuchen. Sie arbeitet von allein, sobald ein Chat Datenquellen hat; siehe [Datenquellen](https://github.com/MindWorkAI/AI-Studio/wiki/Datenquellen). |
 | „Mathematik“ | Ein Prototyp: Lässt die KI exakt rechnen und mit Formeln arbeiten, direkt auf Ihrem Rechner; siehe [Mathematik](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#mathematik-prototyp). |
 | „Postfächer“ | Ein Prototyp: Lässt die KI die E-Mails in Ihren Postfächern durchsuchen, lesen und zählen; siehe [Postfächer](https://github.com/MindWorkAI/AI-Studio/wiki/Postfächer). |
@@ -140,18 +140,38 @@ Die API-Schlüssel der Suchdienste legt AI Studio im Anmeldedaten-Speicher Ihres
 
 Die „Standardsprache“ ist Pflicht, denn viele Suchdienste liefern ohne Sprache gar nichts. Wählen Sie „Beliebige Sprache“, wenn Sie die Ergebnisse nicht einschränken möchten. Weitere Einstellungen begrenzen die Zahl der Ergebnisse, die Wartezeiten und wie viel Text AI Studio von den Seiten liest. Die „Standard-SafeSearch-Richtlinie“ filtert anstößige Ergebnisse; Suchdienste, die das nicht können, bleiben ungenutzt, solange eine Richtlinie gesetzt ist.
 
+**Erfordert AI Studio v26.12.1 oder neuer.** Ein Ergebnis, das ein Dokument ist, etwa eine PDF-Datei, liest die Websuche in der Regel nur dann wie eine Seite, wenn „Dokumente lesen“ von „Webseite lesen“ auf „Keine Einschränkung“ steht, siehe [Webseite lesen](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#webseite-lesen).
+
 ### Webseite lesen
 
 „Webseite lesen“ funktioniert ohne Einrichtung. Seine Einstellungen decken Sonderfälle ab:
 
 - „Freie Adresswahl“: standardmäßig aus. Die KI liest dann nur Adressen, die im Chat stehen, etwa in Ihren Nachrichten, angehängten Dokumenten oder den Ergebnissen anderer Werkzeuge. Schalten Sie sie ein, damit die KI Adressen selbst wählen darf.
 - „Zulässige private Hosts“: Aus Sicherheitsgründen liest AI Studio keine Seiten auf privaten oder VPN-Adressen, etwa in Ihrem Intranet. Nennen Sie die Hosts, die es trotzdem lesen darf, zum Beispiel `intranet.example.org, *.example.org`. Solche Seiten brauchen einen Anbieter mit dem Vertrauensniveau „Hoch“.
+- „Dokumente lesen“: **Erfordert AI Studio v26.12.1 oder neuer.** Woher die KI Dokumente wie PDF-, Word-, PowerPoint-, Excel- oder OpenDocument-Dateien lesen darf, z. B. die Formulare und Richtlinien Ihres Intranets:
+  - „Aus: nur Webseiten und Textformate“.
+  - „Nur in AI Studio konfigurierte Dienste“: Dokumente Ihres Confluence-Wikis und der Hosts unter „Zulässige private Hosts“. Das ist die Standardeinstellung.
+  - „Konfigurierte Dienste und Adressen aus dem Chat“: zusätzlich Dokumente, deren Adresse im Chat steht, von Ihnen geschrieben oder von einem Werkzeug zurückgegeben.
+  - „Keine Einschränkung“: Dokumente von jeder Adresse, die die KI lesen darf.
+- „Maximale Dokumentgröße (MB)“: **Erfordert AI Studio v26.12.1 oder neuer.** Das größte Dokument, das die KI herunterladen darf: standardmäßig 50 MB, höchstens 200 MB.
+
+Dokumente Ihres Wikis und der zulässigen privaten Hosts sind interne Inhalte. Um eines zu lesen, braucht es einen Anbieter mit dem Vertrauensniveau „Hoch“, auch wenn Ihr Wiki eine öffentliche Adresse hat, und AI Studio sagt Ihnen, wenn es ein Dokument deshalb abgelehnt hat. „Websuche“ und „Confluence durchsuchen“ folgen beiden Einstellungen für die Dokumente unter ihren Ergebnissen; solange „Webseite lesen“ abgeschaltet ist, lesen sie keine.
+
+AI Studio behält ein Dokument nur, solange es seinen Text liest, und löscht es gleich danach. Es öffnet oder startet nie eine heruntergeladene Datei: Programme, Installationsprogramme und App-Pakete lehnt es ab, auch wenn ihr Name ein Dokument vorgibt. Zeigt eine Seite ein Dokument in sich an, etwa in einem PDF-Viewer auf einer Intranetseite, erhält die KI die Adresse dieses Dokuments. Ein langes Dokument wird wie eine Seite nach der Zahl unter „Maximale Anzahl an Inhaltszeichen“ abgeschnitten.
 
 ### Confluence durchsuchen
 
 Geben Sie unter „Confluence-Basis-URL“ die HTTPS-Adresse Ihres Wikis ein. Das funktioniert mit Confluence Data Center; Confluence Cloud wird noch nicht unterstützt. Liegt Ihr Wiki auf einer privaten Adresse, meldet AI Studio sich mit Ihrem Konto des Betriebssystems an, und Sie sollten seinen Host auch unter „Zulässige private Hosts“ von „Webseite lesen“ eintragen, das die gefundenen Seiten öffnet.
 
 „Confluence durchsuchen“ braucht immer einen Anbieter mit dem Vertrauensniveau „Hoch“.
+
+**Erfordert AI Studio v26.12.1 oder neuer.** „Confluence durchsuchen“ liest die besten Ergebnisse sofort, Wiki-Seiten wie Anhänge. Die KI braucht dann keinen weiteren Schritt je Ergebnis, und einer Antwort, die mehrere Suchen braucht, gehen die Werkzeugaufrufe nicht aus:
+
+- „Sofort gelesene Ergebnisse“: wie viele Ergebnisse, standardmäßig 5, höchstens 10. 0 schaltet dies ab.
+- „Maximale Gesamtanzahl Zeichen“: der Text aller sofort gelesenen Ergebnisse zusammen, standardmäßig 100.000 Zeichen, höchstens 200.000. Schlägt ein Ergebnis fehl oder fällt es kürzer aus, steht der Rest den anderen zur Verfügung.
+- „Zeitlimit für den Abruf aller Seiten in Sekunden“: wie lange das Lesen der Ergebnisse insgesamt dauern darf, standardmäßig 60 Sekunden, höchstens 120.
+
+Gelesen werden nur Ergebnisse in Ihrem Wiki. Anhänge, etwa PDF-Dateien, folgen „Dokumente lesen“ von „Webseite lesen“, und solange „Webseite lesen“ abgeschaltet ist, liest die Suche keine Ergebnisse.
 
 ## Werkzeuge abschalten und Mindestvertrauen
 
@@ -192,8 +212,8 @@ Außerdem begrenzt jedes Werkzeug, wie viel Text ein einzelner Aufruf liefert. L
 | Werkzeug | Text je Aufruf | Einstellung |
 |---|---|---|
 | „Websuche“ | 100.000 Zeichen für alle Seiten einer Suche zusammen | „Maximale Gesamtanzahl Zeichen“, bis zu 200.000 |
-| „Webseite lesen“ | 30.000 Zeichen der Seite | „Maximale Inhaltszeichen“, bis zu 100.000 |
-| „Confluence durchsuchen“ | 30.000 Zeichen an Suchergebnissen | Keine |
+| „Webseite lesen“ | 80.000 Zeichen der Seite oder des Dokuments; vor AI Studio v26.12.1 30.000 | „Maximale Anzahl an Inhaltszeichen“, bis zu 100.000 |
+| „Confluence durchsuchen“ | 30.000 Zeichen an Suchergebnissen, dazu 100.000 Zeichen für die sofort gelesenen Ergebnisse, die AI Studio v26.12.1 oder neuer erfordern | „Maximale Gesamtanzahl Zeichen“ für die sofort gelesenen Ergebnisse, bis zu 200.000 |
 | „Semantische Suche“ | 100.000 Zeichen an Passagen | Keine |
 | „E-Mails durchsuchen“ | 100.000 Zeichen an E-Mails | Keine |
 | „E-Mails lesen“ | 30.000 Zeichen einer E-Mail oder eines Anhangs | Keine |

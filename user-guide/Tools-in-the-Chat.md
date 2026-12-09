@@ -7,8 +7,8 @@ AI models can use **tools** on their own: when you ask something a model can't a
 | Tool | What it does |
 |---|---|
 | "Web Search" | Searches the web with one of your search services and reads the best matching pages. Needs setting up first. |
-| "Read Web Page" | Loads a web page and reads its content. |
-| "Search Confluence" | Finds pages in your organization's Confluence wiki. Needs setting up first. |
+| "Read Web Page" | Loads a web page and reads its content. Documents, such as PDF or Word files, require AI Studio v26.12.1 or newer. |
+| "Search Confluence" | Finds pages in your organization's Confluence wiki and, with AI Studio v26.12.1 or newer, reads the best results right away. Needs setting up first. |
 | "Semantic Search" | Lets the AI search the data sources of your chat itself. It works on its own whenever a chat has data sources; see [Data Sources](https://github.com/MindWorkAI/AI-Studio/wiki/Data-Sources). |
 | "Mathematics" | A prototype: lets the AI calculate exactly and work with formulas, right on your computer; see [Mathematics](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#mathematics-prototype). |
 | "Mailboxes" | A prototype: lets the AI search, read, and count the mails in your mailboxes; see [Mailboxes](https://github.com/MindWorkAI/AI-Studio/wiki/Mailboxes). |
@@ -140,18 +140,38 @@ AI Studio keeps the API keys of the search services in the credential store of y
 
 "Default Language" is required, because many search services return nothing without a language. Choose "Any language" if you don't want to restrict the results. Further settings limit the number of results, the waiting times, and how much text AI Studio reads from the pages. A "Default Safe Search Policy" filters explicit results; search services that can't filter them aren't used while a policy is set.
 
+**Requires AI Studio v26.12.1 or newer.** A result which is a document, such as a PDF file, is read like a page as a rule only when "Read Documents" of Read Web Page is set to "No restriction", see [Read Web Page](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#read-web-page).
+
 ### Read Web Page
 
 Read Web Page works without setting up. Its settings cover special cases:
 
 - "Free Address Choice": off by default. The AI then reads only addresses that stand in the chat, such as in your messages, attached documents, or the results of other tools. Switch it on to let the AI choose addresses itself.
 - "Allowed Private Hosts": for security reasons, AI Studio doesn't read pages on private or VPN addresses, such as your intranet. List the hosts it may read anyway, for example, `intranet.example.org, *.example.org`. Such pages need a provider with the confidence level "High".
+- "Read Documents": **Requires AI Studio v26.12.1 or newer.** From where the AI may read documents such as PDF, Word, PowerPoint, Excel, or OpenDocument files, for example the forms and guidelines of your intranet:
+  - "Off: only web pages and text formats".
+  - "Only services configured in AI Studio": documents of your Confluence wiki and of the "Allowed Private Hosts". This is the default.
+  - "Configured services and addresses from the chat": also documents whose address stands in the chat, written by you or returned by a tool.
+  - "No restriction": documents from every address the AI may read.
+- "Maximum Document Size (MB)": **Requires AI Studio v26.12.1 or newer.** The largest document the AI may download: 50 MB by default, up to 200 MB.
+
+Documents of your wiki and of the allowed private hosts are internal content. Reading one needs a provider with the confidence level "High", even when your wiki has a public address, and AI Studio tells you when it refused a document for this reason. "Web Search" and "Search Confluence" follow both settings for the documents among their results; while Read Web Page is switched off, they read none.
+
+AI Studio keeps a document only while it reads its text and deletes it right after. It never opens or runs a downloaded file: programs, installers, and app packages are refused, even when their name claims a document. A page which shows a document inside itself, such as a PDF viewer on an intranet page, hands the AI the address of that document. A long document is cut at "Maximum Content Characters", like a page.
 
 ### Search Confluence
 
 Enter the HTTPS address of your wiki under "Confluence Base URL". It works with Confluence Data Center; Confluence Cloud isn't supported yet. For a wiki on a private address, AI Studio signs in with your operating system account, and you should also add its host to the "Allowed Private Hosts" of Read Web Page, which opens the pages found.
 
 Search Confluence always needs a provider with the confidence level "High".
+
+**Requires AI Studio v26.12.1 or newer.** Search Confluence reads the best results right away, wiki pages and attachments alike. The AI then needs no further step for each result, and an answer which needs several searches doesn't run out of tool calls:
+
+- "Results Read Right Away": how many results, 5 by default, up to 10. 0 switches this off.
+- "Maximum Total Content Characters": the text of all results read right away together, 100,000 characters by default, up to 200,000. A result which fails or is short leaves the rest to the others.
+- "All Pages Retrieval Timeout Seconds": how long reading the results may take in total, 60 seconds by default, up to 120.
+
+Only results within your wiki are read. Attachments, such as PDF files, follow "Read Documents" of Read Web Page, and while Read Web Page is switched off, the search reads no results.
 
 ## Switching tools off and minimum confidence
 
@@ -192,8 +212,8 @@ Each tool also limits how much text a single call returns. AI Studio shortens lo
 | Tool | Text per call | Setting |
 |---|---|---|
 | "Web Search" | 100,000 characters for all pages of a search together | "Maximum Total Content Characters", up to 200,000 |
-| "Read Web Page" | 30,000 characters of the page | "Maximum Content Characters", up to 100,000 |
-| "Search Confluence" | 30,000 characters of search results | None |
+| "Read Web Page" | 80,000 characters of the page or document; 30,000 before AI Studio v26.12.1 | "Maximum Content Characters", up to 100,000 |
+| "Search Confluence" | 30,000 characters of search results, plus 100,000 characters for the results read right away, which require AI Studio v26.12.1 or newer | "Maximum Total Content Characters" for the results read right away, up to 200,000 |
 | "Semantic Search" | 100,000 characters of passages | None |
 | "Search Mails" | 100,000 characters of mails | None |
 | "Read Mail" | 30,000 characters of a mail or an attachment | None |

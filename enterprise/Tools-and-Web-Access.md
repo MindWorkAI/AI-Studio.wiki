@@ -123,6 +123,11 @@ The example plugin lists every field. The most important ones:
 - `read_web_page.freeAddressChoice`: with `OFF`, the AI reads only addresses that appear in the chat, written by the user or returned by a tool. With `ON`, it may also choose addresses itself.
 - `read_web_page.allowedPrivateHosts`: private or VPN hosts the AI may read, separated by commas, such as `intra.example.org, *.intra.example.org`. Public pages don't need to be listed. AI Studio never reads private addresses that aren't listed here.
 - `read_web_page.internalPageOutboundDataRestriction`: where a chat may send data once it read internal content, see below.
+- `read_web_page.documentAccess`: **Requires AI Studio v26.12.1 or newer.** From where the AI reads documents such as PDF, Word, PowerPoint, Excel, or OpenDocument files: `OFF` for web pages and text formats only, `ONLY_CONFIGURED_SERVICES` for documents of the Confluence wiki and the allowed private hosts, which is the default, `ONLY_LINKS_FROM_CHAT` for these and documents whose address stands in the chat, or `UNRESTRICTED` for documents from every address. Documents of the wiki and the allowed private hosts are internal: they require a provider with `HIGH` confidence, even on a wiki with a public address, and raise the chat to `HIGH`.
+- `read_web_page.maxDocumentMegabytes`: **Requires AI Studio v26.12.1 or newer.** The largest document the AI may download, in megabytes: `50` by default, at most `200`. AI Studio keeps the document in its folder for temporary files only while it reads its text.
+- `read_web_page.maxContentCharacters`: how many characters of a page or document the AI gets, at most `100000`. The default is `80000` since AI Studio v26.12.1, and `30000` before.
+
+`web_search` and `search_confluence` read the documents among their results under `documentAccess` and `maxDocumentMegabytes` as well, and only while `read_web_page` is switched on. A result of `web_search` lies on a public address, so as a rule `web_search` reads it only with `UNRESTRICTED`. AI Studio never opens or runs a downloaded file: it refuses programs, installers, and app packages, whatever their name claims.
 
 ### Search Confluence
 
@@ -130,6 +135,7 @@ The example plugin lists every field. The most important ones:
 - `search_confluence.baseUrl` is the HTTPS address of the wiki, with its context path, such as `https://wiki.intra.example.org/confluence/`.
 - Selecting Search Confluence also selects Read Web Page, which opens the pages found. If your wiki has a private or VPN address, add its host to `read_web_page.allowedPrivateHosts`.
 - For a wiki with a private address, AI Studio signs in with the user's operating system account.
+- **Requires AI Studio v26.12.1 or newer:** the search reads its best results right away, wiki pages and attachments alike, so the AI needs no call of `read_web_page` for each of them. `search_confluence.readTopHits` sets how many, `5` by default, `0` to `10`, where `0` switches this off. `search_confluence.maxTotalContentCharacters` is the text of all of them together, `100000` by default, at most `200000`, and `search_confluence.allPagesRetrievalTimeoutSeconds` the time for reading them, `60` by default, at most `120`; both use the names and values of `web_search`. Only results within the wiki are read, with the sign-in of the search, so they need no entry in `read_web_page.allowedPrivateHosts`. Switching `read_web_page` off switches reading the results off as well.
 
 ## Internal content and outbound data
 
