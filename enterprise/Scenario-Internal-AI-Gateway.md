@@ -51,6 +51,12 @@ CONFIG["SETTINGS"]["DataApp.ShareFeatureUsageWithSelfHostedServerOperators"] = t
 
 With `PromptForUserAPIKey`, each user adds their personal key of the gateway, such as a virtual key of LiteLLM, see [[Users Bring Their Own Keys|Scenario-Users-Bring-Their-Own-Keys]]. Alternatively, roll out one encrypted key per department, see [[Organization-Provided API Keys|Scenario-Organization-Provided-API-Keys]].
 
+## Reasoning models
+
+A model behind the gateway may think before it answers, such as gpt-oss, Qwen, or Mistral Medium 3.5. Let the server which runs it separate the thinking from the answer, e.g., vLLM with the `--reasoning-parser` of the model family. LiteLLM then passes the thinking on apart from the answer, and AI Studio shows "The model is thinking..." instead of the thinking. [Local Models Only](https://github.com/MindWorkAI/AI-Studio/wiki/Scenario-Local-Models-Only#reasoning-models) names the options for the models of Mistral.
+
+Requires AI Studio v26.12.1 or newer: when the thinking arrives in the answer all the same, AI Studio hides it itself, as long as the model starts it with one of the usual marks, such as `<think>` or `[THINK]`.
+
 ## Usage statistics
 
 With `DataApp.ShareFeatureUsageWithSelfHostedServerOperators`, AI Studio names the feature in the `User-Agent` of each request to self-hosted and LiteLLM providers, such as `Component/CHAT` or `Component/TRANSLATION_ASSISTANT`. LiteLLM shows it as a tag of the request.

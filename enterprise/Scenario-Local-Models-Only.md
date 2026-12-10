@@ -107,6 +107,12 @@ CONFIG["SETTINGS"]["DataApp.UpdateInterval"] = "DISABLE_UPDATES"
 
 Optionally, from AI Studio v26.10.1 on, you can also prohibit every other provider type with `DataApp.ProhibitedProviders`: list every key of the example plugin except `SELF_HOSTED`. The scheme and the minimum above already keep these providers away, also on older versions.
 
+## Reasoning models
+
+Many open models think before they answer, such as gpt-oss, Qwen, DeepSeek, Gemma 4, or Mistral Medium 3.5. Let your server separate this thinking from the answer. In vLLM, start such a model with the `--reasoning-parser` of its family, for the models of Mistral `--reasoning-parser mistral` together with `--tokenizer-mode mistral`. AI Studio then shows "The model is thinking..." while the model thinks, and never shows the thinking itself.
+
+Requires AI Studio v26.12.1 or newer: when a server leaves the thinking in the answer, AI Studio hides it itself, as long as the model starts it with one of the usual marks, such as `<think>` or `[THINK]`. Some models, such as newer ones of Qwen, leave out this first mark; without a parser, their thinking shows in the chat until the answer begins. Older versions of AI Studio hide only thinking with `<think>` at the very beginning of an answer, and so not after the model used a tool.
+
 ## Distribution
 
 - Roll the configuration out as described on [[Deploying on Windows|Deploying-on-Windows]], [[Deploying on Linux|Deploying-on-Linux]], or [[Deploying on macOS|Deploying-on-macOS]].
