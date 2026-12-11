@@ -36,7 +36,7 @@ The assistant shows two things:
 2. Under "Document", select the file, or drag it onto the field: a Word document (.docx), a PowerPoint presentation (.pptx), a LaTeX document (.tex), a Markdown file (.md), or a web page (.html, .htm).
 3. Choose the "Language" as for a text; a chosen language rewrites parts in another language for a document as well. Choose a provider, and click "Check document".
 
-The assistant sends the document to the model in many small parts and shows how many sections are done. Then it shows the "Corrected document": how many sections it corrected, and what stays as it is in this kind of file. Click "Save corrected document", and choose where to save the new file. The original stays unchanged, so AI Studio asks you to choose another file if you pick the original.
+The assistant sends the document to the model in many small parts and shows how many sections are done. Then it shows the "Corrected document": how many sections it corrected, and what stays as it is in this kind of file. AI Studio asks right away where to save the new file; if you close that dialog, or want another copy, click "Save corrected document". The original stays unchanged, so AI Studio asks you to choose another file if you pick the original.
 
 A document gets no comparison. The summary also counts sections that stayed unchanged: those in which the [check for prompt injection](https://github.com/MindWorkAI/AI-Studio/wiki/Privacy-and-Security#protection-against-prompt-injection) found suspicious content, and those for which the model gave no usable answer. If the model didn't keep all of the formatting of some sections, such as a link or bold type, a warning tells you how many; their words are complete all the same.
 
