@@ -58,7 +58,7 @@ Both are locked unless you add `.AllowUserOverride = true`, for example, `CONFIG
 
 ### Inputs of assistants which users leave
 
-**Requires AI Studio v26.12.1 or newer.** When users switch to the chat or to another assistant and come back, assistants still show their inputs, their options, and their last result, until users reset the assistant or quit AI Studio. AI Studio keeps them in memory only and never writes them to disk. You can preset whether assistants do so:
+**Requires AI Studio v26.12.1 or newer.** When users switch to the chat or to another assistant and come back, assistants still show their inputs, their options, and their last result, until users reset the assistant, send a new text to it with "Send to ...", or quit AI Studio. AI Studio keeps them in memory only and never writes them to disk. You can preset whether assistants do so:
 
 ```lua
 CONFIG["SETTINGS"]["DataAssistantsPage.InputsWhenLeaving"] = "DISCARD_INPUTS"
