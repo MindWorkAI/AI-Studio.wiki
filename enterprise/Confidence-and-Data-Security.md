@@ -91,7 +91,7 @@ CONFIG["SETTINGS"]["DataAssistantPluginAudit.MinimumProviderConfidence"] = "HIGH
 
 #### Chat compression
 
-**Requires AI Studio v26.12.1 or newer.** When a chat grows too long for the context window of its model, AI Studio offers to compress it: a model summarizes the earlier messages, and the conversation continues with the summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). A model with a large context window summarizes long chats in fewer steps, which makes a dedicated provider worthwhile when your colleagues chat with small local models. The provider must be allowed in the chat, with its confidence and the data security of its data sources, and reach the minimum; otherwise, the provider of the chat writes the summary, and the dialog tells the user why. The chat always continues with its own provider.
+**Requires AI Studio v26.12.1 or newer.** When a chat grows too long for the context window of its model, AI Studio offers to compress it: a model summarizes the earlier messages, and the conversation continues with the summary, see [Compressing a chat](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#compressing-a-chat). A model with a large context window summarizes long chats in fewer steps, which makes a dedicated provider worthwhile when your colleagues chat with small local models. The provider must be allowed in the chat, with its confidence and the data security of its data sources, and reach the minimum, and its model needs a context window of at least 8,192 tokens, as far as AI Studio knows the window; otherwise, the provider of the chat writes the summary, and the dialog tells the user why. The chat always continues with its own provider.
 
 | Setting | Values | Default |
 |---|---|---|
@@ -103,7 +103,7 @@ CONFIG["SETTINGS"]["DataAssistantPluginAudit.MinimumProviderConfidence"] = "HIGH
 | `DataChatCompression.PreselectedFocus` | What the summary should pay particular attention to, filled into the dialog of compressing | Empty |
 
 ```lua
-CONFIG["SETTINGS"]["DataChatCompression.PreselectedProvider"] = "00000000-0000-0000-0000-000000000000"
+CONFIG["SETTINGS"]["DataChatCompression.PreselectedProvider"] = "4f6b3a8e-2d4c-4b1a-9e5f-7a8b9c0d1e2f"
 CONFIG["SETTINGS"]["DataChatCompression.MinimumProviderConfidence"] = "HIGH"
 CONFIG["SETTINGS"]["DataChatCompression.ContextWindowFullBehavior"] = "COMPRESS_INTO_NEW_CHAT"
 CONFIG["SETTINGS"]["DataChatCompression.ContextWindowFullBehavior.AllowUserOverride"] = true
