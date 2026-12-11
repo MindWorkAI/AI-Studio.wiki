@@ -26,7 +26,8 @@ Manche Dateien weist AI Studio zurück:
 - **Alte PowerPoint-Dateien (PPT):** Wandeln Sie sie zuerst in PPTX um.
 - **OneNote-Pakete (ONEPKG) und Inhaltsverzeichnisse (ONETOC2):** Öffnen Sie ein Paket in OneNote für Windows, das es in einen Ordner mit einer ONE-Datei je Abschnitt entpackt, und nutzen Sie diese Dateien. Ein Inhaltsverzeichnis enthält keine Seiten; fügen Sie stattdessen den Ordner des Notizbuchs hinzu.
 - **Kennwortgeschützte OneNote-Abschnitte:** Entfernen Sie zuerst den Kennwortschutz in OneNote.
-- **Programme:** Ausführbare Dateien hängt AI Studio nie an.
+- **Programme:** Ausführbare Dateien hängt AI Studio nie an. Auch Installationsprogramme und App-Pakete zählen dazu, etwa MSI-, DEB-, RPM-, APK-, AppImage-, MSIX- oder JAR-Dateien, gleich wie die Datei heißt (erfordert AI Studio v26.12.1 oder neuer).
+- **Sehr große Office-Dateien:** Eine Word-, PowerPoint-, Excel- oder OpenDocument-Datei mit mehr als 10.000 Teilen, etwa Folien, Layouts und Bildern, oder eine, deren Inhalt beim Entpacken um mehr als 1 GB wachsen würde. AI Studio meldet dann, die Datei „würde beim Entpacken zu viel Arbeitsspeicher belegen“. Teilen Sie sie in kleinere Dateien auf. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 ## Bilder
 

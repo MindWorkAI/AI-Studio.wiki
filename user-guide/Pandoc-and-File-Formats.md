@@ -26,7 +26,8 @@ AI Studio refuses some files:
 - **Old PowerPoint files (PPT):** convert them to PPTX first.
 - **OneNote packages (ONEPKG) and tables of contents (ONETOC2):** open a package in OneNote for Windows, which unpacks it into a folder with one ONE file per section, and use those files. A table of contents holds no pages; add the folder of the notebook instead.
 - **OneNote sections protected with a password:** remove the password in OneNote first.
-- **Programs:** AI Studio never attaches executable files.
+- **Programs:** AI Studio never attaches executable files. Installers and app packages count as programs, too, such as MSI, DEB, RPM, APK, AppImage, MSIX, or JAR files, whatever their file name says (requires AI Studio v26.12.1 or newer).
+- **Very large Office files:** a Word, PowerPoint, Excel, or OpenDocument file with more than 10,000 parts, such as slides, layouts, and pictures, or one whose content would grow by more than 1 GB when unpacked. AI Studio then tells you that the file "would take up too much memory when unpacked". Split it into smaller files. **Requires AI Studio v26.12.1 or newer.**
 
 ## Images
 
