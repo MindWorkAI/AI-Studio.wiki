@@ -27,7 +27,7 @@ In the mode "Answer Variance", you always work in a preset. It keeps the models,
 
 Both models receive your request and the material, and nothing else: no tools, no data sources, no mailboxes, and no web pages. To compare how well two models help you with those, use the mode "Everyday Tasks".
 
-Each run shows both answers side by side as "Answer A" and "Answer B", in random order. Below them, under "Which answer is better?", choose "Answer A is better" below the first column, "Answer B is better" below the second one, or "Both are equally good" between them. "Skip this run" and "Skip remaining votes" continue without your vote. In a narrow window, the answers stand one below the other, each followed by its button.
+Each run shows both answers side by side as "Answer A" and "Answer B", in random order. Below them, under "Which answer is better?", choose "Answer A is better" below the first column, "Answer B is better" below the second one, or "Both are equally good" between them. "Skip this run" and "Skip remaining votes" continue without your vote; they appear only when the comparison has more than one run. In a narrow window, the answers stand one below the other, each followed by its button.
 
 Once all runs are done, AI Studio shows which model wrote which answer: your votes, the verdicts of the judge, and each run with both answers and their times. The judge never learns which model wrote which answer, and you see its verdicts only at the end, so that they don't sway your votes.
 
@@ -38,7 +38,7 @@ A benchmark can't tell you which model helps you best with your own work. In the
 ### Starting a comparison series
 
 1. Click "New comparison series".
-2. Enter the "Name of the series", which no other series may have, and choose the "First model" and the "Second model". As in the mode "Answer Variance", the shield next to each model opens the "Confidence Card" of its provider.
+2. Enter the "Name of the series", which no other series may have, and choose two different models as the "First model" and the "Second model". As in the mode "Answer Variance", the shield next to each model opens the "Confidence Card" of its provider.
 3. Optional: open "Judge (optional)", switch on "Ask a judge?", and choose a "Judge model". After your own decision, it reads both chats of a task and gives its own verdict. Under "Your expectations, values, and goals", describe what a good answer is to you; see [Your expectations for the judge](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Model-Comparison#your-expectations-for-the-judge).
 4. Under "Profile, tools, and data sources", choose a profile, the tools, and, if you use data sources, the data sources. Both models work with the same choice, so AI Studio offers only what both of them may use: the model with the lower confidence decides, and the tool selection lists the other tools with the reason.
 5. Click "Create series".
@@ -57,7 +57,7 @@ When both models can search the data sources themselves, they do so with "Semant
 
 "How a task works" at the top of a series sums up these steps. It stays open until you decided your first task.
 
-"Setup of this series" shows the profile, the tools, and the data sources of the series, and whether the models search the data sources themselves ("Semantic Search") or AI Studio searches them with every message ("classic RAG"). While you work on a task, this line stays at the top of the page together with the task and its chat, also when you scroll through a long chat. Keep it in mind when you decide: if an answer cites sources it doesn't need, classic RAG may have brought them in rather than the model.
+"Setup of this series" shows the profile, the tools, and the data sources of the series, and whether the models search the data sources themselves ("Semantic Search") or AI Studio searches them with every message ("classic RAG"). While you work on a task, this line stays at the top of the page together with the heading of the task, which names the chat you are in, such as "Task 1: chat 2", and "Discard task", also when you scroll through a long chat. Keep it in mind when you decide: if an answer cites sources it doesn't need, classic RAG may have brought them in rather than the model.
 
 1. Open the series and click "Start a task". AI Studio chooses at random which model you work with first.
 2. Work on your task as in a chat: ask follow-up questions, attach files, and let the model use its tools. You can attach images only when both models can read them.

@@ -27,7 +27,7 @@ Im Modus „Antwortvarianz“ arbeiten Sie immer in einer Voreinstellung. Sie be
 
 Beide Modelle erhalten Ihre Anfrage und das Material und sonst nichts: keine Werkzeuge, keine Datenquellen, keine Postfächer und keine Webseiten. Um zu vergleichen, wie gut Ihnen zwei Modelle damit helfen, nutzen Sie den Modus „Alltagsaufgaben“.
 
-Jeder Durchlauf zeigt beide Antworten nebeneinander als „Antwort A“ und „Antwort B“, in zufälliger Reihenfolge. Darunter wählen Sie unter „Welche Antwort ist besser?“ „Antwort A ist besser“ unter der ersten Spalte, „Antwort B ist besser“ unter der zweiten oder „Beide sind gleich gut“ dazwischen. „Diesen Durchlauf überspringen“ und „Verbleibende Stimmen überspringen“ machen ohne Ihre Stimme weiter. In einem schmalen Fenster stehen die Antworten untereinander, jede gefolgt von ihrem Button.
+Jeder Durchlauf zeigt beide Antworten nebeneinander als „Antwort A“ und „Antwort B“, in zufälliger Reihenfolge. Darunter wählen Sie unter „Welche Antwort ist besser?“ „Antwort A ist besser“ unter der ersten Spalte, „Antwort B ist besser“ unter der zweiten oder „Beide sind gleich gut“ dazwischen. „Diesen Durchlauf überspringen“ und „Verbleibende Stimmen überspringen“ machen ohne Ihre Stimme weiter; sie erscheinen nur, wenn der Vergleich mehr als einen Durchlauf hat. In einem schmalen Fenster stehen die Antworten untereinander, jede gefolgt von ihrem Button.
 
 Sobald alle Durchläufe fertig sind, zeigt AI Studio, welches Modell welche Antwort geschrieben hat: Ihre Stimmen, die Urteile des Richters und jeden Durchlauf mit beiden Antworten und ihren Zeiten. Der Richter erfährt nie, welches Modell welche Antwort geschrieben hat, und seine Urteile sehen Sie erst am Ende, damit sie Ihre Stimmen nicht beeinflussen.
 
@@ -38,7 +38,7 @@ Ein Benchmark kann Ihnen nicht sagen, welches Modell Ihnen bei Ihrer eigenen Arb
 ### Eine Vergleichsreihe beginnen
 
 1. Klicken Sie auf „Neue Vergleichsreihe“.
-2. Geben Sie unter „Name der Vergleichsreihe“ einen Namen ein, den keine andere Vergleichsreihe hat, und wählen Sie je ein Modell für „Erstes Modell“ und „Zweites Modell“. Wie im Modus „Antwortvarianz“ öffnet das Schild neben jedem Modell die „Vertrauenskarte“ seines Anbieters.
+2. Geben Sie unter „Name der Vergleichsreihe“ einen Namen ein, den keine andere Vergleichsreihe hat, und wählen Sie zwei unterschiedliche Modelle für „Erstes Modell“ und „Zweites Modell“. Wie im Modus „Antwortvarianz“ öffnet das Schild neben jedem Modell die „Vertrauenskarte“ seines Anbieters.
 3. Optional: Öffnen Sie „Richter (optional)“, schalten Sie „Einen Richter fragen?“ ein und wählen Sie ein „Richtermodell“. Nach Ihrer eigenen Entscheidung liest es beide Chats einer Aufgabe und gibt sein eigenes Urteil ab. Unter „Ihre Erwartungen, Werte und Ziele“ beschreiben Sie, was für Sie eine gute Antwort ist; siehe [Ihre Erwartungen an den Richter](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Modellvergleich#ihre-erwartungen-an-den-richter).
 4. Wählen Sie unter „Profil, Werkzeuge und Datenquellen“ ein Profil, die Werkzeuge und, wenn Sie Datenquellen nutzen, die Datenquellen. Beide Modelle arbeiten mit derselben Auswahl, daher bietet AI Studio nur an, was beide verwenden dürfen: Das Modell mit dem geringeren Vertrauensniveau entscheidet, und die Werkzeugauswahl führt die übrigen Werkzeuge mit Begründung auf.
 5. Klicken Sie auf „Vergleichsreihe erstellen“.
@@ -57,7 +57,7 @@ Können beide Modelle die Datenquellen selbst durchsuchen, tun sie das, sobald e
 
 Der Bereich „So läuft eine Aufgabe ab“ oben in einer Vergleichsreihe fasst diese Schritte zusammen. Er bleibt geöffnet, bis Sie Ihre erste Aufgabe entschieden haben.
 
-„Einstellungen dieser Vergleichsreihe“ zeigt das Profil, die Werkzeuge und die Datenquellen der Vergleichsreihe, und ob die Modelle die Datenquellen selbst durchsuchen („Semantische Suche“) oder AI Studio sie bei jeder Nachricht durchsucht („klassisches RAG“). Während Sie eine Aufgabe bearbeiten, bleibt diese Zeile zusammen mit der Aufgabe oben auf der Seite stehen, auch wenn Sie durch einen langen Chat scrollen. Denken Sie bei Ihrer Entscheidung daran: Zitiert eine Antwort Quellen, die sie nicht braucht, kann das klassische RAG sie eingebracht haben statt des Modells.
+„Einstellungen dieser Vergleichsreihe“ zeigt das Profil, die Werkzeuge und die Datenquellen der Vergleichsreihe, und ob die Modelle die Datenquellen selbst durchsuchen („Semantische Suche“) oder AI Studio sie bei jeder Nachricht durchsucht („klassisches RAG“). Während Sie eine Aufgabe bearbeiten, bleibt diese Zeile zusammen mit der Überschrift der Aufgabe, die den aktuellen Chat nennt, etwa „Aufgabe 1: Chat 2“, und „Aufgabe verwerfen“ oben auf der Seite stehen, auch wenn Sie durch einen langen Chat scrollen. Denken Sie bei Ihrer Entscheidung daran: Zitiert eine Antwort Quellen, die sie nicht braucht, kann das klassische RAG sie eingebracht haben statt des Modells.
 
 1. Öffnen Sie die Vergleichsreihe und klicken Sie auf „Aufgabe starten“. AI Studio wählt zufällig, mit welchem Modell Sie zuerst arbeiten.
 2. Bearbeiten Sie Ihre Aufgabe wie in einem Chat: Stellen Sie Rückfragen, hängen Sie Dateien an und lassen Sie das Modell seine Werkzeuge nutzen. Bilder können Sie nur anhängen, wenn beide Modelle sie lesen können.
@@ -94,7 +94,7 @@ Eine Voreinstellung behält Ihre Beschreibung zusammen mit dem Richter. Eine Ver
 
 „Ergebnisse aller Vergleiche“ oben in der Moduswahl und in beiden Modi zeigt, was all Ihre Vergleiche über die Modelle sagen. Wählen Sie, ob „Alle Ergebnisse“ zählen oder nur „Antwortvarianz“ oder „Alltagsaufgaben“. Eine Vergleichsreihe zählt erst, wenn Sie ihr Ergebnis gesehen haben, und nur mit den Aufgaben, die Sie davor entschieden haben.
 
-- „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn die Spanne unter „Wahrscheinlicher Bereich“ ganz über der Hälfte liegt.
+- „Ihre Stimmen“: wie oft jedes Modell nach Ihren Stimmen gewonnen hat. Unter „Einschätzung“ ist ein Modell „Eindeutig besser“, „Eindeutig schlechter“ oder „Noch nicht eindeutig“. Bei wenigen Vergleichen spielt der Zufall eine große Rolle, daher gilt ein Modell erst dann als eindeutig besser, wenn die Spanne unter „Wahrscheinlicher Bereich“ für seinen „Anteil der Siege“ ganz über der Hälfte liegt.
 - „Paare“: wie zwei Modelle gegeneinander abgeschnitten haben, nach Ihren Stimmen und nach den Urteilen der Richter, als Diagramm und als Tabelle.
 - „Richter“: wie oft jeder Richter dasselbe gewählt hat wie Sie und wie die Richter die Modelle reihen.
 - „Geschwindigkeit“: wie lange jedes Modell bis zum ersten Token und bis zur vollständigen Antwort gebraucht hat. Das misst nur der Modus „Antwortvarianz“.
