@@ -55,7 +55,7 @@ Jede Antwort der KI hat ein Export-Symbol, „KI-Antwort exportieren“; in Assi
 
 Microsoft Word hat ein eigenes Menü: Es führt Ihre Word-Vorlagen auf, und „Ohne Vorlage exportieren“ lässt Pandoc das Dokument schreiben. Ein Export in eine Vorlage braucht kein Pandoc; siehe [[Dokumentvorlagen]]. **Erfordert AI Studio v26.12.1 oder neuer.**
 
-Enthält die Antwort Code-Blöcke oder Tabellen, können Sie jeden davon auch einzeln speichern, Tabellen als CSV oder TSV. Dafür brauchen Sie kein Pandoc.
+Enthält die Antwort Code-Blöcke oder Tabellen, können Sie jeden davon auch einzeln speichern, Tabellen als CSV oder TSV. Dafür brauchen Sie kein Pandoc. In einer so gespeicherten Tabelle setzt AI Studio vor jedes Feld, das mit `=`, `+`, `-`, `@`, einem Tabulator oder einem Wagenrücklauf beginnt, ein Apostroph, etwa `'=1+1`, damit Tabellenkalkulationen wie Excel es als Text zeigen, statt es als Formel zu berechnen; Zahlen mit Vorzeichen wie `-5` bleiben, wie sie sind (erfordert AI Studio v26.12.1 oder neuer).
 
 ## Warum AI Studio Pandoc nicht mitbringt
 

@@ -27,6 +27,8 @@ By default, AI Studio writes the results into the subfolder `ai-results` of your
 
 In addition, AI Studio always writes `log.csv`, which lists every document with the time it finished, the model, the status, and any error.
 
+**Requires AI Studio v26.12.1 or newer.** In the results table and in `log.csv`, AI Studio puts an apostrophe in front of every field which starts with `=`, `+`, `-`, `@`, a tab, or a carriage return, such as `'=1+1`. Spreadsheets such as Excel then show the field as text instead of computing it as a formula; Excel shows the apostrophe in the cell, too. Numbers with a sign, such as `-5` or `+3.2`, stay as they are.
+
 ## While it runs
 
 A table shows each file as "Queued", "Done", "Failed", or "Canceled", and a progress bar counts the processed files. Between two files, AI Studio waits a random number of seconds, by default 6 to 10. You set this pause under "Processing pace" with the two handles of one slider, anywhere from 6 seconds to 5 minutes, in steps of 5 seconds. Your organization may set the pause as well; the slider then shows a lock, and you can't move the handle your organization set. **Requires AI Studio v26.12.1 or newer.**

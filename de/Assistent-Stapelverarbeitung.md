@@ -27,6 +27,8 @@ Standardmäßig schreibt AI Studio die Ergebnisse in den Unterordner `ai-results
 
 Außerdem schreibt AI Studio immer `log.csv`, das jedes Dokument mit dem Zeitpunkt seines Abschlusses, dem Modell, dem Status und einem etwaigen Fehler auflistet.
 
+**Erfordert AI Studio v26.12.1 oder neuer.** In der Ergebnistabelle und in `log.csv` setzt AI Studio vor jedes Feld, das mit `=`, `+`, `-`, `@`, einem Tabulator oder einem Wagenrücklauf beginnt, ein Apostroph, etwa `'=1+1`. Tabellenkalkulationen wie Excel zeigen das Feld dann als Text, statt es als Formel zu berechnen; Excel zeigt das Apostroph auch in der Zelle. Zahlen mit Vorzeichen wie `-5` oder `+3,2` bleiben, wie sie sind.
+
 ## Während er läuft
 
 Eine Tabelle zeigt jede Datei als „In der Warteschlange“, „Fertig“, „Fehlgeschlagen“ oder „Abgebrochen“, und ein Fortschrittsbalken zählt die verarbeiteten Dateien. Zwischen zwei Dateien wartet AI Studio eine zufällige Zahl von Sekunden, standardmäßig 6 bis 10. Diese Pause legen Sie unter „Verarbeitungsgeschwindigkeit“ mit den beiden Griffen eines Reglers fest, von 6 Sekunden bis zu 5 Minuten in Schritten von 5 Sekunden. Auch Ihre Organisation kann die Pause festlegen; der Regler zeigt dann ein Schloss, und den Griff, den Ihre Organisation festgelegt hat, können Sie nicht bewegen. **Erfordert AI Studio v26.12.1 oder neuer.**
