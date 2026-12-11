@@ -53,7 +53,7 @@ A minimum keeps providers below a level away from a task. AI Studio then offers 
 
 - **For the whole app:** `DataConfidence.EnforceGlobalMinimumConfidence = true` with `DataConfidence.GlobalMinimumConfidence`, one of `VERY_LOW`, `LOW`, `MODERATE`, `MEDIUM`, or `HIGH`. It applies everywhere, in the chat as well as in every assistant.
 - **For single places, a higher one:**
-  - Assistants have a minimum in their settings. You can manage it centrally for the Batch Processing Assistant, the Visual Briefing Assistant, the Assistant Builder, and for each document analysis policy, see [[Assistants and Templates|Assistants-and-Templates]]. For the other assistants, only users set it.
+  - Assistants have a minimum in their settings. You can manage it centrally for the Batch Processing Assistant, the Visual Briefing Assistant, the Assistant Builder, the Prompt Optimizer, and for each document analysis policy, and since AI Studio v26.12.1 also for the Model Comparison assistant and the BeyondFacts Lab, see [[Assistants and Templates|Assistants-and-Templates]]. For the other assistants, only users set it.
   - Tools have a minimum each, see [[Tools and Web Access|Tools-and-Web-Access]].
   - AI tasks, which AI Studio hands to a model on its own, have a minimum each, see [AI tasks](https://github.com/MindWorkAI/AI-Studio/wiki/Confidence-and-Data-Security#ai-tasks).
   - Each local data source and each mailbox has a required level, which users set. You can't set it centrally.
