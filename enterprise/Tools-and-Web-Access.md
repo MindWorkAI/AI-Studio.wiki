@@ -68,7 +68,7 @@ If your organization wants every single call confirmed, set `ToolApprovalMode` t
 
 Whether a tool needs confirmation depends on where its data goes: a web search is a matter of course for many organizations, while a search of the mailboxes sends queries to a provider in the cloud when your mails live there, but stays on your own servers when you run them yourself. So users and you decide it for each tool or tool collection. Without a decision, these defaults apply:
 
-- `web_search` and `read_web_page` require confirmation, since they send what the AI wrote to third parties. `read_web_page` never asks for an address which stands in the chat, such as one the user wrote or one a search returned.
+- `web_search` and `read_web_page` require confirmation, since they send what the AI wrote to third parties. `read_web_page` doesn't ask for an address which stands in the chat, such as one the user wrote or one a search returned; with `ASK_FOR_EVERY_TOOL`, it asks for every address all the same.
 - Every other tool doesn't, such as `search_confluence`, `semantic_search`, `mailboxes`, and `mathematics`.
 
 To decide single tools for your users:
