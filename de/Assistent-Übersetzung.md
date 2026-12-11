@@ -55,7 +55,7 @@ Der Assistent übersetzt die Wörter eines Dokuments und lässt alles andere unv
 
 In Word und PowerPoint behalten Absätze ihre Textrichtung bei, sodass Text in einer von rechts nach links geschriebenen Sprache, wie Arabisch oder Hebräisch, möglicherweise Anpassungen erfordert.
 
-Markdown-Dateien, LaTeX-Dokumente und Webseiten müssen in UTF-8 gespeichert sein. Der Assistent lehnt eine Datei in einer anderen Kodierung ab, ebenso eine, die für sich eine andere Kodierung angibt, etwa mit dem Charset einer Webseite oder der Option von inputenc in LaTeX: Neuer Text würde ihre Sonderzeichen beschädigen. Speichern Sie die Datei zuerst in UTF-8, z. B. mit einem Texteditor.
+Markdown-Dateien, LaTeX-Dokumente und Webseiten müssen in UTF-8 gespeichert sein oder in UTF-16 oder UTF-32 mit Byte Order Mark (BOM), einer kurzen Markierung am Anfang der Datei, die viele Texteditoren beim Speichern in Unicode schreiben. Die neue Datei behält die Kodierung des Originals samt dieser Markierung. Der Assistent lehnt eine Datei in einer anderen Kodierung ab, ebenso eine Datei ohne diese Markierung, die für sich eine andere Kodierung angibt, etwa mit dem Charset einer Webseite oder der Option von inputenc in LaTeX: Neuer Text würde ihre Sonderzeichen beschädigen. Speichern Sie die Datei zuerst in UTF-8, z. B. mit einem Texteditor.
 
 ## Große Dokumente
 

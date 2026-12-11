@@ -40,7 +40,7 @@ The assistant sends the document to the model in many small parts and shows how 
 
 A document gets no comparison. The summary also counts sections that stayed unchanged: those in which the [check for prompt injection](https://github.com/MindWorkAI/AI-Studio/wiki/Privacy-and-Security#protection-against-prompt-injection) found suspicious content, and those for which the model gave no usable answer. If the model didn't keep all of the formatting of some sections, such as a link or bold type, a warning tells you how many; their words are complete all the same.
 
-What stays as it is in each kind of file, why Markdown files, LaTeX documents, and web pages have to be saved in UTF-8, and how large a document may be, the [Translation assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation#what-stays-as-it-is) describes; it works the same way.
+What stays as it is in each kind of file, which encodings Markdown files, LaTeX documents, and web pages need, and how large a document may be, the [Translation assistant](https://github.com/MindWorkAI/AI-Studio/wiki/Assistant-Translation#what-stays-as-it-is) describes; it works the same way.
 
 ## Options
 

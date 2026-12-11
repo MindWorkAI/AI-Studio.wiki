@@ -40,7 +40,7 @@ Der Assistent schickt das Dokument in vielen kleinen Teilen an das Modell und ze
 
 Ein Dokument bekommt keinen Vergleich. Die Zusammenfassung zählt auch Abschnitte, die unverändert blieben: solche, in denen die [Prüfung auf Prompt Injection](https://github.com/MindWorkAI/AI-Studio/wiki/Datenschutz-und-Sicherheit#schutz-vor-prompt-injection) verdächtige Inhalte gefunden hat, und solche, für die das Modell keine verwertbare Antwort geliefert hat. Hat das Modell in einigen Abschnitten nicht die ganze Formatierung beibehalten, etwa einen Link oder Fettdruck, sagt Ihnen eine Warnung, in wie vielen; ihre Wörter sind trotzdem vollständig.
 
-Was in jeder Art von Datei unverändert bleibt, warum Markdown-Dateien, LaTeX-Dokumente und Webseiten in UTF-8 gespeichert sein müssen und wie groß ein Dokument sein darf, beschreibt der [Assistent „Übersetzung“](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Übersetzung#was-unverändert-bleibt); es gilt hier genauso.
+Was in jeder Art von Datei unverändert bleibt, welche Kodierungen Markdown-Dateien, LaTeX-Dokumente und Webseiten brauchen und wie groß ein Dokument sein darf, beschreibt der [Assistent „Übersetzung“](https://github.com/MindWorkAI/AI-Studio/wiki/Assistent-Übersetzung#was-unverändert-bleibt); es gilt hier genauso.
 
 ## Optionen
 

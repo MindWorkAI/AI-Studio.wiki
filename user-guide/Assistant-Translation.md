@@ -55,7 +55,7 @@ The assistant translates the words of a document and leaves everything else alon
 
 In Word and PowerPoint, paragraphs keep their direction, so text in a language written from right to left, such as Arabic or Hebrew, may need adjustments.
 
-Markdown files, LaTeX documents, and web pages have to be saved in UTF-8. The assistant refuses a file in another encoding, or one that declares another encoding for itself, such as the charset of a web page or the inputenc option in LaTeX: new text would damage its special characters. Save the file in UTF-8 first, e.g., with a text editor.
+Markdown files, LaTeX documents, and web pages have to be saved in UTF-8, or in UTF-16 or UTF-32 with a byte order mark (BOM), a short mark at the beginning of the file which many text editors write when you save in Unicode. The new file keeps the encoding of the original, its mark included. The assistant refuses a file in another encoding, or a file without such a mark which declares another encoding for itself, such as the charset of a web page or the inputenc option in LaTeX: new text would damage its special characters. Save the file in UTF-8 first, e.g., with a text editor.
 
 ## Large documents
 
