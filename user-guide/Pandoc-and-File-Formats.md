@@ -55,7 +55,7 @@ Each answer of the AI has an export icon, "Export AI response"; in assistants, i
 
 Microsoft Word has a menu of its own: it lists your Word templates, and "Export without template" writes the document with Pandoc. An export into a template needs no Pandoc; see [[Document Templates|Document-Templates]]. **Requires AI Studio v26.12.1 or newer.**
 
-When the answer contains code blocks or tables, you can also save each of them on its own, tables as CSV or TSV. These need no Pandoc. In a table saved this way, AI Studio puts an apostrophe in front of every field which starts with `=`, `+`, `-`, `@`, a tab, or a carriage return, such as `'=1+1`, so that spreadsheets such as Excel show it as text instead of computing it as a formula; numbers with a sign, such as `-5`, stay as they are (requires AI Studio v26.12.1 or newer).
+When the answer contains code blocks or tables, you can also save each of them on its own, tables as CSV or TSV. These need no Pandoc. In a table saved this way, whether the model wrote it as a table or as a code block of CSV or TSV, AI Studio puts an apostrophe in front of every field which starts with `=`, `+`, `-`, `@`, a tab, or a carriage return, such as `'=1+1`, so that spreadsheets such as Excel show it as text instead of computing it as a formula (requires AI Studio v26.12.1 or newer). Numbers with a sign, such as `-5`, stay as they are. In a code block, the model chooses the separator, so AI Studio checks the fields for commas, semicolons, and tabs alike: a row which starts with a signed number and goes on with text, such as `-5,Loss`, gets the apostrophe as well, and its number turns into text.
 
 ## Why Pandoc doesn't come with AI Studio
 
