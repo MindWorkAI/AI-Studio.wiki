@@ -47,7 +47,7 @@ Each run starts anew: the assistant doesn't remember earlier runs, and a new run
 Many assistants offer two helpers above their input field:
 
 - "Use file content as input": loads the text of a file into the input field. You can also drop a file anywhere on the assistant. Audio and video files are transcribed first, which needs a transcription provider.
-- "Read content from web?": loads the text of a web page. Enter the address under "URL from which to load the content" and click "Fetch". With "Clean up the content with AI?", called "Clean up content by using an LLM agent?" before v26.12.1, a model removes advertisements and other clutter first, by default the model of the assistant. This doesn't work for pages behind a paywall.
+- "Read content from web?": loads the text of a web page. Enter the address under "URL from which to load the content" and click "Fetch". With "Clean up the content with AI?", called "Cleanup content by using an LLM agent?" before v26.12.1, a model removes advertisements and other clutter first, by default the model of the assistant. This doesn't work for pages behind a paywall.
 
 Both replace the text in the input field. Some assistants call the file button differently, for example, "Load text from file".
 
