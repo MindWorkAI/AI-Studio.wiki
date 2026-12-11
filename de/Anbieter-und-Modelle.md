@@ -28,6 +28,8 @@ Klicken Sie auf „Anbieter hinzufügen“ und füllen Sie den Dialog von oben n
 
 Mit „Hinzufügen“ speichern Sie den Anbieter. Um ihn später zu ändern, nutzen Sie „Bearbeiten“; der Knopf heißt dann „Aktualisieren“.
 
+**Erfordert AI Studio v26.12.1 oder neuer.** Bei LiteLLM entscheidet der Proxy, welche seiner Modelle AI Studio für den Chat, für Transkriptionen oder für Einbettungen anbietet, soweit er für jedes Modell eine Art nennt. Sonst entscheidet AI Studio nach dem Namen des Modells.
+
 Hetzner hat seinen Dienst am 10. November 2026 unter eine neue Adresse verlegt. Seitdem funktioniert „Hetzner (Experimental)“ nur noch mit AI Studio v26.11.1 oder neuer. Nach dem Update funktionieren Ihre Hetzner-Anbieter wieder, ohne dass Sie etwas ändern müssen.
 
 ## Experten-Einstellungen
@@ -38,6 +40,10 @@ Hetzner hat seinen Dienst am 10. November 2026 unter eine neue Adresse verlegt. 
 - „Verhalten bezüglich Schlussfolgerungen (Denken)“: ob das Modell nachdenkt, bevor es antwortet, von „Automatisch“ bis „Immer an“.
 - „Modellbeschränkungen überschreiben“: das „Kontextfenster in Token“, also wie viel Text das Modell auf einmal verarbeiten kann, und wie viele „Bilder“ eine Nachricht mitnehmen darf, pro Nachricht und pro Anfrage. Das zählt vor allem bei Modellen, die Sie selbst betreiben, denn deren Grenzen hängen davon ab, wie sie eingerichtet wurden.
 - „Zusätzliche API-Parameter“: weitere Einstellungen für den Dienst, etwa `"temperature": 0.5`, im JSON-Format ohne die umgebenden geschweiften Klammern.
+
+Das Kontextfenster erfährt AI Studio vom Dienst, wo immer es geht: Viele Dienste nennen es in ihrer Liste der Modelle für jedes Modell, etwa Mistral, OpenRouter, Groq, Hugging Face, Requesty oder ein Server mit vLLM. AI Studio liest diese Liste bei jeder Nachricht, die Sie senden. Ein Fenster, das Sie unter „Modellbeschränkungen überschreiben“ eintragen, gilt immer vor dem, das der Dienst nennt.
+
+**Erfordert AI Studio v26.12.1 oder neuer.** AI Studio liest das Fenster außerdem bei Anthropic, xAI, DeepSeek, Hetzner, LiteLLM und Helmholtz Blablador sowie bei einem selbst betriebenen Server hinter einem LiteLLM-Proxy. Sobald der Chat oder ein Assistent einen Anbieter zeigt, dessen Dienst das Fenster nennt, ob Sie ihn gewählt haben oder er voreingestellt war, lädt AI Studio dessen Liste der Modelle im Hintergrund. So kennt es das Fenster schon vor Ihrer ersten Nachricht.
 
 Ist die Vorschaufunktion für Datenquellen eingeschaltet, können Sie außerdem eine Tokenizer-Datei für diesen Anbieter wählen, damit AI Studio Token genauer zählt.
 

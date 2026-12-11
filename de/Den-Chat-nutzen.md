@@ -48,7 +48,7 @@ Der Zähler unter dem Eingabefeld zeigt, wie viele Token der Chat verbraucht, zu
 
 Das Zahnrad oben im Hinweis, „Einstellungen zum Komprimieren von Chats“, öffnet diese Einstellungen. Dort legen Sie fest, was AI Studio in solchen Fällen künftig tut, etwa automatisch komprimieren.
 
-Der Hinweis braucht das Kontextfenster des Modells. Bei einem selbst betriebenen Modell tragen Sie es unter „Modellbeschränkungen überschreiben“ in den Einstellungen des Anbieters ein, siehe [[Anbieter und Modelle|Anbieter-und-Modelle]].
+Der Hinweis braucht das Kontextfenster des Modells. AI Studio kennt die Fenster gängiger Modelle und liest sie aus der Liste der Modelle vieler Dienste, siehe [Experten-Einstellungen](https://github.com/MindWorkAI/AI-Studio/wiki/Anbieter-und-Modelle#experten-einstellungen). Kennt es keines, etwa bei einem Modell auf Ihrem eigenen Server, der kein Fenster nennt, tragen Sie es unter „Modellbeschränkungen überschreiben“ in den Einstellungen des Anbieters ein.
 
 ## Der System-Prompt
 

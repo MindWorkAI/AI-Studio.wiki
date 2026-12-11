@@ -48,7 +48,7 @@ The counter below the input field shows how many tokens the chat uses, for examp
 
 The gear at the top of the notice, "Settings of chat compression", opens these settings, so that you can decide what AI Studio does in such a case from now on, such as compressing automatically.
 
-The notice needs the context window of the model. For a self-hosted model, enter it under "Override Model Limits" in the settings of the provider, see [[Providers and Models|Providers-and-Models]].
+The notice needs the context window of the model. AI Studio knows the windows of common models and reads them from the list of models of many services, see [Expert settings](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-Models#expert-settings). When it knows none, for example, for a model on your own server which names no window, enter it under "Override Model Limits" in the settings of the provider.
 
 ## The system prompt
 

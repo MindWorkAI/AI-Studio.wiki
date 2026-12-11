@@ -28,6 +28,8 @@ Click "Add Provider" and fill in the dialog from top to bottom:
 
 Click "Add" to save the provider. To change it later, use "Edit"; the button then reads "Update".
 
+**Requires AI Studio v26.12.1 or newer.** With LiteLLM, the proxy decides which of its models AI Studio offers for the chat, for transcription, or for embeddings, as far as it names a type for each model. Otherwise, AI Studio decides by the name of the model.
+
 Hetzner moved its service to a new address on November 10, 2026. Since then, "Hetzner (Experimental)" works only with AI Studio v26.11.1 or newer. After the update, your Hetzner providers work again without any change.
 
 ## Expert settings
@@ -38,6 +40,10 @@ Hetzner moved its service to a new address on November 10, 2026. Since then, "He
 - "Reasoning (thinking) behavior": whether the model thinks before it answers, from "Automatic" to "Always on".
 - "Override Model Limits": the "Context window in tokens", that is, how much text the model can handle at once, and how many "Images" one message may carry. This matters most for models you run yourself, because their limits depend on how they were set up.
 - "Additional API parameters": extra settings for the service, such as `"temperature": 0.5`, in JSON without the surrounding curly brackets.
+
+AI Studio learns the context window from the service wherever it can: many services name it for each model in their list of models, such as Mistral, OpenRouter, Groq, Hugging Face, Requesty, or a server with vLLM. AI Studio reads that list whenever you send a message. A window you enter under "Override Model Limits" always wins over the one the service names.
+
+**Requires AI Studio v26.12.1 or newer.** AI Studio also reads the window from Anthropic, xAI, DeepSeek, Hetzner, LiteLLM, and Helmholtz Blablador, and from a self-hosted server behind a LiteLLM proxy. Once the chat or an assistant shows a provider whose service names the window, whether you chose it or it was preselected, AI Studio loads its list of models in the background. It then knows the window before your first message.
 
 When the preview feature for data sources is on, you can also choose a tokenizer file for this provider, so that AI Studio counts tokens more accurately.
 
