@@ -124,6 +124,8 @@ Everything is computed on your computer, and nothing is sent anywhere, so the to
 | Units, dates, and times | Not yet | |
 | Plots | Not yet | |
 
+**Requires AI Studio v26.12.1 or newer.** For an equation with infinitely many solutions, such as sin(x) = 1/2, "Compute Symbolically" returns all of them as families, here π/6 + 2πn and 5π/6 + 2πn for every integer n, and also the solutions for n = 0, here π/6 and 5π/6.
+
 ## Setting up tools
 
 Open "Settings" → "Tool Settings". The table lists every tool with its "Status": a green check means it's ready, a warning icon means it still needs settings. **Requires AI Studio v26.12.1 or newer:** a hand marks the tools whose calls you confirm, see [Which tools require confirmation](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#which-tools-require-confirmation). The gear icon in the "Settings" column opens the settings of a tool.

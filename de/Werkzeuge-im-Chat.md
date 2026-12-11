@@ -124,6 +124,8 @@ Alles wird auf Ihrem Rechner berechnet, und nichts wird irgendwohin gesendet. Di
 | Einheiten, Datums- und Zeitangaben | Noch nicht | |
 | Diagramme | Noch nicht | |
 
+**Erfordert AI Studio v26.12.1 oder neuer.** Bei einer Gleichung mit unendlich vielen Lösungen, etwa sin(x) = 1/2, liefert „Symbolisch berechnen“ alle als Lösungsscharen, hier π/6 + 2πn und 5π/6 + 2πn für jede ganze Zahl n, und dazu die Lösungen für n = 0, hier π/6 und 5π/6.
+
 ## Werkzeuge einrichten
 
 Öffnen Sie „Einstellungen“ → „Werkzeugeinstellungen“. Die Tabelle listet jedes Werkzeug mit seinem „Status“: Ein grüner Haken bedeutet, dass es bereit ist; ein Warnsymbol bedeutet, dass noch Einstellungen fehlen. **Erfordert AI Studio v26.12.1 oder neuer:** Eine Hand markiert die Werkzeuge, deren Aufrufe Sie bestätigen; siehe [Welche Werkzeuge bestätigungspflichtig sind](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#welche-werkzeuge-bestätigungspflichtig-sind). Das Zahnrad in der Spalte „Einstellungen“ öffnet die Einstellungen eines Werkzeugs.
