@@ -159,7 +159,7 @@ Read Web Page works without setting up. Its settings cover special cases:
   - "Only documents from public addresses": the AI reads documents of your wiki and of the allowed private hosts for the current answer only.
   - "All documents, including internal ones". This is the default.
 
-Documents of your wiki and of the allowed private hosts are internal content. Reading one needs a provider with the confidence level "High", even when your wiki has a public address, and AI Studio tells you when it refused a document for this reason. "Web Search" and "Search Confluence" follow both settings for the documents among their results; while Read Web Page is switched off, they read none.
+Documents of your wiki and of the allowed private hosts are internal content. Reading one needs a provider with the confidence level "High", even when your wiki has a public address, and AI Studio tells you when it refused a document for this reason. "Web Search" and "Search Confluence" follow "Read Documents" and "Maximum Document Size (MB)" for the documents among their results, but never attach one to your message; while Read Web Page is switched off, they read none.
 
 AI Studio keeps a document only while it reads its text and deletes it right after, unless it attaches the document to your message. It never opens or runs a downloaded file: programs, installers, and app packages are refused, even when their name claims a document. A page which shows a document inside itself, such as a PDF viewer on an intranet page, hands the AI the address of that document. A long document is cut at "Maximum Content Characters", like a page, unless AI Studio attaches it in full.
 
