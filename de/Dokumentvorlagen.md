@@ -20,7 +20,7 @@ Word-Vorlagen dienen dem Export einer Antwort im Chat, eines Ergebnisses eines A
 1. Öffnen Sie das Exportmenü einer Antwort, „KI-Antwort exportieren“, und zeigen Sie auf „Microsoft Word (.docx)“.
 2. Wählen Sie eine Ihrer Word-Vorlagen. „Ohne Vorlage exportieren“ lässt stattdessen Pandoc das Dokument schreiben; siehe [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]].
 3. Wählen Sie, wo Sie das Dokument speichern. Die Datei der Vorlage selbst kann das Dokument nicht aufnehmen: AI Studio bittet Sie dann, erneut zu exportieren und eine andere Datei zu wählen.
-4. Die KI füllt die Vorlage aus, wie unter „Eine Word-Vorlage ausfüllen“ beschrieben. Eine Meldung unten links zeigt, wie weit sie ist. Derweil können Sie in einem anderen Chat oder Assistenten weiterarbeiten, und „Abbrechen“ in der Meldung beendet den Export.
+4. Die KI füllt die Vorlage aus, siehe [Eine Word-Vorlage ausfüllen](https://github.com/MindWorkAI/AI-Studio/wiki/Dokumentvorlagen#eine-word-vorlage-ausfüllen). Eine Meldung unten links zeigt, wie weit sie ist. Derweil können Sie in einem anderen Chat oder Assistenten weiterarbeiten, und „Abbrechen“ in der Meldung beendet den Export.
 
 Die Antwort übernimmt die Formatvorlagen der Vorlage:
 
