@@ -10,6 +10,8 @@
 - [[Provider Confidence|Provider-Confidence]]
 - [[Profiles]]
 - [[Chat Templates|Chat-Templates]]
+- [[Document Templates|Document-Templates]]
+- [[Template Placeholders|Template-Placeholders]]
 - [[Pandoc and File Formats|Pandoc-and-File-Formats]]
 
 *Chat*
@@ -30,6 +32,7 @@
   - [[Rewrite & Improve|Assistant-Rewrite-and-Improve]]
   - [[Prompt Optimizer|Assistant-Prompt-Optimizer]]
   - [[Synonyms|Assistant-Synonyms]]
+  - [[Model Comparison|Assistant-Model-Comparison]]
   - [[Assistant Builder (beta)|Assistant-Builder]]
 - Business
   - [[E-Mail|Assistant-E-Mail]]
@@ -45,6 +48,7 @@
   - [[Visual Briefing (beta)|Assistant-Visual-Briefing]]
 - Learning
   - [[Bias of the Day|Assistant-Bias-of-the-Day]]
+  - [[BeyondFacts Lab (prototype)|Assistant-BeyondFacts-Lab]]
 - Software Engineering
   - [[Coding|Assistant-Coding]]
   - [[ERI Server (beta)|Assistant-ERI-Server]]

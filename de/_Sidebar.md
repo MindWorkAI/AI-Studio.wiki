@@ -10,6 +10,8 @@
 - [[Vertrauen in Anbieter|Vertrauen-in-Anbieter]]
 - [[Profile]]
 - [[Chat-Vorlagen]]
+- [[Dokumentvorlagen]]
+- [[Vorlagen-Platzhalter]]
 - [[Pandoc und Dateiformate|Pandoc-und-Dateiformate]]
 
 *Chat*
@@ -30,6 +32,7 @@
   - [[Umformulieren & Verbessern|Assistent-Umformulieren-und-Verbessern]]
   - [[Prompt-Optimierer|Assistent-Prompt-Optimierer]]
   - [[Synonyme|Assistent-Synonyme]]
+  - [[Modellvergleich|Assistent-Modellvergleich]]
   - [[Assistenten-Builder (Beta)|Assistenten-Builder]]
 - Business
   - [[E-Mail|Assistent-E-Mail]]
@@ -45,6 +48,7 @@
   - [[Visuelle Briefings (Beta)|Assistent-Visuelle-Briefings]]
 - Lernen
   - [[Vorurteil des Tages|Assistent-Vorurteil-des-Tages]]
+  - [[BeyondFacts Lab (Prototyp)|Assistent-BeyondFacts-Lab]]
 - Software-Entwicklung
   - [[Programmieren|Assistent-Programmieren]]
   - [[ERI-Server (Beta)|Assistent-ERI-Server]]

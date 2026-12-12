@@ -26,7 +26,8 @@ Manche Dateien weist AI Studio zurück:
 - **Alte PowerPoint-Dateien (PPT):** Wandeln Sie sie zuerst in PPTX um.
 - **OneNote-Pakete (ONEPKG) und Inhaltsverzeichnisse (ONETOC2):** Öffnen Sie ein Paket in OneNote für Windows, das es in einen Ordner mit einer ONE-Datei je Abschnitt entpackt, und nutzen Sie diese Dateien. Ein Inhaltsverzeichnis enthält keine Seiten; fügen Sie stattdessen den Ordner des Notizbuchs hinzu.
 - **Kennwortgeschützte OneNote-Abschnitte:** Entfernen Sie zuerst den Kennwortschutz in OneNote.
-- **Programme:** Ausführbare Dateien hängt AI Studio nie an.
+- **Programme:** Ausführbare Dateien hängt AI Studio nie an. Auch Installationsprogramme und App-Pakete zählen dazu, etwa MSI-, DEB-, RPM-, APK-, AppImage-, MSIX- oder JAR-Dateien, gleich wie die Datei heißt (erfordert AI Studio v26.12.1 oder neuer).
+- **Sehr große Office-Dateien:** Eine Word-, PowerPoint-, Excel- oder OpenDocument-Datei mit mehr als 10.000 Teilen, etwa Folien, Layouts und Bildern, oder eine, deren Inhalt beim Entpacken um mehr als 1 GB wachsen würde. AI Studio meldet dann, die Datei „würde beim Entpacken zu viel Arbeitsspeicher belegen“. Teilen Sie sie in kleinere Dateien auf. **Erfordert AI Studio v26.12.1 oder neuer.**
 
 ## Bilder
 
@@ -42,17 +43,19 @@ Den Anbieter für Transkriptionen wählen Sie unter „Einstellungen“ → „A
 
 ## Antworten exportieren
 
-Jede Antwort der KI hat ein Speichern-Symbol, „KI-Antwort exportieren“; in Assistenten heißt es „Ergebnis exportieren“. Sie können die Antwort so speichern:
+Jede Antwort der KI hat ein Export-Symbol, „KI-Antwort exportieren“; in Assistenten heißt es „Ergebnis exportieren“. Sie können die Antwort so speichern:
 
 | Format | Braucht Pandoc |
 |---|---|
-| Microsoft Word (.docx) | ja |
+| Microsoft Word (.docx) | ja, außer beim Export in eine Dokumentvorlage |
 | OpenDocument-Text (.odt), z. B. LibreOffice | ja |
 | LaTeX (.tex) | ja |
 | Markdown (.md) | nein |
 | Webseite (.html) | ja |
 
-Enthält die Antwort Code-Blöcke oder Tabellen, können Sie jeden davon auch einzeln speichern, Tabellen als CSV oder TSV. Dafür brauchen Sie kein Pandoc.
+Microsoft Word hat ein eigenes Menü: Es führt Ihre Word-Vorlagen auf, und „Ohne Vorlage exportieren“ lässt Pandoc das Dokument schreiben. Ein Export in eine Vorlage braucht kein Pandoc; siehe [[Dokumentvorlagen]]. **Erfordert AI Studio v26.12.1 oder neuer.**
+
+Enthält die Antwort Code-Blöcke oder Tabellen, können Sie jeden davon auch einzeln speichern, Tabellen als CSV oder TSV. Dafür brauchen Sie kein Pandoc. In einer so gespeicherten Tabelle, gleich ob das Modell sie als Tabelle oder als Code-Block in CSV oder TSV geschrieben hat, setzt AI Studio vor jedes Feld, das mit `=`, `+`, `-`, `@`, einem Tabulator oder einem Wagenrücklauf beginnt, ein Apostroph, etwa `'=1+1`, damit Tabellenkalkulationen wie Excel es als Text zeigen, statt es als Formel zu berechnen (erfordert AI Studio v26.12.1 oder neuer). Zahlen mit Vorzeichen wie `-5` bleiben, wie sie sind. In einem Code-Block wählt das Modell das Trennzeichen, daher prüft AI Studio die Felder für Komma, Semikolon und Tabulator gleichermaßen: Eine Zeile, die mit einer Zahl mit Vorzeichen beginnt und mit Text weitergeht, etwa `-5,Verlust`, bekommt das Apostroph ebenfalls, und ihre Zahl wird zu Text.
 
 ## Warum AI Studio Pandoc nicht mitbringt
 

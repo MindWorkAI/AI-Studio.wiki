@@ -12,6 +12,7 @@ Sind Dateien angehängt, zeigt die Büroklammer ihre Anzahl. Ein Klick auf die Z
 - „Vorschau dessen, was wir an die KI senden.“ zeigt den Text, den AI Studio aus einer Datei gelesen hat. Bei großen Dateien zeigt die Vorschau nur den Anfang; die KI erhält trotzdem die ganze Datei.
 - „Diesen Anhang entfernen.“ entfernt eine Datei.
 - Dateien, die seit dem Anhängen gelöscht, umbenannt oder verschoben wurden, sind durchgestrichen.
+- Dateien aus Ihren eigenen Ordnern stehen unter ihrem Ordner. Dateien, die AI Studio für Sie aufbewahrt, stehen dagegen nach Ihren Ordnern unter einem Namen: „Mit Ihrem Chat gespeicherte Transkripte“, „Mit Ihrem Chat gespeicherte Dokumente aus dem Web“ und „Temporärer Ordner von AI Studio“ für die Dateien eines Chats, der noch nicht gespeichert ist. Ein Transkript nennt die Audio- oder Videodatei, aus der es stammt: „AI Studio hat dieses Transkript aus … erstellt.“ **Erfordert AI Studio v26.12.1 oder neuer.**
 
 Sie können auch weitere Dateien in dieses Fenster ziehen.
 
@@ -19,6 +20,7 @@ Sie können auch weitere Dateien in dieses Fenster ziehen.
 
 - Anhänge gehören zu der Nachricht, die Sie als Nächstes senden. Danach ist das Eingabefeld wieder leer.
 - Die KI erhält den Text jeder Datei, zusammen mit ihrem Namen und ihrem Pfad auf Ihrem Computer.
+- **Erfordert AI Studio v26.12.1 oder neuer:** Eine Datei, die AI Studio für Sie aufbewahrt, etwa ein Transkript oder ein Dokument, das die KI aus dem Web geladen hat, erreicht die KI nur mit ihrem Namen, denn ihr Pfad würde nichts verraten als den Namen Ihres Benutzerkontos. Bei einem Transkript erfährt die KI zusätzlich den Namen der Audio- oder Videodatei, aus der es stammt.
 - Bilder erreichen die KI als Bilder, sofern das Modell sie annimmt.
 - Jede Anfrage enthält das ganze Gespräch, also geht der Inhalt früherer Anhänge mit jeder späteren Nachricht erneut mit. Viele oder große Dateien machen den Chat darum langsamer und teurer. Der [Token-Zähler](https://github.com/MindWorkAI/AI-Studio/wiki/Den-Chat-nutzen#der-token-zähler) zeigt, wie viel der Chat verbraucht.
 

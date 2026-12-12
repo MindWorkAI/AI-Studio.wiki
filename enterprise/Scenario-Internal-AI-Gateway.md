@@ -51,6 +51,19 @@ CONFIG["SETTINGS"]["DataApp.ShareFeatureUsageWithSelfHostedServerOperators"] = t
 
 With `PromptForUserAPIKey`, each user adds their personal key of the gateway, such as a virtual key of LiteLLM, see [[Users Bring Their Own Keys|Scenario-Users-Bring-Their-Own-Keys]]. Alternatively, roll out one encrypted key per department, see [[Organization-Provided API Keys|Scenario-Organization-Provided-API-Keys]].
 
+## The list of models
+
+**Requires AI Studio v26.12.1 or newer.** AI Studio reads two details of each model from the list of models of the gateway, `/v1/models`, as far as LiteLLM names them there:
+
+- **The context window,** from `max_input_tokens`. A recent LiteLLM takes it from its own model catalog or from the `model_info` of the model in its configuration. The window feeds the token count below the message field. `CONTEXT_WINDOW` in the `CapabilityOverrides` of the provider still wins, see [Describing your own models](https://github.com/MindWorkAI/AI-Studio/wiki/Providers-and-API-Keys#describing-your-own-models). An older LiteLLM names no window; then it comes from `CapabilityOverrides`, a model plugin, or what AI Studio knows about the model.
+- **The kind of the model,** from its `mode`, which you can set in the `model_info` of the model: whether AI Studio offers it among the chat, transcription, or embedding models. Where LiteLLM names no `mode`, or one AI Studio doesn't know, AI Studio decides by the name of the model, as before.
+
+## Reasoning models
+
+A model behind the gateway may think before it answers, such as gpt-oss, Qwen, or Mistral Medium 3.5. Let the server which runs it separate the thinking from the answer, e.g., vLLM with the `--reasoning-parser` of the model family. LiteLLM then passes the thinking on apart from the answer, and AI Studio shows "The model is thinking..." instead of the thinking. [Local Models Only](https://github.com/MindWorkAI/AI-Studio/wiki/Scenario-Local-Models-Only#reasoning-models) names the options for the models of Mistral.
+
+Requires AI Studio v26.12.1 or newer: when the thinking arrives in the answer all the same, AI Studio hides it itself, as long as the model starts it with one of the usual marks, such as `<think>` or `[THINK]`.
+
 ## Usage statistics
 
 With `DataApp.ShareFeatureUsageWithSelfHostedServerOperators`, AI Studio names the feature in the `User-Agent` of each request to self-hosted and LiteLLM providers, such as `Component/CHAT` or `Component/TRANSLATION_ASSISTANT`. LiteLLM shows it as a tag of the request.
@@ -62,6 +75,7 @@ With `DataApp.ShareFeatureUsageWithSelfHostedServerOperators`, AI Studio names t
 1. Stage the configuration on a test device, see [[Testing and Exporting Configurations|Testing-and-Exporting-Configurations]].
 2. Send a message in the chat and run an assistant. The logs of the gateway show the requests with their features.
 3. Select a confidential ERI data source in a chat with the gateway: AI Studio lets the gateway use it.
+4. With AI Studio v26.12.1 or newer, open a new chat with the gateway and type a message: before you send it, the token count below the message field already names the context window of the model.
 
 ## Where to go next
 

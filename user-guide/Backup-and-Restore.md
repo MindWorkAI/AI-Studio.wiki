@@ -9,6 +9,8 @@ AI Studio backs up all your data into one file and restores it, for example, on 
 - Your own plugins.
 - The indexes of your data sources and [[mailboxes|Mailboxes]], and the transcripts of your recordings.
 - Your visual briefings.
+- Your preparations in the BeyondFacts Lab, with their material and conversations. **Requires AI Studio v26.12.1 or newer.**
+- Your presets, results, and comparison series of the [[Model Comparison|Assistant-Model-Comparison]] assistant, with the chats of the series. **Requires AI Studio v26.12.1 or newer.**
 
 A backup leaves out:
 

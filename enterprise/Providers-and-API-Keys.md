@@ -195,11 +195,14 @@ Use this to correct a detail of one provider, for example, a server that accepts
 
 Each key is optional and changes only what it names. The example plugin lists all keys. `CONTEXT_WINDOW` feeds the token count below the message field, so a wrong number misleads your users. Users can set the same values in the expert settings of a provider; for your providers, they see your values, locked.
 
+**Requires AI Studio v26.12.1 or newer.** Many providers name the context window of each model in their list of models, among them LiteLLM, vLLM, Anthropic, Mistral, and OpenRouter. `CONTEXT_WINDOW` still wins over that window. When the two differ, AI Studio writes the difference to its log once per run: as a warning when your window is larger than the one the provider names, since requests may then fail, and otherwise as information. While AI Studio knows no window for the model of a provider, it requests the list of models (`/models`) in the background once the chat or an assistant shows that provider, at most once every five minutes per provider. With `CONTEXT_WINDOW` set, it doesn't.
+
 ### Wherever the model appears: a model plugin
 
 Use a model plugin when you run a model of your own and want AI Studio to treat it correctly everywhere, for every provider that serves it. A model plugin is a plugin with `TYPE = "MODEL"` and an ID of its own, which you put in a subfolder of your configuration archive, see [[Configuration Server|Configuration-Server]]. The [example model plugin](https://github.com/MindWorkAI/AI-Studio/blob/main/app/MindWork%20AI%20Studio/Plugins/models/plugin.lua) explains every field.
 
 - **An entry replaces everything AI Studio would otherwise say about the model names it matches.** Write it as if AI Studio had never heard of these models. That's why `CAPABILITIES` is required, and why a single correction belongs in `CapabilityOverrides` instead.
+- **The list of models of a provider wins over a model plugin.** When a provider names the context window of a model in its list of models, such as vLLM or, with AI Studio v26.12.1 or newer, a recent LiteLLM, AI Studio takes that window, not the one of your model plugin. To give one provider a different window, use `CONTEXT_WINDOW` in its `CapabilityOverrides`.
 - **Write the pattern the way a model name is written:** in lowercase, with hyphens between the parts. AI Studio rejects a pattern that could never match, and says why.
 - **Name the source and the date.** `SOURCE_URL` and `SOURCE_CHECKED_ON` are required, so that whoever maintains the plugin later can check it.
 - **A model plugin only describes.** It names no server, carries no key, and runs no code, so it needs no approval. Users can't import model plugins.

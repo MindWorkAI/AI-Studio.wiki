@@ -5,14 +5,14 @@ Plugins extend AI Studio. Open "Plugins" in the navigation bar to see, install, 
 ## Kinds of plugins
 
 - **Language plugins** translate the user interface. AI Studio comes with English (US) and German; both are always on.
-- **Assistant plugins** add assistants, which appear under "Installed Assistants" on the Assistants page. You create them with the [[Assistant Builder|Assistant-Builder]] (beta), get them from colleagues, or your organization provides them. Some open a chat directly instead of a form.
+- **Assistant plugins** add assistants, which appear under their categories on the Assistants page, for example, "Business"; see [Assistant plugins](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants#assistant-plugins). Older versions than v26.12.1 show them under "Installed Assistants". You create them with the [[Assistant Builder|Assistant-Builder]] (beta), get them from colleagues, or your organization provides them. Some open a chat directly instead of a form.
 - **Configuration plugins** set up providers, data sources, chat templates, profiles, and settings, and can lock settings. Usually your IT department provides them; see [[Enterprise IT|Enterprise-IT]]. They are always on.
 
 ## The Plugins page
 
 The page lists the plugins under "Enabled Plugins", "Disabled Plugins", and "Internal Plugins", each with its icon, name, version, and description. Depending on the plugin, its row offers:
 
-- A switch to enable or disable it, for assistant and language plugins.
+- A switch to enable or disable it, for assistant and language plugins. When your organization disabled every category of an assistant plugin, its switch stays off and locked, and its tooltip names the category, for example, "Your organization disabled the category 'Entertainment' of this assistant". You can still delete such a plugin. **Requires AI Studio v26.12.1 or newer.**
 - "Plugin information": the details its authors state, such as the type, version, authors, support contact, and plugin ID.
 - A button to open the website of the plugin or to send a mail to its authors.
 - "Edit assistant plugin" and "Revise assistant plugin with AI", for assistant plugins on your device.
@@ -41,13 +41,14 @@ An assistant plugin brings its own instructions for the AI and may use tools, so
 
 A badge in the row of the plugin, and on its tile, shows its state. Click it for the details, or to run the check again.
 
-The check is set up in "Settings" → "Agent: Security Audit for external Assistants":
+The check is set up in "Settings" → "AI Task: Security Audit for external Assistants", called "Agent: Security Audit for external Assistants" before v26.12.1:
 
 - "Require a security audit before activating external Assistants?": on by default.
-- "Preselected provider": the model that runs the checks.
+- "Select a minimum confidence level": only providers of this level or higher run the checks. **Requires AI Studio v26.12.1 or newer.**
+- "Preselected provider": the model that runs the checks. With "Use the app default, otherwise the model chosen when auditing", AI Studio uses the default provider of the app, or else the model you choose in "Assistant Audit".
 - "Minimum required audit level": "Concerning" by default.
 - "Block activation below the minimum Audit-Level?": on by default. When off, AI Studio warns you but lets you enable the assistant.
-- "Automatically audit new or updated plugins in the background?": off by default.
+- "Automatically audit new or updated plugins in the background?": off by default. The checks in the background need a model: the preselected provider, or else the default provider of the app. **Requires AI Studio v26.12.1 or newer:** when neither may run them, AI Studio checks nothing in the background and tells you once, and the settings show a warning.
 
 Assistants that your organization approved need no check; they show "Approved by your organization". Your organization may also require an assistant to stay enabled.
 

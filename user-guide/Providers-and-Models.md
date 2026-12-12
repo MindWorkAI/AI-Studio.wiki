@@ -28,6 +28,8 @@ Click "Add Provider" and fill in the dialog from top to bottom:
 
 Click "Add" to save the provider. To change it later, use "Edit"; the button then reads "Update".
 
+**Requires AI Studio v26.12.1 or newer.** With LiteLLM, the proxy decides which of its models AI Studio offers for the chat, for transcription, or for embeddings, as far as it names a type for each model. Otherwise, AI Studio decides by the name of the model.
+
 A note on the provider "Hetzner (Experimental)": this concerns you only if you are a customer of Hetzner Online GmbH, a German hosting provider, and want to use its AI inference in AI Studio. So far, Hetzner has offered this inference as a free experiment, which ends on December 8, 2026. Until then, a key from the experiment still works, but only with the experimental models.
 
 For the models of Hetzner's new Inference API, create an inference token in the [Hetzner Console](https://console.hetzner.com/): open a project and click "Inference" under "AI" on the left. Unlike the experiment, the Inference API costs money, which Hetzner bills by usage. Then edit your provider "Hetzner (Experimental)": enter the token as the "API Key", click "Load models", and choose one of the new models. **Requires AI Studio v26.11.1 or newer.**
@@ -40,6 +42,10 @@ For the models of Hetzner's new Inference API, create an inference token in the 
 - "Reasoning (thinking) behavior": whether the model thinks before it answers, from "Automatic" to "Always on".
 - "Override Model Limits": the "Context window in tokens", that is, how much text the model can handle at once, and how many "Images" one message may carry. This matters most for models you run yourself, because their limits depend on how they were set up.
 - "Additional API parameters": extra settings for the service, such as `"temperature": 0.5`, in JSON without the surrounding curly brackets.
+
+AI Studio learns the context window from the service wherever it can: many services name it for each model in their list of models, such as Mistral, OpenRouter, Groq, Hugging Face, Requesty, or a server with vLLM. AI Studio reads that list whenever you send a message. A window you enter under "Override Model Limits" always wins over the one the service names.
+
+**Requires AI Studio v26.12.1 or newer.** AI Studio also reads the window from Anthropic, xAI, DeepSeek, Hetzner, LiteLLM, and Helmholtz Blablador, and from a self-hosted server behind a LiteLLM proxy. Once the chat or an assistant shows a provider whose service names the window, whether you chose it or it was preselected, AI Studio loads its list of models in the background. It then knows the window before your first message.
 
 When the preview feature for data sources is on, you can also choose a tokenizer file for this provider, so that AI Studio counts tokens more accurately.
 
@@ -92,7 +98,7 @@ You can transcribe with OpenAI, Mistral, Fireworks.ai, Groq, GWDG, Helmholtz, Li
 
 Data sources need an embedding provider, which turns your texts into numbers that AI Studio can search. Add one under "Configure Embedding Providers" with "Add Embedding". "Test" lets you try it with a text of your choice.
 
-Embeddings are available from OpenAI, Mistral, Google, Alibaba Cloud, IONOS, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face, or on your own computer with LM Studio, ollama, vLLM, or llmman.
+Embeddings are available from OpenAI, Mistral, Google, Alibaba Cloud, IONOS, Hetzner, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face, or on your own computer with LM Studio, ollama, vLLM, or llmman. Embeddings from Hetzner require AI Studio v26.12.1 or newer.
 
 ## Where to go next
 

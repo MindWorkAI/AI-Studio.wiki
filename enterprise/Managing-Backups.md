@@ -16,18 +16,21 @@ Both are `true` by default. A backup holds the chats, the text of indexed docume
 - the user's own plugins, such as assistants they built;
 - the tokenizers chosen for providers;
 - the projects of the Visual Briefing Assistant;
+- the preparations of the BeyondFacts Lab with their material and conversations, in the folder `beyondFactsLab` (requires AI Studio v26.12.1 or newer);
+- the presets, the results of the mode "Answer Variance", and the comparison series with their chats of the Model Comparison assistant, in the folder `modelComparisons` (requires AI Studio v26.12.1 or newer);
 - the local index of data sources and mailboxes with its embeddings, so that nothing has to be embedded again. Indexing pauses while a backup copies it.
 
 What stays out:
 
 - **Secrets.** API keys, passwords, and tokens stay in the credential store of the operating system. After a restore on another computer, AI Studio lists what needs a key again. The secrets of your configurations come back with your configurations.
 - **The plugins of your organization:** everything below `.config` and `.config-tests`, and every plugin marked with `DEPLOYED_USING_CONFIG_SERVER = true`. Your deployment brings them back. A plugin that your device management placed without that marker counts as the user's own.
-- **Files outside the folders of AI Studio,** such as attached documents, the folders of local data sources, or a bundle of root certificates. A backup keeps only their locations, and after a restore, AI Studio lists what it can't find.
+- **Files outside the folders of AI Studio,** such as attached documents, the folders of local data sources, the files of document templates the users added themselves, or a bundle of root certificates. A backup keeps only their locations, and after a restore, AI Studio lists what it can't find. A document template whose file is missing shows a warning in the settings instead (requires AI Studio v26.12.1 or newer).
 - The plugins that come with AI Studio, Pandoc, log files, and temporary files.
+- What AI Studio keeps only to save work and makes anew when needed, such as the analyses of Word templates in the folder `documentTemplateAnalyses` (requires AI Studio v26.12.1 or newer).
 
 ### Your configurations in a backup
 
-AI Studio leaves out every object that a configuration manages: providers, profiles, chat templates, data sources, and document analysis policies. On a device that receives your configurations, they come back from there, with their keys, and nothing appears twice.
+AI Studio leaves out every object that a configuration manages: providers, profiles, chat templates, data sources, document analysis policies, and document templates. On a device that receives your configurations, they come back from there, with their keys, and nothing appears twice.
 
 A setting that your configuration locks stays in the backup, together with the configuration that locked it. After a restore, AI Studio treats it like the setting of a withdrawn configuration until your configuration locks it again. On a device that receives your configurations, the setting ends up as you configured it.
 

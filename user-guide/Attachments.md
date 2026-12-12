@@ -12,6 +12,7 @@ Once files are attached, the paperclip shows their number. Click the number to o
 - "Preview what we send to the AI." shows the text AI Studio read from a file. For large files, the preview shows only the beginning; the AI still receives the whole file.
 - "Remove this attachment." removes a file.
 - Files that were deleted, renamed, or moved since you attached them are struck through.
+- Files from your own folders appear under their folder. Files that AI Studio keeps for you appear under a name instead, after your folders: "Transcripts saved with your chat", "Documents from the web saved with your chat", and "Temporary folder of AI Studio" for the files of a chat that isn't saved yet. A transcript names the audio or video file it came from: "Transcribed by AI Studio from …." **Requires AI Studio v26.12.1 or newer.**
 
 You can also drop more files into this window.
 
@@ -19,6 +20,7 @@ You can also drop more files into this window.
 
 - Attachments belong to the message you send next. After that, the input field is empty again.
 - The AI receives the text of each file, together with its name and its path on your computer.
+- **Requires AI Studio v26.12.1 or newer:** a file that AI Studio keeps for you, such as a transcript or a document the AI loaded from the web, reaches the AI with its name only, since its path would reveal nothing but the name of your user account. For a transcript, the AI also learns the name of the audio or video file it came from.
 - Images reach the AI as images, if the model accepts them.
 - Each request contains the whole conversation, so the content of earlier attachments is sent again with every later message. Many or large files therefore make the chat slower and more expensive. The [token counter](https://github.com/MindWorkAI/AI-Studio/wiki/Using-the-Chat#the-token-counter) shows how much the chat uses.
 

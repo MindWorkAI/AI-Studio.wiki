@@ -53,6 +53,8 @@ AI Studio indexes large data sources in steps of a few minutes, so that your oth
 
 AI Studio notices when files change, and updates the index by itself. You can switch this off with "Automatic local data source refresh" and update a data source with "Refresh" instead. A new folder can be searched once its first indexing is finished.
 
+Instead of two sliders, one slider with two handles sets the pause: "Pause between indexing steps", from 0 to 300 seconds, in steps of 5 seconds. If your organization fixed a bound, the option shows a lock, and you can't move the handle of that bound. **Requires AI Studio v26.12.1 or newer.**
+
 ## Using data sources in the chat
 
 1. In the chat, click "Select the data you want to use here." in the toolbar.
@@ -79,6 +81,8 @@ AI Studio can tell these programs a page:
 
 When AI Studio runs as a Flatpak, no document opens at its page. This is a technical limit of the Flatpak, not a fault of AI Studio: the sandbox doesn't let AI Studio start the program itself, and the way through the system, which AI Studio has to take instead, knows no pages.
 
+When a document opens without the page you clicked, AI Studio tells you on which page the passage is and why it couldn't open the document there: for example, because AI Studio runs as a Flatpak, or because the program that shows the document doesn't allow choosing a page. In the Flatpak, the tooltip of a page number says so already. **Requires AI Studio v26.12.1 or newer.**
+
 ## Limits
 
 Two settings of a data source decide how much text the AI receives from it:
@@ -92,7 +96,9 @@ Files and folders return at most this many matches. **Requires AI Studio v26.11.
 
 With classic RAG, AI Studio sends the matches of all chosen data sources along with your message. With matches of 8,192 tokens, the default of 10 matches can already hold about 80,000 tokens per data source. That's more than many models take, especially models you run yourself. AI Studio therefore sends only as many matches as fit into half of the model's context window; the rest stays for the chat and the answer. When AI Studio doesn't know the context window, it sends at most 100,000 characters. For a model you run yourself, you can state its window under "Override Model Limits"; see [[Providers and Models|Providers-and-Models]]. The data sources take turns: first the best match of each, then the second best, and so on. AI Studio shortens a match longer than the whole limit. Matches that don't fit are left out, and AI Studio tells you so with each answer. **Requires AI Studio v26.11.1 or newer.** Older versions sent all matches, and the provider turned the message down when they were too many. A long chat with large attachments can still exceed what the model takes; see [[Troubleshooting]].
 
-"AI-based data validation" keeps only the matches that fit your question best. It asks the AI once for each match, though, so many matches mean many requests. It appears in the chat once you switch on "Enable the retrieval context validation agent?" under "Agent: Retrieval Context Validation Options" in the settings.
+"AI-based data validation" keeps only the matches that fit your question best. It asks the AI once for each match, though, so many matches mean many requests. It appears in the chat once you switch on "Validate the retrieval contexts?" under "AI Task: Retrieval Context Validation" in the settings; before v26.12.1, the option is "Enable the retrieval context validation agent?" under "Agent: Retrieval Context Validation Options".
+
+Matches that the AI judges as not fitting your question are left out, however sure the AI is. When none of them fits, the AI answers without your data sources, as when the search finds nothing. When the check fails for a match, for example, because the AI gives no usable answer, the match stays; when it fails for all matches, AI Studio tells you. **Requires AI Studio v26.12.1 or newer.** Older versions also kept matches that the AI had judged as not fitting.
 
 Semantic Search gets the matches page by page. A single search returns at most 100,000 characters; see [Tools in the Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-in-the-Chat#limits). Matches that don't fit start the next page, which the AI can ask for, so it reaches every match. AI Studio shortens a match longer than a whole page and tells the AI so. When the AI searches several data sources at once, they share one page; the AI gets the rest by searching a data source alone. **Requires AI Studio v26.11.1 or newer.** In older versions, matches that didn't fit were left out, and no later page brought them back.
 

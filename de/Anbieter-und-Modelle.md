@@ -28,6 +28,8 @@ Klicken Sie auf „Anbieter hinzufügen“ und füllen Sie den Dialog von oben n
 
 Mit „Hinzufügen“ speichern Sie den Anbieter. Um ihn später zu ändern, nutzen Sie „Bearbeiten“; der Knopf heißt dann „Aktualisieren“.
 
+**Erfordert AI Studio v26.12.1 oder neuer.** Bei LiteLLM entscheidet der Proxy, welche seiner Modelle AI Studio für den Chat, für Transkriptionen oder für Einbettungen anbietet, soweit er für jedes Modell eine Art nennt. Sonst entscheidet AI Studio nach dem Namen des Modells.
+
 Hinweis zum Anbieter „Hetzner (Experimental)“: Dieser Abschnitt betrifft Sie nur, wenn Sie Kunde der Hetzner Online GmbH sind, eines deutschen Hosting-Anbieters, und deren KI-Inferenz in AI Studio nutzen möchten. Hetzner hat diese Inferenz bisher als kostenloses Experiment angeboten, das am 8. Dezember 2026 endet. Bis dahin funktioniert ein Schlüssel aus dem Experiment weiter, aber nur mit den experimentellen Modellen.
 
 Für die Modelle der neuen Inference API von Hetzner legen Sie in der [Hetzner Console](https://console.hetzner.com/) ein Inference Token an: Öffnen Sie ein Projekt und klicken Sie links im Bereich „KI“ auf „Inference“. Anders als das Experiment kostet die Inference API Geld; Hetzner rechnet nach Nutzung ab. Bearbeiten Sie dann Ihren Anbieter „Hetzner (Experimental)“: Tragen Sie das Token als „API-Schlüssel“ ein, klicken Sie auf „Modelle laden“ und wählen Sie eines der neuen Modelle. **Erfordert AI Studio v26.11.1 oder neuer.**
@@ -40,6 +42,10 @@ Für die Modelle der neuen Inference API von Hetzner legen Sie in der [Hetzner C
 - „Verhalten bezüglich Schlussfolgerungen (Denken)“: ob das Modell nachdenkt, bevor es antwortet, von „Automatisch“ bis „Immer an“.
 - „Modellbeschränkungen überschreiben“: das „Kontextfenster in Token“, also wie viel Text das Modell auf einmal verarbeiten kann, und wie viele „Bilder“ eine Nachricht mitnehmen darf, pro Nachricht und pro Anfrage. Das zählt vor allem bei Modellen, die Sie selbst betreiben, denn deren Grenzen hängen davon ab, wie sie eingerichtet wurden.
 - „Zusätzliche API-Parameter“: weitere Einstellungen für den Dienst, etwa `"temperature": 0.5`, im JSON-Format ohne die umgebenden geschweiften Klammern.
+
+Das Kontextfenster erfährt AI Studio vom Dienst, wo immer es geht: Viele Dienste nennen es in ihrer Liste der Modelle für jedes Modell, etwa Mistral, OpenRouter, Groq, Hugging Face, Requesty oder ein Server mit vLLM. AI Studio liest diese Liste bei jeder Nachricht, die Sie senden. Ein Fenster, das Sie unter „Modellbeschränkungen überschreiben“ eintragen, gilt immer vor dem, das der Dienst nennt.
+
+**Erfordert AI Studio v26.12.1 oder neuer.** AI Studio liest das Fenster außerdem bei Anthropic, xAI, DeepSeek, Hetzner, LiteLLM und Helmholtz Blablador sowie bei einem selbst betriebenen Server hinter einem LiteLLM-Proxy. Sobald der Chat oder ein Assistent einen Anbieter zeigt, dessen Dienst das Fenster nennt, ob Sie ihn gewählt haben oder er voreingestellt war, lädt AI Studio dessen Liste der Modelle im Hintergrund. So kennt es das Fenster schon vor Ihrer ersten Nachricht.
 
 Ist die Vorschaufunktion für Datenquellen eingeschaltet, können Sie außerdem eine Tokenizer-Datei für diesen Anbieter wählen, damit AI Studio Token genauer zählt.
 
@@ -92,7 +98,7 @@ Transkribieren können Sie mit OpenAI, Mistral, Fireworks.ai, Groq, GWDG, Helmho
 
 Datenquellen brauchen einen Anbieter für Einbettungen, der Ihre Texte in Zahlen verwandelt, die AI Studio durchsuchen kann. Fügen Sie ihn unter „Anbieter für Einbettungen konfigurieren“ mit „Einbettung hinzufügen“ hinzu. Mit „Testen“ probieren Sie ihn an einem Text Ihrer Wahl aus.
 
-Einbettungen gibt es von OpenAI, Mistral, Google, Alibaba Cloud, IONOS, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face oder auf Ihrem eigenen Computer mit LM Studio, ollama, vLLM oder llmman.
+Einbettungen gibt es von OpenAI, Mistral, Google, Alibaba Cloud, IONOS, Hetzner, GWDG, Helmholtz, OpenRouter, LiteLLM, Requesty, Hugging Face oder auf Ihrem eigenen Computer mit LM Studio, ollama, vLLM oder llmman. Einbettungen von Hetzner erfordern AI Studio v26.12.1 oder neuer.
 
 ## Wie es weitergeht
 

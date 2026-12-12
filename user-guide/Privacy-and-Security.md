@@ -36,7 +36,7 @@ When AI Studio removed something, a message says so. With "Show details when sus
 
 ## Labeling AI-generated content
 
-With "Add a notice to AI-generated content?" in the [[Settings]], answers you copy or export end with "This content was generated using artificial intelligence (AI)." The same holds for the files of the Batch Processing assistant. Code blocks, single tables, visual briefings, and the results of the Prompt Optimizer and the Assistant Builder stay unchanged. Rules such as the EU AI Act may require such a notice, for example, when you publish a text. The option is off by default.
+With "Add a notice to AI-generated content?" in the [[Settings]], answers you copy or export end with "This content was generated using artificial intelligence (AI)." The same holds for the files of the Batch Processing assistant and, from v26.12.1 on, the materials of the BeyondFacts Lab. Code blocks, single tables, visual briefings, and the results of the Prompt Optimizer and the Assistant Builder stay unchanged. Rules such as the EU AI Act may require such a notice, for example, when you publish a text. The option is off by default.
 
 ## Feature usage for operators of self-hosted servers
 

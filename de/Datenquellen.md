@@ -53,6 +53,8 @@ AI Studio indexiert große Datenquellen in Etappen von wenigen Minuten, damit zw
 
 AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indexieren abgeschlossen ist.
 
+Statt mit zwei Reglern legen Sie die Pause mit den beiden Griffen eines Reglers fest: „Pause zwischen den Etappen der Indexierung“, von 0 bis 300 Sekunden in Schritten von 5 Sekunden. Hat Ihre Organisation eine Grenze festgelegt, zeigt die Option ein Schloss, und den Griff dieser Grenze können Sie nicht bewegen. **Erfordert AI Studio v26.12.1 oder neuer.**
+
 ## Datenquellen im Chat nutzen
 
 1. Klicken Sie im Chat in der Werkzeugleiste auf „Wählen Sie hier die Daten aus, die Sie verwenden möchten.“
@@ -79,6 +81,8 @@ Diesen Programmen kann AI Studio eine Seite sagen:
 
 Läuft AI Studio als Flatpak, öffnet kein Dokument an seiner Seite. Das ist eine technische Grenze des Flatpaks und kein Fehler von AI Studio: Die Sandbox lässt AI Studio das Programm nicht selbst starten, und der Weg über das System, den AI Studio stattdessen nehmen muss, kennt keine Seiten.
 
+Öffnet ein Dokument ohne die angeklickte Seite, sagt Ihnen AI Studio, auf welcher Seite die Stelle steht und warum es das Dokument dort nicht öffnen konnte: zum Beispiel, weil AI Studio als Flatpak läuft oder weil das Programm, das das Dokument zeigt, keine Wahl der Seite erlaubt. Im Flatpak sagt das schon der Tooltip einer Seitenzahl. **Erfordert AI Studio v26.12.1 oder neuer.**
+
 ## Grenzen
 
 Zwei Einstellungen einer Datenquelle bestimmen, wie viel Text die KI aus ihr erhält:
@@ -92,7 +96,9 @@ Dateien und Ordner liefern höchstens so viele Treffer. **Erfordert AI Studio v2
 
 Mit klassischem RAG schickt AI Studio die Treffer aller gewählten Datenquellen mit Ihrer Nachricht. Bei Treffern von 8.192 Token können schon die standardmäßigen 10 Treffer etwa 80.000 Token je Datenquelle umfassen. Das ist mehr, als viele Modelle verarbeiten, besonders selbst betriebene. AI Studio schickt darum nur so viele Treffer, wie in die Hälfte des Kontextfensters des Modells passen; der Rest bleibt für den Chat und die Antwort. Kennt AI Studio das Kontextfenster nicht, schickt es höchstens 100.000 Zeichen. Bei einem selbst betriebenen Modell können Sie das Fenster unter „Modellbeschränkungen überschreiben“ angeben; siehe [[Anbieter und Modelle|Anbieter-und-Modelle]]. Die Datenquellen wechseln sich ab: zuerst der beste Treffer jeder Datenquelle, dann der zweitbeste und so fort. Einen Treffer, der länger ist als die ganze Grenze, kürzt AI Studio. Treffer, die nicht passen, fallen weg, und AI Studio sagt Ihnen das bei jeder Antwort. **Erfordert AI Studio v26.11.1 oder neuer.** Ältere Versionen schickten alle Treffer, und der Anbieter lehnte die Nachricht ab, wenn es zu viele waren. Ein langer Chat mit großen Anhängen kann trotzdem mehr sein, als das Modell verarbeitet; siehe [[Fehlerbehebung]].
 
-Die „KI-gestützte Datenvalidierung“ behält nur die Treffer, die am besten zu Ihrer Frage passen. Sie fragt die KI aber einmal je Treffer; viele Treffer bedeuten also viele Anfragen. Sie erscheint im Chat, sobald Sie in den Einstellungen unter „Agent: Validierung der Abruf-Kontexte“ die Option „Den Validierungs-Agenten für den Abrufkontext aktivieren?“ einschalten.
+Die „KI-gestützte Datenvalidierung“ behält nur die Treffer, die am besten zu Ihrer Frage passen. Sie fragt die KI aber einmal je Treffer; viele Treffer bedeuten also viele Anfragen. Sie erscheint im Chat, sobald Sie in den Einstellungen unter „KI-Aufgabe: Validierung der Abrufkontexte“ die Option „Abrufkontexte validieren?“ einschalten; vor v26.12.1 heißt die Option „Den Validierungs-Agenten für den Abrufkontext aktivieren?“ unter „Agent: Validierung der Abrufkontexte“.
+
+Treffer, die nach dem Urteil der KI nicht zu Ihrer Frage passen, fallen weg, wie sicher sich die KI auch ist. Passt keiner, antwortet die KI ohne Ihre Datenquellen, wie bei einer Suche ohne Treffer. Scheitert die Prüfung eines Treffers, etwa weil die KI keine verwertbare Antwort gibt, bleibt der Treffer; scheitert sie bei allen Treffern, sagt AI Studio Ihnen Bescheid. **Erfordert AI Studio v26.12.1 oder neuer.** Ältere Versionen behielten auch Treffer, die die KI als unpassend beurteilt hatte.
 
 Die semantische Suche holt die Treffer seitenweise. Eine Suche liefert höchstens 100.000 Zeichen; siehe [Werkzeuge im Chat](https://github.com/MindWorkAI/AI-Studio/wiki/Werkzeuge-im-Chat#grenzen). Treffer, die nicht hineinpassen, beginnen die nächste Seite, die die KI abrufen kann; so erreicht sie jeden Treffer. Einen Treffer, der länger ist als eine ganze Seite, kürzt AI Studio und sagt das der KI. Durchsucht die KI mehrere Datenquellen auf einmal, teilen diese sich eine Seite; den Rest holt die KI, indem sie eine Datenquelle allein durchsucht. **Erfordert AI Studio v26.11.1 oder neuer.** In älteren Versionen fielen Treffer, die nicht hineinpassten, weg, und keine spätere Seite brachte sie zurück.
 

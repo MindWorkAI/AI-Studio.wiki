@@ -55,6 +55,7 @@ The "Information" page shows the path of the log file `events.log`, which lies i
 - The device has no encryption secret, or a different one. The "Information" page shows whether one is configured.
 - The key is in the format `ENC:v2:`, and the device runs a version before v26.10.1. Use `ENC:v1:` until every device is updated, see [[Providers and API Keys|Providers-and-API-Keys]].
 - The secret changed, and the keys weren't exported again with the new secret.
+- The decrypted key contains a character which an API key cannot contain, such as an invisible character or a typographic quotation mark. AI Studio leaves such a key out and writes a warning to the log, which names the kind of character but not the key. Spaces and line breaks around a key are no problem: AI Studio removes them. **Requires AI Studio v26.12.1 or newer.**
 - On Linux, the Secret Service isn't running, or its default collection is locked.
 
 ## A provider isn't offered
@@ -68,6 +69,7 @@ The "Information" page shows the path of the log file `events.log`, which lies i
 - The approval refers to the hash of the plugin. After any change to its Lua files, the hash changes, and the approval no longer applies. The security card of the plugin shows the current and the approved hash.
 - AI Studio honors approvals only from configurations below `.config` or `.config-tests`.
 - `Activate` enables only plugins your organization rolled out, see [[Assistants and Templates|Assistants-and-Templates]].
+- `DataApp.DisabledAssistantCategories` or `DataApp.DisabledCustomAssistantCategories` disables every category of the plugin, and your organization didn't deploy it itself. The tooltip of its switch on the "Plugins" page names the categories. **Requires AI Studio v26.12.1 or newer.**
 
 ## Still stuck?
 

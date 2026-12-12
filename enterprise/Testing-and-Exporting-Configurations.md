@@ -15,6 +15,7 @@ Switch on "Settings" → "App Options" → "Show administration settings?" once.
 | Chat templates | The chat template dialog in the settings | Templates you created yourself |
 | ERI data sources | The data source list in the settings | ERI data sources that don't use Kerberos |
 | Document analysis policies | The Document Analysis Assistant | The selected policy |
+| Document templates | The document template list in the settings. **Requires AI Studio v26.12.1 or newer.** | Templates you added yourself |
 | Tools | "Tool Settings" in the settings | Every tool, see [Tools and Web Access](https://github.com/MindWorkAI/AI-Studio/wiki/Tools-and-Web-Access) |
 
 Objects that your organization already manages have no export button: they came from a plugin to begin with. Local files and folders as data sources have none either, because they exist on one computer only.
@@ -24,6 +25,7 @@ The button copies the fragment to your clipboard. Paste it into your plugin afte
 - **An export creates a new ID** for the exported object. Exporting the same provider twice gives your colleagues two providers. Once an object is in your plugin, keep its ID and edit the rest. Document analysis policies are the exception: they keep their ID.
 - **Some exports ask first:** whether to include an API key, token, or password in encrypted form (see [[Providers and API Keys|Providers-and-API-Keys]]), and whether a chat template keeps the paths of its attachments or copies the files into your plugin.
 - **A tokenizer travels as a path.** When a provider uses a tokenizer of its own, the fragment names the copy that AI Studio keeps of it, relative to the data folder, such as `tokenizers/chat_<ID>/tokenizer.json`. A configuration plugin reads this path relative to its own folder. Copy the file into your plugin at the same path, or change the path. Without the file, AI Studio counts tokens with its default tokenizer.
+- **A document template travels as a path,** too, unchanged. Leave it as it is when every device can read the file, for example, on a network share. Otherwise, copy the file into your plugin and change the path to one relative to the plugin, see [Document templates](https://github.com/MindWorkAI/AI-Studio/wiki/Assistants-and-Templates#document-templates).
 
 Handing a whole plugin to a colleague is something else: the "Share" function on the "Plugins" page writes a `.mwplugin` archive. `DataApp.AllowUserToSharePlugins` controls it.
 
@@ -33,7 +35,7 @@ Not everything needs a configuration plugin. Somebody who built a good chat temp
 
 - **Values only.** AI Studio reads the fragment with the rules of a configuration plugin but never runs it. A fragment that contains anything other than values, such as a function call, is refused.
 - **The object belongs to the user.** It gets an ID of its own and belongs to no configuration, even if the fragment came from one.
-- **Checked before it is saved.** Providers, profiles, chat templates, and data sources open in their usual form, filled in. A document analysis policy is added right away.
+- **Checked before it is saved.** Providers, profiles, chat templates, data sources, and document templates open in their usual form, filled in. A document template keeps the path of its file, which the importing computer must be able to read. A document analysis policy is added right away.
 - **Hints first.** The dialog lists what the user should know, such as a preselected provider that doesn't exist on this computer, an API key that can't be decrypted, or local files that a chat template would attach.
 - **Secrets** are decrypted only where your encryption secret is configured. Without it, a provider is imported without its key, and an ERI data source with a token or a password can't be imported.
 
@@ -53,6 +55,7 @@ Each of these settings is `true` by default:
 | `DataApp.AllowUserToImportChatTemplate` | Chat templates |
 | `DataApp.AllowUserToImportERIDataSource` | ERI data sources |
 | `DataApp.AllowUserToImportDocumentAnalysisPolicy` | Document analysis policies |
+| `DataApp.AllowUserToImportDocumentTemplate` | Document templates. **Requires AI Studio v26.12.1 or newer.** |
 
 An import needs the first setting and the one of its type. A provider also needs what adding one by hand needs: `DataApp.AllowUserToAddProvider` and the setting of its kind, such as `DataApp.AllowUserToAddLLMProvider`. Importing plugin archives has settings of its own: `DataApp.AllowUserToImportPlugins` and, for configuration plugins, `DataApp.AllowUserToImportConfigurationPlugins`.
 
