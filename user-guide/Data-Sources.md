@@ -51,9 +51,9 @@ AI Studio prepares files and folders in the background. The "Data sources" page 
 
 AI Studio indexes large data sources in steps of a few minutes, so that your other data sources get their turn in between. Between two steps, AI Studio can pause, to spare an embedding server which many people share, for example, in your organization. Set the pause under "Settings" → "Configure Data Sources", or with the gear icon on the "Data sources" page: AI Studio waits for a random time between "Shortest pause between indexing steps" and "Longest pause between indexing steps", each from 0 to 300 seconds. Both are 0 seconds by default, which means no pause. The pause applies to mailboxes as well. While a pause is set, the "Data sources" page names it under "Background embeddings", for example, "Between two steps, AI Studio pauses for 30 to 90 seconds, to spare an embedding server which many people share." Your organization can also fix one bound or both; a lock then shows which one you can't change. **Requires AI Studio v26.10.1 or newer.**
 
-AI Studio notices when files change, and updates the index by itself. You can switch this off with "Automatic local data source refresh" and update a data source with "Refresh" instead. A new folder can be searched once its first indexing is finished.
-
 Instead of two sliders, one slider with two handles sets the pause: "Pause between indexing steps", from 0 to 300 seconds, in steps of 5 seconds. If your organization fixed a bound, the option shows a lock, and you can't move the handle of that bound. **Requires AI Studio v26.12.1 or newer.**
+
+AI Studio notices when files change, and updates the index by itself. You can switch this off with "Automatic local data source refresh" and update a data source with "Refresh" instead. A new folder can be searched once its first indexing is finished.
 
 ## Using data sources in the chat
 

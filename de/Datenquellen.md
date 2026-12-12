@@ -51,9 +51,9 @@ AI Studio bereitet Dateien und Ordner im Hintergrund vor. Die Seite „Datenquel
 
 AI Studio indexiert große Datenquellen in Etappen von wenigen Minuten, damit zwischendurch auch Ihre anderen Datenquellen an die Reihe kommen. Zwischen zwei Etappen kann AI Studio pausieren, um einen Einbettungsserver zu entlasten, den sich viele Nutzer teilen, zum Beispiel in Ihrer Organisation. Die Pause legen Sie unter „Einstellungen“ → „Datenquellen konfigurieren“ oder mit dem Zahnrad auf der Seite „Datenquellen“ fest: AI Studio wartet eine zufällige Zeit zwischen „Kürzeste Pause zwischen den Etappen der Indexierung“ und „Längste Pause zwischen den Etappen der Indexierung“, jeweils von 0 bis 300 Sekunden. Standardmäßig stehen beide auf 0 Sekunden, also ohne Pause. Die Pause gilt auch für Postfächer. Ist eine Pause eingestellt, nennt die Seite „Datenquellen“ sie unter „Einbettungen im Hintergrund“, zum Beispiel „Zwischen zwei Etappen pausiert AI Studio 30 bis 90 Sekunden, um einen Einbettungsserver zu entlasten, den sich viele Nutzer teilen.“ Auch Ihre Organisation kann eine Grenze oder beide festlegen; ein Schloss zeigt dann, welche Sie nicht ändern können. **Erfordert AI Studio v26.10.1 oder neuer.**
 
-AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indexieren abgeschlossen ist.
-
 Statt mit zwei Reglern legen Sie die Pause mit den beiden Griffen eines Reglers fest: „Pause zwischen den Etappen der Indexierung“, von 0 bis 300 Sekunden in Schritten von 5 Sekunden. Hat Ihre Organisation eine Grenze festgelegt, zeigt die Option ein Schloss, und den Griff dieser Grenze können Sie nicht bewegen. **Erfordert AI Studio v26.12.1 oder neuer.**
+
+AI Studio bemerkt, wenn sich Dateien ändern, und aktualisiert den Index von selbst. Mit „Automatische Aktualisierung lokaler Datenquellen“ können Sie das abschalten und eine Datenquelle stattdessen mit „Aktualisieren“ auf den neuesten Stand bringen. Einen neuen Ordner können Sie durchsuchen, sobald sein erstes Indexieren abgeschlossen ist.
 
 ## Datenquellen im Chat nutzen
 
