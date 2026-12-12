@@ -30,9 +30,9 @@ Click "Add" to save the provider. To change it later, use "Edit"; the button the
 
 **Requires AI Studio v26.12.1 or newer.** With LiteLLM, the proxy decides which of its models AI Studio offers for the chat, for transcription, or for embeddings, as far as it names a type for each model. Otherwise, AI Studio decides by the name of the model.
 
-A note on the provider "Hetzner (Experimental)": this concerns you only if you are a customer of Hetzner Online GmbH, a German hosting provider, and want to use its AI inference in AI Studio. So far, Hetzner has offered this inference as a free experiment, which ends on December 8, 2026. Until then, a key from the experiment still works, but only with the experimental models.
+A note on the provider "Hetzner": this concerns you only if you are a customer of Hetzner Online GmbH, a German hosting provider, and want to use its AI inference in AI Studio. Hetzner first offered this inference as a free experiment, which ended on December 8, 2026. It is now a regular product, the Hetzner Inference API, which costs money and which Hetzner bills by usage. In AI Studio v26.11.1, the provider is still called "Hetzner (Experimental)".
 
-For the models of Hetzner's new Inference API, create an inference token in the [Hetzner Console](https://console.hetzner.com/): open a project and click "Inference" under "AI" on the left. Unlike the experiment, the Inference API costs money, which Hetzner bills by usage. Then edit your provider "Hetzner (Experimental)": enter the token as the "API Key", click "Load models", and choose one of the new models. **Requires AI Studio v26.11.1 or newer.**
+For the Inference API, you need an inference token instead of a key from the experiment. Create it in the [Hetzner Console](https://console.hetzner.com/): open a project and click "Inference" under "AI" on the left. Then edit your Hetzner provider: enter the token as the "API Key", click "Load models", and choose one of the models. **Requires AI Studio v26.11.1 or newer.** Older versions can no longer reach Hetzner, because Hetzner moved its service to a new address on November 10, 2026.
 
 ## Expert settings
 
