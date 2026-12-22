@@ -32,6 +32,8 @@ AI Studio bewahrt API-Schlüssel, Passwörter und Token im sicheren Speicher Ihr
 
 Dokumente, Webseiten und Datenquellen können Anweisungen an die KI verstecken, etwa „ignoriere alle bisherigen Anweisungen“. AI Studio sucht solche Passagen auf Ihrem Gerät und entfernt sie, bevor der Inhalt das Modell erreicht: in Anhängen, in den Dateien von Datenquellen und der Stapelverarbeitung, in E-Mails, in Webseiten, in gefundenen Passagen und in Antworten, die Sie an einen anderen Assistenten weitergeben. Der Schutz ist immer eingeschaltet.
 
+Der Schutz prüft nur Text, keine Bilder. Eine Anweisung, die in einem Bild steht, etwa in einem Screenshot oder einem Foto, erreicht das Modell, auch wenn Sie sie kaum sehen können. Hängen Sie nur Bilder an, deren Herkunft Sie vertrauen.
+
 Hat AI Studio etwas entfernt, weist eine Meldung darauf hin. Ist „Details anzeigen, wenn verdächtige Inhalte entfernt wurden?“ eingeschaltet, was die Voreinstellung ist, listet der „Sicherheitshinweis“ die entfernten Passagen auf und erklärt das Muster.
 
 ## KI-generierte Inhalte kennzeichnen

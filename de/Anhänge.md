@@ -46,6 +46,8 @@ Dateien von anderen können versteckte Anweisungen enthalten, die die KI zu etwa
 
 Ob Sie die Einzelheiten sehen, legen Sie unter „Einstellungen“ → „App-Einstellungen“ → „Details anzeigen, wenn verdächtige Inhalte entfernt wurden?“ fest.
 
+Bilder kann AI Studio nicht prüfen: Eine Anweisung, die in einem Bild steht, erreicht die KI. Hängen Sie nur Bilder an, deren Herkunft Sie vertrauen.
+
 ## Anhänge in Assistenten
 
 Mehrere Assistenten nehmen Dateien an, zum Beispiel [[Programmieren|Assistent-Programmieren]], [[Meine Aufgaben|Assistent-Meine-Aufgaben]], [[SWOT-Analyse|Assistent-SWOT-Analyse]], [[Dokumentenanalyse|Assistent-Dokumentenanalyse]], der [[Folien-Assistent]] und der [[Assistent für visuelle Briefings|Assistent-Visuelle-Briefings]]. Sie zeigen einen markierten Bereich: Legen Sie Dateien dort ab oder klicken Sie auf „Datei hinzufügen“. „Dateiliste löschen“ entfernt alle Dateien. Assistenten lesen ihre Dateien bei jedem Durchlauf neu.

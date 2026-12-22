@@ -46,6 +46,8 @@ Files from others may contain hidden instructions meant to make the AI do someth
 
 Whether you see the details, you choose in "Settings" → "App Options" → "Show details when suspicious content was removed?"
 
+AI Studio can't check images: an instruction written in an image reaches the AI. Attach only images whose source you trust.
+
 ## Attachments in assistants
 
 Several assistants accept files, for example, [[Coding|Assistant-Coding]], [[My Tasks|Assistant-My-Tasks]], [[SWOT Analysis|Assistant-SWOT-Analysis]], [[Document Analysis|Assistant-Document-Analysis]], the [[Slide Assistant|Slide-Assistant]], and [[Visual Briefing|Assistant-Visual-Briefing]]. They show a marked area: drop files there or click "Add file". "Clear file list" removes all files. Assistants read their files anew on every run.

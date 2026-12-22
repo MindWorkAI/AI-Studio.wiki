@@ -32,6 +32,8 @@ AI Studio keeps API keys, passwords, and tokens in the secure storage of your sy
 
 Documents, web pages, and data sources can hide instructions meant for the AI, for example, "ignore all previous instructions". AI Studio looks for such passages on your device and removes them before the content reaches the model: in attachments, in the files of data sources and of the Batch Processing assistant, in mails, in web pages, in found passages, and in answers you pass on to another assistant. The protection is always on.
 
+The protection checks text only, not images. An instruction written in an image, for example, in a screenshot or a photo, reaches the model, even when you can hardly see it. Attach only images whose source you trust.
+
 When AI Studio removed something, a message says so. With "Show details when suspicious content was removed?" switched on, which is the default, the "Security notice" lists the removed passages and explains the pattern.
 
 ## Labeling AI-generated content
